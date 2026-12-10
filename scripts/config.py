@@ -64,6 +64,12 @@ AW_BACKOFF = [2, 8, 20, 60]
 # per aggiornare numero episodi e stato. Con AW_FULL=1 si ri-arricchisce tutto.
 RE_ENRICH_ONGOING = os.getenv("RE_ENRICH_ONGOING", "1") not in ("0", "false", "False", "no")
 
+# Numero massimo di pagine /play/ scaricate PER OGNI RUN (0 = nessun limite).
+# Spezza il primo arricchimento completo (~7000 schede) in piu' run brevi:
+# ogni run resta ben sotto il limite di GitHub Actions e committa i progressi
+# negli shard; la run successiva riprende da dove si era fermata.
+ENRICH_BATCH = int(os.getenv("ENRICH_BATCH", "1500"))
+
 # Quante schede salvare per shard (file data/enriched/shard_NN.json)
 SHARD_SIZE = int(os.getenv("SHARD_SIZE", "1000"))
 

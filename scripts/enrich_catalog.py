@@ -10,10 +10,17 @@ I record sono salvati in shard su disco (data/enriched/shard_NN.json,
 chiave = id AnimeWorld) cosi' il catalogo arricchito e' "state" committabile
 nella repo e le run successive toccano solo i file modificati.
 
+Il primo arricchimento completo NON avviene in una sola run: il parametro
+--batch (default da ENRICH_BATCH, 1500) limita quante pagine /play/ scaricare
+per volta, cosi' ogni run resta corta (importante su GitHub Actions) e committa
+i progressi negli shard; la run successiva riprende da dove si era fermata.
+
 Uso:
-    python scripts/enrich_catalog.py               # nuovo + in corso
+    python scripts/enrich_catalog.py               # nuovo + in corso, max batch
     python scripts/enrich_catalog.py --full        # ri-arricchisce tutto
     python scripts/enrich_catalog.py --limit 20    # testa solo 20 anime
+    python scripts/enrich_catalog.py --batch 100   # max 100 schede questa run
+    python scripts/enrich_catalog.py --batch 0     # nessun limite (sconsigliato su CI)
 """
 
 import argparse
@@ -26,6 +33,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from config import (  # noqa: E402
     CARDS_PATH,
+    ENRICH_BATCH,
     ENRICHED_DIR,
     RE_ENRICH_ONGOING,
     SHARD_SIZE,
@@ -127,6 +135,9 @@ def main() -> None:
                         help="Ri-arricchisce tutti gli anime, anche gia' presenti")
     parser.add_argument("--limit", type=int, default=0,
                         help="Elabora al massimo N anime (0 = nessun limite)")
+    parser.add_argument("--batch", type=int, default=ENRICH_BATCH,
+                        help="Max pagine /play/ per questa run (default da "
+                             "ENRICH_BATCH, 0 = nessun limite)")
     parser.add_argument("--quiet", action="store_true", help="Output ridotto")
     args = parser.parse_args()
 
@@ -142,7 +153,11 @@ def main() -> None:
     print(f"[enrich] Card totali: {len(cards)} | gia' arricchite: {len(enriched)}")
 
     # --- selezione dei target ---------------------------------------------
-    targets: list = []
+    # Due code separate: prima i NUOVI (riempiono il catalogo), poi gli "in
+    # corso" da aggiornare (meno urgenti). Il batch limita il totale di questa
+    # run per non superare il limite di tempo di GitHub Actions.
+    new_targets: list = []
+    refresh_targets: list = []
     skipped_done = 0
     for card in cards:
         aw_id = card["id"]
@@ -153,19 +168,29 @@ def main() -> None:
                 # pagina assente in passato: non riproviamo (solo con --full)
                 skipped_done += 1
             elif RE_ENRICH_ONGOING and record_is_ongoing(existing):
-                targets.append((card, existing))
+                refresh_targets.append((card, existing))
             else:
                 skipped_done += 1
             continue
-        targets.append((card, existing))
+        new_targets.append((card, existing))
+
+    targets = new_targets + refresh_targets
 
     if args.limit > 0:
         targets = targets[: args.limit]
+    capped = False
+    if args.batch > 0 and len(targets) > args.batch:
+        targets = targets[: args.batch]
+        capped = True
 
     to_fetch = [t for t in targets if t[1] is None or not t[1].get("enriched")]
     to_refresh = [t for t in targets if t[1] is not None and t[1].get("enriched")]
     print(f"[enrich] Da scaricare: {len(to_fetch)} | da aggiornare (in corso): "
           f"{len(to_refresh)} | invariati: {skipped_done}")
+    if capped:
+        rimasti = len(new_targets) + len(refresh_targets) - len(targets)
+        print(f"[enrich] Limite batch ({args.batch}): questa run si ferma qui, "
+              f"~{rimasti} schede restano per le prossime run.")
 
     if not targets:
         print("[enrich] Nulla da fare.")
@@ -219,6 +244,9 @@ def main() -> None:
     print(f"[enrich] Completato: {ok} arricchiti, {unavailable} non disponibili, "
           f"{failed} pagine assenti, {skipped_done} invariati")
     print(f"[enrich] Totale record su disco: {len(enriched)}")
+    if capped:
+        print("[enrich] Ferma per limite di batch: rilancia il comando (o aspetta "
+              "la prossima run) per continuare da qui.")
 
 
 if __name__ == "__main__":
