@@ -44,11 +44,14 @@ jobs:
       - name: Fase 4 - Genera output
         run: python scripts/build_outputs.py
 
+      - name: Fase 5 - Export compatto per web app
+        run: python scripts/export_pwa.py
+
       - name: Commit e push
         run: |
           git config user.name "actions-user"
           git config user.email "actions@github.com"
-          git add data/cards.json data/enriched/ catalog.json anime_playlist.json catalog.m3u8
+          git add data/cards.json data/enriched/ catalog.json anime_playlist.json catalog.m3u8 anime.json
           git commit -m "Update Catalog" || echo "Nessuna modifica al catalogo"
           git pull --rebase origin main || true
           git push origin main
