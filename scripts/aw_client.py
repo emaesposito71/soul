@@ -59,8 +59,18 @@ RE_GENRE_LINK = re.compile(r'<a href="/genre/([^"]+)">([^<]+)</a>')
 RE_MAL_LINK = re.compile(r'myanimelist\.net/anime/(\d+)')
 RE_ANILIST_LINK = re.compile(r'anilist\.co/anime/(\d+)')
 RE_YOUTUBE = re.compile(r'(?:youtube\.com/(?:embed/|watch\?v=)|youtu\.be/)([\w-]{11})')
+# Episodio: <li class="episode"><a data-episode-id="634" data-id="rUFze"
+#   data-episode-num="1" ... href="/play/{slug}.{identifier}/rUFze">1</a>
+# data-id e' l'identificatore dell'episodio: serve per costruire i link
+# diretti /play/{slug}.{identifier}/{data-id} (player per episodio).
 RE_EPISODE = re.compile(
-    r'<li class="episode"><a[^>]*data-episode-num="([^"]+)"[^>]*href="/play/([^"]+)"'
+    r'<li class="episode"><a[^>]*data-episode-id="(\d+)"[^>]*data-id="([^"]+)"'
+    r'[^>]*data-episode-num="([^"]+)"[^>]*href="/play/([^"]+)"'
+)
+# fallback per markup senza data-episode-id
+RE_EPISODE_MIN = re.compile(
+    r'<li class="episode"><a[^>]*data-id="([^"]+)"[^>]*data-episode-num="([^"]+)"'
+    r'[^>]*href="/play/([^"]+)"'
 )
 RE_H1_TITLE = re.compile(r'<h1[^>]*id="anime-title"[^>]*>(.*?)</h1>', re.S)
 RE_DESC = re.compile(r'<div class="desc">(.*?)</div>', re.S)
@@ -352,11 +362,23 @@ class AnimeWorldClient:
         seen = set()
         genres = [g for g in genres if not (g["slug"] in seen or seen.add(g["slug"]))]
 
-        episodes: List[str] = []
-        for num, _href in RE_EPISODE.findall(html):
-            if num not in episodes:
-                episodes.append(num)
-        episodes.sort(key=lambda n: float(n) if re.match(r"^\d+(\.\d+)?$", n) else float("inf"))
+        episodes: List[Dict[str, Any]] = []
+        seen_eps = set()
+
+        def add_episode(ep_id: str, num: str) -> None:
+            if num in seen_eps:  # stesso episodio su piu' server: vale il primo
+                return
+            seen_eps.add(num)
+            episodes.append({"n": num, "id": ep_id})
+
+        for _ep_row_id, ep_id, num, _href in RE_EPISODE.findall(html):
+            add_episode(ep_id, num)
+        if not episodes:  # markup alternativo senza data-episode-id
+            for ep_id, num, _href in RE_EPISODE_MIN.findall(html):
+                add_episode(ep_id, num)
+        episodes.sort(key=lambda e: float(e["n"]) if re.match(r"^\d+(\.\d+)?$", e["n"]) else float("inf"))
+
+        episodes_numbers = [e["n"] for e in episodes]
 
         mal_id = RE_MAL_LINK.search(html)
         anilist_id = RE_ANILIST_LINK.search(html)
@@ -380,7 +402,8 @@ class AnimeWorldClient:
             "vote": vote,
             "episodeRunTime": parse_int(info.get("Durata", "")),
             "episodesDeclared": parse_int(info.get("Episodi", "")),
-            "episodesNumbers": episodes,
+            "episodes": episodes,           # [{n: "1", id: "rUFze"}, ...]
+            "episodesNumbers": episodes_numbers,  # ["1", "2", ...] (compatibilita')
             "status": {"code": status_code, "name": status_name} if status_code is not None else None,
             "views": parse_int(info.get("Visualizzazioni", "")),
             "plot": strip_tags(desc.group(1)) if desc else None,

@@ -124,6 +124,7 @@ def catalog_entry(rec: dict) -> dict:
         "episodeRunTime": rec.get("episodeRunTime"),
         "episodesDeclared": rec.get("episodesDeclared"),
         "episodesNumbers": rec.get("episodesNumbers"),
+        "episodes": rec.get("episodes"),
         "views": rec.get("views"),
         "plot": rec.get("plot"),
         "trailer": rec.get("trailer"),
