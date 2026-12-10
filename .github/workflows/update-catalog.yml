@@ -3,7 +3,7 @@ name: Update AnimeWorld Catalog
 on:
   schedule:
     - cron: '0 0 * * *'  # ogni giorno a mezzanotte UTC
-  workflow_dispatch:      # trigger manuale dal tab Actions
+  workflow_dispatch:      # trigger manuale dal tab Actions (utile per accelerare il primo riempimento)
 
 jobs:
   update-catalog:
@@ -12,6 +12,8 @@ jobs:
       contents: write   # serve per committare i file generati
     env:
       TMDB_KEY_PRESENT: ${{ secrets.SECRET_API_KEY != '' }}
+      ENRICH_ENABLED: 'true'   # 'false' = catalogo generato SOLO dalle card, zero pagine /play/
+      ENRICH_BATCH: '1500'     # max pagine /play/ per run (0 = illimitato): ogni run resta ~30-40 min
 
     steps:
       - name: Checkout repository
@@ -30,24 +32,30 @@ jobs:
         run: python scripts/dump_catalog.py
         timeout-minutes: 60
 
-      - name: Fase 2 - Enrichment incrementale (pagine /play/)
+      - name: Fase 2 - Enrichment incrementale (max ENRICH_BATCH pagine /play/)
+        if: ${{ env.ENRICH_ENABLED == 'true' }}
         run: python scripts/enrich_catalog.py
-        timeout-minutes: 300
+        timeout-minutes: 50
+        continue-on-error: true  # se interrotto, gli shard gia' salvati restano validi e gli output vengono comunque generati
 
       - name: Fase 3 - Arricchimento TMDB (opzionale)
-        if: ${{ env.TMDB_KEY_PRESENT == 'true' }}
+        if: ${{ env.TMDB_KEY_PRESENT == 'true' && env.ENRICH_ENABLED == 'true' }}
         run: python scripts/tmdb_enrich.py
         env:
           SECRET_API_KEY: ${{ secrets.SECRET_API_KEY }}
         timeout-minutes: 120
+        continue-on-error: true
 
       - name: Fase 4 - Genera output
+        if: always()
         run: python scripts/build_outputs.py
 
       - name: Fase 5 - Export compatto per web app
+        if: always()
         run: python scripts/export_pwa.py
 
       - name: Commit e push
+        if: always()
         run: |
           git config user.name "actions-user"
           git config user.email "actions@github.com"
