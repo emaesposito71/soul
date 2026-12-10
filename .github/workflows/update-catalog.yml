@@ -1,0 +1,54 @@
+name: Update AnimeWorld Catalog
+
+on:
+  schedule:
+    - cron: '0 0 * * *'  # ogni giorno a mezzanotte UTC
+  workflow_dispatch:      # trigger manuale dal tab Actions
+
+jobs:
+  update-catalog:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write   # serve per committare i file generati
+    env:
+      TMDB_KEY_PRESENT: ${{ secrets.SECRET_API_KEY != '' }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Installa dipendenze
+        run: pip install -r requirements.txt
+
+      - name: Fase 1 - Dump catalogo (card)
+        run: python scripts/dump_catalog.py
+        timeout-minutes: 60
+
+      - name: Fase 2 - Enrichment incrementale (pagine /play/)
+        run: python scripts/enrich_catalog.py
+        timeout-minutes: 300
+
+      - name: Fase 3 - Arricchimento TMDB (opzionale)
+        if: ${{ env.TMDB_KEY_PRESENT == 'true' }}
+        run: python scripts/tmdb_enrich.py
+        env:
+          SECRET_API_KEY: ${{ secrets.SECRET_API_KEY }}
+        timeout-minutes: 120
+
+      - name: Fase 4 - Genera output
+        run: python scripts/build_outputs.py
+
+      - name: Commit e push
+        run: |
+          git config user.name "actions-user"
+          git config user.email "actions@github.com"
+          git add data/cards.json data/enriched/ catalog.json anime_playlist.json catalog.m3u8
+          git commit -m "Update Catalog" || echo "Nessuna modifica al catalogo"
+          git pull --rebase origin main || true
+          git push origin main
