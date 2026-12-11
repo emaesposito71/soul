@@ -107,7 +107,17 @@
   "trailer": "https://www.youtube.com/watch?v=Z6XP4GQMBkg",
   "malId": 30740,
   "anilistId": 21187,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 69602,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/6BOJC4GiHxaaV4KeC2r0pwLiAyp.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/8xwrByinFpS1NIIoUmI6CMcRRy2.jpg",
+   "vote": 8.0,
+   "overview": "L'anno è il 1968, e il mondo è travolto dalla guerra del Vietnam e dalle proteste studentesche. In questo periodo di agitazione, un giovane misterioso con i capelli bianchi e neri e una cicatrice sul viso si iscrive alla scuola di medicina. Le sue abilità geniali con un coltello chirurgico ottengono molti miracoli medici e si fanno notare. Questa storia di origine dell'eroe rivela come questo giovane uomo ha guadagnato la sua laurea in medicina e il nome di Black Jack.",
+   "trailer": ""
+  }
  },
  "1001": {
   "id": 1001,
@@ -162,7 +172,17 @@
   "trailer": "https://www.youtube.com/watch?v=pYwAbBI0r5o",
   "malId": 33783,
   "anilistId": 87458,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 449574,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/msoDMBG0GOTJsl1rWZnxgoN5QRK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/5QAc8dsyOwJBGQ71mhOLMEivOsF.jpg",
+   "vote": 6.37,
+   "overview": "Di ritorno da una missione di colonizzazione su un altro pianeta, un gruppo di umani scopre che sulla terra sono trascorsi 20.000 anni dalla loro partenza. La situazione che trovano è quella di un pianeta completamente sottomessa ai Kaiju di cui Godzilla è il re indiscusso. In questo scenario il giovane Haruo e il suo gruppo cercheranno di combattere per riconquistare il loro pianeta natio. Ma a muovere il ragazzo non c’è solo la voglia di riconquista del pianeta, ma anche (e soprattutto) un profondo senso di vendetta.",
+   "trailer": ""
+  }
  },
  "1003": {
   "id": 1003,
@@ -280,7 +300,17 @@
   "trailer": "https://www.youtube.com/watch?v=9KLcXHQZyls",
   "malId": 33337,
   "anilistId": 21823,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 69225,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/4djZf2wiFkkkTSX3vHHEiq6pMRs.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/sicm3KhlaSVppqaUx7n7h33LPqk.jpg",
+   "vote": 7.2,
+   "overview": "La storia è ambientata nel regno di Dowa, un grande paese nel tempo in cui il sovrano sta per compiere il 99esimo anno d'età. Il regno è diviso a sua volta in 13 distretti i cui apparati sono tenuti sotto osservazione dall'organizzazione ACCA che pone dieci osservatori in ciascun distretto. Protagonista è il vice comandante Jean Otis che è spesso in viaggio tra i distretti e la capitale per controllarne la situazione e il personale.",
+   "trailer": ""
+  }
  },
  "1004": {
   "id": 1004,
@@ -653,7 +683,17 @@
   "trailer": "https://www.youtube.com/watch?v=6UGmF4isMfg",
   "malId": 23945,
   "anilistId": 20708,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 79208,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/yeTec1XPD05dnunlFtbarSfKgU3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/z5tNF9IC6Lr17dpHIq3xq7mcTH9.jpg",
+   "vote": 8.013,
+   "overview": "L’esilarante commedia magica vede protagonista Kota Shibaki, il pervertito numero 1 della sua scuola, al quale si vengono recapitati dei biglietti magici. I biglietti servono da addestramento a Rurumo, una ex strega, punita e rimossa dal suolo ruolo, per essere forzata a diventare di nuovo un’apprendista. Shibaki può usare questi biglietti per esprimere i suoi desideri e Rurumo dovrà esaudirli, usando la sua magia, come parte del suo ri-addestramento. Sembra che Shibaki abbia fatto centro, ma c’è sempre un prezzo da pagare... ogni desidero espresso ed esaudito, accorcerà la vita del ragazzo.",
+   "trailer": ""
+  }
  },
  "1007": {
   "id": 1007,
@@ -767,7 +807,17 @@
   "trailer": "https://www.youtube.com/watch?v=Slnzv-4_oVI",
   "malId": 20689,
   "anilistId": 20521,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 61791,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/gvYwsD7OoJZ9SR9XBvb6TNoMAoD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/bNNXcyNoNEOHSgx5wVQHHU3nY53.jpg",
+   "vote": 6.5,
+   "overview": "2014, Yokohama, siamo in un modo in cui esiste il \"Minimum\" o \"Minor Miracolo\", uno speciale potere ereditario che si riscontra solo in una minima parte della popolazione umana, di qui il nome. Nice e Murasaki, i due partner dell’agenzia investigativa “Hamatora”, vengono ingaggiati dal loro vecchio conoscente Art, per affiancarlo nelle indagini su una serie di brutali omicidi. I due scapestrati investigatori privati vengono coinvolti personalmente nel caso, che lo vogliano o no, quando scoprono che tutte le vittime sono “portatotrici di Minimum”, e infondo anche loro sono dei “portatori di Minimum”… I due protagonisti non hanno un vero ufficio, ma usano come punto d’incontro un tavolo al Cafe Nowhere.",
+   "trailer": ""
+  }
  },
  "1008": {
   "id": 1008,
@@ -897,7 +947,17 @@
   "trailer": "https://www.youtube.com/watch?v=dexXLTFmyKw",
   "malId": 16890,
   "anilistId": 16890,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 77260,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/9vWERHEiHysT9h6hqHpeZNJnTnH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/ch5TQGXWyzbzQIyQb9o3romUf8.jpg",
+   "vote": 6.2,
+   "overview": "William Twining è dotato di ottimo intelletto e di un ingente patrimonio. Frequenta una prestigiosa scuola e vive in un enorme palazzo con lo zio e numerosi inservienti, fra cui un fedele maggiordomo. Quando gli affari dello zio prendono una brutta piega, la famiglia Twining finisce in bancarotta. Mentre è alla ricerca di oggetti da rivendere per pagarsi la retta scolastica, William trova una stanza segreta nei sotterranei della propria dimora. Qui è contenuto un sigillo magico, tramite il quale William finisce per invocare accidentalmente un demone. E pensare che il ragazzo non credeva nemmeno all'esistenza di creature sovrannaturali! L'essere diabolico, Dantalion, afferma che William è un discendente di Salomone, e in quanto tale ha il potere di nominare il futuro sovrano del mondo dei demoni! Di conseguenza, il povero William verrà inseguito da tutti gli aspiranti candidati al trono degli Inferi?",
+   "trailer": ""
+  }
  },
  "1009": {
   "id": 1009,
@@ -1012,7 +1072,17 @@
   "trailer": null,
   "malId": 2963,
   "anilistId": 2963,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 56354,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/zgdsmw06yv8JeLzw4Vp1ODgSrjj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/pVLA9otkc7McfG1DZ3tUtoq1B5C.jpg",
+   "vote": 7.278,
+   "overview": "La famiglia Minami è composta da tre sorelle: Haruka è la più grande, va alle superiori e fa le veci della madre per le altre due; Kana va alle scuole medie, è la più energica del gruppo, è colei che cerca di abbattere tutti gli ostacoli che incontra sul suo cammino con qualsiasi mezzo; anche se è la più piccola perché va alle elementari, Chiaki dimostra di essere, paradossalmente, la più fredda e razionale delle sorelle, un carattere che si contrappone nettamente a quello di Kana. Dalla lotta alla pigrizia, alle uscite con gli amici passando per qualche momento di romanticismo, la vita delle sorelle Minami non è mai noiosa.",
+   "trailer": ""
+  }
  },
  "1010": {
   "id": 1010,
@@ -1127,7 +1197,17 @@
   "trailer": null,
   "malId": 3225,
   "anilistId": 3225,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 56354,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/zgdsmw06yv8JeLzw4Vp1ODgSrjj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/pVLA9otkc7McfG1DZ3tUtoq1B5C.jpg",
+   "vote": 7.278,
+   "overview": "La famiglia Minami è composta da tre sorelle: Haruka è la più grande, va alle superiori e fa le veci della madre per le altre due; Kana va alle scuole medie, è la più energica del gruppo, è colei che cerca di abbattere tutti gli ostacoli che incontra sul suo cammino con qualsiasi mezzo; anche se è la più piccola perché va alle elementari, Chiaki dimostra di essere, paradossalmente, la più fredda e razionale delle sorelle, un carattere che si contrappone nettamente a quello di Kana. Dalla lotta alla pigrizia, alle uscite con gli amici passando per qualche momento di romanticismo, la vita delle sorelle Minami non è mai noiosa.",
+   "trailer": ""
+  }
  },
  "1011": {
   "id": 1011,
@@ -1242,7 +1322,17 @@
   "trailer": null,
   "malId": 5162,
   "anilistId": 5162,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 56354,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/zgdsmw06yv8JeLzw4Vp1ODgSrjj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/pVLA9otkc7McfG1DZ3tUtoq1B5C.jpg",
+   "vote": 7.278,
+   "overview": "La famiglia Minami è composta da tre sorelle: Haruka è la più grande, va alle superiori e fa le veci della madre per le altre due; Kana va alle scuole medie, è la più energica del gruppo, è colei che cerca di abbattere tutti gli ostacoli che incontra sul suo cammino con qualsiasi mezzo; anche se è la più piccola perché va alle elementari, Chiaki dimostra di essere, paradossalmente, la più fredda e razionale delle sorelle, un carattere che si contrappone nettamente a quello di Kana. Dalla lotta alla pigrizia, alle uscite con gli amici passando per qualche momento di romanticismo, la vita delle sorelle Minami non è mai noiosa.",
+   "trailer": ""
+  }
  },
  "1012": {
   "id": 1012,
@@ -1301,7 +1391,17 @@
   "trailer": "https://www.youtube.com/watch?v=Ksw0Hsf2wwQ",
   "malId": 20543,
   "anilistId": 20442,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 242546,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/rnuAQvQ1l6OkCUwRZxyzATe4r2Z.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/qfTGzbtqTBhz1krD0Zh5bCg5xlf.jpg",
+   "vote": 7.0,
+   "overview": "Bayonetta è l'ultima discendente rimasta dell'antico clan delle Streghe di Umbra che non ha ricordo della propria giovinezza; liberata da una bara sul fondo di un lago, si ritrova subito catapultata nel millenario scontro tra angeli e demoni, in cui la parte dei cattivi sembra ricoperta dai primi. Nel tentativo di recuperare la memoria, Bayonetta si mette così sulle tracce di una gemma conosciuta come l'Occhio destro, appartenente ad un set chiamato gli Occhi del Mondo.",
+   "trailer": ""
+  }
  },
  "1013": {
   "id": 1013,
@@ -1356,7 +1456,17 @@
   "trailer": "https://www.youtube.com/watch?v=s1bsSvWgm0w",
   "malId": 10711,
   "anilistId": 10711,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 54310,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/vH9JBLZzvhFXjYFSoiPWowiIZc9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/vqZ8oWlr6Ufcn4T6A1kNj3roHMq.jpg",
+   "vote": 7.1,
+   "overview": "L'anime narra di una ragazza che frequenta il terzo anno delle scuole superiori: la giovane ama costruire modellini in plastica, e per tale motivo frequenta uno strampalato club di modellismo.",
+   "trailer": ""
+  }
  },
  "1014": {
   "id": 1014,
@@ -1470,7 +1580,17 @@
   "trailer": "https://www.youtube.com/watch?v=yEvXE3n3wiA",
   "malId": 6979,
   "anilistId": 6979,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 93845,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/dfhEhfU1phIaiVxEWvCJcFkFWW1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/hh2l6H6F3mdw84cqBPyI9zhWGsJ.jpg",
+   "vote": 7.0,
+   "overview": "Ert'Aria, anche conosciuta come \"Scrigno del Mondo\", è una cittadina commerciale nella quale vive Leicester Maycraft, addetto alla riparazione di oggetti, appartenente ad una gilda di avventurieri, la Oasis. Una notte, si ritrova sul tetto di una cappella per osservare una pioggia di comete con i suoi compagni. Una cometa li sfiora e colpisce in pieno il campanile della cappella. Proprio lì, trova una stanza segreta dove dorme una ragazza misterosa. La ragazza si sveglia e subito gli parla, dicendo \"Tu... devi essere mio padre!\". Da quel momento in poi, l'incontro con la misteriosa ragazza porterà Leicester alla scoperta di una nuova avventura...",
+   "trailer": ""
+  }
  },
  "1015": {
   "id": 1015,
@@ -1650,7 +1770,17 @@
   "trailer": null,
   "malId": 417,
   "anilistId": 417,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 45615,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/abB39KcMPQEIg7FA5IjYJsOqKVi.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/v8SzfCbHQjONondEN3anYU7KRwJ.jpg",
+   "vote": 7.2,
+   "overview": "Un grande male sta investendo il regno; un male che il giovane spadaccino Roan e il suo compagno di sempre, l'accolito Yufa, devono affrontare a testa alta! Perché questi due viaggiano verso il loro destino, dalle torri più alte alle profondità degli inferi, attraverso foreste e deserti allo stesso modo. Con un cast sempre crescente di compagni eroi, il destino afferrerà questi viaggiatori per la loro stessa anima e spingerà la banda di abili avventurieri verso una nobile fine. O ignobili, se non badano al passo!\n\nI mostri sono in corso e la strada è piena di pericoli e magia, il percorso da seguire potrebbe non essere chiaro... Ma dove la volontà è forte, c'è un modo! Le lezioni aspettano nelle profondità dell'oscurità e il bene deve prevalere. Il viaggio inizia ora!",
+   "trailer": ""
+  }
  },
  "1016": {
   "id": 1016,
@@ -1838,7 +1968,17 @@
   "trailer": null,
   "malId": 335,
   "anilistId": 335,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 28511,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/2GeZ9QrjySwQYG6StjCuC6bTjGl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/1TP1DqP8HQqfN0i0oFJ8cEsESiu.jpg",
+   "vote": 6.6,
+   "overview": "Loki, il Dio del male nella mitologia nordica, è stato esiliato nel mondo umano dal Dio Odino senza un apparente motivo. Oltre a essere stato cacciato, Loki è costretto a prendere la forma di un bambino umano, e l'unico modo in cui può tornare nel regno degli dei è collezionare le aure malvagie che conquistano i cuori umani. Per fare questo, insieme al suo fedele compagno Yamino, fonda un'agenzia investigativa specializzata nei fenomeni del paranormale. Alla coppia si uniscono presto una ragazza umana di nome Mayura Daidōji, ossessionata dai misteri e che spesso aiuta inconsapevolmente a catturare le aure. Con il passare del tempo, tuttavia, appaiono altri dei e personaggi nordici; alcuni fanno amicizia con Loki, altri, per ragioni poco chiare, hanno l'intento di assassinarlo.",
+   "trailer": ""
+  }
  },
  "1017": {
   "id": 1017,
@@ -1968,7 +2108,17 @@
   "trailer": "https://www.youtube.com/watch?v=dXzjfpCtFYs",
   "malId": 6205,
   "anilistId": 6205,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 36025,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/elpfztHKiyjKbSD94RLJeSv3Uzk.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/xvQ1j5vpro380XMlK7ldEc8m7k.jpg",
+   "vote": 6.682,
+   "overview": "La trama ruota attorno a Natsuru, un normale liceale con i capelli blu. Un giorno si sveglia e si ritrova trasformato in una ragazza. Una tigre impagliata \"Harakiri Tora\" prende vita e gli dice che è stato scelto come uno dei \"Kämpfer\", una combattente donna. I Kämpfer sono destinati a combattere con altri Kämpfer. La storia inizia quando viene attaccato da una ragazza sconosciuta che è anche una Kämpfer.",
+   "trailer": ""
+  }
  },
  "1018": {
   "id": 1018,
@@ -2082,7 +2232,17 @@
   "trailer": "https://www.youtube.com/watch?v=8ZKg5HOSuF4",
   "malId": 22865,
   "anilistId": 20638,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 70805,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/38k6r2yaYteLxKrtof1BbQRA1SP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/6ZsaoUHOTI51exUfszv96CrRY2j.jpg",
+   "vote": 5.667,
+   "overview": "Kōtarō Satomi decide di vivere da solo durante il liceo, scegliendo la stanza 106 della Corona House perché è economica. Purtroppo Kōtarō scopre ben presto che numerose ragazze ultraterrene e soprannaturali vogliono la sua stanza anche per vari altri motivi, e non si tirano indietro dall'invadere i suoi spazi. Di conseguenza, Kōtarō e le ragazze si trovano costrette a vivere insieme.",
+   "trailer": ""
+  }
  },
  "1019": {
   "id": 1019,
@@ -2188,7 +2348,17 @@
   "trailer": null,
   "malId": 34213,
   "anilistId": 97716,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 68455,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/8rRrwrZlcI57djvTHl3cvdhBhIG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/8hUizXcfp99efhcazTdEspZwSH.jpg",
+   "vote": 6.519,
+   "overview": "L'anime segue un impiegato che ha un incontro casuale con una ragazza di nome Ai sul treno. Cominciano a incontrarsi ogni lunedì sul treno, con l'uomo che le fa da guardia del corpo durante il tragitto affollato mentre chiacchierano.",
+   "trailer": ""
+  }
  },
  "1020": {
   "id": 1020,
@@ -2400,7 +2570,17 @@
   "trailer": null,
   "malId": 157,
   "anilistId": 157,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 8859,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/mI36jTpUh2cTDNr9M7LvhUjm9JU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/9KJTPglkgWXbyzTkqIOgA6y8Dv6.jpg",
+   "vote": 6.1,
+   "overview": "Vampiri, robot, stregoneria ... E questo è tutto prima della lezione di ginnastica! Benvenuti alla Mahora Academy, una scuola per sole ragazze in cui l'impossibile e l'incantevole fanno parte del curriculum. È l'inizio del nuovo anno scolastico e le emozioni dilagano quando le ragazze della Classe 2-A incontrano l'ultima aggiunta allo staff: Negi Springfield. Negi, un bambino prodigio di dieci anni, nato in Galles, ha più problemi che studenti. Come mago in formazione, questo incarico accademico è l'ultimo requisito nella sua ricerca per diventare un Magister Magorum. Ma se incasina le cose e le ragazze lo scoprono, l'esistenza come un ermellino esotico sarà il suo destino!",
+   "trailer": ""
+  }
  },
  "1021": {
   "id": 1021,
@@ -2522,7 +2702,17 @@
   "trailer": "https://www.youtube.com/watch?v=jO7eXXIt8fA",
   "malId": 20853,
   "anilistId": 20462,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 60825,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/j2vxZgdGlKsBL10OjflJKXBMjqj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/egdbcY7bMUCBSXVkcDASB6gCc2.jpg",
+   "vote": 6.614,
+   "overview": "Toru Acura è un soldato in pensione di 20 anni che vaga per la vita ora che la guerra è finita. Incontra Chaika Trabant, una maga di 14 anni che trasporta una bara, e la segue nella speranza di trovare di nuovo un senso alla sua vita. I due viaggiano con la sorella adottiva di Toru, Akari, il membro dipendente del gruppo e quindi la fonte di reddito di Toru.",
+   "trailer": ""
+  }
  },
  "1022": {
   "id": 1022,
@@ -2634,7 +2824,17 @@
   "trailer": "https://www.youtube.com/watch?v=coQHwcwW8Ao",
   "malId": 24231,
   "anilistId": 20719,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 60825,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/j2vxZgdGlKsBL10OjflJKXBMjqj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/egdbcY7bMUCBSXVkcDASB6gCc2.jpg",
+   "vote": 6.614,
+   "overview": "Toru Acura è un soldato in pensione di 20 anni che vaga per la vita ora che la guerra è finita. Incontra Chaika Trabant, una maga di 14 anni che trasporta una bara, e la segue nella speranza di trovare di nuovo un senso alla sua vita. I due viaggiano con la sorella adottiva di Toru, Akari, il membro dipendente del gruppo e quindi la fonte di reddito di Toru.",
+   "trailer": ""
+  }
  },
  "1023": {
   "id": 1023,
@@ -2723,7 +2923,17 @@
   "trailer": null,
   "malId": 4188,
   "anilistId": 4188,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 74189,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/7oUjy6CIwjiPCHtjKWH7vw1k9xN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/yeN44FKUaQJ9EZcAakiw32gp7LN.jpg",
+   "vote": 7.148,
+   "overview": "La storia è ambientata nello stesso mondo di \"Negima\" ma nel futuro, ad alcuni decenni di distanza dalla conclusione delle avventure di Negi e compagne. In un tranquillo villaggio di campagna, il giovane Tōta vive serenamente con la professoressa Yukihime, che lo ha adottato dopo la morte dei suoi genitori. In seguito ad alcuni eventi, Tōta si imbarca in una lunga avventura per raggiungere la capitale Neo Tokyo, crocevia degli eventi mondiali e dell'esplorazione spaziale. Un viaggio ricco di azione, visto che Yukihime in realtà è nientepopodimeno che la vampira immortale Evangeline Mc.Dowell. Durante il suo viaggio Tōta incontra tanti nuovi amici e chissà che presto o tardi non inciampi anche nell'amore...",
+   "trailer": ""
+  }
  },
  "1024": {
   "id": 1024,
@@ -2860,7 +3070,17 @@
   "trailer": null,
   "malId": 7135,
   "anilistId": 7135,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 102070,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/bGOiP1EKSf7d1czyJEwsurLz1NI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/6AlpMzD4pw8JFBuv7d3lnKXIdPx.jpg",
+   "vote": 6.1,
+   "overview": null,
+   "trailer": ""
+  }
  },
  "1027": {
   "id": 1027,
@@ -2975,7 +3195,17 @@
   "trailer": "https://www.youtube.com/watch?v=L_E57Hmy_KA",
   "malId": 12467,
   "anilistId": 12467,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 42556,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/A5BpeBb3C77NOx5mqGJ2jAFfuJc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/1w8ajcU0spBQrWqnDx3KUdVx06e.jpg",
+   "vote": 6.9,
+   "overview": "Akira è un normale liceale, ma ciononostante lecca impulsivamente la bava lasciata dal misterioso studente trasferito Mikoto. Il giorno dopo si addormenta con una febbre inspiegabile. Dopo cinque giorni Mikoto viene improvvisamente in visita e gli fa consumare la sua bava. La febbre svanisce all'istante e Mikoto spiega che soffre di \"mal d'amore\". Può trasmettere emozioni attraverso la sua bava, e ora i due sono legati insieme.",
+   "trailer": ""
+  }
  },
  "1028": {
   "id": 1028,
@@ -3155,7 +3385,17 @@
   "trailer": null,
   "malId": 7661,
   "anilistId": 7661,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 46668,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/nnzTdetoQt6S9KblPcSWqeaxjXn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/oSYjv8wHZAUxAQ0e71SkPHTLjX1.jpg",
+   "vote": 8.292,
+   "overview": "Una squadra di calcio dell'est di Tokyo sta attraversando un momento difficile. Ha appena perso cinque partite di fila e le prospettive non sono affatto rosee. Eppure il morale dei giocatori non scende, per il semplice fatto che non può essere più basso di così. Quando la squadra perde, l'allenatore viene licenziato, i giocatori venduti, gli sponsor se ne vanno, solo un miracolo potrebbe risollevarla...",
+   "trailer": ""
+  }
  },
  "1029": {
   "id": 1029,
@@ -3210,7 +3450,17 @@
   "trailer": "https://www.youtube.com/watch?v=-CWTJv1uulg",
   "malId": 34100,
   "anilistId": 97757,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 461083,
+   "type": "movie",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/gJLUgg3Q9gKDoZhlOLV0D6m5oi1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/6krwKHCp9KQtboITamlCEjeXLde.jpg",
+   "vote": 7.2,
+   "overview": null,
+   "trailer": ""
+  }
  },
  "1030": {
   "id": 1030,
@@ -3335,7 +3585,17 @@
   "trailer": "https://www.youtube.com/watch?v=H_SkOUyIb9Y",
   "malId": 5630,
   "anilistId": 5630,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 21750,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/wneeAP6qIricJoFalw8yT36qje3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/5yOxRuPljFOM8pPK7MoppZtNmEJ.jpg",
+   "vote": 6.957,
+   "overview": "Anno 2010. Dieci missili precipitano sul Giappone. Si tratta di un attacco terroristico opera di un personaggio misterioso: Zero.\n\nTre mesi dopo, Misaki Mori, una giovane studentessa giapponese in viaggio nella capitale degli Stati Uniti, viene coinvolta in uno strano e terribile caso, ed è salvata da un altro giapponese che soffre di amnesia, Akira Takizawa. Dopo il rientro in Giappone, un nuovo missile si abbatte sul territorio nipponico e uno strano messaggio raggiunge il cellulare di Tanizawa: 8,2 miliardi di yen dovranno essergli consegnati...",
+   "trailer": ""
+  }
  },
  "1032": {
   "id": 1032,
@@ -3534,7 +3794,17 @@
   "trailer": null,
   "malId": 1579,
   "anilistId": 1579,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 42952,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/2rMDRhQarbiiPPgqDY4PQY13t1p.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/gpjGVWfGj8RJ92g1C1VVa7lDNeU.jpg",
+   "vote": 7.667,
+   "overview": "Hino Kahoko frequenta la sezione regolare di una scuola che per metà è un conservatorio. Le piace la musica ma non ha mai provato a suonare alcun strumento, fino al giorno in cui incontra Lili, un folletto della musica che si dice essere il protettore della scuola fin dalla sua creazione. Solo pochi esseri umani riescono a vederlo e a questi fortunati fa il dono di poter esprimere i sentimenti attraverso il suono di uno strumento, anche a quelle persone come Kahoko che di musica ne capiscono poco o niente. La ragazza è incredula, ma ben presto si renderà conto che il folletto è serio nelle sue intenzioni, si troverà infatti iscritta a sua insaputa al concorso musicale che la scuola organizza ogni anno, riservato solitamente agli allievi più meritevoli della sezione musicale. A nulla varranno le sue richieste di non partecipare, perché il preside stesso conosce Lili e appoggia le sue scelte.",
+   "trailer": ""
+  }
  },
  "1033": {
   "id": 1033,
@@ -3649,7 +3919,17 @@
   "trailer": null,
   "malId": 17681,
   "anilistId": 17681,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 51476,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/f5yFkAYiDJ9EM3K193XZLauSfhJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/ppakb03zOIqblmyz979yjkKfYfK.jpg",
+   "vote": 7.9,
+   "overview": "La storia si ambienta su Aquafall, un mondo fantastico e rigoglioso popolato da draghi e fate.\n\nIn seguito alla caduta di alcune meteoriti, delle creature demoniache compaiono seminando distruzione. A quel punto la fata Syrup, per affrontare le oscure creature mette insieme una squadra formata da tre ragazze esponenti dei clan di dragoni più importanti: Leviathan, Bahamuth e Jörmungandr.",
+   "trailer": ""
+  }
  },
  "1034": {
   "id": 1034,
@@ -3946,7 +4226,17 @@
   "trailer": "https://www.youtube.com/watch?v=7RiE39HzccY",
   "malId": 28497,
   "anilistId": 20955,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 63146,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/t9O20KwN1jPX3nt6CqJW6A7wLjT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/4gf2hdfzOXF4Q8FgxwGIFmXJOHu.jpg",
+   "vote": 6.811,
+   "overview": "In un lontano passato il Dio Demone venne sconfitto e confinato in un lungo sonno dalla dea del fato che lo combatté. Alla sua morte, la dea rivelò che il Dio Demone si sarebbe risvegliato ciclicamente dal suo torpore e che in sua assenza sei eroi umani avrebbero acquisito i suoi immensi poteri affinché potessero salvare il mondo. Adlet Mayer, un ragazzo che si autoproclama \"l'uomo più forte del mondo\", viene scelto dalla dea per diventare uno degli Eroi dei sei fiori (Rokka no Yuusha) ed inizia così un viaggio verso la terra dei demoni al fine di incontrare gli altri Eroi e compiere il proprio destino.",
+   "trailer": ""
+  }
  },
  "1036": {
   "id": 1036,
@@ -4010,7 +4300,17 @@
   "trailer": null,
   "malId": 5717,
   "anilistId": 5717,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 42952,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/2rMDRhQarbiiPPgqDY4PQY13t1p.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/gpjGVWfGj8RJ92g1C1VVa7lDNeU.jpg",
+   "vote": 7.667,
+   "overview": "Hino Kahoko frequenta la sezione regolare di una scuola che per metà è un conservatorio. Le piace la musica ma non ha mai provato a suonare alcun strumento, fino al giorno in cui incontra Lili, un folletto della musica che si dice essere il protettore della scuola fin dalla sua creazione. Solo pochi esseri umani riescono a vederlo e a questi fortunati fa il dono di poter esprimere i sentimenti attraverso il suono di uno strumento, anche a quelle persone come Kahoko che di musica ne capiscono poco o niente. La ragazza è incredula, ma ben presto si renderà conto che il folletto è serio nelle sue intenzioni, si troverà infatti iscritta a sua insaputa al concorso musicale che la scuola organizza ogni anno, riservato solitamente agli allievi più meritevoli della sezione musicale. A nulla varranno le sue richieste di non partecipare, perché il preside stesso conosce Lili e appoggia le sue scelte.",
+   "trailer": ""
+  }
  },
  "1037": {
   "id": 1037,
@@ -4128,7 +4428,17 @@
   "trailer": "https://www.youtube.com/watch?v=LMPFyusWR0g",
   "malId": 15379,
   "anilistId": 15379,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 53594,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/6XLzSwOQHawOXcpxLbgefzdYFQw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/g3y9HIEsXSi2pSyhfbUFkS8HSKn.jpg",
+   "vote": 6.9,
+   "overview": "Haruka Kotoura sin da bambina può leggere nel pensiero di chiunque la circondi, questo potere che può sembrare tanto invidiabile in realtà le ha distrutto l'infanzia, mandando in pezzi la sua famiglia e facendo allontanare da lei ogni persona. Senza amici e perseguitata in ogni scuola, spesso è costretta a cambiare istituto, finché nell'ultimo liceo in cui si trasferisce, conosce un ragazzo davvero particolare: Manabe Yoshihisa. Egli non è spaventato dal potere delle ragazza, non la evita, anzi è interessato a lei. L'unica preoccupazione del giovane è che così la ragazza potrà leggere i suoi pensieri erotici, pane quotidiano di un adolescente. In seguito Kotoura conoscerà altri amici, unendosi allo strambo club del soprannaturale, e un po' di felicità entrerà nelle solitaria vita di questa ragazza.",
+   "trailer": ""
+  }
  },
  "1038": {
   "id": 1038,
@@ -4246,7 +4556,17 @@
   "trailer": "https://www.youtube.com/watch?v=8hA3IVLHMU0",
   "malId": 31741,
   "anilistId": 21394,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 66870,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/9fWs8Mi8L8bXmLYHuWHHsTxDVT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/kLx1IuDOeAK6MhNAD7lUPdkhw2G.jpg",
+   "vote": 7.956,
+   "overview": "La storia di Sinbad no Bouken è ambientata circa 30 anni prima delle vicende di Labyrinth of Magic e racconta per l'appunto le avventure del giovane Sinbad nel suo cammino per diventare re, ripercorrendo la sua giovinezza a partire dalla conquista del suo primo dungeon, Baal.",
+   "trailer": ""
+  }
  },
  "1039": {
   "id": 1039,
@@ -4459,7 +4779,17 @@
   "trailer": "https://www.youtube.com/watch?v=Phh6NOoYcsA",
   "malId": 24133,
   "anilistId": 20704,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 70296,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/sCu2TDgCT0qJ7cxY1tA4GewRkeD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/5rKXBXWwNxrXTNBEYqMZpVSL0u1.jpg",
+   "vote": 7.7,
+   "overview": "Il fantasy d’azione, ad ambientazione scolastica, si svolge in un mondo nel quale le persone dotate di poteri magici sono sull’orlo dell’estinzione. Proprio quando il bilanciamento delle forze militari in gioco era proteso verso la stregoneria a danno di cappa e spada, gli equilibri si sono nuovamente ribaltati in favore delle armi da fuoco. Takeru Kusanagi frequenta la Tai-Mado Gakuen o AntiMagic Academy (l’accademia anti-magia), un istituto in cui vengono addestrati gli inquisitori, che dovranno perseguire gli eretici utilizzatori di magia e i loro fiancheggiatori. Takeru però non sa usare le armi da fuoco, ma combatte brandendo un spada, a causa di questo limite è relegato al 35° plotone, quello che raggruppa gli studenti più poveri e scarsi. Un giorno Oka Otori, una pistolera d’élite, già qualificata per la caccia alle streghe, si unisce al 35° plotone…",
+   "trailer": ""
+  }
  },
  "1041": {
   "id": 1041,
@@ -4574,7 +4904,17 @@
   "trailer": "https://www.youtube.com/watch?v=qbzCcf014Cw",
   "malId": 9938,
   "anilistId": 9938,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 72919,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/2RsgJZFyyDAqfeJ2FrYLHUSyPcr.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/y35lIRnGc38H76nhuPEkbgSrhLE.jpg",
+   "vote": 6.6,
+   "overview": "La storia è ambientata in una Parigi di fine Ottocento. Nella Galerie du Roy, si sente il rumore caratteristico degli zoccoli in legno di una bambina giapponese. Si tratta di Yune, appena giunta a Parigi per fare da aiutante in un negozio particolare: una bottega artigianale dalla lunga tradizione nei manufatti in ferro. Il proprietario del negozio è un giovane, Claude, appartenente ad una famiglia di fabbri da tre generazioni. Quest'ultimo resterà  sorpreso alla vista di Yune, all'inizio per via della sua diversità , ma poi, per la grande sincerità  che mostrerà .",
+   "trailer": ""
+  }
  },
  "1042": {
   "id": 1042,
@@ -4709,7 +5049,17 @@
   "trailer": null,
   "malId": 553,
   "anilistId": 553,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 12483,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/tYDZ8mM3cN4txE8VKtzB2SrBGUS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/3DNmdeoTCfm9lfsLu2q0194SyHZ.jpg",
+   "vote": 6.3,
+   "overview": "Nel mondo dei morti, chiamato Meifu, esiste un'organizzazione, il Juohcho che giudica i peccati che i defunti commettono nella loro vita. Gli Shinigami, ossia Dei della morte, operano nell'Enma-cho, uno dei dieci uffici del Juohcho. Il loro compito è scortare le anime dalla Terra al Meifu. Nella storia i protagonisti, Asato Tsuzuki e il suo collega Hisoka Kurosaki, due shinigami diventati tali per cause misteriose, scoprono le vicende che hanno caratterizzato le loro vite passate e quelle del loro principale antagonista: un dottore psicopatico chiamato Muraki Kazutaka, il cui passato è legato soprattutto al giovane Hisoka, sedicenne dal carattere difficile.",
+   "trailer": ""
+  }
  },
  "1043": {
   "id": 1043,
@@ -4884,7 +5234,17 @@
   "trailer": null,
   "malId": 5040,
   "anilistId": 5040,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 22366,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/d3WmETNNzsFrd8iHh6y75a1jgZN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/eR5Dgd9yckTKBisyzzmago9kCkO.jpg",
+   "vote": 8.3,
+   "overview": "Il \"One Outs\" è un gioco di scommesse clandestine, relativamente al Baseball, il cui campione imbattuto è Tokuchi Toua. Il battitore Hiromichi Kojima, stella dei Lycaons, recandosi ad Okinawa per sottoporsi ad un particolare allenamento, si troverà , a causa delle vicissitudini, a scommettere ben 400.000 dollari in una sfida contro lo stesso Toua, lanciatore infallibile. Quale sarà l'esito della sfida e quali conseguenze determinerà ?",
+   "trailer": ""
+  }
  },
  "1044": {
   "id": 1044,
@@ -4960,7 +5320,17 @@
   "trailer": "https://www.youtube.com/watch?v=ff_5MChrNhk",
   "malId": 32152,
   "anilistId": 99527,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 76830,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/gDR5UV691VQkMR6MrYsZSsRoQrt.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/7EH8wYqjuTITE8EaOzjE6Zu5G6t.jpg",
+   "vote": 0.0,
+   "overview": "In un futuro prossimo, la Terra verrà invasa dai Dimensionali, feroci alieni arrivati attraverso porte dimensionali, dette appunto Dimensional Gates. Gli unici in grado di chiudere queste porte sono i Closers, grazie a un potere speciale chiamato Phase Power. Il team Black Lambs è il primo i cui membri sono Closer minorenni.",
+   "trailer": ""
+  }
  },
  "1045": {
   "id": 1045,
@@ -5078,7 +5448,17 @@
   "trailer": "https://www.youtube.com/watch?v=0-P2F7Lz7Mk",
   "malId": 19369,
   "anilistId": 19369,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 62691,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/4MaUA0UCsXAgCLtWLQIm8XMz2Ax.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/6kJmNpMi56KCeJGYx96WXNUzUmt.jpg",
+   "vote": 6.6,
+   "overview": "Shinichi Kano è un otaku che ha il padre scrittore e la madre che lavora come illustratrice di giochi hentai. Il ragazzo non ha alcun talento oltre al suo vasto bagaglio conoscitivo sul moe. Un giorno si ritrova in un mondo parallelo, chiamato sacro impero di Eldant, abitato da creature fantastiche come elfi e draghi. Il governo giapponese gli conferisce il titolo di evangelista del moe per far in modo che i rapporti con l'impero migliorino. Lì Shinichi fa amicizia con una ragazza mezzo elfo di nome Myuseru e la bellissima imperatrice Petrarca Ann Eldant III.",
+   "trailer": ""
+  }
  },
  "1046": {
   "id": 1046,
@@ -5197,7 +5577,17 @@
   "trailer": "https://www.youtube.com/watch?v=jNG4cIFBsg8",
   "malId": 7590,
   "anilistId": 7590,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 46000,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/8MEF4ipBV48CvUoj1cwQ72wRNT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/9ZlBXqeupF1R7MnjOQrrWMmvydN.jpg",
+   "vote": 5.6,
+   "overview": "Tsuzuki Takumi è un ragazzo che vive con la “sorella” maggiore Otome, proprietaria di una fatiscente pasticceria chiamata “Stray Cats”. Tra i due, in realtà, non vi è alcun legame di sangue. A turbare la normale routine, compare all’improvviso una bella e misteriosa ragazza che Otome deciderà di ospitare...",
+   "trailer": ""
+  }
  },
  "1047": {
   "id": 1047,
@@ -5332,7 +5722,17 @@
   "trailer": "https://www.youtube.com/watch?v=qshTs9nTaxw",
   "malId": 34281,
   "anilistId": 97767,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 45950,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/yMYvz4vbKMIXb2IMYYi1GSlNaGx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/oF8PNdntjZ7DUrAvnhNPPNRi0q6.jpg",
+   "vote": 8.493,
+   "overview": "La storia segue Issei Hyōdō, uno studente ottuso e lascivo del secondo anno delle superiori che viene ucciso da una ragazza al suo primo appuntamento in assoluto. Issei si reincarna come un diavolo e da quel giorno in poi funge da subalterno di Riasu, un diavolo di alto livello che è anche la ragazza più carina del campus di Issei.",
+   "trailer": ""
+  }
  },
  "1048": {
   "id": 1048,
@@ -5497,7 +5897,17 @@
   "trailer": "https://www.youtube.com/watch?v=NhExBlBnmQI",
   "malId": 30484,
   "anilistId": 21127,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78102,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/9u07yBllJTBRIcYxnfbgUxougk5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/bSOHmFB4RnUoB6zcNiJmXOaoOXk.jpg",
+   "vote": 8.097,
+   "overview": "Sono trascorsi alcuni mesi da quando Okabe, viaggiando con la macchina del tempo insieme a Suzuha, ha cercato di salvare la vita a Kurisu, fallendo nel tentativo. Nella nuova linea di universo Okabe ha deciso di arrendersi e abbandonare il suo alter ego Kyoma Hooin, cercando così di dimenticare il passato. Ma come Okabe dovrebbe ben sapere, l’universo ha i suoi piani e non sono di certo quelli previsti…",
+   "trailer": "https://www.youtube.com/watch?v=kcSFp8vp3Cw"
+  }
  },
  "1049": {
   "id": 1049,
@@ -5623,7 +6033,17 @@
   "trailer": "https://www.youtube.com/watch?v=ZXfCADUAanM",
   "malId": 36511,
   "anilistId": 100240,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 61374,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/5XBk7T4NsGeN9RG39y2nU6gRWQl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/jnwRlthXIgJB75Mt9GEl93Dczki.jpg",
+   "vote": 8.241,
+   "overview": "Kaneki, studente universitario, incontra un giorno in un bar una ragazza di nome Rize. I due si avvicinano in breve tempo, ma in realtà Rize nasconde un mistero: è un ghoul, un mostro che vive solo per divorare carne umana! Quando una parte di lei verrà trapiantata in Kaneki, anche lui diverrà un ghoul, intrappolato in un mondo in cui gli esseri umani non sono in cima alla catena alimentare!",
+   "trailer": ""
+  }
  },
  "1050": {
   "id": 1050,
@@ -5733,7 +6153,17 @@
   "trailer": "https://www.youtube.com/watch?v=8uEl3f8On1U",
   "malId": 36949,
   "anilistId": 100773,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 62273,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/txThYw4WP7XUFbcj5BEX2qjkVfL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/bx5aQGsWOYfvNhVGmuLD0ztGqX3.jpg",
+   "vote": 8.4,
+   "overview": "Souma Yukihira ha un sogno: diventare uno chef nel ristorante di suo padre e riuscire a superare le tecniche culinarie del genitore. Quando però Souma termina la scuola media, suo padre, Jouichirou Yukihira, chiude il ristorante per andare a lavorare in Europa. Nonostante lo sconcerto del ragazzo, il suo spirito combattivo ritrova forza quando suo padre lo sfida ad iscriversi in una prestigiosa scuola di cucina in cui solo il 10% degli studenti riesce ad ottenere il diploma. Ce la farà ?",
+   "trailer": ""
+  }
  },
  "1051": {
   "id": 1051,
@@ -5851,7 +6281,17 @@
   "trailer": "https://www.youtube.com/watch?v=ZoEtBn_6KOI",
   "malId": 36475,
   "anilistId": 100183,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78204,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/e3lTqAxwYgzURmjI2mKZd02dFqX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/rJ3WMubG6K6I3j8xjatGgefBWsc.jpg",
+   "vote": 7.697,
+   "overview": "Gun Gale Online è un gioco a realtà virtuale ambientato in un mondo devastato e dominato dalle armi da fuoco. Karen inizia a giocarci solo perché in quel mondo può impersonare un avatar molto carino e piccolino di nome Llenn. Ben presto diventa molto brava e scopre quanto le dia soddisfazione dare la caccia agli altri giocatori, diventando così famosa col soprannome di \"diavolo rosa\".",
+   "trailer": "https://www.youtube.com/watch?v=gJLs1wKEdx0"
+  }
  },
  "1052": {
   "id": 1052,
@@ -6214,7 +6654,17 @@
   "trailer": "https://www.youtube.com/watch?v=tkICzNUA0jw",
   "malId": 36023,
   "anilistId": 99693,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 77701,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/xgA8GwYzsIwAVAFRl5NapWNca4D.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/seee40bD7bH17DW3QsFRGrZw7gE.jpg",
+   "vote": 7.6,
+   "overview": "In un Giappone governato da adulti corrotti, un gruppo di sedicenni, trova il modo di accedere al metaverse dove può rubare i cuori delle persone malvagie costringendole a pentirsi e a confessare i propri crimini. Tra sostenitori convinti della giustizia di questo gruppo, conosciuto come \"Ladri fantasma\" e la polizia che da loro la caccia, per i ragazzi comincia una sfida difficilissima.",
+   "trailer": ""
+  }
  },
  "1054": {
   "id": 1054,
@@ -6324,7 +6774,17 @@
   "trailer": "https://www.youtube.com/watch?v=IoY2RXjESV0",
   "malId": 31931,
   "anilistId": 21451,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 39379,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/tU547xrMnex3F042WcUTCtuDxaA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/r5jl8KCfUtAqB1tvCJ7wxCew1ZK.jpg",
+   "vote": 7.154,
+   "overview": "La storia inizia nel Heisei 10 (1998 dC) Siamo in un universo alternativo simile al nostro se non per il fatto che qui la guerra fredda non è mai finita e l'URSS esiste ancora. Per salvaguardare gli equilibri mondiali è stata creata un'organizzazione non governativa, la Mithril, formata da mercenari che non parteggiano né per l'est, né per l'ovest e si possono definire paladini della libertà e della giustiza\n\nTra i membri più valenti dell'organizzazione c'è Sousuke Sagara, un ragazzo di sedici anni che sin da piccolo ha conosciuto solo campi di battaglia, specialmente in Medio Oriente, e che quindi sa ragionare solo in termini militareschi. Il ragazzo viene incaricato di proteggere Kaname Chidori, una normalissima (e bellissima) studentessa liceale giapponese, che in realtà nasconde inconsapevolmente un grande segreto. Kaname infatti è una Whispered, e nel suo cervello è custodito il segreto della Black Technology, una tecnologia talmente sofisticata da rendere obsolete perfino le armi nucleari.\n\nSousuke quindi deve proteggere la ragazza, iscrivendosi nella sua stessa scuola e finendo per combinare disastri su disastri (si veda Full Metal Panic? Fumoffu) essendo infatti abituato al solo mondo militare, il ragazzo si dimostra incapace di comprendere il mondo dei civili, scambiando gesti comuni per tutti gli altri per improbabili minacce e arrivando a portare a scuola ogni genere di arma. La trama poi si dipana tra azioni spericolate, lotte contro terroristi e problemi della vita quotidiana che a causa di Sousuke diventano grandi problemi.",
+   "trailer": ""
+  }
  },
  "1055": {
   "id": 1055,
@@ -6442,7 +6902,17 @@
   "trailer": "https://www.youtube.com/watch?v=BY2Qsnw5fBw",
   "malId": 36522,
   "anilistId": 100813,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 69344,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/657mCsZKc58PbX4VCv4BL9giFo2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/7Ecb4LKgCJSJjdDYsQb1J1zs5fz.jpg",
+   "vote": 6.063,
+   "overview": "You Keika, erede di una famosa famiglia di esorcisti, è ridotto in povertà dopo la morte dei genitori e cerca di sopravvivere come chiromante da strada e tecnico di computer part time. Una notte, in una discarica, incontra il misterioso e carismatico esorcista Tanmoku Ki mentre sta affrontando uno spirito maligno. Poiché le sue sfortune non bastavano, viene investito da un’auto e diventa un fantasma. Tanmoku Ki appare e gli propone un patto per combattere gli spiriti maligni assieme. Così ha inizio l’amicizia tra i due eroi.",
+   "trailer": ""
+  }
  },
  "1056": {
   "id": 1056,
@@ -6551,7 +7021,17 @@
   "trailer": "https://www.youtube.com/watch?v=MpZiUDVciKc",
   "malId": 35968,
   "anilistId": 99578,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78457,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/m3bGZApoBomEwpp0mUEUn4NCVHV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/mYunpuXqt2nCwrcq00am9zeca7h.jpg",
+   "vote": 7.5,
+   "overview": "Dopo aver scoperto che lavorano nella stessa azienda, un otaku follemente innamorato di giochi e una fujoshi (donna fissata con lo Yaoi) si riuniscono per la prima volta dalla scuola media. Dopo alcune sessioni di bevute post-lavoro iniziano a uscire, ma sarà una relazione perfetta per i due?",
+   "trailer": ""
+  }
  },
  "1057": {
   "id": 1057,
@@ -6669,7 +7149,17 @@
   "trailer": "https://www.youtube.com/watch?v=iSB_CX_fTwM",
   "malId": 31433,
   "anilistId": 20628,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 74018,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/dqrE88EZUs9qjqMjNEyeHD7dnO2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/8SqEzhSAo53mn4gITdlrCUAKcCg.jpg",
+   "vote": 7.7,
+   "overview": "Nel lontano futuro dell'umanità, due stati interstellari - il monarchico Impero Galattico e la democratica Alleanza dei Pianeti Liberi - sono coinvolti in una guerra senza fine. La storia si concentra sulle gesta dei rivali Reinhard von Müsel e Yang Wen Li mentre salgono al potere e alla fama nell'Impero Galattico e nell'Alleanza dei Pianeti Liberi.",
+   "trailer": ""
+  }
  },
  "1058": {
   "id": 1058,
@@ -6783,7 +7273,17 @@
   "trailer": "https://www.youtube.com/watch?v=zrR37tN-AtU",
   "malId": 33889,
   "anilistId": 87504,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78469,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/pcUc2XUIV5uSEzeg989j9OL1uxX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/rPixfbK1Od2StvB0f9R9Z5KHJWV.jpg",
+   "vote": 7.0,
+   "overview": "La storia è ambientata in un mondo parallelo, per lo più nella città di Eridana, il cui territorio è diviso per metà dall'Impero Tseberun Dragon e per l’altra metà dall'alleanza Lapetodes; il confine è tracciato dal fiume Orielal. In questo mondo esistono speciali abilità chiamate jushiki (formule-incantesimi). Esistono tante tipologie di queste armi speciali quante di armi convenzionali e vengono denominate Magic Staff. Gli incantatori utilizzano queste formule magiche per combattere i “mostri dalla forma aberrante”, creature naturalmente capaci di usare le formule magiche, spesso contro gli esseri umani. La storia segue le vicende di Gaius Sorel e Gigina Ashley-Bufh, gli unici due dipendenti dell'ufficio di dispaccio dell’Ashely-Bufh & Sorel Co., che dovranno soddisfare varie richieste di vari clienti e tutte comporteranno l'uso dei jushiki.",
+   "trailer": ""
+  }
  },
  "1059": {
   "id": 1059,
@@ -6909,7 +7409,17 @@
   "trailer": "https://www.youtube.com/watch?v=FQoP6Mvad-k",
   "malId": 35928,
   "anilistId": 99531,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78462,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/ots5hAy2vwmqu9b6R1DbTqG5oMs.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/1pLAl7M0n0nliV3mMwHPxF5Tf4e.jpg",
+   "vote": 7.8,
+   "overview": "Tsukasa, uno studente universitario, viene salvato da un attacco di un diavolo, uno dei tanti vampiri che possono mimetizzarsi tra la popolazione umana. Anzai, il suo salvatore, è un mezzo diavolo che sfrutta i suoi doni soprannaturali come membro di un'oscura task force di polizia specializzata in crimini legati al diavolo a Tokyo. Mentre Anzai continua a fare la guardia a Tsukasa, i due stringono rapidamente un legame provvisorio, uno che Anzai teme metterà alla prova la sua regola ferrea di non bere mai sangue umano...",
+   "trailer": ""
+  }
  },
  "1060": {
   "id": 1060,
@@ -7023,7 +7533,17 @@
   "trailer": "https://www.youtube.com/watch?v=5olutLS6mdo",
   "malId": 36028,
   "anilistId": 99699,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 76757,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/rVRpYvsyPgUUsuK0kQbya67ROPZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/rT7DcPq4Fee6uStrl4t9Jv4iOnj.jpg",
+   "vote": 7.576,
+   "overview": "La storia si svolge nel potente campo settentrionale di Hokkaido, l'epoca è nella turbolenta tarda era Meiji. Un soldato del dopoguerra Sugimoto, alias \"Sugimoto immortale\", aveva bisogno di grandi somme di denaro per uno scopo particolare…. Quello che attendeva Sugimoto, che è entrato nella corsa all'oro di Hokkaido con il sogno di fare fortuna, era una mappa del tatuaggio che portava a un tesoro nascosto basato su indizi incisi sui corpi dei detenuti nella prigione di Abashiri ?! La magnifica natura di Hokkaido contro i malvagi detenuti e l'incontro con una ragazza Ainu pura, Ashiripa !! Inizia una battaglia di sopravvivenza per una caccia al tesoro nascosto!",
+   "trailer": ""
+  }
  },
  "1061": {
   "id": 1061,
@@ -7142,7 +7662,17 @@
   "trailer": "https://www.youtube.com/watch?v=4LCOgIeRCh0",
   "malId": 36470,
   "anilistId": 100179,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 75975,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/hzU8jvNoC4n541gNjRP6G7HIjNw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/9PosEjEkcSt5jO0rRDgQ0iUcMIo.jpg",
+   "vote": 7.4,
+   "overview": "Mitsuyoshi Tada, un ragazzo che non hai mai conosciuto l'amore, sta scattando delle fotografie ai ciliegi in fiore quando incontra Teresa Wagner, una studentessa trasferitasi dal Lussemburgo. Arrivata in Giappone ha subito perso i contatti con il suo compagno di viaggio, e Mitsuyoshi decide di aiutarla, portandola al coffee shop del nonno.",
+   "trailer": ""
+  }
  },
  "1062": {
   "id": 1062,
@@ -7264,7 +7794,17 @@
   "trailer": "https://www.youtube.com/watch?v=fRVj2zFlpyM",
   "malId": 36652,
   "anilistId": 100401,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78471,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/aP95sip6J0JkwC5DS2uWDzl2VyM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/tgy96U61D9NwuHxIZartaBc0UMN.jpg",
+   "vote": 6.6,
+   "overview": "Un dolce racconto che ha come protagonisti due ragazzi molto diversi. Da un lato Kai, figlio di una prostituta, che sin da bambino è cresciuto suonando il pianoforte abbandonato nel bosco vicino casa sua; dall'altro Shūhei che, nato e maturato in una prestigiosa famiglia di pianisti, ha praticamente avuto come unico amico un pianoforte. La loro comune passione porterà i percorsi di vita dei due ragazzi ad intrecciarsi.",
+   "trailer": ""
+  }
  },
  "1063": {
   "id": 1063,
@@ -7378,7 +7918,17 @@
   "trailer": "https://www.youtube.com/watch?v=ohHeJjCnun8",
   "malId": 36800,
   "anilistId": 100532,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 67346,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/2C85K99bMbG7dZdNBGHShZbtMq8.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/f4rnNIACmQTTsPAFRNvpeNZzEbk.jpg",
+   "vote": 6.261,
+   "overview": "L'adolescente subacqueo iperattiva, Hikari Kohinata, vive in una piccola città vicino al mare. Nel suo primo giorno di liceo incontra la timida studentessa trasferita, Futaba Oki, che sta lottando per trovare un posto dopo essersi trasferita da Tokyo. Hikari prende il comando, trascinando Futaba nel suo hijinx, ei due diventano presto amici intimi.",
+   "trailer": ""
+  }
  },
  "1064": {
   "id": 1064,
@@ -7806,7 +8356,17 @@
   "trailer": "https://www.youtube.com/watch?v=1oTxGJcx04Q",
   "malId": 36296,
   "anilistId": 100077,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 76758,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/6Ko7FFoF8r4xj2bjAvpbyK7BAiT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/phrFU1DPna3u8WkbKZi9UH7sQd9.jpg",
+   "vote": 7.9,
+   "overview": "Una notte, uno strano oggetto cade sulla testa di Nitta, un membro della yakuza. All'interno di esso c'è una strana ragazzina di nome Hina. Costei ha enormi poteri soprannaturali che possono rivelarsi utili per gli affari di Nitta, ma anch'egli corre il rischio di esserne vittima! Hina non sa usare bene i suoi poteri psico-cinetici, può perdere il controllo e distruggere tutto intorno a lei. La loro convivenza bizzarra è solo agli inizi...",
+   "trailer": ""
+  }
  },
  "1066": {
   "id": 1066,
@@ -7982,7 +8542,17 @@
   "trailer": "https://www.youtube.com/watch?v=5Vy7m97LMes",
   "malId": 33531,
   "anilistId": 100341,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78434,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/zb9TXIZ1zX8pmEq207BfEhBMYg6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/zYWm5yksv9zKNT27TczMTSlD0px.jpg",
+   "vote": 5.3,
+   "overview": "Sette anni dopo aver portato l'umanità sull'orlo dell'estinzione, il geniale scienziato Leon Lau lotta contro il disastro ambientale che ha inavvertitamente causato.",
+   "trailer": ""
+  }
  },
  "1067": {
   "id": 1067,
@@ -8088,7 +8658,17 @@
   "trailer": "https://www.youtube.com/watch?v=gcwaJq9pDYs",
   "malId": 35821,
   "anilistId": 99366,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80462,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/qKovHkuixL1yhH3SR4x8vOKTyPh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/eKgbzuMVitCbNS3PwFB7ihSRls1.jpg",
+   "vote": 7.088,
+   "overview": "Per Chio Miyamo, arrivare a scuola è un miracolo! Che si tratti di cantieri edili, bande di motociclisti o del richiamo improvviso della natura, ostacoli grandi e piccoli si trovano sul percorso del nostro eroe!",
+   "trailer": ""
+  }
  },
  "1068": {
   "id": 1068,
@@ -8260,7 +8840,17 @@
   "trailer": "https://www.youtube.com/watch?v=-gWKVDpRPTk",
   "malId": 33733,
   "anilistId": 21879,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78484,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/xd2OyjcVDbNJAFBbBh63LniGDQB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/ijBlUPkSA3eyFF2ExcGAC2xmyzB.jpg",
+   "vote": 6.8,
+   "overview": "Sonny Wright ed i suoi amici amano giocare a calcio, ma sulla loro piccola isola non hanno la possibilità di confrontarsi con nessuno. Un giorno FRANK, il direttore della scuola, avvisa i ragazzi che la squadra verrà sciolta per mancanza di fondi, l'unico modo per continuare a giocare è di trasferirsi a Tokyo alla Raimon, una prestigiosa scuola del continente, e partecipare al Football Frontier (un torneo studentesco per decretare la migliore squadra di calcio del Giappone) vincendo almeno una partita. I ragazzi partono per inseguire i loro sogni e si ritrovano a giocare il loro primo incontro con la favorita del torneo: la squadra dell'Accademia Stella.",
+   "trailer": ""
+  }
  },
  "1069": {
   "id": 1069,
@@ -8366,7 +8956,17 @@
   "trailer": "https://www.youtube.com/watch?v=WAUYIdUI4ww",
   "malId": 34607,
   "anilistId": 98473,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 68285,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/56rI1LTPNf7qypqDBIro68ftFqP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/dsoBiXdYC8akLVrOpEfMXcrHycn.jpg",
+   "vote": 5.8,
+   "overview": "Suzuko Homura è tornata a Ikebukuro, dove è cresciuta. “Saremo per sempre amiche!” Conserva il ricordo dell’amica di quando era piccola, Chinatsu Morikawa, e non vede l’ora di incontrarla di nuovo. Quando arriva a scuola però, ha problemi ad ambientarsi con la classe. Un giorno, decide di imparare a giocare a Wixoss, per poter fare nuove amicizie. Si ferma in un negozio di carte sulla strada verso casa e compra un deck. Quando arriva a casa e apre la confezione, la ragazza sulla carta comincia a muoversi e parlare. “Benvenuta, Selector.” Gli umani scelti come Selector devono combattere per il controllo delle cinque monete che contengono i loro ricordi. Se riescono a recuperarle tutte, vincono e lasciano il gioco. Ma se perdono, come penalità.. Cosa ne sarà di Suzuko ora che è intrappolata in questo folle gioco? E proprio come Suzuko, anche Chinatsu si trova coinvolta…",
+   "trailer": ""
+  }
  },
  "1070": {
   "id": 1070,
@@ -8554,7 +9154,17 @@
   "trailer": "https://www.youtube.com/watch?v=9ZMHM6KHR1g",
   "malId": 36754,
   "anilistId": 100500,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78483,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/82VaDgYOSA1Sk36vn5SQha9IgRJ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/nnivHHZijJw7lyQaQtEhOKKAqs5.jpg",
+   "vote": 8.3,
+   "overview": "Una studentessa universitaria di nome Aoi, molto orgogliosa della sua abilità in cucina, ha ereditato dal nonno sacerdote la capacità di vedere gli spiriti. Un giorno viene rapita da una divinità, padrona della \"locanda celeste\", che reclama Aoi come sposa e riscatto dei debiti contratti dal nonno. Aoi però non ci sta e decide di ripagare i debiti lavorando proprio nella locanca per ayakashi, conosciuta con il nome di Tenshin'ya.",
+   "trailer": ""
+  }
  },
  "1071": {
   "id": 1071,
@@ -8664,7 +9274,17 @@
   "trailer": "https://www.youtube.com/watch?v=rjxdBE6YaN0",
   "malId": 36397,
   "anilistId": 98477,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78521,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/ue72revk27X4RWIEHgrRVsPiffy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/d8dmSEVy1Mz5ObcFTM8WFCZk2Sp.jpg",
+   "vote": 8.0,
+   "overview": "Tanis, un genio bambino, è il figlio più giovane di due scienziati pazzi. La sua famiglia ha trascorso la vita ritirandosi dalla società normale vivendo su un'isola isolata, dove la coppia conduce esperimenti sui fratelli di Tanis che li portano ad acquisire abilità anormali. Tuttavia, questa attività viene interrotta quando vengono catturati e arrestati.\n\nTanis viene portato da funzionari del governo su un'isola più popolata, insieme ai suoi quattro fratelli: Snow, un ibrido cane-umano; Ashise, un ibrido pianta-uomo; Aisley, un ibrido umano-ragno; e Suishi, un lettore della mente. Essendo l'unico che non è stato geneticamente modificato, Tanis si assume la responsabilità di adattare i suoi fratelli alla società, il tutto cercando di nascondere le loro caratteristiche distintive.",
+   "trailer": ""
+  }
  },
  "1072": {
   "id": 1072,
@@ -8770,7 +9390,17 @@
   "trailer": "https://www.youtube.com/watch?v=A0ki5mFRdkA",
   "malId": 36828,
   "anilistId": 100569,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 77722,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/x9yTT1euc432Efre6X85BBJkxek.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/2EQHaIfyPoGQB8sA1mq8UFpTDP0.jpg",
+   "vote": 7.1,
+   "overview": "I protagonisti sono imprigionati in Mobius, una realtà virtuale in cui tutti gli esseri umani diventano un ideale studente o studentessa liceale, e trascorrono la loro vita ripetendo tale routine. Tutti, a Mobius, hanno dimenticato il mondo reale. Per diversi motivi, ciascun protagonista comprende che Mobius non è il mondo che conoscevano: decidono così di formare un gruppo chiamato \"Going Home Club\", il cui obiettivo è quello di ritornare a casa. Ci sono tuttavia, all'interno del club, alcuni membri che hanno sofferto a causa del mondo reale e che hanno cercato salvezza in Mobius, portando con loro un'oscurità non condivisibile con altri.",
+   "trailer": ""
+  }
  },
  "1073": {
   "id": 1073,
@@ -8893,7 +9523,17 @@
   "trailer": "https://www.youtube.com/watch?v=Trs1rCoLKLc",
   "malId": 36563,
   "anilistId": 100298,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 77939,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/jJNt35kX7Ovxm3zZqt0eaSzwFxO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/l3uSouoBpxN3aanoD5PiiBz1DBm.jpg",
+   "vote": 7.913,
+   "overview": "C'è un mondo sotterraneo, affollato e bollente, dove gli incontri di boxe clandestini sono all'ordine del giorno. Questo mondo è Megalo Box. A guadagnarsi il pane sul ring ci sono tanti pugili, tra cui il giovane JD (Junk Dog). L'ennesima battaglia sul ring lo porta a un incontro fuori dal comune. Sarà questo a metterlo in carreggiata per una sfida in cui rischiare il tutto per tutto.",
+   "trailer": ""
+  }
  },
  "1074": {
   "id": 1074,
@@ -8999,7 +9639,17 @@
   "trailer": "https://www.youtube.com/watch?v=G3tmg52yPxA",
   "malId": 36525,
   "anilistId": 100251,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78464,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/zNVz4OMER51g6TQzy7cgQZymn70.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/z6W2iXldACg21sUdVMd2nc59jSe.jpg",
+   "vote": 6.179,
+   "overview": "Ansiosa di sapere perché il fidanzato della sua migliore amica l'ha scaricata per un uomo, la testarda Eiya Arakawa suggerisce un incontro con loro. Riuniti in un bar, Yuuga Oota accetta di rispondere alle domande di Eiya solo se riesce ad accertare correttamente la relazione di una coppia seduta di fronte a loro, cosa che fa al suo primo tentativo. Stupito dalla sua sbalorditiva intelligenza e intuizione, la invita a un incontro privato dove le presenta il concetto di Slave Control Method, o SCM, un dispositivo simile a un fermo che ha la capacità di trasformare le persone in schiavi.",
+   "trailer": ""
+  }
  },
  "1075": {
   "id": 1075,
@@ -9109,7 +9759,17 @@
   "trailer": "https://www.youtube.com/watch?v=0bwfwJATZ58",
   "malId": 36309,
   "anilistId": 100083,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78458,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/VKdYEpfoEUQ5bDvX957SwV9Dx2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/9CnZrjBIGuRmam7ClB8SDczwQtc.jpg",
+   "vote": 6.6,
+   "overview": "L'anime è incentrato su due protagonisti. Koma Jinguji (Jay) è il presidente del consiglio studentesco intelligente e bello. Il suo sorriso elegante cattura i cuori delle donne. Tsubasa Hayakawa è una commessa poliedrica e gentile in un bar. Il suo caffè latte con gufo latte art è molto popolare tra le clienti femminili. I due uomini viaggiano nel tempo per combattere il loro arcinemico. Gli affascinanti \"maggiordomi\", come vengono chiamati, combattono battaglie soprannaturali e sperimentano anche una vita comica farsesca nella loro accademia.",
+   "trailer": ""
+  }
  },
  "1076": {
   "id": 1076,
@@ -9337,7 +9997,17 @@
   "trailer": "https://www.youtube.com/watch?v=ZtT9kSIEpUM",
   "malId": 36902,
   "anilistId": 100715,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 76142,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/6w2HuImJX09KrHjKvc0gjS4BUyi.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/rmTK4QYFFDwWoDqTMWzLlrQ7K6J.jpg",
+   "vote": 7.4,
+   "overview": "\"L'amore rende una ragazza più forte.\" Saki Uno sta lavorando duramente come parte della nuova unità idol, Magical Twin. Quello che ammira di più è Mohiro Mikage, che è il fratello maggiore del suo compagno di unità idol Sakuyo, ed è anche un membro della migliore unità di idol STAR ☆ PRINCE. Sarebbe stata disposta a fare qualsiasi cosa per lui, e un giorno, quei sentimenti hanno portato un miracolo. Saki ha finito per trasformarsi in una ragazza magica quando desiderava fortemente proteggere qualcuno ... Ma quello che si è trasformata non era esattamente quello che si aspettava ...",
+   "trailer": ""
+  }
  },
  "1078": {
   "id": 1078,
@@ -9516,7 +10186,17 @@
   "trailer": "https://www.youtube.com/watch?v=tk4rmNvDgLI",
   "malId": 36565,
   "anilistId": 100306,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78476,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/tCoSxUAjMSG8mH4AdBpGqMdYWLg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/b61cFIeUbMuYGmBnPWoJN3B3xL8.jpg",
+   "vote": 7.9,
+   "overview": "Sequel della serie Major, che vede per protagonista Daigo il figlio dello storico protagonista Goro Honda.",
+   "trailer": ""
+  }
  },
  "1079": {
   "id": 1079,
@@ -9631,7 +10311,17 @@
   "trailer": "https://www.youtube.com/watch?v=WlDbeKNVtBo",
   "malId": 35249,
   "anilistId": 98514,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 77694,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/vMbcwRU8xeI63udEz6yk90X4rjb.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/pTBU3Xnxp2zzQjrEIO3BQkXyabY.jpg",
+   "vote": 8.3,
+   "overview": "Cresciuta nelle campagne dell'Hokkaido da una madre umana, la giovane ragazza-cavallo Special Week si trasferisce a Tokyo per iscriversi alla prestigiosa Tracen Academy. Spinta dalla promessa di diventare la miglior corridrice del paese, la ragazza inizierà un duro allenamento al fianco di abili compagne come Silence Suzuka. Insieme affronteranno le avvincenti gare della Twinkle Series per conquistare il titolo di numero uno del Giappone.",
+   "trailer": ""
+  }
  },
  "1080": {
   "id": 1080,
@@ -9737,7 +10427,17 @@
   "trailer": "https://www.youtube.com/watch?v=iWIpU_htE0Y",
   "malId": 35756,
   "anilistId": 99131,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 77698,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/elWO0Ldd1XHZYW5wxRwHEWHnVOj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/lh5sBKS2VCNsi5dICjCtdl9diGA.jpg",
+   "vote": 6.3,
+   "overview": "​La timidissima Kaoruko Moeta, una giovane autrice di manga, si trasferisce in un dormitorio femminile gestito dalla sua casa editrice per aiutare le sue autrici a collaborare. Insieme a tre coinquiline dalle specializzazioni ben diverse, Kaoruko dovrà affrontare scadenze pressanti, blocchi dell'artista e le sfide della vita scolastica, imparando a crescere come fumettista grazie al supporto delle compagne.",
+   "trailer": ""
+  }
  },
  "1081": {
   "id": 1081,
@@ -9851,7 +10551,17 @@
   "trailer": "https://www.youtube.com/watch?v=ywv_moZemPk",
   "malId": 36266,
   "anilistId": 100010,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 77702,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/xqgFj6CaqDYsstg6BGSoiAuP8pR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/5WzVWccAxJrziHgs6IbB769Cua5.jpg",
+   "vote": 8.2,
+   "overview": "Aya Asagiri è una ragazza delle scuole medie che ha problemi sia a scuola con il bullismo che a casa per gli abusi fisici da parte di suo fratello. Durante la navigazione online, sul suo computer viene visualizzato un sito Web con una persona dall'aspetto inquietante. Questa persona sembra avere pietà di lei e annuncia di aver concesso poteri magici ad Asagiri.",
+   "trailer": ""
+  }
  },
  "1082": {
   "id": 1082,
@@ -9961,7 +10671,17 @@
   "trailer": "https://www.youtube.com/watch?v=NIHvbYdxdfo",
   "malId": 36793,
   "anilistId": 100526,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 77721,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/eug6a4OSN5IV21SRNNZjXRNWZmw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/jwAUfgwFEzMYUh3lUht8VBB1SU7.jpg",
+   "vote": 8.5,
+   "overview": "Per Hikari Tsutsui, la vita nel regno bidimensionale è molto più semplice. Socialmente inetto e goffo, si immerge nei videogiochi e negli anime, solo per essere inesorabilmente ridicolizzato e ostracizzato dai suoi compagni di classe. A condividere la sua sofferenza c'è Yuuto Itou, il suo unico amico, che indossa le orecchie da gatto ed è ugualmente ossessionato dal mondo dei giochi.\n\nDopo essere stato costretto a pulire la piscina come punizione per essere arrivato in ritardo, Tsutsui incontra Iroha Igarashi, ma tenta di evitarla, poiché la sua notorietà la precede. Sfacciatamente schietto, odiato dalle compagne di classe e famigerato per aver scherzato con i ragazzi, Tsutsui crede che essere coinvolto con lei non causerebbe altro che problemi.\n\n3D Kanojo: Real Girl è una storia che ruota attorno a questi due emarginati: un ragazzo pieno di emozioni che non ha mai provato prima, che lotta per metterle a nudo e una ragazza che si sforza di farlo uscire dal suo guscio.",
+   "trailer": ""
+  }
  },
  "1083": {
   "id": 1083,
@@ -10067,7 +10787,17 @@
   "trailer": "https://www.youtube.com/watch?v=M3pcmN5mEzw",
   "malId": 36001,
   "anilistId": 99638,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78456,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/6ZnRVm38i0lGynbBlDZrm4JWlHS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/6PKQdrmU5CCFpFgQaRkHfUkZz28.jpg",
+   "vote": 3.333,
+   "overview": "Cosa succede quando il fratellone idolatra le proprie sorelle gemelle? Ogni sorta di assurdità! Rise e Airi sono due sorelle gemelle che amano divertirsi con le proprie amiche, andare in pasticceria e dare fastidio al proprio fratellone. Adorano divertirsi preparando torte e altre squisitezze, ma sono allo stesso tempo molto impacciate e questo è un ostacolo per riuscire a creare dolci perfetti. Ammira in che modo queste piccole ragazzine imparano il loro posto nel mondo mentre insegnano al proprio fratello a non esagerare!",
+   "trailer": ""
+  }
  },
  "1084": {
   "id": 1084,
@@ -10177,7 +10907,17 @@
   "trailer": "https://www.youtube.com/watch?v=Gp6z9UFmAak",
   "malId": 36655,
   "anilistId": 100408,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 68203,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/h2FCvbUYCSDry9CYSbwSsQrfz2t.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/4nLAxP3d2KdEN0hDPqu2rra5s6u.jpg",
+   "vote": 6.7,
+   "overview": "La serie è un prequel di Ken il guerriero e narra le avventure dello zio di Kenshiro, che porta lo stesso nome, nell'Asia della fine degli anni trenta, proprio quando le tensioni mondiali stanno per esplodere dando origine alla seconda guerra mondiale.",
+   "trailer": "https://www.youtube.com/watch?v=6T4Hnr8PSfk"
+  }
  },
  "1085": {
   "id": 1085,
@@ -10287,7 +11027,17 @@
   "trailer": "https://www.youtube.com/watch?v=z5NdoHTxPm8",
   "malId": 36943,
   "anilistId": 100762,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 77724,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/8BdGEsgjkUEm2wM8lVSlhvIC8u3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/xOLh2GtY0IHaCbPFQ0C9HKnEbtp.jpg",
+   "vote": 5.3,
+   "overview": "Dopo essersi nuovamente trasferita nella sua città natale per poter frequentare le superiori, Hanabi Natsuno si prepara ad iniziare una nuova vita all'interno del lussuoso dormitorio si aspetta di alloggiare, la residenza Tachibana. Questa, tuttavia, si rivela ben presto essere ben più malmessa di quanto pubblicizzato... Come se non bastasse, Hanabi si ritrova all'improvviso incastrata all'interno di un triangolo amoroso insieme a una sua amica d'infanzia ed una bellissima e misteriosa ragazza. Che ne sarà della sua nuova vita?",
+   "trailer": ""
+  }
  },
  "1086": {
   "id": 1086,
@@ -10413,7 +11163,17 @@
   "trailer": "https://www.youtube.com/watch?v=wB7WVghyHd8",
   "malId": 36976,
   "anilistId": 100814,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 77729,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/rh6bZ3aD1qVKeF8w21NewZH7jDM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/3bwrHHyUg1PLxEaEQX1vz0S2IJL.jpg",
+   "vote": 5.2,
+   "overview": "Le forze del male sono in aumento. Quando la mente malvagia Sister Jill trasforma una delle sue ragazze nella bestiale Breast Claw e invia i suoi scagnozzi in una missione che coinvolge il gruppo Panther Claw e una rapina in una gioielleria, Honey Kisaragi parte dalla sua scuola femminile cattolica per affrontare la minaccia come Cutie Tesoro. Ma questo è esattamente ciò che vuole la sorella Jill, poiché desidera il dispositivo di fissaggio degli elementi aerotrasportati di Honey, che le consente di trasformarsi nelle sette diverse forme di Honey. Nel frattempo, anche la sorella Jill è sulla scena travestita da ispettore Genet, cercando di insinuarsi nella fiducia di Honey da una prospettiva diversa.",
+   "trailer": "https://www.youtube.com/watch?v=KhGh2iVIX7s"
+  }
  },
  "1087": {
   "id": 1087,
@@ -10593,7 +11353,17 @@
   "trailer": "https://www.youtube.com/watch?v=Zw8IR8mwbqs",
   "malId": 37245,
   "anilistId": 101036,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 76821,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/dVcqBeIzOTIGf3CAdHh9lifkNHe.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/Aowf1ZztDHqRRggxR1Ll8b0BDsN.jpg",
+   "vote": 7.3,
+   "overview": "Il Gunpla Force Battle Tournament è un grande evento che si tiene in GBN una volta all'anno. In gara nel round finale ci sono Avalon, guidata dal campione Kyoya Kujo, e l'elite 7th Panzer Division guidata dall'astuto Rommel. A partire dal Gundam AGE II Magnum di Kyoya, una varietà di Gunpla scende in campo per determinare quale sia la forza più forte!",
+   "trailer": ""
+  }
  },
  "1088": {
   "id": 1088,
@@ -10699,7 +11469,17 @@
   "trailer": "https://www.youtube.com/watch?v=1PhxmoNP9BU",
   "malId": 36513,
   "anilistId": 100727,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 77415,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/s7UxET1bD7zEoO4TzwUUHMeH28N.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/foBn1IIOUKeXxEt25XKRQwISZdR.jpg",
+   "vote": 6.4,
+   "overview": "Kyousui \"Sui\" Tougoku eredita da suo nonno un tradizionale caffè in stile giapponese chiamato Rokuhoudou, che gestisce insieme a Gregorio \"Gure\" Valentino, Tokitaka Nagae e Tsubaki Nakao. La loro ospitalità per eccellenza trasforma senza dubbio qualsiasi visitatore occasionale in un cliente abituale. Dopo aver attraversato la propria parte di prove e tribolazioni, il personale di questo modesto caffè fa del suo meglio per servire i propri clienti, che si tratti di tè, dolci o persino di aiutare con i vari problemi che si possono avere.\n\nSebbene la maggior parte dei giorni trascorra piacevolmente, il piccolo mondo di Sui e dei suoi amici prende una strada inaspettata quando la loro reputazione di caffè fiorisce da un giorno all'altro.",
+   "trailer": ""
+  }
  },
  "1089": {
   "id": 1089,
@@ -10813,7 +11593,17 @@
   "trailer": "https://www.youtube.com/watch?v=oyXkrLEBkc8",
   "malId": 35183,
   "anilistId": 98479,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78470,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/c9xyJm0mSUUwo8pZdmopmxJLpsa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/yOyhgRSkB1LecDrpQOUafEIlG4E.jpg",
+   "vote": 6.7,
+   "overview": "Questa è la storia di Natsunosuke Honda, un giocatore di baseball professionista, un lanciatore di rilievo che gioca da professionista in una squadra chiamata Spiders da 8 anni. La squadra opera come una società altamente stratificata, dove le prestazioni del giocatore determinano il suo stipendio annuale. Natsunosuke è uno dei giocatori più pagati del gioco. Misura quanto sono bravi i giocatori da quanti soldi guadagnano, e intende essere al top e rimanerci, e come tale è sempre alla ricerca di giocatori da sfidare e fa di tutto per assicurarsi di essere migliore di loro.",
+   "trailer": ""
+  }
  },
  "1090": {
   "id": 1090,
@@ -10942,7 +11732,17 @@
   "trailer": "https://www.youtube.com/watch?v=jinurWYblbg",
   "malId": 37204,
   "anilistId": 101043,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 79024,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/pM5ND1TiH6jArgMjMbJcnGMhk5W.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/5meyZ1ZcmpcKqNUr8V6IVrRBwh3.jpg",
+   "vote": 8.2,
+   "overview": "Aine Yuuki, che è una normale studentessa della divisione normale della Star Harmony Academy, incontra Mio Minato della divisione idol, che la invita a unirsi all'Aikatsu per raggiungere l'obiettivo di Aine di fare amicizia. Fa anche amicizia con Maika Chōno ed Ema Hinata, anch'esse idoli. Aine e Mio formano una coppia per diventare migliori amici per diventare i brillanti \"Diamond Friends\". Karen Kamishiro e Mirai Asuku sono classificati come \"Diamond Friends\" e sono nella Diamond Class!",
+   "trailer": ""
+  }
  },
  "1091": {
   "id": 1091,
@@ -11065,7 +11865,17 @@
   "trailer": "https://www.youtube.com/watch?v=9RHDH60WU74",
   "malId": 36267,
   "anilistId": 100009,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78461,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/3nvrwgk0hV7vZrutbNv15meYPo5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/jxqQaUIcNYWFdoDsfd0xZCl19oP.jpg",
+   "vote": 6.0,
+   "overview": "La razza umana si è sviluppata anche nello spazio, occupando una vasta porzione della galassia. Nell’anno 0156 dell’era spaziale, tuttavia, scoppia una guerra tra tutte le colonie spaziali. La Terra inizia quindi la costruzione in segreto di Tiramisù, una nuova nave spaziale. Con l’inizio della guerra, riuscirà Tiramisu a diventare un faro di speranza per l’umanità?",
+   "trailer": ""
+  }
  },
  "1092": {
   "id": 1092,
@@ -11171,7 +11981,17 @@
   "trailer": "https://www.youtube.com/watch?v=v32Eic2a4JY",
   "malId": 37188,
   "anilistId": 101002,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78467,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/u5fDBSdpuU3IuFQFvtGgMzcto6k.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/6KtkF2KTIJMYqsmgnX7DROWlkDo.jpg",
+   "vote": 6.3,
+   "overview": "Ogni giorno, tutti i tipi di persone diverse si fermano ai passaggi a livello mentre vanno al lavoro o a scuola, dando luogo a ogni sorta di conversazioni diverse. Amici, nemici, conoscenti e perfetti sconosciuti: c'è sempre un nuovo incontro da fare.\n\nFumikiri Jikan documenta le discussioni che hanno luogo in questi luoghi. Che siano divertenti o deprimenti, attesi o completamente inaspettati, hanno sicuramente il potenziale per essere piuttosto interessanti.",
+   "trailer": ""
+  }
  },
  "1093": {
   "id": 1093,
@@ -11289,7 +12109,17 @@
   "trailer": "https://www.youtube.com/watch?v=tOYYLXy0XQo",
   "malId": 37254,
   "anilistId": 101044,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78481,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/oQBFd18Ig79MDfPpAdQ9RTLdZxu.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/iakqCCNSxrpvnJXul94whmWXG5H.jpg",
+   "vote": 6.6,
+   "overview": "La storia ha luogo in un mondo in cui delle creature fantastiche chiamate Spirals nascono dall'isolamento. Coloro che possono battere queste creature vengono chiamati Periods. Haru è un apprendista Period che appartiene all'ottava Divisione Arc End. Tuttavia, a seguito di un misterioso furto, il quartier generale dell'Arc End abbandona l'ottava Divisione, lasciando soltanto tre Periods tra cui Haru. Comincia così per quest'ultimo e per i suoi due compagni d'armi il lavoro di ricostruzione dell'ottava Divisione.",
+   "trailer": ""
+  }
  },
  "1094": {
   "id": 1094,
@@ -11395,7 +12225,17 @@
   "trailer": "https://www.youtube.com/watch?v=phKXWKRAS_4",
   "malId": 37258,
   "anilistId": 101042,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78474,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/jP84jUiC2wtsZTYEUmHhbLkO9Sy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/yNaEUp1P7XvDYzthDlPIYlcaB7N.jpg",
+   "vote": 5.3,
+   "overview": "Nori Kamitsuki si è recentemente trasferito nella prefettura di Gunma da Chiba, dopo Otoya Todoroki, un ex amico che si è trasferito lì alle elementari. Durante il tragitto, riceve un messaggio di testo inquietante da Todoroki che gli dice di tornare indietro e che una volta che qualcuno entra a Gunma, non torna più.",
+   "trailer": ""
+  }
  },
  "1095": {
   "id": 1095,
@@ -11501,7 +12341,17 @@
   "trailer": null,
   "malId": 37320,
   "anilistId": 101160,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78501,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/rbETzzJLGIB2Bg6NwNekWTKfM6d.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/5Akyn19AM9flDDUN7pMUdzA9dWD.jpg",
+   "vote": 6.955,
+   "overview": "Incastrata e mandata nella prigione di Kokuyoku per appropriazione indebita, Hina Saotome vuole disperatamente dimostrare la sua innocenza. Tuttavia, proprio quando pensava che la sua situazione non potesse peggiorare, si rende conto di essere l'unica donna in una prigione popolata da uomini. Ma potrebbe avere ancora di più da temere da Aki Myoujin, un guardiano bello e severo che è intenzionato a punirla per una ragione sconosciuta.\n\nSebbene il trattamento del guardiano sia non convenzionale, il corpo di Hina inizia presto a desiderare il particolare tipo di disciplina di Aki. Ma questo uomo ipnotizzante, che ha affascinato il suo corpo, ha catturato anche il suo cuore?",
+   "trailer": ""
+  }
  },
  "1097": {
   "id": 1097,
@@ -11675,7 +12525,17 @@
   "trailer": "https://www.youtube.com/watch?v=YUGS9j6pcV4",
   "malId": 36649,
   "anilistId": 100388,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80564,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/3GiB5Ybbhzt0ePRR2zgld9R56DB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/kzxoIVHMSwOq7Pry11vSq4ujLwz.jpg",
+   "vote": 8.548,
+   "overview": "La natura ha reso bello Ash Lynx; nutrimento lo rendeva un assassino freddo e spietato. Un fuggiasco cresciuto come erede adottivo e sex toy di \"Papa\" Dino Golzine, Ash, ora ribelle all'età di diciassette anni, abbandona il regno tenuto dal diavolo che lo ha cresciuto. Ma l'orribile segreto che ha fatto impazzire il fratello maggiore di Ash in Vietnam è improvvisamente caduto nelle mani insaziabilmente ambiziose di papà - ed è proprio il momento sbagliato per Eiji Okamura, un giovane fotografo giapponese dal cuore puro, per fare la conoscenza di Ash Lynx ...",
+   "trailer": ""
+  }
  },
  "1098": {
   "id": 1098,
@@ -12045,7 +12905,17 @@
   "trailer": "https://www.youtube.com/watch?v=OfzdwmG3Vks",
   "malId": 36726,
   "anilistId": 100483,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80504,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/6laZ2HQ88bQXffVl0nSzm4gFcBH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/mnNkpQ4J9bNubFQfReaI9SVV9QR.jpg",
+   "vote": 7.196,
+   "overview": "Kogarashi ha la capacità di vedere il soprannaturale ed è stato posseduto dai fantasmi da quando era un bambino, ma ora ha imparato a reagire contro di loro! Sfortunatamente, è anche molto povero, senza casa e spera in una vita da liceo più felice. Nella sua ricerca di un alloggio, viene presentato a una pensione molto economica chiamata Yuragi Manor, che un tempo era una locanda di sorgenti termali. È così economico perché la casa è infestata dallo spirito di uno studente delle superiori il cui cadavere è stato trovato lì.\n\nKogarashi non pensa che questo sarà un problema per lui. Presto scopre che il fantasma di Yuragi Manor è una sedicenne di nome Yuna, che vive nella sua stanza. Kogarashi non ha alcun desiderio di ferire la ragazza fantasma, e invece finisce per accettare di aiutarla a capire i suoi affari incompiuti in modo che possa passare all'aldilà prima di diventare malvagia. Una volta che è chiaro che sta bene con Yuna, gli altri inquilini rivelano i loro segreti.",
+   "trailer": ""
+  }
  },
  "1101": {
   "id": 1101,
@@ -12146,7 +13016,17 @@
   "trailer": "https://www.youtube.com/watch?v=xx70T2tgrwg",
   "malId": 36906,
   "anilistId": 100714,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80713,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/nQb3zaqa5OP9PkybfLMmrriSF8j.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/sDsqY4NbzreMACikux3m7jP3YN8.jpg",
+   "vote": 7.0,
+   "overview": "Jashin-chan, un demone dell'inferno, è stato improvvisamente convocato nel mondo umano da Yurine Hanazono, una studentessa universitaria stoica che vive in un appartamento fatiscente a Jinbocho. Sono costretti a diventare coinquilini poiché Yurine non sa come rimandare indietro Jashin-chan. Ma secondo Jashin-chan, potrebbe tornare uccidendo Yurine, quindi agirà...?! Una vipera commedia da coinquilina che ti tiene all'erta!",
+   "trailer": ""
+  }
  },
  "1102": {
   "id": 1102,
@@ -12257,7 +13137,17 @@
   "trailer": "https://www.youtube.com/watch?v=njaPemKHPus",
   "malId": 37259,
   "anilistId": 101045,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80537,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/vsX7Liofom2PB89uZd7hju9vX9U.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/lPKt1PAEEK48wtbXi2se7he19Sr.jpg",
+   "vote": 7.0,
+   "overview": "Dopo la schiacciante sconfitta per 21-0 al Torneo Nazionale Junior di Badminton, l'amore di Nagisa Aragaki per il suo sport inizia a distorcersi. Incapace di affrontare la vergogna della perdita, inizia a terrorizzare i membri del suo club di badminton del liceo. Le sue estenuanti esercitazioni portano alcuni sull'orlo delle lacrime mentre altri lasciano il club a titolo definitivo. Con la squadra che perde membri e le nuove prospettive che sono troppo terrorizzate per unirsi, il futuro del club di badminton sembra eccezionalmente cupo.",
+   "trailer": ""
+  }
  },
  "1103": {
   "id": 1103,
@@ -12363,7 +13253,17 @@
   "trailer": "https://www.youtube.com/watch?v=jCPj1qQYVls",
   "malId": 36817,
   "anilistId": 100556,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80662,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/tGp6tPyO0RxXCRPRUOuc7LnISEf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/b7iPfh85FVQ8YrgBB6Zf9IAJ9F9.jpg",
+   "vote": 7.625,
+   "overview": "Aki Shiina viene costantemente trattato come una ragazza a causa del suo aspetto femminile, perciò decide di trasferirsi a Tokyo per frequentare la scuola media nel tentativo di dare una svolta alla propria vita. Tuttavia, ciò che lo attende nella sua nuova casa, Sunohara-sou, è la gentile custode, Ayaka Sunohara, insieme ai tre membri femminili del consiglio studentesco della nuova scuola di Aki: Yuzu Yukimoto, Sumire Yamanashi e Yuri Kazami. Ed è così che inizia la nuova vita di Aki con quattro ragazze.",
+   "trailer": ""
+  }
  },
  "1104": {
   "id": 1104,
@@ -12474,7 +13374,17 @@
   "trailer": "https://www.youtube.com/watch?v=HMXWvvjAJek",
   "malId": 37141,
   "anilistId": 100977,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80671,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/6fQ8KyHVPJ94fuZMmwJCDVdBwss.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/aOQL8UYduNxDePbynZROLZ1nfsf.jpg",
+   "vote": 8.015,
+   "overview": "All'interno del corpo umano si dice ci siano circa 60 milioni di cellule. Globuli bianchi, globuli rossi, piastrine, linfociti B e T, cellule Natural Killer, macrofagi, mastociti e molte altre ancora. Tutte queste cellule lavorano senza sosta all'interno del nostro corpo, senza mai fermarsi un attimo, pronte a resistere ad oltranza contro l'invasione di entità esterne come virus e germi.",
+   "trailer": ""
+  }
  },
  "1105": {
   "id": 1105,
@@ -12580,7 +13490,17 @@
   "trailer": "https://www.youtube.com/watch?v=jijW8uzyl5Q",
   "malId": 35503,
   "anilistId": 98658,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80834,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/he4z230OOM5k99QXVjhQSFZh9RV.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/veavAreKfmT1xBnuODLtTrmFs6x.jpg",
+   "vote": 8.0,
+   "overview": "Da bambine, Karen e Hikari si sono promesse di calcare insieme un giorno il prestigioso palco dello spettacolo Starlight. Ritrovatesi anni dopo all'Accademia Seisho, le due ragazze vengono coinvolte in un misterioso torneo sotterraneo gestito da una bizzarra Giraffa. Per conquistare il titolo di Top Star, le aspiranti attrici dovranno affrontarsi in spettacolari duelli all'ultimo sangue tra canto e scherma.",
+   "trailer": ""
+  }
  },
  "1106": {
   "id": 1106,
@@ -12762,7 +13682,17 @@
   "trailer": "https://www.youtube.com/watch?v=AgUDAN_6nOE",
   "malId": 36474,
   "anilistId": 100182,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 45782,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/uVSZc6AsDWbf9PJFFBNuHtdQ1Ww.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/wJi7fRmHw0wRMldUY28sSzXpp4G.jpg",
+   "vote": 8.1,
+   "overview": "Gli appassionati di videogame di mezzo mondo si contendono le 10.000 copie disponibili per il lancio di un nuovo gioco di ruolo online ambientato in una sofisticata realtà virtuale. Ma presto i giocatori si rendono conto di essere entrati in un incubo: intrappolati in una realtà virtuale dalla quale non possono uscire, per tornare liberi devono completare il gioco superandone tutti i livelli.",
+   "trailer": "https://www.youtube.com/watch?v=UCIzLSQu5vc"
+  }
  },
  "1107": {
   "id": 1107,
@@ -12960,7 +13890,17 @@
   "trailer": "https://www.youtube.com/watch?v=Euj8XSLin0c",
   "malId": 34437,
   "anilistId": 97880,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 553837,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/nhcw4OhNEf1VXgo7x7gF3SlKRts.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/q62ZISQcYEQdiQkGCb20VpPljJO.jpg",
+   "vote": 7.204,
+   "overview": "Dalla scomparsa dell'uomo ritenuto l'imperatore più malvagio della Britannia, il mondo ha goduto di una pace senza precedenti sotto la guida della Federazione delle Nazioni Unite. Tuttavia, questa fragile calma viene infranta quando militanti armati rapiscono l'ex principessa Nunnally vi Britannia e Suzaku Kururugi, il consigliere capo dei Cavalieri Neri, scatenando una crisi internazionale. Il potente e inaffidabile Regno dello Zilkhstan è accusato di aver orchestrato la loro cattura. Per indagare, le autorità mondiali inviano Kallen Stadtfeld e i suoi compagni in un'operazione segreta nel paese. Lì incontrano la strega immortale CC, che è in missione per completare la risurrezione dell'uomo responsabile della più grande rivoluzione della storia, una leggenda che si alzerà, prenderà il comando e salverà ancora una volta il mondo dal pericolo.",
+   "trailer": ""
+  }
  },
  "1109": {
   "id": 1109,
@@ -13078,7 +14018,17 @@
   "trailer": "https://www.youtube.com/watch?v=CWZz5x-XCA8",
   "malId": 41084,
   "anilistId": 114745,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 72636,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/4Bh9qzB1Kau4RDaVQXVFdoJ0HcE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/uzp513qTcHsAavlCJ58x5d73bzy.jpg",
+   "vote": 8.349,
+   "overview": "Più di 1900 anni fa fu scoperta una gigantesca fossa. Con un diametro di 1000 metri e una profondità a tutt'oggi sconosciuta, la voragine misteriosa ha ammaliato le persone. Col passare degli anni, attirati dall'aura di mistero e dalle numerose leggende, in tanti sono stati inghiottiti dalla voragine, che è l'ultimo antro inesplorato del mondo. Il suo nome... è Abisso.",
+   "trailer": "https://www.youtube.com/watch?v=TpSggCXK92E"
+  }
  },
  "1110": {
   "id": 1110,
@@ -13310,7 +14260,17 @@
   "trailer": null,
   "malId": 5155,
   "anilistId": 5155,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 34116,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/hIYw8xNyYjkSd8V3sO25rebxKOC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/UtqBmeg7cYtkWWAYU42Jh2v1Vi.jpg",
+   "vote": 7.0,
+   "overview": "Nato da una concubina molto amata, ma di basso rango, Genji Hikaru è chiamato il Principe Splendente ed è l'amato secondogenito dell'Imperatore. Sebbene non possa essere un erede al trono di suo padre, Genji trascorre la sua vita circondato da ogni piacere e amore. Eppure, il suo unico desiderio d'amore è qualcosa che nemmeno il potere di un Imperatore potrà mai dargli.",
+   "trailer": ""
+  }
  },
  "1115": {
   "id": 1115,
@@ -13490,7 +14450,17 @@
   "trailer": null,
   "malId": 4884,
   "anilistId": 4884,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 37113,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/yXJUcoxr3A37aaEOS9rUyJ8sZq5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/7ZyT2vp77kTavZgZ47QHWkqE1Od.jpg",
+   "vote": 7.5,
+   "overview": "Tales of the Abyss si svolge su Auldrant, un pianeta composto di particelle elementari chiamate Fonon (Fonim nella versione giapponese originale). Per la maggior parte della storia di Auldrant, si è conosciuta l'esistenza di solo sei fonon, che rappresentavano gli elementi dell'ombra, della terra, del vento, dell'acqua, del fuoco e della luce; successivamente si scoprirà un settimo fonon, quello del suono. La sua scoperta getta il pianeta nel caos: utilizzando questo nuovo settimo Fonon è possibile per alcuni soggetti leggere il futuro.",
+   "trailer": ""
+  }
  },
  "1116": {
   "id": 1116,
@@ -13600,7 +14570,17 @@
   "trailer": "https://www.youtube.com/watch?v=jCZpqs7ePgY",
   "malId": 5940,
   "anilistId": 5940,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 36134,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/cP3KmUi1m0Dnc8OqhPaL2NACyvF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/dI1eAHX69mZGwDPmTNsKSUj06St.jpg",
+   "vote": 6.9,
+   "overview": "Cecily Campbell è una giovane ragazza appena divenuta cavaliere della guardia cittadina per seguire le orme del padre. Un giorno, mentre è di pattuglia in città, si trova ad affrontare un soldato derelitto ma armato di ascia e completamente uscito di senno. Pur affrontandolo con coraggio, Cecily sta per soccombere sotto i colpi dell'avversario, viene salvata da un giovane che, brandendo una katana, taglia di netto lo spadone del nemico. Cecily scoprirà poi che il ragazzo si chiama Luke Ainsworth e che è anche uno dei pochi artigiani rimasti in grado di forgiare le spade più potenti secondo le tecniche antiche. Cecily deciderà ben presto di cercarlo per convincerlo a farsi forgiare una nuova spada con cui proteggere il proprio villaggio. In circolazione però si trovano anche altre armi assai potenti, che possiedono un proprio spirito e possono mutare forma in quella di un essere umano. E proprio una di queste armi magiche, Aria, finirà per legarsi a Cecily...",
+   "trailer": ""
+  }
  },
  "1117": {
   "id": 1117,
@@ -13727,7 +14707,17 @@
   "trailer": "https://www.youtube.com/watch?v=8_sC28gQYFs",
   "malId": 14833,
   "anilistId": 14833,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 46302,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/nrYpyvYhfOD4DT58BvYGIhP4Ezv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/1jUOZbFhjo3GyLhQEfhy59jCXhr.jpg",
+   "vote": 7.6,
+   "overview": "L'opera, che è definita dai fan come l'incontro tra Spice and Wolf e Dragon Quest, si incentra su Maou, la regina dei demoni, e l'eroe umano Yuusha. I due vivono in un mondo nel quale umani e demoni sono in continua e brutale lotta tra loro. Yuusha affronta Maou a viso aperto riguardo alla inutile crudeltà della guerra, a sua detta causata dai demoni. Ma la regina ribatte che la guerra non è dannosa, piuttosto stimola il progresso e la collaborazione tra gli uomini. Inoltre la guerra è addirittura necessaria ad evitare che gli umani sfoghino i loro più bassi istinti contro se stessi in una truculenta guerra civile. In questa visone delle cose la lotta contro i demoni è il minore dei mali. Yuusha rimane persuaso dai ragionamenti di Maou e decide di aiutarla a scongiurare il maggiore dei mali.",
+   "trailer": ""
+  }
  },
  "1118": {
   "id": 1118,
@@ -13853,7 +14843,17 @@
   "trailer": "https://www.youtube.com/watch?v=xW5r60YFruw",
   "malId": 21563,
   "anilistId": 20542,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 60828,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/Af9j412yyChwHOWYqdLb3NxSZ2w.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/nmIyCUcrXulpOz7ZmCQUDm76Aqx.jpg",
+   "vote": 5.6,
+   "overview": "\"Il fato tesse la sua tela – l’amore è sofferenza\". Zeus ordina a Yui Kusanagi di insegnare cos’è l’amore a bellissimi dei privi di sentimenti. La ragazza dovrà portare a termine l’arduo compito tra le mura di una scuola appositamente creata da Zeus stesso, che lì ricopre il ruolo di preside. Lo scopo ultimo di queste lezioni d’amore è rinforzare, il sempre più affievolito, legame tra il mondo degli umani e quello delle divinità.",
+   "trailer": ""
+  }
  },
  "1119": {
   "id": 1119,
@@ -13924,7 +14924,17 @@
   "trailer": "https://www.youtube.com/watch?v=Raag8InWBVY",
   "malId": 33674,
   "anilistId": 21875,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 445030,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/aC2u68gvupS5gD3tOSAKg8jhd9T.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/zmJtqKaByFqYrxipeXyoAUSTD1w.jpg",
+   "vote": 7.835,
+   "overview": "I fratelli Sora e Shiro, appassionati di videogame, sono trasportati in un mondo in cui la vita è una serie di giochi e l'umanità in serio pericolo di estinzione.",
+   "trailer": ""
+  }
  },
  "1120": {
   "id": 1120,
@@ -14116,7 +15126,17 @@
   "trailer": "https://www.youtube.com/watch?v=gqgk9frneoA",
   "malId": 2104,
   "anilistId": 2104,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 56834,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/vnsw0EjrTTDAH269Ge86LdlHfFU.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/kZh6xJlRGR6MuJCJiqTCWtqiEmz.jpg",
+   "vote": 6.452,
+   "overview": "Nagasumi è nell'acqua calda dopo che una bellissima e giovane sirena di nome Sun lo ha salvato dall'annegamento. Il padre della dolce metà degli abissi è un tritone yakuza incline a giustiziare chiunque scopra il segreto squamoso della sua famiglia! Fortunatamente, c'è un problema: se Nagasumi accetta di sposare Sun, potrebbe evitare di andare a letto con i pesci!",
+   "trailer": ""
+  }
  },
  "1121": {
   "id": 1121,
@@ -14338,7 +15358,17 @@
   "trailer": "https://www.youtube.com/watch?v=kkTtdrG8s7M",
   "malId": 36873,
   "anilistId": 100665,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80613,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/kEdDC69YO2Jdau9prfYmJIFFJJ9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/cwUsP3Krqjq98N099SlUaZ2AGZ1.jpg",
+   "vote": 6.1,
+   "overview": "Puniti per un errore colossale, tre fratelli della yakuza sono obbligati a modificare il loro corpo, formare un gruppo musicale femminile ed esordire sulla scena J-Pop.",
+   "trailer": ""
+  }
  },
  "1123": {
   "id": 1123,
@@ -14448,7 +15478,17 @@
   "trailer": "https://www.youtube.com/watch?v=m-nN3SlHwZk",
   "malId": 37105,
   "anilistId": 100922,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 79166,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/u9dghzuBEtMxlIyoXbPBZ6HfX6z.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/gitV0eHjJfuC0aW61QodENeXsWf.jpg",
+   "vote": 7.8,
+   "overview": "Quando Iori Kitahara parte per il college, decide di vivere nel negozio di sub dello zio a Izu chiamato Grand Blue. Iori non vede l’ora di vivere la vita universitaria tra il rombo delle onde, il sole cocente e la cugina carina che vive con lui! Tuttavia, Iori s’imbatte in un gruppo di tipi duri che giocano a strip morra cinese, e decide di unirsi al Peek-a-Boo, il club di sub del college!",
+   "trailer": ""
+  }
  },
  "1124": {
   "id": 1124,
@@ -14938,7 +15978,17 @@
   "trailer": null,
   "malId": 1557,
   "anilistId": 1557,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80672,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/pgF0BZYdVcLBk8cx7yhYxohhhrx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/15C6T97pybyEjBMxCfqJSg5qiHu.jpg",
+   "vote": 7.0,
+   "overview": "Shounen Onmyouji è ambientato nell'era Heian e ha come protagonista un ragazzo di nome Masahiro, il nipote di Seimei, dal quale ha appreso tutti i suoi insegnamenti sul mondo degli spiriti. Sfortunatamente Masahiro perde il sesto senso e assieme ad esso anche la capacità di vedere gli spiriti. L fama del nonno continua a schiacciarlo, fino a quando non incontra una creatura con l'aspetto di una volpe che gli dimostrerà la sua forza combattendo contro un demone. Il ragazzo deciderà di chiamare la volpe Mokkun e accetterà il suo aiuto per riuscire a superare il nonno, ma per farlo dovrà allenarsi sconfiggendo molti altri demoni malvagi.",
+   "trailer": ""
+  }
  },
  "1127": {
   "id": 1127,
@@ -15226,7 +16276,17 @@
   "trailer": null,
   "malId": 37433,
   "anilistId": 101277,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78459,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/jpa4RM0y3CKZNpn4Aj6MyZM3RqG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/kaZYDC6PgbxWTDOw8GhZ8SGGtbD.jpg",
+   "vote": 5.857,
+   "overview": "La storia si concentra sulle vicende di Oriko \"Okko\" Seki, una bambina delle scuole elementari. Dopo aver perso i genitori in un incidente stradale, si trasferisce nell'albergo termale di sua nonna Mineko e inizia il suo addestramento come \"Wakaokami\" (giovane proprietaria) dell'hotel, anche grazie all'aiuto di un ragazzo-fantasma di nome Uribo e di altri misteriosi amici.",
+   "trailer": ""
+  }
  },
  "1129": {
   "id": 1129,
@@ -15293,7 +16353,17 @@
   "trailer": "https://www.youtube.com/watch?v=rebPG4utg80",
   "malId": 35946,
   "anilistId": 99540,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 507569,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/r6pPUVUKU5eIpYj4oEzidk5ZibB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/e6CnfsN7wnhZEMqh5EnCfTDXQ7g.jpg",
+   "vote": 7.528,
+   "overview": "I Sette Peccati Capitali aiutano il Popolo del Cielo contro un potente gruppo di demoni intenzionati a resuscitare una bestia infernale intrappolata da più di 3.000 anni.",
+   "trailer": ""
+  }
  },
  "1131": {
   "id": 1131,
@@ -15472,7 +16542,17 @@
   "trailer": "https://www.youtube.com/watch?v=LfmTO1p3LFU",
   "malId": 36864,
   "anilistId": 100645,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 77723,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/eG8r71D9CfRvHCVick2HObofIxn.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/661Np9eUOWAtVx8jvowND9krp9j.jpg",
+   "vote": 6.041,
+   "overview": "La commedia romantica segue le vicende quotidiane dello tsundere Atsuhiro \"Akkun\" Kagari e del suo rapporto con la sua ragazza Non \"Nontan\" Katagiri. Akkun si comporta sempre in modo scostante e abrasivo nei confronti di Nontan, spesso finisce per prenderla in giro, insultarla o ignorarla, ma in realtà non è solo capace di esprimere in modo sano i propri sentimenti: lui è totalmente pazzo di lei… tanto pazzo, che la stalkera abitualmente: la pedina di nascosto e origlia le sue conversazioni. Nontan è totalmente ignara del lato ossessivo del fidanzato e in generale ritine che lui sia solo esternamente ruvido, ma internamente dolce.",
+   "trailer": ""
+  }
  },
  "1132": {
   "id": 1132,
@@ -15700,7 +16780,17 @@
   "trailer": "https://www.youtube.com/watch?v=8fCIcho7N4k",
   "malId": 37086,
   "anilistId": 100876,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 72305,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/h1MUwcwNjK3nkXFzeFowUqfy0Qw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/n35AGT8JMMcbdPMxXLg4KMUuLx.jpg",
+   "vote": 8.1,
+   "overview": "L’Istituto Hyakkaou è una prestigiosa scuola privata in cui gli studenti sono divisi in strati sociali. Su tutti domina il consiglio studentesco, che detta legge ai suoi studenti tramite scommesse e il gioco d’azzardo. Se vinci ti aspetta il paradiso, se perdi, l’inferno. Coloro che si occupano delle scommesse sono invidiati da tutti mentre i deboli subiscono le assurdità imposte dalla scuola. Un giorno arriva una nuova studentessa di nome Yumeko Jabami.",
+   "trailer": ""
+  }
  },
  "1135": {
   "id": 1135,
@@ -15826,7 +16916,17 @@
   "trailer": "https://www.youtube.com/watch?v=iz_sAWpBNrI",
   "malId": 36633,
   "anilistId": 100722,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 46004,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/vzaf5B2S00Ww3CwUck9IryUuFqP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/lyam6zw2aNwSM6h6sn0wTLgygj6.jpg",
+   "vote": 8.242,
+   "overview": "Trent'anni fa uno strano fenomeno chiamato \"terremoto spaziale\" devastò il centro dell'Eurasia, provocando la morte di almeno 150 milioni di persone. Da allora, piccoli terremoti spaziali affliggono il mondo in modo irregolare. Shido Itsuka, un liceale apparentemente normale, incontra una ragazza misteriosa al ground zero di un terremoto spaziale e scopre che lei è uno degli \"Spiriti\" che sono la vera causa dei terremoti spaziali che si verificano quando si manifestano nel mondo. Viene reclutato per utilizzare la sua misteriosa capacità di sigillare i poteri degli Spiriti, impedendo loro di essere una minaccia per l'umanità. Tuttavia, c'è un problema: per sigillare il potere di uno Spirito, deve farla innamorare di lui e baciarlo.",
+   "trailer": ""
+  }
  },
  "1136": {
   "id": 1136,
@@ -15990,7 +17090,17 @@
   "trailer": "https://www.youtube.com/watch?v=DgDBzAHg4wU",
   "malId": 13601,
   "anilistId": 13601,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 43865,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/aX6S3P8xiz9nJwXjaka5e9kT6f4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/4z8u57awz954GRuK7W86HlhyeeM.jpg",
+   "vote": 7.757,
+   "overview": "La serie è ambientata in un prossimo futuro, dove è possibile istantaneamente misurare con precisione lo stato mentale, la personalità e la probabilità che le persone commettano dei crimini attraverso un sistema di scansione chiamato Psycho-Pass. Quando il coefficiente di criminalità supera una certa soglia, l’individuo viene arrestato. Il compito di cattura viene effettuato da un team speciale di agenti e ispettori che ricorrono a speciali armi chiamate “Dominator” in grado - queste ultime - di sparare solo ad individui con un coefficiente di criminalità superiore alla soglia. La storia ruota attorno alla prima unità del dipartimento di pubblica sicurezza.",
+   "trailer": ""
+  }
  },
  "1137": {
   "id": 1137,
@@ -16099,7 +17209,17 @@
   "trailer": "https://www.youtube.com/watch?v=QKjI60UUg1M",
   "malId": 23281,
   "anilistId": 20513,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 43865,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/aX6S3P8xiz9nJwXjaka5e9kT6f4.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/4z8u57awz954GRuK7W86HlhyeeM.jpg",
+   "vote": 7.757,
+   "overview": "La serie è ambientata in un prossimo futuro, dove è possibile istantaneamente misurare con precisione lo stato mentale, la personalità e la probabilità che le persone commettano dei crimini attraverso un sistema di scansione chiamato Psycho-Pass. Quando il coefficiente di criminalità supera una certa soglia, l’individuo viene arrestato. Il compito di cattura viene effettuato da un team speciale di agenti e ispettori che ricorrono a speciali armi chiamate “Dominator” in grado - queste ultime - di sparare solo ad individui con un coefficiente di criminalità superiore alla soglia. La storia ruota attorno alla prima unità del dipartimento di pubblica sicurezza.",
+   "trailer": ""
+  }
  },
  "1138": {
   "id": 1138,
@@ -16158,7 +17278,17 @@
   "trailer": "https://www.youtube.com/watch?v=MFI9ygRHwuI",
   "malId": 21339,
   "anilistId": 20514,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 296917,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/2nSak3UREboupBdzbolau3nkPAN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/xxXFQbB55KvRzlhnUES93tIT9z0.jpg",
+   "vote": 6.951,
+   "overview": "Nell'anno 2116 il governo giapponese inizia ad esportare i droni del \"Sybil System\" in paesi in difficoltà e il sistema si diffonde in tutto il mondo. Uno stato nel mezzo di una guerra civile, SEAUn (l'Unione del Sud East Asiatico, pronunciato \"shian\"), accetta di introdurre il \"Sybil System\" come esperimento. Sotto il sistema, la cittadina costiera di Shambala Float raggiunge sicurezza interna e una pace temporanea. Ma successivamente il governo di SEAUn manda un gruppo di terroristi in Giappone, che si infiltra nel sistema per attaccarlo dall'interno. L'ombra di un certo uomo ricade sull'incidente. A capo della polizia, Tsunemori decide di andare a Shambala Float per investigare. La verità dietro la giustizia in questo nuovo paese le diventerà presto chiara.",
+   "trailer": ""
+  }
  },
  "1140": {
   "id": 1140,
@@ -17193,7 +18323,17 @@
   "trailer": "https://www.youtube.com/watch?v=fZCgXuxMAZY",
   "malId": 30015,
   "anilistId": 21049,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 66941,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/oavCFoklxWAqPHSbuPaDZCZQ0gB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/j8gNkno0nWmwAsIJd19wa3wryn6.jpg",
+   "vote": 7.6,
+   "overview": "La storia segue Arata Kaizaki, un ventisettenne disoccupato che, dopo aver lasciato l'ultima compagnia per la quale ha lavorato per soli tre mesi, fallisce ogni altro colloquio di lavoro. La sua vita cambia dopo aver incontrato Ryou Yoake, membro del ReLife Research Institute, il quale gli offre una droga che può farlo tornare al suo aspetto di diciassettenne per diventare il soggetto di un esperimento della durata di un anno. Durante questo periodo, Arata dovrà tornare nuovamente alla vita da studente delle superiori.",
+   "trailer": ""
+  }
  },
  "1143": {
   "id": 1143,
@@ -17486,7 +18626,17 @@
   "trailer": "https://www.youtube.com/watch?v=alnDkQQ_Y-A",
   "malId": 37338,
   "anilistId": 101161,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80463,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/a5sXAiOdxd10EXDGCUWnSkajS5P.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/oCN0hCqhu0QQgPRiTy7elZdhW2U.jpg",
+   "vote": 6.9,
+   "overview": "Un dirigente del Teiai Group, Tonegawa Yukio, ha l’ordine del presidente Hyodo Kazutaka di pianificare dei giochi mortali per i debitori. Ad aspettare Tonegawa a questi incontri ci sono ordalie, agonia e angoscia! Lo spinoff demoniaco sul tormento inflitto a Tonegawa dal presidente della compagnia ha finalmente un adattamento animato.",
+   "trailer": ""
+  }
  },
  "1145": {
   "id": 1145,
@@ -17592,7 +18742,17 @@
   "trailer": "https://www.youtube.com/watch?v=hn8UMTMjhRY",
   "malId": 37481,
   "anilistId": 101309,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80461,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/8rc2dFh1OUfB0kXDzRksf7oEynj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/y7nBMKj27JHVbuy3KcLFn89Sb1P.jpg",
+   "vote": 5.9,
+   "overview": "Sulla strada per il suo primo giorno di liceo, Eri Kumagai è affascinata dal canto di una ragazza. La sua canzone è bellissima ma finisce bruscamente quando la ragazza calpesta la coda di un gatto e interrompe il momento. Eri lo spinge fuori dalla sua mente fino a quando quella stessa ragazza si precipita nella sua classe in ritardo, gatto in mano, e afferma che il nome sulla lista dei partecipanti - Chiharu Yuzuka - è il suo \"falso nome\" e in realtà si chiama Haru Chitose.",
+   "trailer": ""
+  }
  },
  "1146": {
   "id": 1146,
@@ -17752,7 +18912,17 @@
   "trailer": null,
   "malId": null,
   "anilistId": null,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 83958,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/xAEMapxNlHa31yvOymr5Yc6iQ5R.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/dZ2qIxWGnfcGwvxINJp3jAPA2a1.jpg",
+   "vote": 0.0,
+   "overview": null,
+   "trailer": ""
+  }
  },
  "1147": {
   "id": 1147,
@@ -17989,7 +19159,17 @@
   "trailer": "https://www.youtube.com/watch?v=7GSmjrg0rC0",
   "malId": 3092,
   "anilistId": 3092,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 37548,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/uk64dnQxQaqlWHJiP9M2oQdoedN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/jF0xYXXpb2ceinHzTZU54FoBOeP.jpg",
+   "vote": 6.511,
+   "overview": "Takahashi Misaki sta improvvisamente vivendo alcuni strani problemi. Quelle che erano iniziate come lezioni preparatorie per l'esame di ingresso all'università, l'hanno in qualche modo portato a essere corteggiato da un uomo affabile e maturo, che tra l'altro è il migliore amico del suo fratello maggiore.\n\nCome se questo non bastasse, il suo corteggiatore, Usami Akihiko, ha molti problemi di suo: è uomo-bambino che decora la sua camera con giganteschi orsi peluche e giocattoli e allo stesso tempo è un famoso scrittore di romanzi che narrano l'amore tra ragazzi. Quando Misaki apre uno di questi libri e legge frasi come \"Usami lecca ogni centimetro del corpo caldo di Misaki\" ... diciamo che si scatena l'inferno.",
+   "trailer": ""
+  }
  },
  "1149": {
   "id": 1149,
@@ -18226,7 +19406,17 @@
   "trailer": "https://www.youtube.com/watch?v=saxtE2YcPH4",
   "malId": 16524,
   "anilistId": 16524,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 55011,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/v6FXbRivgHW6WAZfSChaYScy6lv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/fyyJSBWbBZT1faAQ2djemYziJYk.jpg",
+   "vote": 7.229,
+   "overview": "Mentre combatte un'intensa guerra intergalattica, un pilota meccanico viene accidentalmente deformato in uno spazio-tempo né lui né il suo computer riconoscono. Dopo essersi svegliato da un lungo letargo, si ritrova intrappolato su un pianeta, con residenti umani che parlano in una forma sconosciuta di linguaggio, utilizzando tecnologie inferiori e - cosa più scioccante per lui - aria naturalmente respirabile.",
+   "trailer": ""
+  }
  },
  "1152": {
   "id": 1152,
@@ -18401,7 +19591,17 @@
   "trailer": "https://www.youtube.com/watch?v=Z3xqwyVfSOQ",
   "malId": 30901,
   "anilistId": 21218,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 46412,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/a1PI8JYTiGqzkw1WBsno9Mp4sI1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/61wohujGWIWPRFxereT1o7uCArN.jpg",
+   "vote": 7.212,
+   "overview": "In un’epoca futura (ma con tecnologia medievale), caratterizzata da estenuanti ed infinite guerre di potere tra regni confinanti, in una sorta di mondo nel quale le persone hanno orecchie canine e lunghe code (la guerra è per gli animali), un uomo, dal volto parzialmente celato a causa di una maschera metallica impossibile a togliersi, si risveglia in uno sperduto villaggio di contadini senza ricordare più nulla circa la sua identità e passato. Qui, viene accudito da Eruru, una aspirante guaritrice rimasta orfana, Aruru, sorellina più piccola e schiva e dalla loro nonna. Benché nel villaggio inizialmente tutti lo guardino con un certo scetticismo, ben presto l'affetto della nuova famiglia, la sua indole al comando, il suo coraggio nell'aiutare gli abitanti nel momento del pericolo lo faranno ben volere da tutti. Ma rimane da capire chi o cosa esso sia in realtà..",
+   "trailer": ""
+  }
  },
  "1153": {
   "id": 1153,
@@ -18805,7 +20005,17 @@
   "trailer": "https://www.youtube.com/watch?v=DYDZAvNJQkM",
   "malId": 37171,
   "anilistId": 101001,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80539,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/de9UhF8J7HoTMGx1KahTZrcnZ88.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/iLR6tKvMu67oSK0DIgDutkPBaiy.jpg",
+   "vote": 8.5,
+   "overview": "Tre eccentrice liceali fondano a scuola un club informale dedicato ai passatempi quotidiani e ai giochi tradizionali. Il gruppo è composto da Hanako, vivace ma traumatizzata dalla sorella, Olivia, una ragazza di origini straniere che non conosce l'inglese, e Kasumi, una studentessa seria con pessimi voti nelle lingue. Insieme daranno vita a comiche e imprevedibili situazioni surreali.",
+   "trailer": ""
+  }
  },
  "1158": {
   "id": 1158,
@@ -18923,7 +20133,17 @@
   "trailer": "https://www.youtube.com/watch?v=rtLeAx6nRJg",
   "malId": 36654,
   "anilistId": 100562,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80448,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/3Rw4AnXBQlVgzIULCenUFYrDmzs.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/7BuXqmbkj8b8dmg8Iya8p3HZtV3.jpg",
+   "vote": 7.2,
+   "overview": "Periodo Edo, prefettura di Fukagawa della vecchia Edo (l’odierna Tokyo), l’area è eccessivamente soggetta ad inondazioni ed incendi quindi i residenti non acquistano gli oggetti essenziali come vestiti, futon o pentole, ma li noleggiano. Okō e Seiji, che si considerano fratelli, pur non avendo legami di sangue, gestiscono uno di questi negozi di noleggio, Izumoya. Tra la loro merce vi sono anche dei tsukumogami, oggetti che dopo centinaia di anni dalla loro creazione ormai sono diventati degli spiriti, chiaramente a volte i due daranno in noleggio questi oggetti. Entrambi possono vedere e parlare con questi spiriti, anche altri tsukumogami vengono spesso a trovarli. Tra un'avventura e l'altra i due fratellastri sono alla ricerca di qualcosa e di qualcuno...",
+   "trailer": ""
+  }
  },
  "1159": {
   "id": 1159,
@@ -19037,7 +20257,17 @@
   "trailer": "https://www.youtube.com/watch?v=gsSTI1d7NLM",
   "malId": 37458,
   "anilistId": 101292,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80464,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/lfpi0aWD5IwMtbGAWPZ2QzL0tuS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/juSdnxGR64fma152dE5DGXt0FVS.jpg",
+   "vote": 6.357,
+   "overview": "Holmes, un giovane la cui famiglia gestisce un negozio di antiquariato a Kyoto, ha la capacità unica di leggere le persone e distinguere immediatamente oggetti d'antiquariato genuini e di alto valore. Quando uno studente di liceo locale, Aoi Maki, inizia a lavorare al fianco di Holmes, insieme iniziano a svelare i molti misteri che circondano gli oggetti d'antiquariato portati al negozio.",
+   "trailer": ""
+  }
  },
  "1160": {
   "id": 1160,
@@ -19159,7 +20389,17 @@
   "trailer": "https://www.youtube.com/watch?v=snVL8xnuSko",
   "malId": 37487,
   "anilistId": 101340,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80853,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/oNVphTU8R8BF7jHHQPB0LGHSldG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/pq0ud2uTIp6WTsgAaFmKCubqtmu.jpg",
+   "vote": 7.6,
+   "overview": "Sei vittima di uno spirito che possiede il tuo corpo? C'è un fantasma che vuoi scacciare o rimandare a tra le fiamme eterne dell'inferno? Se la risposta è sì chiama Muhyo e Roji esperti di legge magica che infliggeranno la giusta punizione allo spirito trasgressore!",
+   "trailer": ""
+  }
  },
  "1161": {
   "id": 1161,
@@ -19210,7 +20450,17 @@
   "trailer": "https://www.youtube.com/watch?v=I2u_ZOS00uI",
   "malId": 33190,
   "anilistId": 21771,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 394326,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/gP97ZirHZKDknyExNpkzhekXE6y.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/weiWxcPpspkxAHpBT0D0p1geYyX.jpg",
+   "vote": 6.7,
+   "overview": "Il film adatta ed espande la visual novel Planetarian di Key. La storia è ambientata in un futuro distopico in cui la guerra biologica e nucleare ha lasciato una civiltà un tempo prospera in completa rovina. Il film racconta la storia di un vecchio che viaggia con un proiettore planetario mobile per mostrare alla gente le stelle.",
+   "trailer": ""
+  }
  },
  "1162": {
   "id": 1162,
@@ -19392,7 +20642,17 @@
   "trailer": null,
   "malId": 1691,
   "anilistId": 1691,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 61333,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/846dVxRSvw4EJFG2SplqXXudH5C.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/xizfoV6bKFduH0up5RRCDTICeUg.jpg",
+   "vote": 6.7,
+   "overview": "Quattro anni prima dell'inizio della storia, Kazuma Kannagi era stato sconfitto da sua cugina Ayano in un duello volto a decidere il successore di Enraiha, la spada sacra che veniva tramandata di generazione in generazione all'interno del loro clan. A causa di questa sconfitta e della incapacità di Kazuma di usare l'Enjutsu, l'arte di controllare il fuoco specialità dei Kannagi, suo padre lo caccia dalla famiglia. Dopo quattro anni appunto, fa ritorno in Giappone, adesso maestro di Fuujustu, l'arte di controllare il vento, con un nuovo nome: Kazuma Yagami. Poco dopo il suo ritorno alcuni membri della famiglia Kannagi vengono uccisi e l'arma dei delitti si rivela essere proprio Fuujutsu, dando la colpa a Kazuma, ma, si scopre che in realtà è il clan Fuuga, i servitori del clan Kannagi. Così si riunisce con Ayano e con suo fratello minore, Ren, molto abile nell'uso di Enjutsu.",
+   "trailer": ""
+  }
  },
  "1163": {
   "id": 1163,
@@ -19507,7 +20767,17 @@
   "trailer": null,
   "malId": 14511,
   "anilistId": 14511,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 56354,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/zgdsmw06yv8JeLzw4Vp1ODgSrjj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/pVLA9otkc7McfG1DZ3tUtoq1B5C.jpg",
+   "vote": 7.278,
+   "overview": "La famiglia Minami è composta da tre sorelle: Haruka è la più grande, va alle superiori e fa le veci della madre per le altre due; Kana va alle scuole medie, è la più energica del gruppo, è colei che cerca di abbattere tutti gli ostacoli che incontra sul suo cammino con qualsiasi mezzo; anche se è la più piccola perché va alle elementari, Chiaki dimostra di essere, paradossalmente, la più fredda e razionale delle sorelle, un carattere che si contrappone nettamente a quello di Kana. Dalla lotta alla pigrizia, alle uscite con gli amici passando per qualche momento di romanticismo, la vita delle sorelle Minami non è mai noiosa.",
+   "trailer": ""
+  }
  },
  "1164": {
   "id": 1164,
@@ -19581,7 +20851,17 @@
   "trailer": "https://www.youtube.com/watch?v=fM3xoYACtGE",
   "malId": 35466,
   "anilistId": 98635,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 66941,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/oavCFoklxWAqPHSbuPaDZCZQ0gB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/j8gNkno0nWmwAsIJd19wa3wryn6.jpg",
+   "vote": 7.6,
+   "overview": "La storia segue Arata Kaizaki, un ventisettenne disoccupato che, dopo aver lasciato l'ultima compagnia per la quale ha lavorato per soli tre mesi, fallisce ogni altro colloquio di lavoro. La sua vita cambia dopo aver incontrato Ryou Yoake, membro del ReLife Research Institute, il quale gli offre una droga che può farlo tornare al suo aspetto di diciassettenne per diventare il soggetto di un esperimento della durata di un anno. Durante questo periodo, Arata dovrà tornare nuovamente alla vita da studente delle superiori.",
+   "trailer": ""
+  }
  },
  "1165": {
   "id": 1165,
@@ -19695,7 +20975,17 @@
   "trailer": "https://www.youtube.com/watch?v=NHj2_6D-2Oc",
   "malId": 35994,
   "anilistId": 99629,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80477,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/1sjK2VGIQSHD9QoU86aBIxLAdaq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/pULVZQAxe7XbRnGtXN3fRq0EhqK.jpg",
+   "vote": 7.9,
+   "overview": "Rachel è una ragazza di 13 anni che si risveglia ritrovandosi nel seminterrato di un edificio abbandonato. Senza alcun ricordo di come ci sia finita, né indizi su dove si trovi, vaga per l’edificio in cerca di una via d’uscita. Durante la sua ricerca si imbatte in un uomo ricoperto di bende. Dice di chiamarsi Zack e impugna una falce…",
+   "trailer": ""
+  }
  },
  "1166": {
   "id": 1166,
@@ -19813,7 +21103,17 @@
   "trailer": "https://www.youtube.com/watch?v=9h8o9oX3kz8",
   "malId": 35834,
   "anilistId": 99412,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80767,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/aiKhbZsaqRc5qhS8LfVkpj8kiEh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/2D5QUnIFqGvL7XRrnvPnkj7E3Sl.jpg",
+   "vote": 6.4,
+   "overview": "Lo spaventoso grande re viene dall'altra parte del mare... Il grande incidente \"Genkou\" che scosse il Giappone medievale viene disegnato in modo originale in questo anime storico, insieme all'inizio dei Samurai!",
+   "trailer": ""
+  }
  },
  "1167": {
   "id": 1167,
@@ -19931,7 +21231,17 @@
   "trailer": "https://www.youtube.com/watch?v=8a0gn8mmnaY",
   "malId": 37210,
   "anilistId": 101004,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80563,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/aU5hzy2jximD87WvBrVOzUBxAUH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/vGY4bcMUhkqUyCaR6SC8s1zPC7O.jpg",
+   "vote": 7.8,
+   "overview": "Il protagonista è un tale Takuma Sakamoto, giocatore assiduo del gioco di ruolo online (MMORPG) Cross Reveire in cui ha raggiunto un livello tale da essere definito \"il Re Demone\" da parte degli altri giocatori. A un certo punto viene trasportato, con le sembianze che ha nel gioco, in un altro mondo ove è stato evocato da due ragazze che vogliono diventare \"Maestre evocatrici\". Dopo l'evocazione, le due lanciano una magia di \"ammaestramento\" per fare di Takuma il loro famiglio ma lui ha conservato le abilità che aveva nel gioco e quindi gli si attiva l'auto-abilità automatica \"Rifletti Magia\". Sono quindi le due ragazze a diventare sue schiave. Takuma parte quindi con le sue nuove \"aiutanti\" alla conquista del nuovo mondo.",
+   "trailer": ""
+  }
  },
  "1168": {
   "id": 1168,
@@ -20045,7 +21355,17 @@
   "trailer": "https://www.youtube.com/watch?v=lxjHUh5I5P4",
   "malId": 37517,
   "anilistId": 101351,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80826,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/wsfIwWu5xipQFZM2WtKRf6mK8J1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/h8EX4uA0itnHWJEsY2E90LCyzck.jpg",
+   "vote": 7.471,
+   "overview": "Matsuzaka Satō è nota per essere una studentessa dai facili costumi, ma un giorno interrompe bruscamente la sua abitudine di andare a letto con ragazzi sempre diversi. Ciò accade quando si imbatte in una bambina di nome Shio, per la quale è convinta di provare per la prima volta il vero amore. Satō può sembrare dolce e innocente, ma è pronta a tutto per proteggere la loro relazione, compreso l'omicidio. Ma da dove è spuntata Shio? E quanto durerà la loro \"dolce vita felice\"?",
+   "trailer": ""
+  }
  },
  "1169": {
   "id": 1169,
@@ -20357,7 +21677,17 @@
   "trailer": "https://www.youtube.com/watch?v=rjzgxkIuiok",
   "malId": 35983,
   "anilistId": 99586,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80546,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/znH4hz01Jr2FqQ95PpcbaMWkZt3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/t2ptu22mA130rcnzqun2wCPT901.jpg",
+   "vote": 7.525,
+   "overview": "Oozora Haruka, che si è appena trasferita a Okinawa, è generalmente allegra e ottimista, ma c'è una cosa di cui si sente insicura: è più alta della maggior parte delle altre ragazze. Anche sua cugina Higa Kanata ha un problema: ha dovuto lasciare il suo beach volley perché era troppo bassa. I cugini spaiati si ritrovano a formare una squadra di beach volley.",
+   "trailer": ""
+  }
  },
  "1173": {
   "id": 1173,
@@ -20463,7 +21793,17 @@
   "trailer": "https://www.youtube.com/watch?v=Hnc3LZkoOEU",
   "malId": 37571,
   "anilistId": 101380,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80460,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/4u4OKSns6FGVAGwgIYF6vmVfpaq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/mU9u6qDUzFIFOxsHink63ce9Chw.jpg",
+   "vote": 6.0,
+   "overview": "Dopo la devastazione della guerra nucleare, sotto il severo comando dell'Impero del Mondo, le persone vivono vite di depravazione e depressione. Una squadra di resistenza continua a combattere segretamente per eliminare l'oppressione, proprio quando a tutti è proibito di mettere mano alle armi. Questa squadra combatterà utilizzando \"le armi antiche\" che furono lasciate come opere d'arte. Le incarnazioni di quelle armi sono chiamate \"Moschettieri\", i quali si uniscono alla squadra come se fossero l'anima dei soldati. Nelle loro battaglie, i Moschettieri possono attivare la modalità \"Absolute Noble\" per raggiungere la potenza assoluta e dare speranza al mondo.",
+   "trailer": ""
+  }
  },
  "1176": {
   "id": 1176,
@@ -20573,7 +21913,17 @@
   "trailer": "https://www.youtube.com/watch?v=rmJnwkdsk14",
   "malId": 37578,
   "anilistId": 101368,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 79288,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/cj7vHd6nNGPGeAcoiEe80TYa3mT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/8zeYAbNrTL1jcP9rd3hVgjLGsX8.jpg",
+   "vote": 5.7,
+   "overview": "Privo di ricordi sul proprio passato, lo studente Sōya Kuroi conduce una vita tranquilla fino al giorno in cui la città viene attaccata dalle misteriose Nebula Weapon. Trascinato nel conflitto al fianco dell'alieno Sensei e della giovane Ginko, il ragazzo si ritroverà ad affrontare anche i sette eroi della Grand Paladin. Sōya dovrà così scoprire la verità sulla propria memoria.",
+   "trailer": ""
+  }
  },
  "1177": {
   "id": 1177,
@@ -20636,7 +21986,17 @@
   "trailer": "https://www.youtube.com/watch?v=OZI5mpVk1bE",
   "malId": 36436,
   "anilistId": 104557,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 580799,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/xdFszO8dTk2nFDzEr2fgSlR7CvI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/builDUIin67As4d6a4I3TgNiZBz.jpg",
+   "vote": 4.8,
+   "overview": "Ambientato mesi dopo gli eventi di Mobile Suit Gundam Unicorn, la storia si concentra su due ex Remnants del Principato di Zeon, l'ex sviluppatore di armi Arlette Almage e l'ex pilota collaudatore Danton Hyleg. Entrambi vengono assunti dal team di ricerca della Earth Federation Forces per indagare sui resti della base asteroidale Axis. Ma al loro arrivo, incontrano un Cyber Newtype, Quentin Fermo, che pilota il misterioso mobile suit, il RX-78AN-01 Gundam AN-01. Tristan li attacca per motivi sconosciuti.",
+   "trailer": ""
+  }
  },
  "1179": {
   "id": 1179,
@@ -21175,7 +22535,17 @@
   "trailer": "https://www.youtube.com/watch?v=-yrSY3QG3i0",
   "malId": 37140,
   "anilistId": 100978,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 76759,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/dw1Hp9v0OsdUiojIM7WE7jTKuCh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/nMy6fntEIcmJk9BNz67Upf4SMRm.jpg",
+   "vote": 7.1,
+   "overview": "Mizuki lavora presso una banca del sangue. Un giorno il suo direttore lo chiama per confidargli un segreto: la paziente di un ospedale a cui è stato trasfuso il sangue fornito dalla banca è diventata improvvisamente uno spirito! Anche se è clinicamente morta, continua a muoversi e a parlare come se fosse ancora viva. Questo rischia di far precipitare la credibilità della banca del sangue, perciò Mizuki dovrà indagare sull'origine del donatore. Scopre così che si tratta di una donna che vive in un tempio abbandonato vicino casa sua. La donna si rivela essere uno spettro, che ha donato il sangue per pagarsi da vivere, perché aspetta un figlio. Mizuki promette di non dire a nessuno ciò che sa, almeno finché il piccolo non sarà nato, purtroppo, però, la donna e suo marito moriranno prima del lieto evento. Mizuki dà loro sepoltura ma dalla tomba affiora una manina: è quella di Kitaro, il figlio della donna venuto alla luce dopo la sepoltura di sua madre!",
+   "trailer": ""
+  }
  },
  "1180": {
   "id": 1180,
@@ -21301,7 +22671,17 @@
   "trailer": "https://www.youtube.com/watch?v=Nw3K2Frc8nU",
   "malId": 4999,
   "anilistId": 4999,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 46033,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/jlIRWrNCdH5u8NlRHfprDtzkKff.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/sDPaIH831sCEw9czWPgjacLHx1b.jpg",
+   "vote": 7.0,
+   "overview": "Il giovane Yoichi Karasuma ha vissuto sin dall'infanzia in un eremo sulle montagne insieme al padre che lo addestrava nell'arte della spada. Un giorno il genitore decide che è venuto il momento per il suo figlio/discepolo di conoscere il mondo esterno e così invia Yoichi in città presso il dojo Ikaruga. La palestra però è al momento retta dalle sorelle Ikaruga: Ibuki, Ayame, Chihaya e Kagome. Inizia così per Yoichi un insolita convivenza con le quattro sorelle con il samurai in erba del tutto nuovo alla vita moderna e diversi avversari che di volta in volta si palesano per sfidarlo...",
+   "trailer": ""
+  }
  },
  "1181": {
   "id": 1181,
@@ -21610,7 +22990,17 @@
   "trailer": "https://www.youtube.com/watch?v=awYU-9jVZxE",
   "malId": 37675,
   "anilistId": 101474,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 64196,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/7kOBPcfhmmfJxIXwJXSeuKM9BID.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/q5WJxYTXNNJdEHxFCqd3S8pO4VA.jpg",
+   "vote": 8.413,
+   "overview": "Il popolare DMMO-RPG Yggdrasil termina il servizio. Momonga, uno dei suoi giocatori più forti e famosi, rimasto fino all'ultimo, si ritroverà catapultato in una realtà molto simile a quella del gioco. Annoiato da tempo della sua vita reale, non resta sconvolto dell'avvenimento e decide di voler diventare il signore e conquistatore del nuovo mondo in cui si è ritrovato.",
+   "trailer": ""
+  }
  },
  "1185": {
   "id": 1185,
@@ -21845,7 +23235,17 @@
   "trailer": "https://www.youtube.com/watch?v=7YV54Z5i5Kw",
   "malId": 34792,
   "anilistId": 98249,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 436120,
+   "type": "movie",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/e3uG8KElVRWv05oaEIvOE2h8DgK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/6s1ONEuRCcMTvptATfA5Y5WVHEw.jpg",
+   "vote": 6.942,
+   "overview": "Kai è un ragazzo di 14 anni che, in seguito alla separazione dei genitori, si è dovuto trasferire da Tokyo a Hinashi, un piccolo paese di pescatori dove vive insieme a suo padre e a suo nonno. Nel tempo libero Kai compone musica e finisce così per attirare le attenzioni di due compagni di classe, Yūho e Kunio, che lo invitano ad unirsi alla loro band musicale, i Seiren. La musica di Kai però attira anche una giovane sirena, di nome Lu, che abita nella baia di Hinash",
+   "trailer": "https://www.youtube.com/watch?v=lFX4-tFtNKw"
+  }
  },
  "1187": {
   "id": 1187,
@@ -22081,7 +23481,17 @@
   "trailer": "https://www.youtube.com/watch?v=NE_DzSPNUP4",
   "malId": 37023,
   "anilistId": 100785,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78479,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/ce3KtE6u6n643mFM1RlIxn0xEUe.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/5zmM7MZGxr7c01G0B6bvbPM7cOT.jpg",
+   "vote": 7.7,
+   "overview": "Katrielle \"Kat\" Layton, è la degna figlia del famoso professor Hershel Layton, e, come il papà, risolve misteri, lo fa insime al suo fedele cane Sherl.",
+   "trailer": ""
+  }
  },
  "1189": {
   "id": 1189,
@@ -22314,7 +23724,17 @@
   "trailer": "https://www.youtube.com/watch?v=NWjYkDKRVUY",
   "malId": 34420,
   "anilistId": 97873,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78485,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/65MyEvESzL50Ecdyo6z06fs1bJY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/1IOfiiwm0HHNvIpUDrJvBmkO6th.jpg",
+   "vote": 6.3,
+   "overview": "Il racconto si incentra su un Izakaya di Kyoto, il \"Nobu\". In questo locale dell'antica capitale giapponese c'è una posta che si affaccia su un mondo parallelo. Così, il bar si anima spesso di clienti di questo mondo e di quello che c'è dall'altra parte, tutti riuniti per rifocillarsi con la buona cucina del locale e con l'ottima birra \"Toriaezu Nama\".",
+   "trailer": ""
+  }
  },
  "1191": {
   "id": 1191,
@@ -22428,7 +23848,17 @@
   "trailer": "https://www.youtube.com/watch?v=uqTUEkPqtLA",
   "malId": 36884,
   "anilistId": 100673,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 78473,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/92CdQhIYLSD5BRxA8y9aJzXeTAL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/qHjlme0Atc0iJej2xykMM6muVcV.jpg",
+   "vote": 6.9,
+   "overview": "Hisone Amakasu è una recluta arrivata da poco nelle forze aeree di autodifesa. Un drago nascosto all'interno della base aerea di Gifu sceglie lei come suo pilota.",
+   "trailer": ""
+  }
  },
  "1192": {
   "id": 1192,
@@ -22542,7 +23972,17 @@
   "trailer": null,
   "malId": 7769,
   "anilistId": 7769,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 68637,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/9lYEfSzCvOzuwOVX8scJYKZeieo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/NSLaQ76PuFth3iVG6WCWNTiTc8.jpg",
+   "vote": 5.6,
+   "overview": "Ryoko Okami è una liceale aggressiva e dai modi selvaggi che, insieme alla sua angelica ma diabolica amica Ringo, fa parte del Club Otogi: un'organizzazione scolastica che risolve i problemi degli studenti in cambio di favori futuri. Quando il timido Ryoshi Morino si dichiara a Ryoko e si unisce al gruppo, per le due ragazze ha inizio un travolgente susseguirsi di strampalate e pericolose commissioni.",
+   "trailer": ""
+  }
  },
  "1193": {
   "id": 1193,
@@ -22664,7 +24104,17 @@
   "trailer": null,
   "malId": 8841,
   "anilistId": 8841,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 38420,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/tFQup9lIERddWWINoQ0CmXaojvX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/fCHnv0fGkAPzLPjKBvqkaDwNdsl.jpg",
+   "vote": 6.4,
+   "overview": "Alcuni ragazzi non hanno fortuna; ma non hanno polso. Questa è la vita per il povero sfortunato e non morto Ayumu. Primo, è stato assassinato da un serial killer fu una delusione totale. Poi è stato resuscitato come uno zombi da un grazioso piccolo negromante. Sembrava piuttosto interessante finché non si è trasferita a casa sua, si è rifiutata di parlare e ha costretto la sua carcassa in decomposizione a cucinare. Dopo di che, una ragazza magica con un bel vestito rosa ha usato la sua motosega per tagliare a metà il suo cadavere. Fortunatamente, i poteri di resurrezione del Negromante hanno prevalso su quelli del pulcino della motosega, quindi invece di morire (di nuovo), Ayumu è diventata la prima ragazza zombi magica al mondo. C'è anche un voluttuoso ninja vampiro che pensa che il ragazzo zombi sia un pervertito e un orribile demone di gamberi che vuole divorarlo. Confuso? Tutto quello che devi sapere è questo: zombi, vestiti con volant, demoni e motoseghe. Rosa. Sono i nuovi morti.",
+   "trailer": ""
+  }
  },
  "1194": {
   "id": 1194,
@@ -22774,7 +24224,17 @@
   "trailer": "https://www.youtube.com/watch?v=HqZIIe7tLNA",
   "malId": 31559,
   "anilistId": 21330,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 65980,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/3Wg8rzlX187rFsdkhuI5CqtGvzE.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/gGvwD29yi7y6mQMHpjaZkSOUwhh.jpg",
+   "vote": 5.6,
+   "overview": "Il gioco originale di Prince of Stride vedeva protagonisti gli allievi della Accademia Hounan nel club dello \"Stride\", una disciplina che consiste essenzialmente in una staffetta corsa attraverso le normali strade cittadine senza una pista predefinita, e nella partecipazione alla prestigiosa competizione \"End of Summer\". L'anime si ambienta sempre all'Accademia Hounan ma con il club di stride che è stato chiuso. Due studenti del primo anno Takeru Fujiwara e Nana Sakurai puntano a riaprirlo ma per farlo devono reclutare almeno sei nuovi membri. I due iniziano la loro ricerca avvicinando un certo Riku Yagami che però tutto pare avere in testa tranne lo stride...",
+   "trailer": ""
+  }
  },
  "1196": {
   "id": 1196,
@@ -22878,7 +24338,17 @@
   "trailer": "https://www.youtube.com/watch?v=bB0XFfJUFRk",
   "malId": 26443,
   "anilistId": 20839,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 62227,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/9m7KqsLYnyRakIF7sEF6dHAD3Ll.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/xM1K7aVHb2JOBeWCRGp4X0DoAXg.jpg",
+   "vote": 7.9,
+   "overview": "Il Mochizuki General Hospital vanta alcune delle infermiere più ben addestrate della città. Ma anche se queste donne trascorrono gran parte della loro giornata a combattere la malattia, le loro ore notturne vengono spese a combattere un tipo molto diverso di malattia ... Sotto la guida del presidente dell'ospedale, una manciata di membri dello staff e adolescenti locali formano un gruppo di assassini mercenari , prendendo di mira i \"tumori\" della società e asportando quegli individui prima che la loro malvagità si diffonda.",
+   "trailer": ""
+  }
  },
  "1197": {
   "id": 1197,
@@ -22989,7 +24459,17 @@
   "trailer": "https://www.youtube.com/watch?v=NDvaa0Q9_J8",
   "malId": 32595,
   "anilistId": 21608,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 66102,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/dFKUmHIeT2Ezjbdgi3oZK1oEJJP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/2K6nmJM2HeZJ51Xc8ZoILw4T77P.jpg",
+   "vote": 7.5,
+   "overview": "Il continente di Kuna'ahn, è un regno di spada e magia. Ma non solo. Il terribile \"Drago Malavgio\" Daganzoto tormenta il Paese, bruciandone la terra e portando distruzione ovunque vada. Dieci anni fa, i genitori di Hiiro, Bairo e Kismitete, insieme ad altri stregoni, cercarono di imprigionarlo in un mistico rituale, ma qualcuno interferì e il tentativo fallì. Dopo essere stato salvato da Giruu, il giovane Hiiro decide di imparare l'arte della spada per poter vendicare i suoi genitori.",
+   "trailer": ""
+  }
  },
  "1198": {
   "id": 1198,
@@ -23111,7 +24591,17 @@
   "trailer": "https://www.youtube.com/watch?v=bK0HgI8hUCc",
   "malId": 10611,
   "anilistId": 10611,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 42510,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/6jsrZnNpmEFaIzAABSlPC2iLRFR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/i1mNLSp7Xf0RRlKhdg0hzCaTog8.jpg",
+   "vote": 4.7,
+   "overview": "La storia di R-15 ruota intorno alla figura di Taketo Akutagawa, all'apparenza uno studente come tanti, che però cela un imbarazzante segreto, Taketo, infatti, è un talentuoso autore di romanzi erotici, talmente apprezzato per il suo stile da vedere i suoi lavori serializzati addirittura su di una rivista. Tuttavia i suoi guai iniziano quando decide di iscriversi alla prestigiosa Hirameki Gakuen, una scuola frequentata esclusivamente da geni…",
+   "trailer": ""
+  }
  },
  "1199": {
   "id": 1199,
@@ -23230,7 +24720,17 @@
   "trailer": "https://www.youtube.com/watch?v=ldZCIMlJQck",
   "malId": 7662,
   "anilistId": 7662,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 45438,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/3Ho10HGN8DwkakwyhhTXmEQzXI3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/pBC2aVGVC6NPr9HTa9pw6o75vPR.jpg",
+   "vote": 7.0,
+   "overview": "La storia di Yakumo Saiuto un ragazzo nato con occhi dai colori diversi; il suo occhio sinistro infatti ha l’iride rosso e proprio questa caratteristica gli consente di usare un’abilità particolare, quella di vedere fantasmi e spiriti. Yakumo userà questa suo potere per aiutare Haruka Ozawa e risolvere il misterioso caso che lo coinvolgerà.",
+   "trailer": ""
+  }
  },
  "1201": {
   "id": 1201,
@@ -23418,7 +24918,17 @@
   "trailer": "https://www.youtube.com/watch?v=PyJilNDluYw",
   "malId": 13655,
   "anilistId": 13655,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 53715,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/cjMfB3K4ODfz160KmWMuiNZbqKf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/y0h1OGpj79xvbqlTiQB4dSUh9qN.jpg",
+   "vote": 7.2,
+   "overview": "Little Busters! è ambientato in un liceo giapponese e la sua trama si sviluppa principalmente intorno a due temi: l’infanzia e l’adolescenza. Riki Naoe, il protagonista maschile, è un ragazzo all’apparenza debole, che tuttavia, dietro il suo aspetto fisico, cela un carattere determinato e molto buon senso. Sin dall’infanzia Riki fa parte di un gruppo di amici soprannominato Little Busters, il cui leader, nonché membro più anziano, Kyousuke Natsume ama proporre ai suoi compagni le idee più assurde, conducendo così Riki, sua sorella minore Rin Natsume, Masato Inohara e Kengo Miyazawa nelle più disparate avventure.",
+   "trailer": ""
+  }
  },
  "1202": {
   "id": 1202,
@@ -23549,7 +25059,17 @@
   "trailer": "https://www.youtube.com/watch?v=xxMfedk54z0",
   "malId": 18195,
   "anilistId": 18195,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 53715,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/cjMfB3K4ODfz160KmWMuiNZbqKf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/y0h1OGpj79xvbqlTiQB4dSUh9qN.jpg",
+   "vote": 7.2,
+   "overview": "Little Busters! è ambientato in un liceo giapponese e la sua trama si sviluppa principalmente intorno a due temi: l’infanzia e l’adolescenza. Riki Naoe, il protagonista maschile, è un ragazzo all’apparenza debole, che tuttavia, dietro il suo aspetto fisico, cela un carattere determinato e molto buon senso. Sin dall’infanzia Riki fa parte di un gruppo di amici soprannominato Little Busters, il cui leader, nonché membro più anziano, Kyousuke Natsume ama proporre ai suoi compagni le idee più assurde, conducendo così Riki, sua sorella minore Rin Natsume, Masato Inohara e Kengo Miyazawa nelle più disparate avventure.",
+   "trailer": ""
+  }
  },
  "1203": {
   "id": 1203,
@@ -23737,7 +25257,17 @@
   "trailer": null,
   "malId": 2002,
   "anilistId": 2002,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 29358,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/spLNGpN1FUNxUdrxcVjkOQ5oGHs.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/4lYsKnifTWYsm2ghSe2IMrMSIb4.jpg",
+   "vote": 7.3,
+   "overview": "La storia di Heroic Age è ambientata molti anni nel futuro, nell'universo c'è una guerra tremenda che vede la Tribù dell'Argento e la sua subordinata Tribù del Bronzo combattere aspramente contro la Tribù del Ferro. L'unica speranza per il genere umano di evitare l'estinzione, è far affidamento su una leggenda tramandata dai tempi del primo incontro con la Tribù dell'Oro. La Principessa Dianeira e l'equipaggio dell'Argonaut partono alla ricerca di un pianeta sperduto su cui dovrebbe vivere il loro salvatore, un bambino cresciuto dalla stessa Tribù dell'Oro, l'ultimo Nodos. Ma quello che trovano è un ragazzo selvaggio di nome Age, che non ispira assolutamente fiducia sulle sue reali possibilità. Cos'è realmente un Nodos? Come potrà Age salvare il genere umano dalla distruzione? Quali sono i motivi che spingono la Tribù dell'Argento a voler sterminare la Tribù del Ferro? Che ruolo avrà Dianeira per il futuro dell'Universo?",
+   "trailer": ""
+  }
  },
  "1204": {
   "id": 1204,
@@ -23851,7 +25381,17 @@
   "trailer": "https://www.youtube.com/watch?v=iGSxDkqwWOk",
   "malId": 36316,
   "anilistId": 100085,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80562,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/33NQ8CFTlO9WCLNY18pA2aX74NB.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/dMNp1mpINDRaUm1FkYHKX2Vk8iY.jpg",
+   "vote": 6.3,
+   "overview": "Un tempo, all'interno del popolare mondo MMORPG di \"Union\", esisteva un party leggendario di nome \"Subaru\". I vari membri di questo party, tutti studenti delle elementari appartenenti allo stesso gruppo di amici d'infanzia, avevano guadagnato popolarità grazie ad abilità senza precedenti all'interno del \"Sense\", il sistema alla base del gioco. Union, però, venne chiuso in seguito a un incidente in cui un giocatore aveva perso la vita all'interno del gioco. Il party Subaru fu così sciolto e gli amici d'infanzia presero strade diverse. Sei anni dopo, Haruto Amō, un tempo membro chiave di Subaru, è uno studente delle superiori senza speranze, amici o ambizione. Quando un compagno di classe lo convince a giocare al nuovo \"Re'Union\", Haruto finisce per vivere per davvero una riunione alquanto incredibile... Nel gioco, infatti, il ragazzo incontra la stessa vittima dell'incidente di anni prima: Asahi Kuga, un tempo membro di Subaru e amica d'infanzia di Haruto.",
+   "trailer": ""
+  }
  },
  "1206": {
   "id": 1206,
@@ -24029,7 +25569,17 @@
   "trailer": null,
   "malId": 1699,
   "anilistId": 1699,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 35973,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/ePfk141oZ4Wra3vAsudDjfEE0qs.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/tYliL3xhxP5bLxYwzDNR8VObhT6.jpg",
+   "vote": 6.5,
+   "overview": "Nel continente aereo di Neo Verona, Leonte Montecchi si impossessa del potere sulla città sterminando l'intera casata regnante dei Capuleti; l'unica che sopravvive alla strage è Giulietta, una bambina di soli due anni. Cresciuta costretta a celare la propria identità, l'adolescente Giulietta combatte le angherie della tirannia di Montecchi sotto le spoglie del Turbine Rosso. Un giorno si imbatte in Romeo, figlio di Montecchi, del quale si innamora ricambiata. La loro storia d'amore è però ostacolata dai piani di rivoluzione dei Capuleti e dai tentativi di repressione di Montecchi, intenzionato a uccidere Giulietta.",
+   "trailer": ""
+  }
  },
  "1207": {
   "id": 1207,
@@ -25285,7 +26835,17 @@
   "trailer": "https://www.youtube.com/watch?v=tnTHAey9fxc",
   "malId": 33012,
   "anilistId": 21712,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80535,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/3T1XXnMJnmhUrwIrWMWii9CwOuG.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/moNxkq5yKDTYusfVzb4SNlaBltW.jpg",
+   "vote": 6.3,
+   "overview": "L'ISOLA di Urashima, una località molto lontana dalla terraferma, era conosciuta un tempo per essere un luogo di pace, prosperità, benessere. Cinque anni orsono le tre più importanti famiglie dell'isola hanno subito una serie di eventi violenti che hanno spezzato l'atmosfera idilliaca dell'isola su cui, da allora, è calata un'atmosfera di sospetto. Temendo un intervento dal Continente la popolazione ha deciso di interrompere ogni contatto con la terraferma avviando così l'isola ad un lento ed inesorabile declino. Le speranze di uscire da questa situazione sono legate a tre giovani ragazze, Karen Kurutsu, Sara Garando e Rinne Ohara, le eredi delle tre grandi famiglie dell'isola ma le tre non riescono a spezzare le catene delle tradizioni che le spingono a lottare fra loro più che a cooperare. Un giorno sulle spiagge dell'isola arriva un ragazzo, Setsuna Sanzekai. Egli sostiene di arrivare dal futuro per cambiare il tragico destino dell'Isola.",
+   "trailer": ""
+  }
  },
  "1212": {
   "id": 1212,
@@ -25387,7 +26947,17 @@
   "trailer": "https://www.youtube.com/watch?v=yqmd4CAB3FA",
   "malId": 36431,
   "anilistId": 100133,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 133758,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/zJqY43JDDZGbRuTkaoNMhF6vIAM.jpg",
+   "backdrop": null,
+   "vote": 10.0,
+   "overview": null,
+   "trailer": ""
+  }
  },
  "1213": {
   "id": 1213,
@@ -25493,7 +27063,17 @@
   "trailer": "https://www.youtube.com/watch?v=1puuB0LLHQ8",
   "malId": 37601,
   "anilistId": 101384,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80823,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/xbSXFgo7nfLWflG4wacQpyIxRgY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/21FRVpan31r9RlF3Ycg9cOBq6fi.jpg",
+   "vote": 5.8,
+   "overview": "2030, Tokyo, Chihiro è stato adottato dalla famiglia Doumyouji e viene trattato da Kotetsu come un fratello; studenti universitari, Chihiro studia letteratura inglese ed ha una smisurata passione per Shakespeare; i ragazzi inoltre aiutano il padre a gestire un dojo di kendo. Un giorno mentre sono nel campus universitario, una risonanza ad alta frequenza accompagnata da una nebbia rossa rende incosciente l'intera popolazione di Tokyo. Il governo sospettando un virus sconosciuto, mette Tokyo in quarantena. Entro una settimana dall’evento gli abitanti della capitale riprendono coscienza, solo Chihiro rimane incosciente molto più a lungo. Tutti si sono risvegliati apparentemente illesi, ma il panorama cittadino è mutato, è invaso da enormi radici, e intorno all’area urbana persiste la misteriosa nebbia rossa, che ora impedisce a chi vive entro il suo perimetro di uscirne.  Molti degli abitanti però iniziano a sviluppare poteri sovrannaturali derivanti dal loro stesso sangue e mutazioni.",
+   "trailer": ""
+  }
  },
  "1214": {
   "id": 1214,
@@ -25548,7 +27128,17 @@
   "trailer": "https://www.youtube.com/watch?v=LdawrdI3NFA",
   "malId": 37735,
   "anilistId": 101525,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 80586,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/3rEunye5UiArdJzhFmo3ioKH170.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/7aln2fyMk6CgfbJHCi4mb948VwP.jpg",
+   "vote": 5.5,
+   "overview": null,
+   "trailer": ""
+  }
  },
  "1215": {
   "id": 1215,
@@ -25671,7 +27261,17 @@
   "trailer": "https://www.youtube.com/watch?v=PEXSppSq25Q",
   "malId": 2966,
   "anilistId": 2966,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 26707,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/4bz8gNfZu3MaJ8ClavmMlvtXB67.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/ce2s97LwKSsB7MYBHK53OCUbDWo.jpg",
+   "vote": 7.503,
+   "overview": "Il venticinquenne Kraft Lawrence viaggia di città in città per svolgere la propria attività di mercante itinerante. Durante il tragitto incontra Horo la Saggia, una divinità lupo protettrice del raccolto che decide di accompagnarlo per far ritorno alla sua terra natia a nord. Tra svalutazioni monetarie, contrabbando e complesse trattative commerciali, il rapporto tra i due si evolve progressivamente in un legame profondo.",
+   "trailer": ""
+  }
  },
  "1216": {
   "id": 1216,
@@ -25794,7 +27394,17 @@
   "trailer": "https://www.youtube.com/watch?v=mnCXgfrjn1k",
   "malId": 5341,
   "anilistId": 5341,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 26707,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/4bz8gNfZu3MaJ8ClavmMlvtXB67.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/ce2s97LwKSsB7MYBHK53OCUbDWo.jpg",
+   "vote": 7.503,
+   "overview": "Il venticinquenne Kraft Lawrence viaggia di città in città per svolgere la propria attività di mercante itinerante. Durante il tragitto incontra Horo la Saggia, una divinità lupo protettrice del raccolto che decide di accompagnarlo per far ritorno alla sua terra natia a nord. Tra svalutazioni monetarie, contrabbando e complesse trattative commerciali, il rapporto tra i due si evolve progressivamente in un legame profondo.",
+   "trailer": ""
+  }
  },
  "1217": {
   "id": 1217,
@@ -25908,7 +27518,17 @@
   "trailer": "https://www.youtube.com/watch?v=fCRak4oyA9o",
   "malId": 21033,
   "anilistId": 20592,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 60810,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/a71a5pDmyDT2ZwXZcEAZEpooYkS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/aaAy3CGWCrLAIvNMNv7XXoXXmsG.jpg",
+   "vote": 6.5,
+   "overview": "Protagonista di turno è il giovane Ash Blake, studente della Ansarivan Dragonar Academy dove gli allievi sono istruiti all'ammaestramento delle possenti creature. Nonostante un (presunto) talento innato nella materia, Ash non è mai riuscito a richiamare neanche una lucertola e per questo è lo zimbello di tutta l'accademia. Un giorno però Ash riesce finalmente a evocare il suo drago che però ha le sembianze di una giovane ragazza che non solo si rifiuta di obbedirgli ma lo riduce a un suo seguace.",
+   "trailer": ""
+  }
  },
  "1218": {
   "id": 1218,
@@ -26034,7 +27654,17 @@
   "trailer": null,
   "malId": 4551,
   "anilistId": 4551,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 34139,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/av2XyIgbjkXDlVk4LDAUj8LF84Z.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/HVnGgGDBV2ojAkoG8UCbxJtNlP.jpg",
+   "vote": 6.3,
+   "overview": "Capelli rosso rame, occhi verde acqua: molte ragazze pagherebbero (pagano!) per poter essere così, eppure Lydia Carlton, diciassettenne inglese di epoca vittoriana, si vede sbagliata, inadeguata, forse a causa di un complesso nei confronti della madre scomparsa, una donna la cui incomparabile bellezza è rimasta impressa nelle menti e nei ricordi di chiunque l’avesse incontrata…\n\nTurbe adolescenziali a parte, Lydia conduce un’esistenza tutt’altro che ordinaria come “fairy doctor”: sfruttando il suo dono innato di poter vedere le creature magiche e comunicare con loro, si adopera per aiutarle a risolvere i loro problemi preservando la pace e l’equilibrio fra il loro mondo e quello degli umani.",
+   "trailer": ""
+  }
  },
  "1219": {
   "id": 1219,
@@ -26306,7 +27936,17 @@
   "trailer": "https://www.youtube.com/watch?v=9aOcDMV-X68",
   "malId": 4382,
   "anilistId": 4382,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 42511,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/2fRht0UsBj8mZZTYtC3zhVO8B0M.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/gDlx60iOCQjTLH53ybjAPOUyVIp.jpg",
+   "vote": 7.815,
+   "overview": "Haruhi è una ragazza eccentrica ed esplosiva, in genere evitata dai compagni in quanto considerata svitata. Le voci su di lei non sono affatto infondate e in effetti non si dimostra interessata alle persone normali, ma cerca eventi fuori dagli schemi o qualcuno in grado di dare colore alla sua vita e in particolare ESP, viaggiatori del tempo e alieni. In attesa di questo si accontenta intanto di un compagno che per qualche strano motivo, nonostante si dimostri una persona del tutto comune, prende in simpatia e trascina nelle sue follie. Fonda così un atipico club formato da due persone con lo scopo di scovare i fenomeni paranormali.\n\nI quattro saranno coinvolti in situazioni paradossali e dovranno sottostare sotto il giogo di Suzumiya, accontentando i suoi capricci e le sue stramberie, senza alcuna possibilità di ribellarsi.",
+   "trailer": ""
+  }
  },
  "1221": {
   "id": 1221,
@@ -26420,7 +28060,17 @@
   "trailer": "https://www.youtube.com/watch?v=EgvWa8Le_50",
   "malId": 12175,
   "anilistId": 12175,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 46093,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/zTA8r6GcibORfwOfArSBmkSdp5m.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/yjPXdokLCiGFS0QXtgbeUL0GKGM.jpg",
+   "vote": 6.9,
+   "overview": "Yuuki Oojima, che frequenta una mega accademia con oltre 6.000 studenti e per salvare il suo club di cucina dall’abolizione, decide di candidarsi per la posizione di presidente del consiglio studentesco.",
+   "trailer": ""
+  }
  },
  "1223": {
   "id": 1223,
@@ -26668,7 +28318,17 @@
   "trailer": "https://www.youtube.com/watch?v=K23BXcbFwuA",
   "malId": 34208,
   "anilistId": 97707,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 79381,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/5sr9UhFGqqusIiuLeh9hunQkY59.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/ysIJ48dBQjwP6uRMjksssc68rUZ.jpg",
+   "vote": 1.0,
+   "overview": "La storia segue le due ragazze titolari Escha e Chron, le cui personalità contrastanti sono come il sole e la luna. Le due ragazze vengono da Terminal, un futuro mondo post-apocalittico vuoto e monocromatico. Le due ragazze attraversano mondi e arrivano nel presente, che chiamano Transit. Mentre Escha e Chron sperimentano la luce (scenario) e il suono (musica) del mondo reale, il mondo futuro di Terminal cambia gradualmente in un mondo più vivido.",
+   "trailer": ""
+  }
  },
  "1225": {
   "id": 1225,
@@ -26790,7 +28450,17 @@
   "trailer": "https://www.youtube.com/watch?v=J4KkvN2qipg",
   "malId": 21603,
   "anilistId": 20541,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 60842,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/4fYd1cBnv2CEYW3bdQvcWCOwXhK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/lWFBgk4BsHB8OjRUCCgK6o4Qylx.jpg",
+   "vote": 6.1,
+   "overview": "Shintaro Kisaragi è un HikiNEET (hikikomori neet) ormai chiuso nella stanza da due anni, un giorno conosce un cyber girl di nome Ene, apparsa all’improvviso sullo schermo del suo computer. Qualcuno gliel’ha inviata, in modo anonimo, in allegato ad un misteriosa e-mail. Ene manda in tilt il computer di Shintaro costringendolo ad uscire dalla sua reclusione. Ene è il VI membro del Mekakushi Group. È una innocente cyber girl che abita il computer di Shintaro, ed ha la capacità di invadere altri dispositivi elettronici. Ene prima era una umana, ma a causa di un esperimento andato storto ha perso la sua corporalità. Inoltre possiede l’abilità del “risveglio” che le garantisce l’immortalità.",
+   "trailer": ""
+  }
  },
  "1226": {
   "id": 1226,
@@ -26904,7 +28574,17 @@
   "trailer": null,
   "malId": 6682,
   "anilistId": 6682,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 44310,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/o0UnWewTlZbtkRQDQGrKMGzruVI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/q5rJomk2giO7hElCRLxoNyI1cen.jpg",
+   "vote": 7.293,
+   "overview": "Un gruppo di studenti che frequentano lo stesso liceo si ritrovano in un mondo parallelo da loro chiamato Luna Rossa. Qui sono costretti a combattere contro un gruppo di misteriosi nemici, i Cavalieri Neri, i quali vogliono distruggerli per impedire il risveglio della strega Lisette. I combattimenti si intrecceranno con i rapporti e il passato dei protagonisti.",
+   "trailer": ""
+  }
  },
  "1227": {
   "id": 1227,
@@ -27022,7 +28702,17 @@
   "trailer": null,
   "malId": 7580,
   "anilistId": 7580,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 37584,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/6qGU5z7ImtIdC8jqohVCbicBFjN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/xIXMFc3Kp1Y9C7AbjWzuHYG1OE.jpg",
+   "vote": 7.0,
+   "overview": "Nella regione del Kanto in Giappone, sette scuole superiori si svolgono in una guerra per la supremazia territoriale: Nanyo Academy, Kyosho Academy, Seito Academy, Yoshu Academy, Rakuyo High School, Gogun High School e Yoshu Private School. I combattenti di ogni scuola portano i gioielli sacri chiamati magatama, che contengono l'essenza dei guerrieri dell'era dei Tre Regni dell'antica Cina 1800 anni fa, così come il loro destino.",
+   "trailer": ""
+  }
  },
  "1228": {
   "id": 1228,
@@ -27132,7 +28822,17 @@
   "trailer": "https://www.youtube.com/watch?v=zQlK0kZgJeY",
   "malId": 18893,
   "anilistId": 18893,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 57406,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/mqh0c049az1sS1KlXSKl0psFlrx.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/oz9ZX8mGELrOoOFrYwDcSUCqXpF.jpg",
+   "vote": 7.5,
+   "overview": "Entro il 2039, il riscaldamento globale aveva causato l'innalzamento del livello del mare e la perdita di una grande quantità di territorio. Come in risposta, un misterioso gruppo di navi da guerra avvolte nella nebbia, \"la flotta della nebbia\", apparve in ogni angolo dell'oceano e iniziò ad attaccare le navi umane. Nonostante l'umanità avesse raccolto tutte le sue forze, furono completamente sconfitti dalla forza travolgente della Nebbia. Tutte le rotte commerciali dell'umanità sono state bloccate dalla Flotta della Nebbia, la loro economia politica è stata distrutta e la razza umana è stata costantemente sconfitta. Sette anni dopo, il sottomarino I-401 della flotta della nebbia appare davanti al cadetto Gunzo Chihaya. La forma di vita umanoide che pilota il sottomarino, che dovrebbe essere il loro nemico, sta invece offrendo i suoi servizi all'umanità.",
+   "trailer": ""
+  }
  },
  "1229": {
   "id": 1229,
@@ -27510,7 +29210,17 @@
   "trailer": "https://www.youtube.com/watch?v=PVrKCN3D_RY",
   "malId": 35972,
   "anilistId": 99749,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 46261,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/iuRJ2QRRNMIu2VdEIuLIaJvt1PZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/bifZUqMGfI2WdPMLKQAiTsJbwCj.jpg",
+   "vote": 7.9,
+   "overview": "Lucy ha solo 17 anni e vuole diventare una maga a tutti gli effetti. Un giorno incontra Natsu, un giovane che sta male immediatamente prende un qualsiasi mezzo di trasporto. Ma Natsu non è un ragazzino qualunque, è un membro di una delle gilde di maghi più famose al mondo: Fairy Tail.",
+   "trailer": "https://www.youtube.com/watch?v=Xs31-xrpOE4"
+  }
  },
  "1231": {
   "id": 1231,
@@ -36733,7 +38443,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/one-piece-ita.d5nahE",
   "enriched": true,
-  "enrichedAt": "2026-12-11T11:39:47+0000",
+  "enrichedAt": "2026-12-11T11:42:27+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "20 Ottobre 1999",
@@ -41547,7 +43257,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 34876034,
+  "views": 34876041,
   "plot": "Monkey D. Rufy è un giovane pirata sognatore che da piccolo ha inavvertitamente mangiato il frutto del diavolo Gom Gom che lo rende \"elastico\", permettendogli di allungarsi e deformarsi a piacimento, a scapito, però, della capacità di nuotare. L'obiettivo che lo ha spinto in mare è quello ambizioso di diventare il Re dei pirati. Dovrà, dunque, ritrovare il leggendario \"One Piece\", il magnifico tesoro lasciato dal mitico pirata Gol D. Roger probabilmente sull'isola di Raftel, alla fine della Rotta Maggiore, mai ritrovato e sogno di ogni pirata. Nella sua avventura, Rufy riunirà intorno a lui una ciurma e si troverà in mezzo a situazioni bizzarre e stravaganti, tanto almeno quanto lo sono i personaggi, amici o nemici, presenti nell'universo che lo circonda, che raggiungono spesso livelli assurdi e grotteschi e che donano all'opera un'atmosfera surreale e divertente.",
   "trailer": null,
   "malId": 21,
