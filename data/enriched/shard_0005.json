@@ -22587,7 +22587,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/pokemon-horizons-the-series-ita.BZRTk",
   "enriched": true,
-  "enrichedAt": "2026-12-11T12:41:05+0000",
+  "enrichedAt": "2026-12-11T13:44:44+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "14 Aprile 2023",
@@ -23073,7 +23073,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 109990,
+  "views": 109992,
   "plot": "Nuova serie animata Pokémon che racconterà una storia inedita con dei personaggi mai visti prima, tra cui i due nuovi protagonisti, Liko e Roy. I due si mettono in marcia verso avventure mozzafiato nel mondo dei Pokémon. L'opera vedrà alla ribalta Sprigatito, Fuecoco e Quaxly, i primi compagni d’avventura dei videogiochi \"Pokémon Scarlatto\" e \"Pokémon Violetto\", così come il Pokémon leggendario Rayquaza in versione cromatica.",
   "trailer": "https://www.youtube.com/watch?v=_c_hMehCORQ",
   "malId": 53876,
@@ -66250,7 +66250,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/beyblade-x-ita.shut7",
   "enriched": true,
-  "enrichedAt": "2026-12-11T12:41:06+0000",
+  "enrichedAt": "2026-12-11T13:44:45+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "06 Ottobre 2023",
@@ -66791,7 +66791,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 75121,
+  "views": 75125,
   "plot": "In questa nuova serie, i professionisti di Beyblade, provenienti da ogni angolo del mondo, si riuniscono per competere nella Pro League, all'interno della celebre X Tower! Il protagonista cercherà in tutti i modi di accedere alla competizione e di sfidare i migliori giocatori.",
   "trailer": "https://www.youtube.com/watch?v=SXdTmFshlFs",
   "malId": 56566,
@@ -92070,7 +92070,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/yu-gi-oh-card-game-the-chronicles.rP12j",
   "enriched": true,
-  "enrichedAt": "2026-12-11T12:41:06+0000",
+  "enrichedAt": "2026-12-11T13:44:45+0000",
   "category": "ONA",
   "audio": "Giapponese",
   "releaseDateRaw": "21 Aprile 2025",
@@ -107114,7 +107114,24 @@
   "trailer": null,
   "malId": 222,
   "anilistId": 222,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 12174,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/rtVupHgFrYFNl9cn0RauErH97P7.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/z7wxPKpX9Q28hBQaWWeCWYh6QHA.jpg",
+   "vote": 6.6,
+   "overview": null,
+   "genres": [
+    "Animazione",
+    "Mistero",
+    "Action & Adventure",
+    "Commedia"
+   ],
+   "year": 2004,
+   "trailer": ""
+  }
  },
  "5876": {
   "id": 5876,
@@ -107336,7 +107353,21 @@
   "trailer": "https://www.youtube.com/watch?v=39mAPDNFc1o",
   "malId": 13283,
   "anilistId": 13283,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 107328,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/9RTS0n49fzo4vFEL9pAZlND41g9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/az1WfPrMy5VkFqDbLalgdiOcGm2.jpg",
+   "vote": 6.4,
+   "overview": null,
+   "genres": [
+    "Animazione"
+   ],
+   "year": 2012,
+   "trailer": ""
+  }
  },
  "5878": {
   "id": 5878,
@@ -107999,7 +108030,23 @@
   "trailer": "https://www.youtube.com/watch?v=uRsafFf-brw",
   "malId": 6162,
   "anilistId": 6162,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 60705,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/41FU32RPNo3B9PUkuGkIbe0U6op.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/aXjMefSpms4C3tvmKqIv1K1C2PE.jpg",
+   "vote": 6.3,
+   "overview": null,
+   "genres": [
+    "Fantascienza",
+    "Animazione",
+    "Azione"
+   ],
+   "year": 2009,
+   "trailer": ""
+  }
  },
  "5883": {
   "id": 5883,
@@ -108050,7 +108097,23 @@
   "trailer": null,
   "malId": 1206,
   "anilistId": 1206,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 26368,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/Aq9nsKCv0biNKTFMmfdQWYXVngm.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/3y0wBcCrhUIZpPPufMYMuOpMJYp.jpg",
+   "vote": 7.357,
+   "overview": null,
+   "genres": [
+    "Animazione",
+    "Dramma",
+    "Fantasy"
+   ],
+   "year": 1996,
+   "trailer": ""
+  }
  },
  "5884": {
   "id": 5884,
@@ -108175,7 +108238,22 @@
   "trailer": "https://www.youtube.com/watch?v=j0RRwjJbxZk",
   "malId": 10999,
   "anilistId": 10999,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 256395,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/6ZeewnZcwfYzZeKquBlCkvWLmuR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/bO7VGuhAvq43RK8480Iz0RM12Kq.jpg",
+   "vote": 7.25,
+   "overview": "La Raimon, dopo aver battuto la Kirkwood (Kidokawa Seishū), viene invitata dal Quinto Settore a partecipare ad una gita che la condurrà in un luogo segreto. La squadra accetta e tutti partono, ad eccezione di Adé, Eugene e Michael che rimangono a Inazuma City, su ordine di Riccardo. Durante il viaggio sul pullman viene diffuso gas soporifero e tutti, tranne l'autista, si addormentano. Al risveglio i giocatori si ritrovano in un prato dell'isola Giardino Imperiale, mentre l'allenatore Sharp e le manager sono imprigionate. Riescono tuttavia a fuggire, accecando una guardia con il flash della macchina fotografica di Rosie. Tuttavia durante la fuga la fotocamera le sfugge di mano; Skie tenta di recuperarla e viene catturata nuovamente, mentre gli altri riescono a fuggire. Nel frattempo i giocatori vengono raggiunti da Pinkus Mountbatten e dai suoi seguaci, che li invitano ad una partita contro la squadra Luce Sfavillante.",
+   "genres": [
+    "Animazione",
+    "Azione"
+   ],
+   "year": 2011,
+   "trailer": ""
+  }
  },
  "5886": {
   "id": 5886,
@@ -109087,7 +109165,23 @@
   "trailer": "https://www.youtube.com/watch?v=zYcqLNrohA4",
   "malId": 1726,
   "anilistId": 1726,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 12577,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/tZaO0YddJtUl6G9SD12mbriz9u9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/hgmVKvA1zddu5VmcGJYqIStpDo6.jpg",
+   "vote": 7.615,
+   "overview": "Dante è figlio del demone Sparda e di un'umana, e per questo è un mezzo demone, anche se il suo aspetto risulta del tutto umano. Sebbene questa sembri una contraddizione, l'obiettivo di Dante è proprio quello di sconfiggere ed uccidere i demoni.",
+   "genres": [
+    "Animazione",
+    "Sci-Fi & Fantasy",
+    "Action & Adventure"
+   ],
+   "year": 2007,
+   "trailer": ""
+  }
  },
  "5893": {
   "id": 5893,
@@ -109142,7 +109236,21 @@
   "trailer": null,
   "malId": 12237,
   "anilistId": 12237,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 51874,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/ggQe8cMx6UWlxRyUxAZiWCZYyE1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/pSdvU9IW7wlAKRJkkKjxlVwWOdu.jpg",
+   "vote": 4.0,
+   "overview": "Kaede Wakamiya, membro del club Koi-Ken Love Research, commenta che essere un idolo deve essere estremamente facile: un commento che irrita l'idolo Nagisa Toyama. Su suggerimento del suo manager, tutte le donne membri del club Koi-Ken sono invitate a diventare un'unità idol con Nagisa. Kaede poi si rende conto che forse essere un idolo non è poi così facile...",
+   "genres": [
+    "Animazione"
+   ],
+   "year": 2012,
+   "trailer": ""
+  }
  },
  "5894": {
   "id": 5894,
@@ -109771,7 +109879,23 @@
   "trailer": "https://www.youtube.com/watch?v=Mq0YvFDF57Y",
   "malId": 57433,
   "anilistId": 171046,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 82739,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/cvYi7KYiCr7OCKoZlXaFShfH3vz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/8165gnzhyRbkKfm3WFBINdkDQBR.jpg",
+   "vote": 8.513,
+   "overview": "La vita del liceale Sakuta Azusagawa cambia radicalmente quando incontra in biblioteca Mai Sakurajima, celebre modella e attrice, vestita con un eccentrico costume da coniglietta. La ragazza sembra tuttavia invisibile a chiunque altro. Scoperto che il fenomeno è legato alla misteriosa \"sindrome dell'adolescenza\", Sakuta decide di aiutare Mai, trovandosi coinvolto nelle bizzarre manifestazioni psicologiche che colpiscono anche altre sue compagne.",
+   "genres": [
+    "Animazione",
+    "Commedia",
+    "Dramma"
+   ],
+   "year": 2018,
+   "trailer": ""
+  }
  },
  "5897": {
   "id": 5897,
@@ -109881,7 +110005,23 @@
   "trailer": "https://www.youtube.com/watch?v=RYvN8K24zgg",
   "malId": 54028,
   "anilistId": 159483,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 217247,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/a7UXd4jRd2VCEKQLAnvXrB8wSj0.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/15zWeNo3BZ9VF4MIrfyJQO0d8DM.jpg",
+   "vote": 6.3,
+   "overview": null,
+   "genres": [
+    "Animazione",
+    "Dramma",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2025,
+   "trailer": ""
+  }
  },
  "5898": {
   "id": 5898,
@@ -110116,7 +110256,22 @@
   "trailer": "https://www.youtube.com/watch?v=fF-XcpHbYfo",
   "malId": 60326,
   "anilistId": 184591,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 277513,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/oTZzpIktlKx6fmmsIaUu4usUah1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/xMn1Fc4Go36WxZTgx4txH1Lkn3B.jpg",
+   "vote": 8.4,
+   "overview": "Renako dà una volta alla propria vita una volta entrata al liceo per evitare di isolarsi come durante le medie. Riesce subito a fare amicizia con Mai e il suo gruppetto ma, in seguito a un incidente, Mai si innamora di Renako. Quest'ultima però vuole soltanto essere amiche e rifiuta le avance. Inizia così la convivenza a scuola con un rapporto misto tra amicizia e amore.",
+   "genres": [
+    "Animazione",
+    "Commedia"
+   ],
+   "year": 2025,
+   "trailer": ""
+  }
  },
  "5900": {
   "id": 5900,
@@ -110540,7 +110695,23 @@
   "trailer": "https://www.youtube.com/watch?v=VHoDvjIMhR8",
   "malId": 61150,
   "anilistId": 187387,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 285828,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/gjXTpi4ENSkf69jtNlShoM3TdUe.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/fGrAejjSIi8VNEEvtuepyHjz83o.jpg",
+   "vote": 5.1,
+   "overview": "Naruhira Takeru è un delinquente che pensa spesso a Tsukimiya, la ragazza che gli appare in sogno. Dopo un incidente imprevisto, Takeru si ritrova in un universo parallelo che è anche il mondo in cui vive Tsukimiya. Quando Takeru e Tsukimiya vengono uccisi da un mostro, lui si risveglia e capisce di aver saltato nel tempo. Ora Takeru deve addestrarsi con Abe Seimei per combattere per la vita di Tsukimiya!",
+   "genres": [
+    "Animazione",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2025,
+   "trailer": ""
+  }
  },
  "5904": {
   "id": 5904,
@@ -110733,7 +110904,23 @@
   "trailer": "https://www.youtube.com/watch?v=oXkkMhCuCMg",
   "malId": 2001,
   "anilistId": 2001,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 21729,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/xL6HsYsk5N9PKwk6jFwMNQq3K3M.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/la3G4VRIVcryxNmxU1YYTZcy9fL.jpg",
+   "vote": 8.188,
+   "overview": "Simon è un ragazzo che abita nel villaggio sotterraneo di Jiha. Come tutta l'umanità, è condannato a vivere sottoterra e a scavare per ingrandire la propria comunità. Grazie al ritrovamento di uno strano mecha, l'incontro con Yoko, e il combattimento contro un Gunmen, Simon e l'amico Kamina hanno l'occasione di risalire in superficie.",
+   "genres": [
+    "Animazione",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2007,
+   "trailer": "https://www.youtube.com/watch?v=5MRKHfTe6b8"
+  }
  },
  "5905": {
   "id": 5905,
@@ -110788,7 +110975,25 @@
   "trailer": null,
   "malId": 4107,
   "anilistId": 4107,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 20986,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/kdq5NIEWCguhMAaxu2MGjeayEzO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/9tSFgeuUeY7otzLJ51DjC3n2Y1A.jpg",
+   "vote": 7.6,
+   "overview": "Simon e Kamina vivono in una città sotterranea controllata dal capo del villaggio. Quando Simon si imbatte in un manufatto e gli uomini-bestia invadano dalla superficie, Simon e Kamina si ribellano a loro.",
+   "genres": [
+    "Azione",
+    "Commedia",
+    "Animazione",
+    "Fantascienza",
+    "Avventura"
+   ],
+   "year": 2008,
+   "trailer": "https://www.youtube.com/watch?v=gxDleb-tXQE"
+  }
  },
  "5906": {
   "id": 5906,
@@ -110851,7 +111056,24 @@
   "trailer": null,
   "malId": 4565,
   "anilistId": 4565,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 23452,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/4e9J3vCy0uNPlHb4832ins7oaic.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/e7aChTR1hesSb9V6iGHuqzw1BJL.jpg",
+   "vote": 7.9,
+   "overview": "Sette anni dopo la sconfitta del re spirale, Simon e la brigata Dai-Gurren devono viaggiare verso la vastità dello spazio per sconfiggere una nuova minaccia e salvare l'universo.",
+   "genres": [
+    "Azione",
+    "Fantascienza",
+    "Animazione",
+    "Avventura"
+   ],
+   "year": 2009,
+   "trailer": ""
+  }
  },
  "5907": {
   "id": 5907,
@@ -111083,7 +111305,24 @@
   "trailer": "https://www.youtube.com/watch?v=XNzt2ER1o4k",
   "malId": 57907,
   "anilistId": 173780,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 83095,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/yX0d6aTjHrE5Sjp6gZ1dkPWCmIF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/de6iC707SwuMsE3y2fo5OHCOsvj.jpg",
+   "vote": 8.4,
+   "overview": "L'otaku Naofumi Iwatani viene improvvisamente evocato in un universo parallelo insieme ad altri tre ragazzi, scoprendo di essere uno dei quattro eroi leggendari destinati a salvare il mondo. Designato come l'Eroe dello Scudo, considerato il più debole, si ritrova presto emarginato, tradito e privato di ogni risorsa. Il giovane dovrà così risorgere dalle proprie ceneri per diventare un vero eroe.",
+   "genres": [
+    "Animazione",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy",
+    "Dramma"
+   ],
+   "year": 2019,
+   "trailer": "https://www.youtube.com/watch?v=8L6JHf7WUOo"
+  }
  },
  "5909": {
   "id": 5909,
@@ -111205,7 +111444,22 @@
   "trailer": "https://www.youtube.com/watch?v=_wN2sC9Pq1c",
   "malId": 59095,
   "anilistId": 178090,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 213830,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/jCIY15zBEiRMifdabq3HjY5kWIM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/ed9Mgo1gBO9Za0zAyNIpTvtjTDU.jpg",
+   "vote": 7.693,
+   "overview": "La vita di un mago si è conclusa dopo un terribile scontro contro un nobile. Durante i suoi ultimi istanti di vita, il ragazzo esprime il desiderio di approfondire lo studio della magia fino a padroneggiarla. La richiesta viene esaudita: egli si reincarna nel corpo del settimo principe del regno di Saloom.",
+   "genres": [
+    "Animazione",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2024,
+   "trailer": ""
+  }
  },
  "5910": {
   "id": 5910,
@@ -111311,7 +111565,23 @@
   "trailer": "https://www.youtube.com/watch?v=JxAWVHYDiZ4",
   "malId": 53722,
   "anilistId": 157960,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 215401,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/iHhC0D1B9IhD8beyMedHPUiakVK.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/kjJdQ3yeUWvGSf6U0rKGJAhsGzr.jpg",
+   "vote": 6.6,
+   "overview": "In un futuro prossimo, la civiltà è crollata. Gear lavora come rottamista e recupera beni rubati insieme a Qu-0213 e Orso Bianco. Dopo aver accettato di rubare un oggetto importante per un incarico misterioso, la squadra si ritroverà presto inseguita da assassini letali.",
+   "genres": [
+    "Animazione",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2025,
+   "trailer": ""
+  }
  },
  "5911": {
   "id": 5911,
@@ -112516,7 +112786,22 @@
   "trailer": null,
   "malId": 2698,
   "anilistId": 2698,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 1310,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/7KIBYETkRSfHNsfWAWAt7uq7oGm.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/gTyZ24A6H4YgdYzmJ2VWoYoGTzs.jpg",
+   "vote": 7.3,
+   "overview": "L'enigmatica Dottoressa Helen Magnus recluta lo psichiatra forense Will Zimmerman per aiutarla nella ricerca e studio delle strane e talvolta terrificanti creature che vivono in segreto sul nostro pianeta.",
+   "genres": [
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2008,
+   "trailer": ""
+  }
  },
  "5919": {
   "id": 5919,
@@ -112571,7 +112856,25 @@
   "trailer": "https://www.youtube.com/watch?v=2NhTYuXiVj8",
   "malId": 31927,
   "anilistId": 21449,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 413126,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/fpaw9TEOHbp2USh30sfyK6tWYrQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/qI4x0UQ9arYejCws32Cq0q9wEDl.jpg",
+   "vote": 6.6,
+   "overview": null,
+   "genres": [
+    "Azione",
+    "Animazione",
+    "Avventura",
+    "Fantasy",
+    "Mistero"
+   ],
+   "year": 2016,
+   "trailer": ""
+  }
  },
  "5920": {
   "id": 5920,
@@ -113213,7 +113516,23 @@
   "trailer": null,
   "malId": 5084,
   "anilistId": 5084,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 64809,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/oeqoRR0GbVi5kFWoIUGoWwwQpF1.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/v1v5I41QF00EKzGE5GElegIdadj.jpg",
+   "vote": 7.065,
+   "overview": "Nella primavera del 1955 Kiiko è una ragazzina che da Tokyo si trasferisce con i genitori in un piccolo villaggio di campagna (presso la città di Hōfu). Per lei che arriva dalla metropoli, è molto difficile inserirsi nella vita della cittadina, fino a che incontra Shinko, una bambina che frequenta la terza elementare e che ha uno strano ricciolo in fronte che lei chiama \"il mio Mai Mai\". Con il suo aiuto Kiiko comincerà a capire i ritmi lenti della campagna e ad apprezzarne la vita e i suoi meravigliosi paesaggi.",
+   "genres": [
+    "Animazione",
+    "Avventura",
+    "Dramma"
+   ],
+   "year": 2009,
+   "trailer": "https://www.youtube.com/watch?v=dZX0DwLyrQ4"
+  }
  },
  "5925": {
   "id": 5925,
@@ -113315,7 +113634,24 @@
   "trailer": "https://www.youtube.com/watch?v=1C9ujuCPlnY",
   "malId": 415,
   "anilistId": 415,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 16198,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/p4IbwgVlQfvNVL6k2LlXlDGhecP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/9pIRnrvWOCG62HmDWELopE1Ip3k.jpg",
+   "vote": 6.987,
+   "overview": "Gli Yamada sono la tipica famiglia giapponese che vive a Tokyo. Il capofamiglia Takashi lavora in fabbrica, la moglie Matsuko è casalinga, il figlio maggiore Noboru è uno studente; poi ci sono la piccola Nonoko e la nonna Shige, che vive con loro e li aiuta nei lavori domestici. Tra piccoli drammi e momenti comici, tra realismo e fantasia, la vita della famiglia procede, verso un futuro da accogliere sempre con ironia.",
+   "genres": [
+    "Animazione",
+    "Commedia",
+    "Famiglia",
+    "Dramma"
+   ],
+   "year": 1999,
+   "trailer": "https://www.youtube.com/watch?v=yj0XKRkUE7o"
+  }
  },
  "5927": {
   "id": 5927,
@@ -113600,7 +113936,24 @@
   "trailer": "https://www.youtube.com/watch?v=VvMbyw_vIcA",
   "malId": 61595,
   "anilistId": 192002,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 1165642,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/rVtwjG89FnHcvcIm9odmFtxTnNA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/drSJ0HVuSNFMPq5VzAEHk37BiEC.jpg",
+   "vote": 7.403,
+   "overview": "Quando un'astronauta lascia la Terra alla volta di Marte, lo spazio infinito divide due amanti sfortunati in questa storia d'amore animata che attraversa il cosmo.",
+   "genres": [
+    "Animazione",
+    "Romance",
+    "Fantascienza",
+    "Dramma"
+   ],
+   "year": 2025,
+   "trailer": "https://www.youtube.com/watch?v=RFX5uFHVZ0I"
+  }
  },
  "5931": {
   "id": 5931,
@@ -114003,7 +114356,23 @@
   "trailer": "https://www.youtube.com/watch?v=ZOE7PLkuvJM",
   "malId": 59005,
   "anilistId": 177887,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 256323,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/dSo7tUQQ4gneagQ43DfL9t37CKj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/kobz3t4TKPXRUGUpcV3Ic7sgLtW.jpg",
+   "vote": 6.353,
+   "overview": "In un passato steampunk alternativo, un principe austriaco in fuga e un aviatore scozzese in incognito intraprendono un'insolita missione per evitare una guerra mondiale.",
+   "genres": [
+    "Animazione",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2025,
+   "trailer": ""
+  }
  },
  "5935": {
   "id": 5935,
@@ -114183,7 +114552,24 @@
   "trailer": "https://www.youtube.com/watch?v=pKmG25gnaBk",
   "malId": 57969,
   "anilistId": 174188,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 244808,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/zlybZJXfu4IpPnWXhnRtobl9BgZ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/pXhc72xuESvMh8F2TvlWiQazGPB.jpg",
+   "vote": 7.4,
+   "overview": "L'isola di Seiran, un eden tropicale dove gli atti sessuali sfrenati sono consentiti secondo la \"legge sui pervertiti\" locale. Ma anche in questo paradiso c’è chi preferisce restare celibe. Lo studente trasferito Junnosuke è un vergine orgoglioso che apprezza fermamente la castità. Crede che non dovrebbe esserci sesso senza amore, contrariamente alle regole imposte agli abitanti dell'isola. Tuttavia, coloro che non fanno sesso sono soggetti all'arresto immediato. Riusciranno lui e i suoi amici a sfuggire alle grinfie del consiglio studentesco e del comitato disciplinare, noto come le “SS”? Inizia la loro battaglia per mantenere la verginità!",
+   "genres": [
+    "Animazione",
+    "Commedia",
+    "Dramma",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2025,
+   "trailer": ""
+  }
  },
  "5937": {
   "id": 5937,
@@ -114301,7 +114687,23 @@
   "trailer": "https://www.youtube.com/watch?v=1jbtsWH_oro",
   "malId": 60603,
   "anilistId": 185755,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 241811,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/cDETqaoawgnt6ShUDqfVhyNVVLW.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/a1qDztwWW0L3c2G1RzmYpGV2UKq.jpg",
+   "vote": 7.619,
+   "overview": "Sette anni fa, Kotaro ha creato un essere di slime che, inaspettatamente, ha preso vita. L'ha chiamata Puniru e, da allora, sono diventati migliori amici. Nel corso degli anni, entrambi sono cresciuti molto: oggi Puniru è una ragazza bellissima e spensierata, capace di trasformarsi in altre forme adorabili. Tuttavia, a causa del suo spirito spontaneo e delle sue stravaganti marachelle, Kotaro non ha mai un momento di pace!",
+   "genres": [
+    "Animazione",
+    "Commedia",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2024,
+   "trailer": ""
+  }
  },
  "5938": {
   "id": 5938,
@@ -114695,7 +115097,23 @@
   "trailer": "https://www.youtube.com/watch?v=8RF09G8Ymqg",
   "malId": 43,
   "anilistId": 43,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 9323,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/z9S9V4vtVJqyHxFfI8HFWCobdrH.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/jIpagj2Dud9g3ZVJFvaWikEWsYz.jpg",
+   "vote": 7.93,
+   "overview": "Tokyo, 2029. Le reti telematiche controllano tutti i meccanismi economici e di produzione, i creatori di software sono una delle risorse indispensabili delle grandi potenze mondiali, e gli Hackers informatici rappresentano una risorsa fondamentale per le grandi organizzazioni criminali, adattatesi alla rivoluzione digitale che ha invaso il mondo. In questo mondo, i cyborgs sono stati in grado di infrangere i limiti degli esseri umani e si sono imposti, grazie ai loro impianti bionici, in ogni settore della vita quotidiana, superiori a semplici androidi, perchè mantengono ancora l'essenza (lo spirito) della razza umana.",
+   "genres": [
+    "Azione",
+    "Animazione",
+    "Fantascienza"
+   ],
+   "year": 1995,
+   "trailer": "https://www.youtube.com/watch?v=juwBckiYNFE"
+  }
  },
  "5942": {
   "id": 5942,
@@ -115407,7 +115825,22 @@
   "trailer": "https://www.youtube.com/watch?v=ojaYM9p9YI4",
   "malId": 1693,
   "anilistId": 1693,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 34775,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/em5c6BFT7g5lS81nDueAlr4JaaM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/o0IPvXGFVBGldyT4vxfZ53TootN.jpg",
+   "vote": 6.5,
+   "overview": null,
+   "genres": [
+    "Animazione",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2007,
+   "trailer": ""
+  }
  },
  "5950": {
   "id": 5950,
@@ -115581,7 +116014,23 @@
   "trailer": "https://www.youtube.com/watch?v=Oj7fFuadK04",
   "malId": 3653,
   "anilistId": 3653,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 36248,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/i8LYWz1qMuuKq2suJpw5jVec6hI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/rDDn1U7m9WcSGUCgod9nllRGFMH.jpg",
+   "vote": 6.0,
+   "overview": "Il protagonista Hayase Koichi è un ragazzo debole e sfruttato dai compagni di scuola più grandi, nonostante questo lui sogna di diventare un paladino della giustizia e aiutare i deboli. La sua vita però è destinata a cambiare quando un'enorme macchina di nome linebarrel si schianta al suolo ferendolo a morte, ma grazie all'aiuto del pilota, una ragazza di nome Emi Kizaki, la sua vita viene \"rigenerata\" da linebarrel, in cambio però dovrà condividere la sua esistenza con quella del mech diventandone non solo il pilota ma anche parte integrante della sua anima. Questo conferirà al ragazzo un enorme potere, infatti anche non essendo a bordo di esso il suo corpo è notevolmente più forte di prima, questa nuova forza e il suo desiderio di giustizia lo porteranno a essere non proprio il paladino che sognava di essere.",
+   "genres": [
+    "Animazione",
+    "Dramma",
+    "Commedia"
+   ],
+   "year": 2008,
+   "trailer": ""
+  }
  },
  "5951": {
   "id": 5951,
@@ -115935,7 +116384,23 @@
   "trailer": null,
   "malId": 2521,
   "anilistId": 2521,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 34176,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/ieRTCB8xYbZX1kwZq0NCGgr6WXs.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/26kS3Ucg20uPA8VwDid3ZYWh4x7.jpg",
+   "vote": 5.5,
+   "overview": "In un punto non precisato dal Giappone, un fascio di luce emerge dal suolo e rade al suolo ogni cosa nel raggio di chilometri. La popolazione convinta che si sia trattato di una pioggia di meteoriti, non viene messa al corrente degli strani movimenti terrestri, che invece hanno causato la catastrofe. Una ragazzina si dimostra l'unica a conoscenza del terribile raggio di luce. Dieci anni dopo, improvvisamente un esercito di robot appare e devasta la Terra. I robot, chiamati \"EX Tartaro\" e la loro missione è di \"purificare\" la Terra. L'unico baluardo per la difesa della Terra è rappresentato da tre robot simili agli EX Tartaro ma di fabbricazione terrestre.",
+   "genres": [
+    "Animazione",
+    "Commedia",
+    "Action & Adventure"
+   ],
+   "year": 2001,
+   "trailer": ""
+  }
  },
  "5954": {
   "id": 5954,
@@ -116137,7 +116602,19 @@
   "trailer": null,
   "malId": 3288,
   "anilistId": 3288,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 101719,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/qF7usAUhauJ40JVInh267Ry2AzY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/3CvlarZxiVpqrOWB9aSUF5Pg1LL.jpg",
+   "vote": 6.0,
+   "overview": null,
+   "genres": [],
+   "year": 2003,
+   "trailer": ""
+  }
  },
  "5956": {
   "id": 5956,
@@ -116534,7 +117011,24 @@
   "trailer": null,
   "malId": 445,
   "anilistId": 445,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 30501,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/zGrtGUqiqrp5Bx1aabcfGRBj0Gd.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/gRaFtY3Hd7ODPpsdCJduS6cTuVY.jpg",
+   "vote": 5.2,
+   "overview": null,
+   "genres": [
+    "Sci-Fi & Fantasy",
+    "Animazione",
+    "Action & Adventure",
+    "Dramma"
+   ],
+   "year": 2001,
+   "trailer": ""
+  }
  },
  "5961": {
   "id": 5961,
@@ -116607,7 +117101,23 @@
   "trailer": null,
   "malId": 9088,
   "anilistId": 9088,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 66854,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/4wiUPmGtElQBxQ9doHE4Ka0OoNR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/AVAJZ5LOvSjb7mKyRNGVNxFFPh.jpg",
+   "vote": 4.7,
+   "overview": "500 anni prima di Saiyuki, un bambino eretico dagli occhi dorati viene portato in Paradiso e affidato alle cure riluttanti di una divinità minore, Konzen, nipote della Dea Misericordiosa Kanzeon Bosatsu. Konzen alla fine lo chiama \"Goku\". Goku fa amicizia con altre due divinità minori, il Maresciallo Tenpou e il Generale Kenren dell'Armata Occidentale del Paradiso, e con un ragazzo che sembra avere la sua stessa età, il Principe della Guerra Nataku. Sebbene Goku sia felice nella sua nuova casa, il Paradiso non è clemente con gli eretici.",
+   "genres": [
+    "Animazione",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2011,
+   "trailer": ""
+  }
  },
  "5962": {
   "id": 5962,
@@ -116825,7 +117335,22 @@
   "trailer": null,
   "malId": 119,
   "anilistId": 119,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 25917,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/cdOVk6FhLdxB8SZ8BEl1ndhVgvC.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/sGdJzjqBaMLUwzOcsz9Qe6y3D5O.jpg",
+   "vote": 5.5,
+   "overview": "Ryou Mizuhara è un normale studente delle superiori, che vive da solo con sua sorella minore Akane. Erano molto felici insieme, almeno fino a quando una ragazza misteriosa non si scontra con le loro vite che si presenta come la nuova fidanzata di Ryou.",
+   "genres": [
+    "Animazione",
+    "Commedia"
+   ],
+   "year": 2004,
+   "trailer": ""
+  }
  },
  "5964": {
   "id": 5964,
@@ -116892,7 +117417,22 @@
   "trailer": null,
   "malId": 4983,
   "anilistId": 4983,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 218720,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/sVfe1i87V4A8VuMBtdgFKNUtJxj.jpg",
+   "backdrop": null,
+   "vote": 9.0,
+   "overview": null,
+   "genres": [
+    "Horror",
+    "Azione"
+   ],
+   "year": 2008,
+   "trailer": ""
+  }
  },
  "5965": {
   "id": 5965,
@@ -117136,7 +117676,24 @@
   "trailer": "https://www.youtube.com/watch?v=2JlC-PNmVfw",
   "malId": 1299,
   "anilistId": 1299,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 45047,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/ePsvzcZXaYr1nJwQpbHTSsAbpq2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/dKnnGDWbcjh2N4l7Q2GDonpjwZk.jpg",
+   "vote": 4.9,
+   "overview": null,
+   "genres": [
+    "Animazione",
+    "War & Politics",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2006,
+   "trailer": ""
+  }
  },
  "5967": {
   "id": 5967,
@@ -117367,7 +117924,22 @@
   "trailer": null,
   "malId": 1865,
   "anilistId": 1865,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 56354,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/zgdsmw06yv8JeLzw4Vp1ODgSrjj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/pVLA9otkc7McfG1DZ3tUtoq1B5C.jpg",
+   "vote": 7.278,
+   "overview": "La famiglia Minami è composta da tre sorelle: Haruka è la più grande, va alle superiori e fa le veci della madre per le altre due; Kana va alle scuole medie, è la più energica del gruppo, è colei che cerca di abbattere tutti gli ostacoli che incontra sul suo cammino con qualsiasi mezzo; anche se è la più piccola perché va alle elementari, Chiaki dimostra di essere, paradossalmente, la più fredda e razionale delle sorelle, un carattere che si contrappone nettamente a quello di Kana. Dalla lotta alla pigrizia, alle uscite con gli amici passando per qualche momento di romanticismo, la vita delle sorelle Minami non è mai noiosa.",
+   "genres": [
+    "Animazione",
+    "Commedia"
+   ],
+   "year": 2007,
+   "trailer": ""
+  }
  },
  "5969": {
   "id": 5969,
@@ -117771,7 +118343,22 @@
   "trailer": "https://www.youtube.com/watch?v=139E_h_XToQ",
   "malId": 10197,
   "anilistId": 10197,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 87364,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/5umA8KnzDs9EScroV6ovBI3VgCO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/eUJGKgF5iU5JUMcF3R5ARRCLPam.jpg",
+   "vote": 6.2,
+   "overview": null,
+   "genres": [
+    "Animazione",
+    "Commedia"
+   ],
+   "year": 2011,
+   "trailer": ""
+  }
  },
  "5972": {
   "id": 5972,
@@ -117835,7 +118422,23 @@
   "trailer": null,
   "malId": 1496,
   "anilistId": 1496,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 67042,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/fyydyAau7IdooAe6dFuAnthDbNg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/pGFtpXgatmdfW706b4rpo8dZoaj.jpg",
+   "vote": 4.667,
+   "overview": "Miyuki, una ragazza carina, è nei guai fino al collo. Quando arriva in ritardo a scuola, viene improvvisamente trasportata in un altro mondo (in stile Alice nel Paese delle Meraviglie), solo che tutti gli abitanti dell'altro mondo sono donne... e sembrano tutte innamorate di Miyuki. E il mondo dietro il suo specchio è ancora più strano.",
+   "genres": [
+    "Animazione",
+    "Sci-Fi & Fantasy",
+    "Commedia"
+   ],
+   "year": 1995,
+   "trailer": ""
+  }
  },
  "5973": {
   "id": 5973,
@@ -118093,7 +118696,23 @@
   "trailer": "https://www.youtube.com/watch?v=SUhYB0W7gM0",
   "malId": 60489,
   "anilistId": 185407,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 284445,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/aIZldplw1isQQSjaLS0o3SEob9H.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/6omimfVty4JD3LXzI5LHEGhXjwn.jpg",
+   "vote": 8.758,
+   "overview": "Un alieno felice, Takopi, atterra sulla Terra con una missione: diffondere la felicità! Quando incontra Shizuka, una bambina di quarta elementare solitaria, giura di farle tornare il sorriso usando i suoi magici gadget felici. Ma mentre scopre il dolore nella sua vita, Takopi scopre che la vera felicità potrebbe richiedere più di semplici gadget.",
+   "genres": [
+    "Animazione",
+    "Dramma",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2025,
+   "trailer": ""
+  }
  },
  "5976": {
   "id": 5976,
@@ -119436,7 +120055,22 @@
   "trailer": null,
   "malId": 1603,
   "anilistId": 1603,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 35446,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/pwTHdXgc9S1w0qGEapxhrGMAR77.jpg",
+   "backdrop": null,
+   "vote": 8.5,
+   "overview": null,
+   "genres": [
+    "Animazione",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2005,
+   "trailer": ""
+  }
  },
  "5988": {
   "id": 5988,
@@ -119491,7 +120125,22 @@
   "trailer": null,
   "malId": 4075,
   "anilistId": 4075,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 35446,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/pwTHdXgc9S1w0qGEapxhrGMAR77.jpg",
+   "backdrop": null,
+   "vote": 8.5,
+   "overview": null,
+   "genres": [
+    "Animazione",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2005,
+   "trailer": ""
+  }
  },
  "5989": {
   "id": 5989,
@@ -119744,7 +120393,22 @@
   "trailer": null,
   "malId": 1544,
   "anilistId": 1544,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 35446,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/pwTHdXgc9S1w0qGEapxhrGMAR77.jpg",
+   "backdrop": null,
+   "vote": 8.5,
+   "overview": null,
+   "genres": [
+    "Animazione",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2005,
+   "trailer": ""
+  }
  },
  "5991": {
   "id": 5991,
@@ -120145,7 +120809,22 @@
   "trailer": null,
   "malId": 1382,
   "anilistId": 1382,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 44616,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/hDZqRLSY7anpniplCAC0GzDFsZ6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/dLCglqxmAJX9cP1t5ZNLAXGgU1B.jpg",
+   "vote": 9.2,
+   "overview": null,
+   "genres": [
+    "Action & Adventure",
+    "Animazione"
+   ],
+   "year": 2000,
+   "trailer": ""
+  }
  },
  "5993": {
   "id": 5993,
@@ -120259,7 +120938,21 @@
   "trailer": null,
   "malId": 354,
   "anilistId": 354,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 34827,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/mMSeycVEk4pVm0NopfQkvMr5zat.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/veX5cQQdUYEHF5q3R1zT13GbHjE.jpg",
+   "vote": 5.3,
+   "overview": "Durante un attacco mostruoso alla città, cosa che accade abbastanza spesso, Silk e le sue due amiche cercano di avvicinarsi al mostro per avere una visuale migliore. Una scelta infelice del luogo da cui osservare porta UFO-Man, il gigantesco protettore della città, ad atterrare sulle ragazze, schiacciandole a morte. Dispiaciuto, UFO-Man attribuisce la loro morte al mostro e promette di riportare in vita Silk e le sue amiche prestando loro il suo potere, ma il problema è che ora devono diventare anche loro il protettore della città.",
+   "genres": [
+    "Animazione"
+   ],
+   "year": 2005,
+   "trailer": ""
+  }
  },
  "5994": {
   "id": 5994,
@@ -120617,7 +121310,21 @@
   "trailer": "https://www.youtube.com/watch?v=EkN4apus2gA",
   "malId": 27387,
   "anilistId": 21002,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 326620,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/1E7HFEEzMl8aIxxf35BFylq9cFW.jpg",
+   "backdrop": null,
+   "vote": 0.0,
+   "overview": null,
+   "genres": [
+    "Reality"
+   ],
+   "year": 2024,
+   "trailer": ""
+  }
  },
  "5997": {
   "id": 5997,
@@ -120735,7 +121442,22 @@
   "trailer": null,
   "malId": 3616,
   "anilistId": 3616,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 36360,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/cu4ZeUXnDMxwafMTB28tQvir0Nc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/vmpMO3TPBZwFtFtXIA6AZlqjLRc.jpg",
+   "vote": 6.2,
+   "overview": "Un giorno, la studentessa di liceo Naeka Fujiwara si ritrova a essere l'erede del prossimo futuro di una grande ricchezza. Ma con la potenziale ricchezza arrivano i cattivi determinati a rubarla, anche se questo significa prendere la vita di Naeka. Pertanto il suo nonno mega-ricco assume una cameriera muscolosa e simile a un commando per proteggere Naeka fino al suo diciottesimo compleanno, che è quando può ereditare legalmente la fortuna. Il suo nome è Kogarashi, o semplicemente Maid Guy!",
+   "genres": [
+    "Animazione",
+    "Commedia"
+   ],
+   "year": 2008,
+   "trailer": ""
+  }
  },
  "5998": {
   "id": 5998,
@@ -120865,6 +121587,21 @@
   "trailer": "https://www.youtube.com/watch?v=Ny7S349OI68",
   "malId": 8475,
   "anilistId": 8475,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 110852,
+   "type": "movie",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/2VQHoHYBjv0vuxtdTIBehyhkhhw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/68mT9gJW55tJAjGOK4rymk9mFaO.jpg",
+   "vote": 6.6,
+   "overview": null,
+   "genres": [
+    "Commedia",
+    "Dramma"
+   ],
+   "year": 2003,
+   "trailer": ""
+  }
  }
 }
