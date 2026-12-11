@@ -225,7 +225,8 @@
   "trailer": "https://www.youtube.com/watch?v=VAm1lc5Julc",
   "malId": 15933,
   "anilistId": 15933,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:20+0000"
  },
  "2003": {
   "id": 2003,
@@ -372,7 +373,8 @@
   "trailer": null,
   "malId": 4059,
   "anilistId": 4059,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:20+0000"
  },
  "2005": {
   "id": 2005,
@@ -427,7 +429,8 @@
   "trailer": "https://www.youtube.com/watch?v=T6TqdAkREJk",
   "malId": 37095,
   "anilistId": 101432,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:20+0000"
  },
  "2006": {
   "id": 2006,
@@ -482,7 +485,8 @@
   "trailer": "https://www.youtube.com/watch?v=T6TqdAkREJk",
   "malId": 37095,
   "anilistId": 101432,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:21+0000"
  },
  "2007": {
   "id": 2007,
@@ -592,7 +596,8 @@
   "trailer": "https://www.youtube.com/watch?v=UaZEknOT0HA",
   "malId": 72,
   "anilistId": 72,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:21+0000"
  },
  "2008": {
   "id": 2008,
@@ -815,7 +820,24 @@
   "trailer": "https://www.youtube.com/watch?v=l0UilZkwg9Y",
   "malId": 21167,
   "anilistId": 20506,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 60819,
+   "type": "tv",
+   "match": true,
+   "source": "title",
+   "poster": "https://image.tmdb.org/t/p/original/hywo9iVfcydKT9aYX6P34Qta7CY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/jWwvHG1To1MwyVVM2Jt0NxU51PY.jpg",
+   "vote": 7.2,
+   "overview": "Questo mondo ha attraversato molti tramonti e si sta lentamente avvicinando alla fine. All'interno di questo mondo, nei confini occidentali della \"Terra del Crepuscolo\", c'era una nazione che prosperava grazie al suo uso dell'alchimia.\n\nLì, per sopravvivere all'eventuale arrivo della \"Fine del Crepuscolo\", le persone hanno dedicato i loro sforzi per riscoprire e ricreare tecnologie alchemiche perdute.\n\nUno degli eroi è un giovane che ha fatto ricerche sull'alchimia a Central, l'altra una ragazza che vive in una piccola città di frontiera. Il nome di questa ragazza è Escha. Nel processo di usare la sua conoscenza dell'antica alchimia per aiutare gli altri, è stata assegnata al Dipartimento di Sviluppo. Il nome del giovane è Logy. Dopo aver appreso le più recenti tecniche alchemiche a Central, ha chiesto di essere trasferito in questa città a corto di personale.",
+   "genres": [
+    "Animazione",
+    "Sci-Fi & Fantasy",
+    "Commedia"
+   ],
+   "year": 2014,
+   "trailer": ""
+  }
  },
  "2010": {
   "id": 2010,
@@ -2019,7 +2041,8 @@
   "trailer": "https://www.youtube.com/watch?v=Iz8k-M-lbdA",
   "malId": 31598,
   "anilistId": 21674,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:22+0000"
  },
  "2021": {
   "id": 2021,
@@ -2275,7 +2298,8 @@
   "trailer": "https://www.youtube.com/watch?v=UXQraSkOOGs",
   "malId": 437,
   "anilistId": 437,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:22+0000"
  },
  "2025": {
   "id": 2025,
@@ -2652,7 +2676,8 @@
   "trailer": "https://www.youtube.com/watch?v=ij_p4Qy8_jo",
   "malId": 30384,
   "anilistId": 21113,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:22+0000"
  },
  "2028": {
   "id": 2028,
@@ -2767,7 +2792,8 @@
   "trailer": null,
   "malId": 31560,
   "anilistId": 21332,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:23+0000"
  },
  "2029": {
   "id": 2029,
@@ -3198,7 +3224,8 @@
   "trailer": null,
   "malId": 1642,
   "anilistId": 1642,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:23+0000"
  },
  "2031": {
   "id": 2031,
@@ -4719,7 +4746,8 @@
   "trailer": "https://www.youtube.com/watch?v=kEQ3tEGKUa0",
   "malId": 39049,
   "anilistId": 107294,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:23+0000"
  },
  "2042": {
   "id": 2042,
@@ -5834,7 +5862,8 @@
   "trailer": "https://www.youtube.com/watch?v=afN1XtfszYU",
   "malId": 37994,
   "anilistId": 102498,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:23+0000"
  },
  "2051": {
   "id": 2051,
@@ -6134,7 +6163,8 @@
   "trailer": null,
   "malId": 3467,
   "anilistId": 3467,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:24+0000"
  },
  "2053": {
   "id": 2053,
@@ -6248,7 +6278,8 @@
   "trailer": null,
   "malId": 6023,
   "anilistId": 6023,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:24+0000"
  },
  "2054": {
   "id": 2054,
@@ -6318,7 +6349,8 @@
   "trailer": null,
   "malId": 10928,
   "anilistId": 10928,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:24+0000"
  },
  "2055": {
   "id": 2055,
@@ -6428,7 +6460,8 @@
   "trailer": "https://www.youtube.com/watch?v=madW8iNue7c",
   "malId": 31890,
   "anilistId": 21440,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:25+0000"
  },
  "2056": {
   "id": 2056,
@@ -6621,7 +6654,8 @@
   "trailer": null,
   "malId": 524,
   "anilistId": 524,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:25+0000"
  },
  "2058": {
   "id": 2058,
@@ -6818,7 +6852,8 @@
   "trailer": null,
   "malId": 14685,
   "anilistId": 14685,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:25+0000"
  },
  "2060": {
   "id": 2060,
@@ -6933,7 +6968,8 @@
   "trailer": "https://www.youtube.com/watch?v=AaDjVWWBkmg",
   "malId": 73,
   "anilistId": 73,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:26+0000"
  },
  "2061": {
   "id": 2061,
@@ -7753,7 +7789,8 @@
   "trailer": null,
   "malId": 3972,
   "anilistId": 3972,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:26+0000"
  },
  "2062": {
   "id": 2062,
@@ -8649,7 +8686,8 @@
   "trailer": "https://www.youtube.com/watch?v=Nsqk9WLP0dw",
   "malId": 10721,
   "anilistId": 10721,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:26+0000"
  },
  "2070": {
   "id": 2070,
@@ -9070,7 +9108,8 @@
   "trailer": null,
   "malId": 38268,
   "anilistId": 104071,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:26+0000"
  },
  "2076": {
   "id": 2076,
@@ -9771,7 +9810,8 @@
   "trailer": "https://www.youtube.com/watch?v=HPQin-uuI9o",
   "malId": 39495,
   "anilistId": 108354,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:27+0000"
  },
  "2081": {
   "id": 2081,
@@ -10282,7 +10322,8 @@
   "trailer": null,
   "malId": 9441,
   "anilistId": 9441,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:27+0000"
  },
  "2086": {
   "id": 2086,
@@ -10345,7 +10386,8 @@
   "trailer": null,
   "malId": 1042,
   "anilistId": 1042,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:27+0000"
  },
  "2087": {
   "id": 2087,
@@ -11209,7 +11251,8 @@
   "trailer": null,
   "malId": 12673,
   "anilistId": 12673,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:28+0000"
  },
  "2095": {
   "id": 2095,
@@ -11273,7 +11316,8 @@
   "trailer": null,
   "malId": 17875,
   "anilistId": 17875,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:28+0000"
  },
  "2096": {
   "id": 2096,
@@ -11689,7 +11733,8 @@
   "trailer": "https://www.youtube.com/watch?v=_N-BnjZnJWk",
   "malId": 38422,
   "anilistId": 104307,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:28+0000"
  },
  "2100": {
   "id": 2100,
@@ -12142,7 +12187,8 @@
   "trailer": null,
   "malId": null,
   "anilistId": 104243,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:29+0000"
  },
  "2104": {
   "id": 2104,
@@ -12348,7 +12394,8 @@
   "trailer": null,
   "malId": 21009,
   "anilistId": 20522,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:29+0000"
  },
  "2106": {
   "id": 2106,
@@ -12451,7 +12498,8 @@
   "trailer": "https://www.youtube.com/watch?v=2CQkLZVLTvc",
   "malId": 39570,
   "anilistId": 108581,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:29+0000"
  },
  "2107": {
   "id": 2107,
@@ -13993,7 +14041,8 @@
   "trailer": "https://www.youtube.com/watch?v=KMe4UYXNOmg",
   "malId": 31098,
   "anilistId": 21241,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:29+0000"
  },
  "2119": {
   "id": 2119,
@@ -14056,7 +14105,8 @@
   "trailer": null,
   "malId": 741,
   "anilistId": 741,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:30+0000"
  },
  "2120": {
   "id": 2120,
@@ -14692,7 +14742,25 @@
   "trailer": "https://www.youtube.com/watch?v=GwQXCqud3g8",
   "malId": 39576,
   "anilistId": 108623,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 631132,
+   "type": "movie",
+   "match": true,
+   "source": "title",
+   "poster": "https://image.tmdb.org/t/p/original/yuPWl2YTrSgVNpiTe5SEMBw13cj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/ySHlkHDbXztjdjRJ0pZN7FXRnaW.jpg",
+   "vote": 7.281,
+   "overview": "Goblin Slayer e il suo gruppo si dirigono verso le montagne innevate a nord dopo aver ricevuto la richiesta dalla Sword Maiden di trovare qualsiasi informazione sul Noble Fencer che è scomparso dopo aver lasciato per uccidere alcuni goblin. Un piccolo villaggio viene attaccato, incontrano una misteriosa cappella e qualcosa su come si comportano questi goblin infastidisce l'assassino di Goblin. Per salvare il Noble Fencer catturato, il Goblin Slayer e il suo gruppo si dirigono verso un'antica fortezza ricoperta di neve per affrontare un potente nemico e un'orda di goblin!",
+   "genres": [
+    "Animazione",
+    "Avventura",
+    "Azione",
+    "Fantasy"
+   ],
+   "year": 2020,
+   "trailer": ""
+  }
  },
  "2126": {
   "id": 2126,
@@ -16015,7 +16083,8 @@
   "trailer": null,
   "malId": 31521,
   "anilistId": 21405,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:30+0000"
  },
  "2133": {
   "id": 2133,
@@ -16125,7 +16194,8 @@
   "trailer": null,
   "malId": 4021,
   "anilistId": 4021,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:31+0000"
  },
  "2134": {
   "id": 2134,
@@ -16631,7 +16701,8 @@
   "trailer": null,
   "malId": 846,
   "anilistId": 846,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:31+0000"
  },
  "2137": {
   "id": 2137,
@@ -18708,7 +18779,8 @@
   "trailer": "https://www.youtube.com/watch?v=1cHHtUvWtWA",
   "malId": 22507,
   "anilistId": 19613,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:31+0000"
  },
  "2151": {
   "id": 2151,
@@ -19690,7 +19762,8 @@
   "trailer": null,
   "malId": 5231,
   "anilistId": 5231,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:31+0000"
  },
  "2156": {
   "id": 2156,
@@ -20069,7 +20142,8 @@
   "trailer": null,
   "malId": null,
   "anilistId": null,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:32+0000"
  },
  "2161": {
   "id": 2161,
@@ -20132,7 +20206,8 @@
   "trailer": null,
   "malId": 821,
   "anilistId": 821,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:32+0000"
  },
  "2162": {
   "id": 2162,
@@ -20195,7 +20270,8 @@
   "trailer": null,
   "malId": 3931,
   "anilistId": 3931,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:32+0000"
  },
  "2163": {
   "id": 2163,
@@ -20258,7 +20334,8 @@
   "trailer": null,
   "malId": 5228,
   "anilistId": 5228,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:33+0000"
  },
  "2164": {
   "id": 2164,
@@ -20543,7 +20620,8 @@
   "trailer": "https://www.youtube.com/watch?v=RIj1JRQeGFg",
   "malId": 10507,
   "anilistId": 10507,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:33+0000"
  },
  "2165": {
   "id": 2165,
@@ -20978,7 +21056,8 @@
   "trailer": null,
   "malId": 13261,
   "anilistId": 13261,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:33+0000"
  },
  "2167": {
   "id": 2167,
@@ -21243,7 +21322,8 @@
   "trailer": "https://www.youtube.com/watch?v=j37oRR6chPw",
   "malId": 18097,
   "anilistId": 18097,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:34+0000"
  },
  "2168": {
   "id": 2168,
@@ -21515,7 +21595,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/detective-conan.sebIq",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:20:12+0000",
+  "enrichedAt": "2026-12-11T17:04:55+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "08 Gennaio 1996",
@@ -27356,7 +27436,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 10237975,
+  "views": 10238166,
   "plot": "Shinichi Kudo è un liceale di sedici anni (diciassette nel corso della serie) e, nonostante la giovane età, è un abilissimo investigatore che spesso collabora con la polizia risolvendo casi molto complicati. Grande fan di Sherlock Holmes sogna di emularne le gesta e di diventare «l’Holmes del nuovo millennio». Un giorno, recatosi con l’amica d’infanzia Ran Mori a Tropical Land, un parco divertimenti, assiste in prima persona ad un sanguinoso caso di omicidio sulle montagne russe riuscendo, poco dopo, a risolverlo ed a smascherare il colpevole. Prima di tornare a casa, assiste ad uno scambio di una ingente somma di denaro tra due uomini; uno di loro è membro di una misteriosa organizzazione criminale ed è vestito completamente di nero. Preso da ciò che stava accadendo davanti ai suoi occhi, Shinichi non si accorge dell’arrivo alle sue spalle di un altro affiliato e finisce col venire scoperto e catturato; essendo un testimone scomodo, i due uomini decidono di ucciderlo somministrandogli una sostanza chiamata APTX4869. Il farmaco, tuttavia, ha un effetto ben diverso sul giovane: lo ringiovanisce di dieci anni.",
   "trailer": null,
   "malId": 235,
@@ -27737,7 +27817,8 @@
   "trailer": "https://www.youtube.com/watch?v=rUpEl-nQ360",
   "malId": 39597,
   "anilistId": 108759,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:34+0000"
  },
  "2173": {
   "id": 2173,
@@ -27864,7 +27945,8 @@
   "trailer": null,
   "malId": 39592,
   "anilistId": 108039,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:34+0000"
  },
  "2174": {
   "id": 2174,
@@ -27990,7 +28072,8 @@
   "trailer": "https://www.youtube.com/watch?v=3MkZ2oEGYlg",
   "malId": 37618,
   "anilistId": 101973,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:35+0000"
  },
  "2175": {
   "id": 2175,
@@ -28169,7 +28252,8 @@
   "trailer": "https://www.youtube.com/watch?v=oA7fQRdcFgU",
   "malId": 36936,
   "anilistId": 100749,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:35+0000"
  },
  "2177": {
   "id": 2177,
@@ -28224,7 +28308,8 @@
   "trailer": "https://www.youtube.com/watch?v=sl89-kF75FI",
   "malId": 36990,
   "anilistId": 98779,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:35+0000"
  },
  "2179": {
   "id": 2179,
@@ -28279,7 +28364,8 @@
   "trailer": null,
   "malId": 37596,
   "anilistId": 104200,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:35+0000"
  },
  "2180": {
   "id": 2180,
@@ -28405,7 +28491,8 @@
   "trailer": "https://www.youtube.com/watch?v=FYIUVr7URFI",
   "malId": 37799,
   "anilistId": 102351,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:36+0000"
  },
  "2181": {
   "id": 2181,
@@ -28460,7 +28547,8 @@
   "trailer": null,
   "malId": 819,
   "anilistId": 819,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:36+0000"
  },
  "2182": {
   "id": 2182,
@@ -29111,7 +29199,8 @@
   "trailer": null,
   "malId": 2971,
   "anilistId": 2971,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:36+0000"
  },
  "2187": {
   "id": 2187,
@@ -29178,7 +29267,8 @@
   "trailer": null,
   "malId": 18661,
   "anilistId": 18661,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:37+0000"
  },
  "2188": {
   "id": 2188,
@@ -29357,7 +29447,8 @@
   "trailer": "https://www.youtube.com/watch?v=lUXxCjftz80",
   "malId": 38985,
   "anilistId": 107012,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:37+0000"
  },
  "2190": {
   "id": 2190,
@@ -29416,7 +29507,8 @@
   "trailer": "https://www.youtube.com/watch?v=QYMBF4yNOLM",
   "malId": 37981,
   "anilistId": 103221,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:37+0000"
  },
  "2191": {
   "id": 2191,
@@ -29677,7 +29769,8 @@
   "trailer": null,
   "malId": 16866,
   "anilistId": 16866,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:38+0000"
  },
  "2193": {
   "id": 2193,
@@ -29728,7 +29821,8 @@
   "trailer": null,
   "malId": 39257,
   "anilistId": 107943,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:38+0000"
  },
  "2194": {
   "id": 2194,
@@ -30625,7 +30719,8 @@
   "trailer": "https://www.youtube.com/watch?v=NJadE80gnjM",
   "malId": 33839,
   "anilistId": 21569,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:38+0000"
  },
  "2200": {
   "id": 2200,
@@ -30736,7 +30831,8 @@
   "trailer": "https://www.youtube.com/watch?v=hk6t6wsGa3c",
   "malId": 39567,
   "anilistId": 108554,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:38+0000"
  },
  "2201": {
   "id": 2201,
@@ -30783,7 +30879,8 @@
   "trailer": "https://www.youtube.com/watch?v=xhBQyCoE-dg",
   "malId": 39569,
   "anilistId": 108577,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:39+0000"
  },
  "2202": {
   "id": 2202,
@@ -30893,7 +30990,25 @@
   "trailer": "https://www.youtube.com/watch?v=mS0aIJ5Yq1g",
   "malId": 38656,
   "anilistId": 105190,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 85942,
+   "type": "tv",
+   "match": true,
+   "source": "title",
+   "poster": "https://image.tmdb.org/t/p/original/g7stqGU4WYUXyRon46NoNlN3mAY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/2kbBfr1ZGuMETCMf3cC8O5sBlKA.jpg",
+   "vote": 7.505,
+   "overview": "Sudou Kaname, un normale studente delle superiori, riceve un'e-mail di invito a provare una misteriosa app chiamata \"Darwin's Game\". Kaname, all'avvio dell'app, viene coinvolto in un gioco in cui i giocatori si combattono tra loro usando superpoteri chiamati Sigils. Senza conoscere il motivo di tutto ciò, Kaname può sopravvivere a furiose battaglie contro i potenti giocatori che lo attaccano?",
+   "genres": [
+    "Animazione",
+    "Mistero",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2020,
+   "trailer": ""
+  }
  },
  "2203": {
   "id": 2203,
@@ -31272,7 +31387,8 @@
   "trailer": null,
   "malId": 6794,
   "anilistId": 6794,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:39+0000"
  },
  "2206": {
   "id": 2206,
@@ -31331,7 +31447,8 @@
   "trailer": "https://www.youtube.com/watch?v=RzSpDgiF5y8",
   "malId": 16662,
   "anilistId": 16662,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:40+0000"
  },
  "2207": {
   "id": 2207,
@@ -31770,7 +31887,8 @@
   "trailer": "https://www.youtube.com/watch?v=shoWFRnNoWw",
   "malId": 38816,
   "anilistId": 106240,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:40+0000"
  },
  "2213": {
   "id": 2213,
@@ -32412,7 +32530,8 @@
   "trailer": "https://www.youtube.com/watch?v=salxFmfOl0k",
   "malId": 39531,
   "anilistId": 108450,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:40+0000"
  },
  "2218": {
   "id": 2218,
@@ -34115,7 +34234,8 @@
   "trailer": null,
   "malId": 3483,
   "anilistId": 3483,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:41+0000"
  },
  "2229": {
   "id": 2229,
@@ -34178,7 +34298,8 @@
   "trailer": null,
   "malId": 2459,
   "anilistId": 2459,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:41+0000"
  },
  "2230": {
   "id": 2230,
@@ -34533,7 +34654,8 @@
   "trailer": "https://www.youtube.com/watch?v=TO6HMci0gVY",
   "malId": 20815,
   "anilistId": 20684,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:41+0000"
  },
  "2235": {
   "id": 2235,
@@ -34597,7 +34719,8 @@
   "trailer": null,
   "malId": 8063,
   "anilistId": 8063,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:41+0000"
  },
  "2236": {
   "id": 2236,
@@ -35480,7 +35603,8 @@
   "trailer": null,
   "malId": 250,
   "anilistId": 250,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:42+0000"
  },
  "2238": {
   "id": 2238,
@@ -36131,7 +36255,8 @@
   "trailer": "https://www.youtube.com/watch?v=9nzpk_Br6yo",
   "malId": 10029,
   "anilistId": 10029,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:42+0000"
  },
  "2242": {
   "id": 2242,
@@ -36344,7 +36469,8 @@
   "trailer": "https://www.youtube.com/watch?v=pg278L_T62k",
   "malId": 30458,
   "anilistId": 21132,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:42+0000"
  },
  "2244": {
   "id": 2244,
@@ -36411,7 +36537,8 @@
   "trailer": "https://www.youtube.com/watch?v=POKCMT3b2_I",
   "malId": 31297,
   "anilistId": 21326,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:43+0000"
  },
  "2245": {
   "id": 2245,
@@ -36549,7 +36676,8 @@
   "trailer": null,
   "malId": 365,
   "anilistId": 365,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:43+0000"
  },
  "2247": {
   "id": 2247,
@@ -36780,7 +36908,8 @@
   "trailer": "https://www.youtube.com/watch?v=ph2u12qGZBE",
   "malId": 1601,
   "anilistId": 1601,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:43+0000"
  },
  "2249": {
   "id": 2249,
@@ -36910,7 +37039,8 @@
   "trailer": "https://www.youtube.com/watch?v=KrY1JiNYVKM",
   "malId": 2267,
   "anilistId": 2267,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:44+0000"
  },
  "2251": {
   "id": 2251,
@@ -37054,7 +37184,8 @@
   "trailer": null,
   "malId": 1838,
   "anilistId": 1838,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:44+0000"
  },
  "2254": {
   "id": 2254,
@@ -37234,7 +37365,8 @@
   "trailer": "https://www.youtube.com/watch?v=ggPPyOmomDk",
   "malId": 5681,
   "anilistId": 5681,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:44+0000"
  },
  "2256": {
   "id": 2256,
@@ -37285,7 +37417,8 @@
   "trailer": null,
   "malId": 2220,
   "anilistId": 2220,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:44+0000"
  },
  "2257": {
   "id": 2257,
@@ -37551,7 +37684,8 @@
   "trailer": "https://www.youtube.com/watch?v=8ykEy-yPBFc",
   "malId": 513,
   "anilistId": 513,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:45+0000"
  },
  "2259": {
   "id": 2259,
@@ -37602,7 +37736,8 @@
   "trailer": "https://www.youtube.com/watch?v=CsR3KVgBzSM",
   "malId": 2890,
   "anilistId": 2890,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:45+0000"
  },
  "2260": {
   "id": 2260,
@@ -37657,7 +37792,8 @@
   "trailer": "https://www.youtube.com/watch?v=92a7Hj0ijLs",
   "malId": 523,
   "anilistId": 523,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:45+0000"
  },
  "2261": {
   "id": 2261,
@@ -38450,7 +38586,8 @@
   "trailer": "https://www.youtube.com/watch?v=MCBjBrM1AOE",
   "malId": 39539,
   "anilistId": 108478,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:46+0000"
  },
  "2266": {
   "id": 2266,
@@ -39601,7 +39738,8 @@
   "trailer": null,
   "malId": 16273,
   "anilistId": 16273,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:46+0000"
  },
  "2275": {
   "id": 2275,
@@ -40223,7 +40361,8 @@
   "trailer": "https://www.youtube.com/watch?v=ZJEv4d2TYQ4",
   "malId": 392,
   "anilistId": 392,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:46+0000"
  },
  "2276": {
   "id": 2276,
@@ -40274,7 +40413,8 @@
   "trailer": "https://www.youtube.com/watch?v=_5nfwQ9OWXY",
   "malId": 759,
   "anilistId": 759,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:47+0000"
  },
  "2277": {
   "id": 2277,
@@ -40790,7 +40930,8 @@
   "trailer": "https://www.youtube.com/watch?v=cUnebWeMhf8",
   "malId": 6634,
   "anilistId": 6634,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:47+0000"
  },
  "2280": {
   "id": 2280,
@@ -40985,7 +41126,8 @@
   "trailer": "https://www.youtube.com/watch?v=AkIPG8JR-wc",
   "malId": 9745,
   "anilistId": 9745,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:47+0000"
  },
  "2282": {
   "id": 2282,
@@ -41269,7 +41411,8 @@
   "trailer": "https://www.youtube.com/watch?v=pEX3tUb2sQo",
   "malId": 530,
   "anilistId": 530,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:48+0000"
  },
  "2283": {
   "id": 2283,
@@ -41533,7 +41676,8 @@
   "trailer": "https://www.youtube.com/watch?v=mKV6I31WL6c",
   "malId": 740,
   "anilistId": 740,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:48+0000"
  },
  "2284": {
   "id": 2284,
@@ -41777,7 +41921,8 @@
   "trailer": null,
   "malId": 532,
   "anilistId": 532,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:48+0000"
  },
  "2285": {
   "id": 2285,
@@ -42026,7 +42171,8 @@
   "trailer": null,
   "malId": 1239,
   "anilistId": 1239,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:48+0000"
  },
  "2286": {
   "id": 2286,
@@ -42262,7 +42408,8 @@
   "trailer": null,
   "malId": 996,
   "anilistId": 996,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:49+0000"
  },
  "2287": {
   "id": 2287,
@@ -42459,7 +42606,8 @@
   "trailer": "https://www.youtube.com/watch?v=0pVkiod6V0U",
   "malId": 585,
   "anilistId": 585,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:49+0000"
  },
  "2289": {
   "id": 2289,
@@ -42522,7 +42670,8 @@
   "trailer": "https://www.youtube.com/watch?v=b3X0ZSWKOFs",
   "malId": 433,
   "anilistId": 433,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:49+0000"
  },
  "2290": {
   "id": 2290,
@@ -42717,7 +42866,8 @@
   "trailer": "https://www.youtube.com/watch?v=4bG17OYs-GA",
   "malId": 512,
   "anilistId": 512,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:50+0000"
  },
  "2292": {
   "id": 2292,
@@ -42924,7 +43074,8 @@
   "trailer": null,
   "malId": 33,
   "anilistId": 33,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:50+0000"
  },
  "2293": {
   "id": 2293,
@@ -42983,7 +43134,8 @@
   "trailer": null,
   "malId": 21781,
   "anilistId": 20943,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:50+0000"
  },
  "2294": {
   "id": 2294,
@@ -43846,7 +43998,8 @@
   "trailer": "https://www.youtube.com/watch?v=bjnLpR_jdQo",
   "malId": 210,
   "anilistId": 210,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:51+0000"
  },
  "2295": {
   "id": 2295,
@@ -43897,7 +44050,8 @@
   "trailer": "https://www.youtube.com/watch?v=p93ArHyvzLw",
   "malId": 10389,
   "anilistId": 10389,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:51+0000"
  },
  "2296": {
   "id": 2296,
@@ -45078,7 +45232,8 @@
   "trailer": null,
   "malId": 6702,
   "anilistId": 6702,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:51+0000"
  },
  "2299": {
   "id": 2299,
@@ -45283,7 +45438,8 @@
   "trailer": null,
   "malId": 16023,
   "anilistId": 16023,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:52+0000"
  },
  "2301": {
   "id": 2301,
@@ -45907,7 +46063,8 @@
   "trailer": "https://www.youtube.com/watch?v=AfY5GXiXUlc",
   "malId": 24469,
   "anilistId": 20685,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:52+0000"
  },
  "2307": {
   "id": 2307,
@@ -46197,7 +46354,8 @@
   "trailer": null,
   "malId": 4715,
   "anilistId": 4715,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:52+0000"
  },
  "2310": {
   "id": 2310,
@@ -46291,7 +46449,8 @@
   "trailer": "https://www.youtube.com/watch?v=zN9gcAgn9u0",
   "malId": 11285,
   "anilistId": 11285,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:52+0000"
  },
  "2311": {
   "id": 2311,
@@ -46942,7 +47101,8 @@
   "trailer": null,
   "malId": 1804,
   "anilistId": 1804,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:53+0000"
  },
  "2317": {
   "id": 2317,
@@ -47001,7 +47161,8 @@
   "trailer": null,
   "malId": 33524,
   "anilistId": 21862,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:53+0000"
  },
  "2318": {
   "id": 2318,
@@ -50077,7 +50238,8 @@
   "trailer": null,
   "malId": 2580,
   "anilistId": 2580,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:53+0000"
  },
  "2333": {
   "id": 2333,
@@ -50191,7 +50353,8 @@
   "trailer": null,
   "malId": 1688,
   "anilistId": 1688,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:54+0000"
  },
  "2334": {
   "id": 2334,
@@ -51163,7 +51326,8 @@
   "trailer": null,
   "malId": 39826,
   "anilistId": 109945,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:54+0000"
  },
  "2339": {
   "id": 2339,
@@ -52657,7 +52821,8 @@
   "trailer": null,
   "malId": 7870,
   "anilistId": 7870,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:54+0000"
  },
  "2347": {
   "id": 2347,
@@ -53702,7 +53867,8 @@
   "trailer": null,
   "malId": 609,
   "anilistId": 609,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:55+0000"
  },
  "2351": {
   "id": 2351,
@@ -54094,7 +54260,8 @@
   "trailer": null,
   "malId": 444,
   "anilistId": 444,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:55+0000"
  },
  "2354": {
   "id": 2354,
@@ -54173,7 +54340,8 @@
   "trailer": null,
   "malId": 1729,
   "anilistId": 1729,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:55+0000"
  },
  "2355": {
   "id": 2355,
@@ -54529,7 +54697,8 @@
   "trailer": null,
   "malId": 245,
   "anilistId": 245,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:55+0000"
  },
  "2357": {
   "id": 2357,
@@ -54639,7 +54808,8 @@
   "trailer": "https://www.youtube.com/watch?v=_2D3O945Aw8",
   "malId": 28283,
   "anilistId": 20944,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:56+0000"
  },
  "2358": {
   "id": 2358,
@@ -54694,7 +54864,8 @@
   "trailer": "https://www.youtube.com/watch?v=tnXFwJQorqU",
   "malId": 21497,
   "anilistId": 20540,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:56+0000"
  },
  "2359": {
   "id": 2359,
@@ -55956,7 +56127,8 @@
   "trailer": null,
   "malId": 12753,
   "anilistId": 12753,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:56+0000"
  },
  "2366": {
   "id": 2366,
@@ -56135,7 +56307,8 @@
   "trailer": null,
   "malId": 15651,
   "anilistId": 15651,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:57+0000"
  },
  "2367": {
   "id": 2367,
@@ -56231,7 +56404,8 @@
   "trailer": "https://www.youtube.com/watch?v=pvkriLuyFdw",
   "malId": 36904,
   "anilistId": 101571,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:57+0000"
  },
  "2368": {
   "id": 2368,
@@ -56282,7 +56456,8 @@
   "trailer": null,
   "malId": 38815,
   "anilistId": 106494,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:57+0000"
  },
  "2369": {
   "id": 2369,
@@ -56593,7 +56768,8 @@
   "trailer": "https://www.youtube.com/watch?v=mYWpTOBl3Ic",
   "malId": 732,
   "anilistId": 732,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:58+0000"
  },
  "2372": {
   "id": 2372,
@@ -56664,7 +56840,8 @@
   "trailer": "https://www.youtube.com/watch?v=7nSwPGiD8xw",
   "malId": 543,
   "anilistId": 543,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:58+0000"
  },
  "2373": {
   "id": 2373,
@@ -57128,7 +57305,8 @@
   "trailer": null,
   "malId": 22537,
   "anilistId": 20669,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:58+0000"
  },
  "2376": {
   "id": 2376,
@@ -57247,7 +57425,8 @@
   "trailer": null,
   "malId": 31994,
   "anilistId": 21473,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:58+0000"
  },
  "2377": {
   "id": 2377,
@@ -57366,7 +57545,8 @@
   "trailer": null,
   "malId": 34467,
   "anilistId": 97890,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:59+0000"
  },
  "2378": {
   "id": 2378,
@@ -57485,7 +57665,8 @@
   "trailer": null,
   "malId": 35714,
   "anilistId": 98978,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:59+0000"
  },
  "2379": {
   "id": 2379,
@@ -57604,7 +57785,8 @@
   "trailer": null,
   "malId": 37893,
   "anilistId": 101743,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:08:59+0000"
  },
  "2380": {
   "id": 2380,
@@ -57723,7 +57905,8 @@
   "trailer": null,
   "malId": 39836,
   "anilistId": 109603,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:00+0000"
  },
  "2381": {
   "id": 2381,
@@ -57778,7 +57961,8 @@
   "trailer": null,
   "malId": 38999,
   "anilistId": 107138,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:00+0000"
  },
  "2382": {
   "id": 2382,
@@ -58488,7 +58672,8 @@
   "trailer": "https://www.youtube.com/watch?v=VpYMunHzfws",
   "malId": 1470,
   "anilistId": 1470,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:00+0000"
  },
  "2386": {
   "id": 2386,
@@ -58857,7 +59042,8 @@
   "trailer": null,
   "malId": 1471,
   "anilistId": 1471,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:01+0000"
  },
  "2389": {
   "id": 2389,
@@ -58920,7 +59106,8 @@
   "trailer": "https://www.youtube.com/watch?v=pA89N98u_oY",
   "malId": 38720,
   "anilistId": 105655,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:01+0000"
  },
  "2390": {
   "id": 2390,
@@ -59257,7 +59444,8 @@
   "trailer": null,
   "malId": 3593,
   "anilistId": 3593,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:01+0000"
  },
  "2393": {
   "id": 2393,
@@ -60146,7 +60334,8 @@
   "trailer": "https://www.youtube.com/watch?v=DL9Aypey9QY",
   "malId": 14173,
   "anilistId": 14173,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:01+0000"
  },
  "2402": {
   "id": 2402,
@@ -60519,7 +60708,8 @@
   "trailer": "https://www.youtube.com/watch?v=kwBcyUGXI2s",
   "malId": 256,
   "anilistId": 256,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:02+0000"
  },
  "2405": {
   "id": 2405,
@@ -60711,7 +60901,8 @@
   "trailer": "https://www.youtube.com/watch?v=KA_JwkKBtL8",
   "malId": 145,
   "anilistId": 145,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:02+0000"
  },
  "2406": {
   "id": 2406,
@@ -61199,7 +61390,8 @@
   "trailer": null,
   "malId": 34866,
   "anilistId": 98231,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:02+0000"
  },
  "2408": {
   "id": 2408,
@@ -62713,7 +62905,24 @@
   "trailer": null,
   "malId": 9969,
   "anilistId": 9969,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 57041,
+   "type": "tv",
+   "match": true,
+   "source": "title",
+   "poster": "https://image.tmdb.org/t/p/original/3BO0H9fXEuQ2f6fuFjxTPpSrhTN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/3gVl0IvJMbhOnAvH9V0Q1Y1HnXE.jpg",
+   "vote": 8.1,
+   "overview": "In un futuro non molto lontano la razza aliena degli Amanto è discesa sulla Terra e ha vietato l'uso delle spade, segnando il declino dei samurai. Nella città giapponese di Edo solo Gintoki Sakata è riuscito a mantenere l'anima del samurai e fa da maestro al bonario Shinpachi. Nel disperato tentativo di sbarcare il lunario, Gintoki, Shinpachi e Kagura gestiscono l'Agenzia Tuttofare.",
+   "genres": [
+    "Animazione",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2006,
+   "trailer": "https://www.youtube.com/watch?v=oTAX6vcukqQ"
+  }
  },
  "2412": {
   "id": 2412,
@@ -63433,7 +63642,8 @@
   "trailer": "https://www.youtube.com/watch?v=6PzsvG5GYmY",
   "malId": 37436,
   "anilistId": 102835,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:03+0000"
  },
  "2416": {
   "id": 2416,
@@ -64500,7 +64710,8 @@
   "trailer": null,
   "malId": 18849,
   "anilistId": 18849,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:03+0000"
  },
  "2425": {
   "id": 2425,
@@ -64567,7 +64778,8 @@
   "trailer": null,
   "malId": 20651,
   "anilistId": 20478,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:04+0000"
  },
  "2426": {
   "id": 2426,
@@ -64652,7 +64864,8 @@
   "trailer": null,
   "malId": 15729,
   "anilistId": 15729,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:04+0000"
  },
  "2427": {
   "id": 2427,
@@ -64774,7 +64987,8 @@
   "trailer": "https://www.youtube.com/watch?v=v2xJDuM9ZDM",
   "malId": 34933,
   "anilistId": 98314,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:04+0000"
  },
  "2428": {
   "id": 2428,
@@ -65122,7 +65336,8 @@
   "trailer": "https://www.youtube.com/watch?v=wyRe8jpZXwU",
   "malId": 39811,
   "anilistId": 109562,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:05+0000"
  },
  "2433": {
   "id": 2433,
@@ -65241,7 +65456,8 @@
   "trailer": "https://www.youtube.com/watch?v=VdjmAF5dYjU",
   "malId": 38889,
   "anilistId": 108891,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:05+0000"
  },
  "2434": {
   "id": 2434,
@@ -65440,7 +65656,8 @@
   "trailer": null,
   "malId": 39819,
   "anilistId": 109492,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:05+0000"
  },
  "2436": {
   "id": 2436,
@@ -66401,7 +66618,8 @@
   "trailer": "https://www.youtube.com/watch?v=tZCQhVrEv8k",
   "malId": 31327,
   "anilistId": 21691,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:06+0000"
  },
  "2445": {
   "id": 2445,
@@ -66519,7 +66737,8 @@
   "trailer": null,
   "malId": 37975,
   "anilistId": 103049,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:06+0000"
  },
  "2446": {
   "id": 2446,
@@ -67032,7 +67251,8 @@
   "trailer": "https://www.youtube.com/watch?v=8fCIcho7N4k",
   "malId": 37086,
   "anilistId": 100876,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:06+0000"
  },
  "2450": {
   "id": 2450,
@@ -67296,7 +67516,8 @@
   "trailer": "https://www.youtube.com/watch?v=XRZvxqPO9sE",
   "malId": 38735,
   "anilistId": 105807,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:06+0000"
  },
  "2452": {
   "id": 2452,
@@ -68286,7 +68507,8 @@
   "trailer": "https://www.youtube.com/watch?v=gEAX9uKLnSI",
   "malId": 37985,
   "anilistId": 105200,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:07+0000"
  },
  "2461": {
   "id": 2461,
@@ -68474,7 +68696,8 @@
   "trailer": "https://www.youtube.com/watch?v=8XR5l70WsrI",
   "malId": 57,
   "anilistId": 57,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:07+0000"
  },
  "2462": {
   "id": 2462,
@@ -69196,7 +69419,8 @@
   "trailer": null,
   "malId": 32993,
   "anilistId": 21737,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:07+0000"
  },
  "2469": {
   "id": 2469,
@@ -69436,7 +69660,8 @@
   "trailer": "https://www.youtube.com/watch?v=CiqZUdyrwBk",
   "malId": 31804,
   "anilistId": 21423,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:08+0000"
  },
  "2471": {
   "id": 2471,
@@ -69634,7 +69859,8 @@
   "trailer": null,
   "malId": 10547,
   "anilistId": 10547,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:08+0000"
  },
  "2473": {
   "id": 2473,
@@ -71507,7 +71733,8 @@
   "trailer": "https://www.youtube.com/watch?v=OLAAl4ZUB_o",
   "malId": 42632,
   "anilistId": 102425,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:08+0000"
  },
  "2487": {
   "id": 2487,
@@ -71607,7 +71834,8 @@
   "trailer": null,
   "malId": 38715,
   "anilistId": 108041,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:08+0000"
  },
  "2488": {
   "id": 2488,
@@ -72234,7 +72462,8 @@
   "trailer": "https://www.youtube.com/watch?v=NraaWUZxWZw",
   "malId": 477,
   "anilistId": 477,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:09+0000"
  },
  "2493": {
   "id": 2493,
@@ -72461,7 +72690,8 @@
   "trailer": null,
   "malId": 9693,
   "anilistId": 9693,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:09+0000"
  },
  "2495": {
   "id": 2495,
@@ -72729,7 +72959,8 @@
   "trailer": null,
   "malId": 40176,
   "anilistId": 110738,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:09+0000"
  },
  "2499": {
   "id": 2499,
@@ -73698,7 +73929,8 @@
   "trailer": null,
   "malId": 3137,
   "anilistId": 3137,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:10+0000"
  },
  "2504": {
   "id": 2504,
@@ -74493,7 +74725,8 @@
   "trailer": null,
   "malId": 552,
   "anilistId": 552,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:10+0000"
  },
  "2508": {
   "id": 2508,
@@ -74809,7 +75042,8 @@
   "trailer": null,
   "malId": 1313,
   "anilistId": 1313,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:10+0000"
  },
  "2509": {
   "id": 2509,
@@ -75126,7 +75360,8 @@
   "trailer": null,
   "malId": 874,
   "anilistId": 874,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:11+0000"
  },
  "2510": {
   "id": 2510,
@@ -75442,7 +75677,8 @@
   "trailer": null,
   "malId": 1132,
   "anilistId": 1132,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:11+0000"
  },
  "2511": {
   "id": 2511,
@@ -76225,7 +76461,24 @@
   "trailer": null,
   "malId": 34034,
   "anilistId": 97634,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 60572,
+   "type": "tv",
+   "match": false,
+   "source": "title",
+   "poster": "https://image.tmdb.org/t/p/original/uoBwsiZNyOFDBh9WdDhpxc2JERM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/yYpQV25I7XB6S0POJOScPjxYWV5.jpg",
+   "vote": 7.988,
+   "overview": "A Biancavilla, un ragazzino di nome Ash Ketchum sogna di iniziare un'epica avventura nel mondo dei Pokémon. Ash sta per ricevere un Pokémon dall'esperto locale, il Professor Oak, ma il giorno dell'appuntamento il ragazzino si sveglia tardi e quando arriva scopre che tutti i Pokémon sono già stati assegnati, a eccezione di un Pikachu dalla testa dura.",
+   "genres": [
+    "Animazione",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 1997,
+   "trailer": ""
+  }
  },
  "2512": {
   "id": 2512,
@@ -76751,7 +77004,8 @@
   "trailer": "https://www.youtube.com/watch?v=YTieVZU2rx0",
   "malId": 8624,
   "anilistId": 8624,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:11+0000"
  },
  "2514": {
   "id": 2514,
@@ -76933,7 +77187,8 @@
   "trailer": null,
   "malId": 10444,
   "anilistId": 10444,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:12+0000"
  },
  "2515": {
   "id": 2515,
@@ -77120,7 +77375,8 @@
   "trailer": null,
   "malId": 11385,
   "anilistId": 11385,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:12+0000"
  },
  "2516": {
   "id": 2516,
@@ -77598,7 +77854,8 @@
   "trailer": null,
   "malId": 22125,
   "anilistId": 20603,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:12+0000"
  },
  "2519": {
   "id": 2519,
@@ -77657,7 +77914,8 @@
   "trailer": null,
   "malId": 16916,
   "anilistId": 16916,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:13+0000"
  },
  "2520": {
   "id": 2520,
@@ -77716,7 +77974,8 @@
   "trailer": "https://www.youtube.com/watch?v=h9WOHL4N0e4",
   "malId": 31051,
   "anilistId": 21235,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:13+0000"
  },
  "2521": {
   "id": 2521,
@@ -77775,7 +78034,8 @@
   "trailer": null,
   "malId": 19669,
   "anilistId": 19669,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:13+0000"
  },
  "2522": {
   "id": 2522,
@@ -79005,7 +79265,8 @@
   "trailer": null,
   "malId": 719,
   "anilistId": 719,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:14+0000"
  },
  "2535": {
   "id": 2535,
@@ -79115,7 +79376,8 @@
   "trailer": null,
   "malId": 36544,
   "anilistId": 101876,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:14+0000"
  },
  "2536": {
   "id": 2536,
@@ -79638,7 +79900,8 @@
   "trailer": null,
   "malId": 30237,
   "anilistId": 21299,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:14+0000"
  },
  "2540": {
   "id": 2540,
@@ -79714,7 +79977,8 @@
   "trailer": null,
   "malId": 9362,
   "anilistId": 9362,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:15+0000"
  },
  "2541": {
   "id": 2541,
@@ -80852,7 +81116,8 @@
   "trailer": null,
   "malId": 1022,
   "anilistId": 1022,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:15+0000"
  },
  "2551": {
   "id": 2551,
@@ -81394,7 +81659,8 @@
   "trailer": "https://www.youtube.com/watch?v=PTA3CrlimgU",
   "malId": 19671,
   "anilistId": 19671,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:15+0000"
  },
  "2555": {
   "id": 2555,
@@ -81512,7 +81778,8 @@
   "trailer": "https://www.youtube.com/watch?v=6Zxg8Hs7O0o",
   "malId": 31417,
   "anilistId": 21293,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:15+0000"
  },
  "2556": {
   "id": 2556,
@@ -81630,7 +81897,8 @@
   "trailer": "https://www.youtube.com/watch?v=mZ7FLenzWsQ",
   "malId": 27727,
   "anilistId": 20877,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:16+0000"
  },
  "2557": {
   "id": 2557,
@@ -82194,7 +82462,8 @@
   "trailer": "https://www.youtube.com/watch?v=EEAmHlgY_AY",
   "malId": 1486,
   "anilistId": 1486,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:16+0000"
  },
  "2558": {
   "id": 2558,
@@ -82395,7 +82664,8 @@
   "trailer": null,
   "malId": 34277,
   "anilistId": 97637,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:16+0000"
  },
  "2561": {
   "id": 2561,
@@ -82925,7 +83195,8 @@
   "trailer": "https://www.youtube.com/watch?v=RB-2Hjj_eEg",
   "malId": 6675,
   "anilistId": 6675,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:17+0000"
  },
  "2564": {
   "id": 2564,
@@ -83316,7 +83587,8 @@
   "trailer": null,
   "malId": 36125,
   "anilistId": 100619,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:17+0000"
  },
  "2567": {
   "id": 2567,
@@ -83363,7 +83635,8 @@
   "trailer": null,
   "malId": 39989,
   "anilistId": 110228,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:17+0000"
  },
  "2568": {
   "id": 2568,
@@ -83540,7 +83813,8 @@
   "trailer": "https://www.youtube.com/watch?v=rTYjLocNI6g",
   "malId": 40254,
   "anilistId": 111001,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:18+0000"
  },
  "2570": {
   "id": 2570,
@@ -83817,7 +84091,8 @@
   "trailer": "https://www.youtube.com/watch?v=AgUDAN_6nOE",
   "malId": 36474,
   "anilistId": 100182,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:18+0000"
  },
  "2572": {
   "id": 2572,
@@ -83872,7 +84147,8 @@
   "trailer": null,
   "malId": 40102,
   "anilistId": 110445,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:18+0000"
  },
  "2573": {
   "id": 2573,
@@ -84369,7 +84645,24 @@
   "trailer": null,
   "malId": 40083,
   "anilistId": 111729,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 86034,
+   "type": "tv",
+   "match": false,
+   "source": "title",
+   "poster": "https://image.tmdb.org/t/p/original/3vwcB2MtQA1VZMCljCRSrDzNzdj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/fWzHIkoTCnt4oBwHK1g5ljekit0.jpg",
+   "vote": 8.363,
+   "overview": "La vita ordinaria del 17enne otaku Hajime Nagumo viene sconvolta quando lui e i suoi compagni di classe vengono convocati in un mondo fantastico e incaricati di salvare l'umanità. Mentre i suoi compagni di classe sono dotati di impressionanti abilità utili in combattimento, Hajime viene sminuito per aver ottenuto solo un'abilità di trasmutazione inferiore che manca di qualsiasi potere offensivo reale. Durante una spedizione nel Grande Labirinto di Orcus, Hajime viene tradito da uno dei suoi compagni di classe, facendolo precipitare sul fondo di un abisso. Anche se sopravvive alla caduta, Hajime si trova di fronte a mostri minacciosi e disgrazie che lo fanno precipitare in un incubo lugubre. Disperato, decide di combattere per la sua sopravvivenza!",
+   "genres": [
+    "Animazione",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2019,
+   "trailer": ""
+  }
  },
  "2581": {
   "id": 2581,
@@ -84428,7 +84721,8 @@
   "trailer": null,
   "malId": 39689,
   "anilistId": 113924,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:19+0000"
  },
  "2582": {
   "id": 2582,
@@ -84978,7 +85272,8 @@
   "trailer": "https://www.youtube.com/watch?v=kleb6Uh_vUc",
   "malId": 40059,
   "anilistId": 110355,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:19+0000"
  },
  "2587": {
   "id": 2587,
@@ -86287,7 +86582,8 @@
   "trailer": "https://www.youtube.com/watch?v=AODnWIirajU",
   "malId": 38790,
   "anilistId": 106479,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:20+0000"
  },
  "2596": {
   "id": 2596,
@@ -88206,7 +88502,8 @@
   "trailer": "https://www.youtube.com/watch?v=aUAJsXRSqyE",
   "malId": 38663,
   "anilistId": 109586,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:20+0000"
  },
  "2613": {
   "id": 2613,
@@ -88462,7 +88759,8 @@
   "trailer": null,
   "malId": 39884,
   "anilistId": 111909,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:20+0000"
  },
  "2616": {
   "id": 2616,
@@ -88715,7 +89013,8 @@
   "trailer": null,
   "malId": 1472,
   "anilistId": 1472,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:20+0000"
  },
  "2618": {
   "id": 2618,
@@ -88834,7 +89133,8 @@
   "trailer": null,
   "malId": 1473,
   "anilistId": 1473,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:21+0000"
  },
  "2619": {
   "id": 2619,
@@ -88893,7 +89193,8 @@
   "trailer": null,
   "malId": 1474,
   "anilistId": 1474,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:21+0000"
  },
  "2620": {
   "id": 2620,
@@ -88952,7 +89253,8 @@
   "trailer": null,
   "malId": 1475,
   "anilistId": 1475,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:21+0000"
  },
  "2621": {
   "id": 2621,
@@ -89011,7 +89313,8 @@
   "trailer": null,
   "malId": 1477,
   "anilistId": 1477,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:22+0000"
  },
  "2622": {
   "id": 2622,
@@ -89203,7 +89506,8 @@
   "trailer": "https://www.youtube.com/watch?v=QjbpevxJdM8",
   "malId": 3655,
   "anilistId": 3655,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:22+0000"
  },
  "2623": {
   "id": 2623,
@@ -89302,7 +89606,8 @@
   "trailer": null,
   "malId": 40154,
   "anilistId": 110686,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:22+0000"
  },
  "2624": {
   "id": 2624,
@@ -89361,7 +89666,26 @@
   "trailer": "https://www.youtube.com/watch?v=AMr5pXzpvP0",
   "malId": 25537,
   "anilistId": 20791,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 283984,
+   "type": "movie",
+   "match": true,
+   "source": "title",
+   "poster": "https://image.tmdb.org/t/p/original/qr1LvM7tC2NhdxcfYw5S7DDzSTA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/xfZ2u86Tui0aTKcPYcKGStzxWZv.jpg",
+   "vote": 7.5,
+   "overview": "La route Heaven's Feel, oltre ad essere l'ultima, è anche la più complessa del gioco, in quanto copre la maggior parte della mitologia e dei retroscena della Guerra, rivelando molte informazioni importanti assenti nei due scenari precedenti. La trama si focalizza sui Master, Shirō, Rin, Sakura ed Illya, su come si relazionano tra di loro e con il Graal stesso. È anche considerata come il \"lato oscuro\" della trama di Fate/stay night, a causa di alcuni accenni di suspense e di orrore. Il suo tema è \"la frizione tra la realtà e l'ideale\" mentre l'eroina principale, nonché interesse amoroso di Shirō, è Matō Sakura.",
+   "genres": [
+    "Azione",
+    "Animazione",
+    "Dramma",
+    "Fantasy",
+    "Romance"
+   ],
+   "year": 2017,
+   "trailer": ""
+  }
  },
  "2625": {
   "id": 2625,
@@ -89420,7 +89744,26 @@
   "trailer": "https://www.youtube.com/watch?v=NhJQDAIwQVc",
   "malId": 33049,
   "anilistId": 21718,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 390634,
+   "type": "movie",
+   "match": true,
+   "source": "title",
+   "poster": "https://image.tmdb.org/t/p/original/n0otz0RAemsjC1JJKyvB29pQTNA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/Amvdexp1W0uqqSEkWlYjM9nDJfa.jpg",
+   "vote": 7.078,
+   "overview": "Shiro approfondisce il suo rapporto con Sakura mentre continua a combattere la Guerra del Santo Graal, sebbene non sia più un Master.",
+   "genres": [
+    "Animazione",
+    "Azione",
+    "Fantasy",
+    "Dramma",
+    "Romance"
+   ],
+   "year": 2019,
+   "trailer": ""
+  }
  },
  "2626": {
   "id": 2626,
@@ -90297,7 +90640,8 @@
   "trailer": null,
   "malId": 33024,
   "anilistId": 21752,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:23+0000"
  },
  "2633": {
   "id": 2633,
@@ -90532,7 +90876,8 @@
   "trailer": null,
   "malId": 40312,
   "anilistId": 111947,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:24+0000"
  },
  "2636": {
   "id": 2636,
@@ -90746,7 +91091,8 @@
   "trailer": null,
   "malId": 6882,
   "anilistId": 6882,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:24+0000"
  },
  "2638": {
   "id": 2638,
@@ -91501,7 +91847,8 @@
   "trailer": null,
   "malId": 26063,
   "anilistId": 4082,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:24+0000"
  },
  "2644": {
   "id": 2644,
@@ -91574,7 +91921,8 @@
   "trailer": "https://www.youtube.com/watch?v=_8k2MZ1xB9M",
   "malId": 9159,
   "anilistId": 9159,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:24+0000"
  },
  "2645": {
   "id": 2645,
@@ -91762,7 +92110,8 @@
   "trailer": null,
   "malId": 2164,
   "anilistId": 2164,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:25+0000"
  },
  "2646": {
   "id": 2646,
@@ -91821,7 +92170,26 @@
   "trailer": "https://www.youtube.com/watch?v=KlJIMiZfxCY",
   "malId": 33050,
   "anilistId": 21719,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 390635,
+   "type": "movie",
+   "match": true,
+   "source": "title",
+   "poster": "https://image.tmdb.org/t/p/original/fHzr7WpXzSaXy7UGp7apYfQF2Vl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/tLfQZkB4yBlO1h5WMIFLJgHYcZD.jpg",
+   "vote": 7.74,
+   "overview": "Maghi e Spiriti Eroici combattono e si affrontano nella Guerra del Santo Graal, al fine di ottenere la coppa onnipotente in grado di esaudire qualsiasi desiderio. Si tratta di una guerra distorta, dove una ragazza di nome Sakura Matou annega nell'oscurità a causa dei peccati commessi, e un ragazzo di nome Shirou Emiya si lancia nella furiosa battaglia per proteggere la ragazza che ama e fermare la Guerra.",
+   "genres": [
+    "Animazione",
+    "Romance",
+    "Fantasy",
+    "Azione",
+    "Dramma"
+   ],
+   "year": 2020,
+   "trailer": "https://www.youtube.com/watch?v=zL-2io6iqMo"
+  }
  },
  "2647": {
   "id": 2647,
@@ -92165,7 +92533,8 @@
   "trailer": "https://www.youtube.com/watch?v=raeEGnX3ReA",
   "malId": 33950,
   "anilistId": 87528,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:25+0000"
  },
  "2651": {
   "id": 2651,
@@ -92283,7 +92652,8 @@
   "trailer": null,
   "malId": 886,
   "anilistId": 886,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:26+0000"
  },
  "2652": {
   "id": 2652,
@@ -92473,7 +92843,8 @@
   "trailer": null,
   "malId": 31675,
   "anilistId": 107263,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:26+0000"
  },
  "2654": {
   "id": 2654,
@@ -92524,7 +92895,8 @@
   "trailer": null,
   "malId": 25303,
   "anilistId": 20884,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:26+0000"
  },
  "2655": {
   "id": 2655,
@@ -92579,7 +92951,8 @@
   "trailer": null,
   "malId": 35806,
   "anilistId": 21348,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:27+0000"
  },
  "2656": {
   "id": 2656,
@@ -93116,7 +93489,8 @@
   "trailer": "https://www.youtube.com/watch?v=Gp-H_YOcYTM",
   "malId": 597,
   "anilistId": 597,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:27+0000"
  },
  "2662": {
   "id": 2662,
@@ -93231,7 +93605,8 @@
   "trailer": "https://www.youtube.com/watch?v=qHvR-O6ntOA",
   "malId": 19855,
   "anilistId": 19855,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:27+0000"
  },
  "2663": {
   "id": 2663,
@@ -93474,7 +93849,8 @@
   "trailer": "https://www.youtube.com/watch?v=o1h2CwENxis",
   "malId": 13335,
   "anilistId": 13335,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:28+0000"
  },
  "2665": {
   "id": 2665,
@@ -93537,7 +93913,8 @@
   "trailer": null,
   "malId": 1637,
   "anilistId": 1637,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:28+0000"
  },
  "2666": {
   "id": 2666,
@@ -93691,7 +94068,8 @@
   "trailer": null,
   "malId": 9062,
   "anilistId": 9062,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:28+0000"
  },
  "2668": {
   "id": 2668,
@@ -93746,7 +94124,8 @@
   "trailer": null,
   "malId": 10067,
   "anilistId": 10067,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:28+0000"
  },
  "2669": {
   "id": 2669,
@@ -93805,7 +94184,8 @@
   "trailer": null,
   "malId": 7739,
   "anilistId": 7739,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:29+0000"
  },
  "2670": {
   "id": 2670,
@@ -94316,7 +94696,8 @@
   "trailer": null,
   "malId": 124,
   "anilistId": 124,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:29+0000"
  },
  "2673": {
   "id": 2673,
@@ -94951,7 +95332,8 @@
   "trailer": "https://www.youtube.com/watch?v=1rYz88Fi-j8",
   "malId": 40269,
   "anilistId": 111048,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:29+0000"
  },
  "2677": {
   "id": 2677,
@@ -95047,7 +95429,8 @@
   "trailer": "https://www.youtube.com/watch?v=5TdSebmJJUM",
   "malId": 39705,
   "anilistId": 108945,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:30+0000"
  },
  "2679": {
   "id": 2679,
@@ -95149,7 +95532,24 @@
   "trailer": "https://www.youtube.com/watch?v=7Rjk3Q3-mZ4",
   "malId": 39184,
   "anilistId": 107651,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 96860,
+   "type": "tv",
+   "match": true,
+   "source": "title",
+   "poster": "https://image.tmdb.org/t/p/original/2QROy0rSIv3bbtPid79vagE6zBl.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/1RwbwBhEk1mj0Ov5brt2UcxJIKb.jpg",
+   "vote": 6.4,
+   "overview": "Una compagnia teatrale è costituita da quattro gruppi di giovani attori ed ognuno di essi porta il nome di una stagione. Condotti dalla loro manager, figlia di un esperto impresario caduto in disgrazia, i ragazzi sapranno ravvivare la compagnia teatrale e, migliorando di giorno in giorno la propria recitazione, conquisteranno la fama.",
+   "genres": [
+    "Animazione",
+    "Dramma",
+    "Commedia"
+   ],
+   "year": 2020,
+   "trailer": ""
+  }
  },
  "2680": {
   "id": 2680,
@@ -96611,7 +97011,8 @@
   "trailer": null,
   "malId": 527,
   "anilistId": 527,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:30+0000"
  },
  "2682": {
   "id": 2682,
@@ -97822,7 +98223,8 @@
   "trailer": null,
   "malId": 1564,
   "anilistId": 1564,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:31+0000"
  },
  "2684": {
   "id": 2684,
@@ -98007,7 +98409,8 @@
   "trailer": null,
   "malId": 37711,
   "anilistId": 101501,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:31+0000"
  },
  "2686": {
   "id": 2686,
@@ -98705,7 +99108,8 @@
   "trailer": "https://www.youtube.com/watch?v=fY_vRm7xOzg",
   "malId": 34544,
   "anilistId": 97918,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:31+0000"
  },
  "2691": {
   "id": 2691,
@@ -99870,7 +100274,8 @@
   "trailer": null,
   "malId": 1565,
   "anilistId": 1565,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:32+0000"
  },
  "2694": {
   "id": 2694,
@@ -100048,7 +100453,8 @@
   "trailer": null,
   "malId": 25517,
   "anilistId": 20790,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:32+0000"
  },
  "2695": {
   "id": 2695,
@@ -100219,7 +100625,8 @@
   "trailer": "https://www.youtube.com/watch?v=VJhIshF_daw",
   "malId": 1562,
   "anilistId": 1562,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:32+0000"
  },
  "2696": {
   "id": 2696,
@@ -100280,7 +100687,8 @@
   "trailer": null,
   "malId": 37341,
   "anilistId": 101206,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:32+0000"
  },
  "2697": {
   "id": 2697,
@@ -100765,7 +101173,8 @@
   "trailer": null,
   "malId": 5978,
   "anilistId": 5978,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:33+0000"
  },
  "2701": {
   "id": 2701,
@@ -101420,7 +101829,8 @@
   "trailer": null,
   "malId": 39959,
   "anilistId": 110088,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:33+0000"
  },
  "2706": {
   "id": 2706,
@@ -101817,7 +102227,8 @@
   "trailer": "https://www.youtube.com/watch?v=x2wIub86shk",
   "malId": 39651,
   "anilistId": 109819,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:33+0000"
  },
  "2709": {
   "id": 2709,
@@ -102062,7 +102473,8 @@
   "trailer": "https://www.youtube.com/watch?v=08Jxzj3YSAc",
   "malId": 40228,
   "anilistId": 110881,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:34+0000"
  },
  "2711": {
   "id": 2711,
@@ -102129,7 +102541,8 @@
   "trailer": null,
   "malId": 33181,
   "anilistId": 21775,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:34+0000"
  },
  "2712": {
   "id": 2712,
@@ -102400,7 +102813,8 @@
   "trailer": "https://www.youtube.com/watch?v=IzfiI1jIGi8",
   "malId": 329,
   "anilistId": 329,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:34+0000"
  },
  "2714": {
   "id": 2714,
@@ -102518,7 +102932,8 @@
   "trailer": "https://www.youtube.com/watch?v=jhshVVHxgIA",
   "malId": 19775,
   "anilistId": 19775,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:34+0000"
  },
  "2715": {
   "id": 2715,
@@ -102767,7 +103182,8 @@
   "trailer": "https://www.youtube.com/watch?v=wj5-pxmqdbk",
   "malId": 24893,
   "anilistId": 20762,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:35+0000"
  },
  "2717": {
   "id": 2717,
@@ -102910,7 +103326,8 @@
   "trailer": null,
   "malId": 40489,
   "anilistId": null,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:35+0000"
  },
  "2719": {
   "id": 2719,
@@ -103088,7 +103505,8 @@
   "trailer": "https://www.youtube.com/watch?v=CBak9m0bcB0",
   "malId": 37435,
   "anilistId": 101281,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:35+0000"
  },
  "2720": {
   "id": 2720,
@@ -103139,7 +103557,8 @@
   "trailer": null,
   "malId": 10638,
   "anilistId": 10638,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:36+0000"
  },
  "2721": {
   "id": 2721,
@@ -103465,7 +103884,8 @@
   "trailer": "https://www.youtube.com/watch?v=a4VkLBHiPjo",
   "malId": 40507,
   "anilistId": 112323,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:36+0000"
  },
  "2723": {
   "id": 2723,
@@ -103687,7 +104107,8 @@
   "trailer": null,
   "malId": 37029,
   "anilistId": 100852,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:36+0000"
  },
  "2725": {
   "id": 2725,
@@ -104637,7 +105058,8 @@
   "trailer": "https://www.youtube.com/watch?v=Asx0p5uCn4U",
   "malId": 34480,
   "anilistId": 98702,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:37+0000"
  },
  "2734": {
   "id": 2734,
@@ -104827,7 +105249,8 @@
   "trailer": null,
   "malId": 1813,
   "anilistId": 1813,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:37+0000"
  },
  "2736": {
   "id": 2736,
@@ -105007,7 +105430,8 @@
   "trailer": null,
   "malId": 7882,
   "anilistId": 7882,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:37+0000"
  },
  "2738": {
   "id": 2738,
@@ -105062,7 +105486,8 @@
   "trailer": null,
   "malId": 19159,
   "anilistId": 19159,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:38+0000"
  },
  "2739": {
   "id": 2739,
@@ -105670,7 +106095,8 @@
   "trailer": null,
   "malId": 9107,
   "anilistId": 9107,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:38+0000"
  },
  "2741": {
   "id": 2741,
@@ -105848,7 +106274,8 @@
   "trailer": null,
   "malId": 14093,
   "anilistId": 14093,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:38+0000"
  },
  "2742": {
   "id": 2742,
@@ -105976,7 +106403,8 @@
   "trailer": "https://www.youtube.com/watch?v=ocyMCx550Ts",
   "malId": 17115,
   "anilistId": 17115,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:39+0000"
  },
  "2743": {
   "id": 2743,
@@ -106134,7 +106562,8 @@
   "trailer": null,
   "malId": 17873,
   "anilistId": 17873,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:39+0000"
  },
  "2744": {
   "id": 2744,
@@ -106657,7 +107086,8 @@
   "trailer": "https://www.youtube.com/watch?v=hIXdyRpuSLc",
   "malId": 19291,
   "anilistId": 19291,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:39+0000"
  },
  "2745": {
   "id": 2745,
@@ -106950,7 +107380,8 @@
   "trailer": "https://www.youtube.com/watch?v=JeyVL5FCCM8",
   "malId": 31592,
   "anilistId": 21356,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:39+0000"
  },
  "2746": {
   "id": 2746,
@@ -107114,7 +107545,8 @@
   "trailer": null,
   "malId": 2363,
   "anilistId": 2363,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:40+0000"
  },
  "2747": {
   "id": 2747,
@@ -107266,7 +107698,8 @@
   "trailer": null,
   "malId": 2592,
   "anilistId": 2592,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:40+0000"
  },
  "2749": {
   "id": 2749,
@@ -107331,7 +107764,8 @@
   "trailer": "https://www.youtube.com/watch?v=XN2yaoypaPs",
   "malId": 34513,
   "anilistId": 97910,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:40+0000"
  },
  "2750": {
   "id": 2750,
@@ -107616,7 +108050,8 @@
   "trailer": null,
   "malId": 1119,
   "anilistId": 1119,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:41+0000"
  },
  "2753": {
   "id": 2753,
@@ -109580,7 +110015,8 @@
   "trailer": null,
   "malId": 6736,
   "anilistId": 6736,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:41+0000"
  },
  "2777": {
   "id": 2777,
@@ -109771,7 +110207,8 @@
   "trailer": null,
   "malId": 3354,
   "anilistId": 3354,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:41+0000"
  },
  "2779": {
   "id": 2779,
@@ -109831,7 +110268,8 @@
   "trailer": null,
   "malId": 34125,
   "anilistId": 97667,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:42+0000"
  },
  "2781": {
   "id": 2781,
@@ -109882,7 +110320,8 @@
   "trailer": null,
   "malId": 38667,
   "anilistId": 105245,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:42+0000"
  },
  "2782": {
   "id": 2782,
@@ -109952,7 +110391,8 @@
   "trailer": "https://www.youtube.com/watch?v=6-DOKaDoMao",
   "malId": 39728,
   "anilistId": 109217,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:42+0000"
  },
  "2783": {
   "id": 2783,
@@ -111145,7 +111585,8 @@
   "trailer": null,
   "malId": 18397,
   "anilistId": 18397,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:42+0000"
  },
  "2793": {
   "id": 2793,
@@ -111694,7 +112135,8 @@
   "trailer": null,
   "malId": 33746,
   "anilistId": 21886,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:43+0000"
  },
  "2796": {
   "id": 2796,
@@ -111780,7 +112222,8 @@
   "trailer": null,
   "malId": 44,
   "anilistId": 44,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:43+0000"
  },
  "2797": {
   "id": 2797,
@@ -111848,7 +112291,8 @@
   "trailer": null,
   "malId": 401,
   "anilistId": 401,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:43+0000"
  },
  "2798": {
   "id": 2798,
@@ -112171,7 +112615,8 @@
   "trailer": null,
   "malId": 4765,
   "anilistId": 4765,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:44+0000"
  },
  "2801": {
   "id": 2801,
@@ -112297,7 +112742,8 @@
   "trailer": null,
   "malId": 425,
   "anilistId": 425,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:44+0000"
  },
  "2803": {
   "id": 2803,
@@ -112646,7 +113092,8 @@
   "trailer": "https://www.youtube.com/watch?v=2JzfDcMtDLw",
   "malId": 522,
   "anilistId": 522,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:44+0000"
  },
  "2807": {
   "id": 2807,
@@ -113695,7 +114142,8 @@
   "trailer": "https://www.youtube.com/watch?v=RJCiRrd-lXE",
   "malId": 4087,
   "anilistId": 4087,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:45+0000"
  },
  "2813": {
   "id": 2813,
@@ -114275,7 +114723,8 @@
   "trailer": null,
   "malId": 2472,
   "anilistId": 2472,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:45+0000"
  },
  "2819": {
   "id": 2819,
@@ -114353,7 +114802,8 @@
   "trailer": null,
   "malId": 1731,
   "anilistId": 1731,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:45+0000"
  },
  "2820": {
   "id": 2820,
@@ -114431,7 +114881,8 @@
   "trailer": "https://www.youtube.com/watch?v=EuhNlkDbX9w",
   "malId": 5306,
   "anilistId": 5306,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:46+0000"
  },
  "2821": {
   "id": 2821,
@@ -114493,7 +114944,8 @@
   "trailer": null,
   "malId": 8909,
   "anilistId": 8909,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:46+0000"
  },
  "2822": {
   "id": 2822,
@@ -114566,7 +115018,8 @@
   "trailer": "https://www.youtube.com/watch?v=EAlucRkmPHg",
   "malId": 8995,
   "anilistId": 8995,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:46+0000"
  },
  "2823": {
   "id": 2823,
@@ -115723,7 +116176,8 @@
   "trailer": null,
   "malId": 559,
   "anilistId": 559,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:46+0000"
  },
  "2830": {
   "id": 2830,
@@ -115876,7 +116330,8 @@
   "trailer": null,
   "malId": 5288,
   "anilistId": 5288,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:47+0000"
  },
  "2832": {
   "id": 2832,
@@ -115947,7 +116402,8 @@
   "trailer": "https://www.youtube.com/watch?v=awEC-aLDzjs",
   "malId": 416,
   "anilistId": 416,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:47+0000"
  },
  "2833": {
   "id": 2833,
@@ -116555,7 +117011,8 @@
   "trailer": null,
   "malId": 1285,
   "anilistId": 1285,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:47+0000"
  },
  "2838": {
   "id": 2838,
@@ -116614,7 +117071,8 @@
   "trailer": null,
   "malId": 1286,
   "anilistId": 1286,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:48+0000"
  },
  "2839": {
   "id": 2839,
@@ -116670,7 +117128,8 @@
   "trailer": null,
   "malId": 5955,
   "anilistId": 5955,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:48+0000"
  },
  "2840": {
   "id": 2840,
@@ -116726,7 +117185,8 @@
   "trailer": null,
   "malId": 10249,
   "anilistId": 10249,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:48+0000"
  },
  "2841": {
   "id": 2841,
@@ -117028,7 +117488,8 @@
   "trailer": null,
   "malId": 689,
   "anilistId": 689,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:49+0000"
  },
  "2844": {
   "id": 2844,
@@ -117890,7 +118351,8 @@
   "trailer": "https://www.youtube.com/watch?v=QeNKubtJB1A",
   "malId": 80,
   "anilistId": 80,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:49+0000"
  },
  "2849": {
   "id": 2849,
@@ -118199,7 +118661,8 @@
   "trailer": "https://www.youtube.com/watch?v=s3RhVF34ug0",
   "malId": 2142,
   "anilistId": 2142,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:49+0000"
  },
  "2850": {
   "id": 2850,
@@ -118508,7 +118971,8 @@
   "trailer": "https://www.youtube.com/watch?v=fEm7lyc7D4o",
   "malId": 4197,
   "anilistId": 4197,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:49+0000"
  },
  "2851": {
   "id": 2851,
@@ -118575,7 +119039,8 @@
   "trailer": "https://www.youtube.com/watch?v=UfK1Htx0vrQ",
   "malId": 13119,
   "anilistId": 13119,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:50+0000"
  },
  "2852": {
   "id": 2852,
@@ -120015,7 +120480,8 @@
   "trailer": "https://www.youtube.com/watch?v=ikzZhyrRRuw",
   "malId": 33797,
   "anilistId": 21894,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:50+0000"
  },
  "2858": {
   "id": 2858,
@@ -120924,7 +121390,8 @@
   "trailer": null,
   "malId": 95,
   "anilistId": 95,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:50+0000"
  },
  "2862": {
   "id": 2862,
@@ -121204,7 +121671,8 @@
   "trailer": null,
   "malId": 12411,
   "anilistId": 12411,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:51+0000"
  },
  "2865": {
   "id": 2865,
@@ -122388,7 +122856,8 @@
   "trailer": null,
   "malId": 2298,
   "anilistId": 2298,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:51+0000"
  },
  "2873": {
   "id": 2873,
@@ -122784,7 +123253,8 @@
   "trailer": null,
   "malId": 1241,
   "anilistId": 1241,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:51+0000"
  },
  "2875": {
   "id": 2875,
@@ -123176,7 +123646,8 @@
   "trailer": "https://www.youtube.com/watch?v=xW2ABXyl_jc",
   "malId": 3927,
   "anilistId": 3927,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:52+0000"
  },
  "2877": {
   "id": 2877,
@@ -123774,7 +124245,8 @@
   "trailer": null,
   "malId": 2683,
   "anilistId": 2683,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:52+0000"
  },
  "2881": {
   "id": 2881,
@@ -124158,7 +124630,8 @@
   "trailer": null,
   "malId": 17655,
   "anilistId": 17655,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:52+0000"
  },
  "2883": {
   "id": 2883,
@@ -124711,7 +125184,8 @@
   "trailer": "https://www.youtube.com/watch?v=ciS3fDqT1Vw",
   "malId": 12431,
   "anilistId": 12431,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:52+0000"
  },
  "2884": {
   "id": 2884,
@@ -125152,7 +125626,8 @@
   "trailer": "https://www.youtube.com/watch?v=8fJyxcqiVEg",
   "malId": 30533,
   "anilistId": 21814,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:53+0000"
  },
  "2887": {
   "id": 2887,
@@ -125803,7 +126278,8 @@
   "trailer": "https://www.youtube.com/watch?v=dyyjRZjRspc",
   "malId": 34391,
   "anilistId": 97853,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:53+0000"
  },
  "2892": {
   "id": 2892,
@@ -126243,7 +126719,8 @@
   "trailer": null,
   "malId": 4232,
   "anilistId": 4232,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:53+0000"
  },
  "2897": {
   "id": 2897,
@@ -126290,7 +126767,8 @@
   "trailer": null,
   "malId": 35814,
   "anilistId": 100469,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:54+0000"
  },
  "2898": {
   "id": 2898,
@@ -127237,7 +127715,8 @@
   "trailer": null,
   "malId": 37704,
   "anilistId": 101499,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:54+0000"
  },
  "2901": {
   "id": 2901,
@@ -127292,7 +127771,8 @@
   "trailer": null,
   "malId": 39334,
   "anilistId": null,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:54+0000"
  },
  "2902": {
   "id": 2902,
@@ -127353,7 +127833,8 @@
   "trailer": "https://www.youtube.com/watch?v=cDn424Kc8MY",
   "malId": 37916,
   "anilistId": 103237,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:54+0000"
  },
  "2903": {
   "id": 2903,
@@ -127441,7 +127922,8 @@
   "trailer": null,
   "malId": 21415,
   "anilistId": 20451,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:55+0000"
  },
  "2904": {
   "id": 2904,
@@ -127803,7 +128285,8 @@
   "trailer": "https://www.youtube.com/watch?v=tLANwQLLDTc",
   "malId": 38201,
   "anilistId": 104213,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:55+0000"
  },
  "2907": {
   "id": 2907,
@@ -127862,7 +128345,8 @@
   "trailer": "https://www.youtube.com/watch?v=sFhHlws4QGI",
   "malId": 34152,
   "anilistId": 98153,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:55+0000"
  },
  "2908": {
   "id": 2908,
@@ -127969,7 +128453,8 @@
   "trailer": null,
   "malId": 38669,
   "anilistId": 105244,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:56+0000"
  },
  "2909": {
   "id": 2909,
@@ -128427,7 +128912,8 @@
   "trailer": null,
   "malId": null,
   "anilistId": null,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:56+0000"
  },
  "2913": {
   "id": 2913,
@@ -128533,7 +129019,8 @@
   "trailer": null,
   "malId": null,
   "anilistId": null,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:56+0000"
  },
  "2914": {
   "id": 2914,
@@ -128639,7 +129126,8 @@
   "trailer": null,
   "malId": null,
   "anilistId": null,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:57+0000"
  },
  "2915": {
   "id": 2915,
@@ -128755,7 +129243,8 @@
   "trailer": null,
   "malId": null,
   "anilistId": null,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:57+0000"
  },
  "2916": {
   "id": 2916,
@@ -128866,7 +129355,8 @@
   "trailer": null,
   "malId": null,
   "anilistId": null,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:57+0000"
  },
  "2917": {
   "id": 2917,
@@ -128977,7 +129467,8 @@
   "trailer": null,
   "malId": null,
   "anilistId": null,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:57+0000"
  },
  "2918": {
   "id": 2918,
@@ -129173,7 +129664,8 @@
   "trailer": null,
   "malId": 40167,
   "anilistId": 111144,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:58+0000"
  },
  "2920": {
   "id": 2920,
@@ -129934,7 +130426,8 @@
   "trailer": "https://www.youtube.com/watch?v=jScsK1WEGKQ",
   "malId": 40746,
   "anilistId": 113417,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:58+0000"
  },
  "2926": {
   "id": 2926,
@@ -130122,7 +130615,8 @@
   "trailer": null,
   "malId": 37044,
   "anilistId": 103022,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:58+0000"
  },
  "2928": {
   "id": 2928,
@@ -130253,7 +130747,8 @@
   "trailer": "https://www.youtube.com/watch?v=MONVPR1dnRQ",
   "malId": 36098,
   "anilistId": 99750,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:59+0000"
  },
  "2930": {
   "id": 2930,
@@ -131066,7 +131561,8 @@
   "trailer": "https://www.youtube.com/watch?v=5V4SQVBpnnU",
   "malId": 40776,
   "anilistId": 113538,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:59+0000"
  },
  "2939": {
   "id": 2939,
@@ -131183,7 +131679,8 @@
   "trailer": "https://www.youtube.com/watch?v=C27bHIDFU9Q",
   "malId": 40540,
   "anilistId": 114308,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:09:59+0000"
  },
  "2940": {
   "id": 2940,
@@ -132795,7 +133292,8 @@
   "trailer": null,
   "malId": 2402,
   "anilistId": 2402,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:00+0000"
  },
  "2950": {
   "id": 2950,
@@ -133558,7 +134056,8 @@
   "trailer": "https://www.youtube.com/watch?v=uQwW3bIh12c",
   "malId": 28607,
   "anilistId": 20962,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:00+0000"
  },
  "2958": {
   "id": 2958,
@@ -133632,7 +134131,8 @@
   "trailer": "https://www.youtube.com/watch?v=RESFhT5k9dg",
   "malId": 837,
   "anilistId": 837,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:00+0000"
  },
  "2959": {
   "id": 2959,
@@ -133691,7 +134191,8 @@
   "trailer": null,
   "malId": 4078,
   "anilistId": 4078,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:00+0000"
  },
  "2960": {
   "id": 2960,
@@ -133940,7 +134441,8 @@
   "trailer": null,
   "malId": 4903,
   "anilistId": 4903,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:01+0000"
  },
  "2962": {
   "id": 2962,
@@ -133999,7 +134501,8 @@
   "trailer": null,
   "malId": 6379,
   "anilistId": 6379,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:01+0000"
  },
  "2963": {
   "id": 2963,
@@ -134187,7 +134690,8 @@
   "trailer": null,
   "malId": 2615,
   "anilistId": 2615,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:01+0000"
  },
  "2965": {
   "id": 2965,
@@ -134464,7 +134968,8 @@
   "trailer": null,
   "malId": 3165,
   "anilistId": 3165,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:02+0000"
  },
  "2968": {
   "id": 2968,
@@ -134990,7 +135495,8 @@
   "trailer": null,
   "malId": 6984,
   "anilistId": 6984,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:02+0000"
  },
  "2972": {
   "id": 2972,
@@ -135183,7 +135689,8 @@
   "trailer": null,
   "malId": 6984,
   "anilistId": 6984,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:02+0000"
  },
  "2974": {
   "id": 2974,
@@ -135297,7 +135804,8 @@
   "trailer": null,
   "malId": 11239,
   "anilistId": 11239,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:03+0000"
  },
  "2975": {
   "id": 2975,
@@ -135361,7 +135869,8 @@
   "trailer": "https://www.youtube.com/watch?v=j3TGSe5t0iE",
   "malId": 17739,
   "anilistId": 17739,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:03+0000"
  },
  "2976": {
   "id": 2976,
@@ -135560,7 +136069,8 @@
   "trailer": null,
   "malId": 3174,
   "anilistId": 3174,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:03+0000"
  },
  "2978": {
   "id": 2978,
@@ -136115,7 +136625,8 @@
   "trailer": null,
   "malId": 808,
   "anilistId": 808,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:03+0000"
  },
  "2982": {
   "id": 2982,
@@ -136836,7 +137347,8 @@
   "trailer": null,
   "malId": 15431,
   "anilistId": 15431,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:04+0000"
  },
  "2987": {
   "id": 2987,
@@ -136958,7 +137470,8 @@
   "trailer": "https://www.youtube.com/watch?v=Z_iXQH8Bxog",
   "malId": 38993,
   "anilistId": 107068,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:04+0000"
  },
  "2988": {
   "id": 2988,
@@ -137081,7 +137594,8 @@
   "trailer": "https://www.youtube.com/watch?v=1ghnR7G2WHo",
   "malId": 37806,
   "anilistId": 101597,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:04+0000"
  },
  "2989": {
   "id": 2989,
@@ -137199,7 +137713,8 @@
   "trailer": "https://www.youtube.com/watch?v=OT7gqOS9RI8",
   "malId": 39574,
   "anilistId": 108598,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:05+0000"
  },
  "2990": {
   "id": 2990,
@@ -137305,7 +137820,8 @@
   "trailer": "https://www.youtube.com/watch?v=1rYz88Fi-j8",
   "malId": 40269,
   "anilistId": 111048,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:05+0000"
  },
  "2991": {
   "id": 2991,
@@ -138374,7 +138890,8 @@
   "trailer": null,
   "malId": 1604,
   "anilistId": 1604,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:05+0000"
  },
  "2992": {
   "id": 2992,
@@ -138520,7 +139037,8 @@
   "trailer": null,
   "malId": 39849,
   "anilistId": 109639,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:06+0000"
  },
  "2993": {
   "id": 2993,
@@ -138888,7 +139406,8 @@
   "trailer": null,
   "malId": 40154,
   "anilistId": 110686,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:06+0000"
  },
  "2996": {
   "id": 2996,
@@ -139274,7 +139793,8 @@
   "trailer": "https://www.youtube.com/watch?v=yYSaYgmyY3U",
   "malId": 42629,
   "anilistId": 104371,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:06+0000"
  },
  "2999": {
   "id": 2999,
@@ -139388,6 +139908,7 @@
   "trailer": "https://www.youtube.com/watch?v=os9TQKHh0zM",
   "malId": 40529,
   "anilistId": 112803,
-  "available": true
+  "available": true,
+  "tmdbAt": "2026-12-11T17:10:07+0000"
  }
 }

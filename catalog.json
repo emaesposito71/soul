@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-11T15:33:28Z",
+  "generatedAt": "2026-12-11T17:18:49Z",
   "source": "AnimeWorld",
   "sourceUrl": "https://www.animeworld.ac/",
   "tool": "animeworld-catalog",
@@ -8,7 +8,7 @@
   "totalIta": 1343,
   "totalSubIta": 5580,
   "enriched": 6923,
-  "tmdbEnriched": 3630
+  "tmdbEnriched": 3701
  },
  "animes": [
   {
@@ -206,13 +206,13 @@
      "id": "EK8kujsSgh"
     }
    ],
-   "views": 15951,
+   "views": 15967,
    "plot": "Tredici anni fa, il mondo è crollato nel caos durante il \"Giorno Rosso\": un'epidemia fulminante ha spazzato via il 90% dell’umanità, trasformando i morti in orde di zombie famelici. Le grandi città sono diventate territori proibiti, dominio dei non-morti, mentre i pochi sopravvissuti si sono rifugiati in villaggi isolati, sognando un giorno di poterle riconquistare. Oggi, una nuova generazione di ragazzi è cresciuta conoscendo soltanto questo mondo spezzato, senza memoria diretta di com'era la vita prima della catastrofe. Tra loro c'è Aki, una ragazza vivace e determinata, che vive insieme ai suoi migliori amici, Haru e Natsuki. Quando Aki scopre che suo padre, scomparso da anni, potrebbe essere ancora vivo, decide di intraprendere un viaggio per ritrovarlo.",
    "trailer": "https://www.youtube.com/watch?v=Q72YGjPWpRc",
    "malId": 62524,
    "anilistId": 199007,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:23+0000"
+   "enrichedAt": "2026-12-11T17:05:06+0000"
   },
   {
    "id": 4932,
@@ -313,7 +313,24 @@
    "malId": 55774,
    "anilistId": 166522,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:15:26+0000"
+   "enrichedAt": "2026-12-11T11:15:26+0000",
+   "tmdb": {
+    "tmdbId": 229443,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/k85CRo3kUuRavFPZX1VuUUvQaaD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/l0siB5HPobsiQgU7GfOEAV28Gx5.jpg",
+    "vote": 6.622,
+    "overview": "Durante la feroce guerra tra l'Esercito Imperiale e l'Orda Infernale, la coraggiosa Principessa viene catturata e imprigionata insieme alla sua spada parlante Excalibur. Per estorcerle i segreti del regno, il capo degli inquisitori la sottopone a torture psicologiche a base di delizie culinarie, tra toast fragranti e ramen fumante. Sopraffatta dalla gola, la prigioniera cede costantemente alle irresistibili tentazioni dei demoni.",
+    "genres": [
+     "Animazione",
+     "Commedia",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2024,
+    "trailer": "https://www.youtube.com/watch?v=L7i6Ml6e_fM"
+   }
   },
   {
    "id": 6259,
@@ -5193,13 +5210,13 @@
      "id": "KCumoygamr"
     }
    ],
-   "views": 20566,
+   "views": 20568,
    "plot": "Nella Città Accademia, dove i poteri ESP sono riconosciuti dalla scienza, c'è un'organizzazione che intraprende missioni che non possono essere rese pubbliche. L'ITEM è un'unità d'elitè formata da quattro ragazze che vivono nell'oscurità della Città Accademia e puntano silenziosamente il loro bersaglio! Questa è una storia di incontri, amicizie e oscurità che alla fine portano ad un terribile incidente...",
    "trailer": "https://www.youtube.com/watch?v=NNHxQJgZdbQ",
    "malId": 61014,
    "anilistId": 186742,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:35+0000"
+   "enrichedAt": "2026-12-11T17:05:17+0000"
   },
   {
    "id": 4994,
@@ -8291,13 +8308,13 @@
      "id": "bxjV4Ge7RO"
     }
    ],
-   "views": 95312,
+   "views": 95411,
    "plot": "Seconda stagione di A Returner's Magic Should Be Special",
    "trailer": "https://www.youtube.com/watch?v=BjO0hsnglC0",
    "malId": 57612,
    "anilistId": 172192,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:42+0000"
+   "enrichedAt": "2026-12-11T17:05:24+0000"
   },
   {
    "id": 5057,
@@ -9000,13 +9017,13 @@
      "id": "WSfzrzqj2e"
     }
    ],
-   "views": 83791,
+   "views": 83800,
    "plot": "Fia è nata in una famiglia di cavalieri e sogna di diventarlo un giorno anche lei. Anche se dimostra meno talento di tutti gli altri membri della sua famiglia, Fia non perde le speranze e si allena tutti i giorni con tutta sé stessa per raggiungere il suo obiettivo. Quando arriva finalmente il momento per lei di dimostrare il suo valore sconfiggendo un demone di basso rango, si trova invece ad affrontare un drago. Dopo aver ricevuto una grave ferita dalla creatura, Fia ricorda la sua vita passata come la potente Santa che sconfisse il Re dei Demoni... e che rimase uccisa dopo essere stata torturata dal braccio destro di quest'ultimo. Per paura di rivivere una simile esperienza, Fia decide di nascondere la sua identità ed usare i suoi riacquistati poteri per realizzare il suo sogno.",
    "trailer": "https://www.youtube.com/watch?v=9oBywQ403ZA",
    "malId": 61153,
    "anilistId": 187402,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:17+0000"
+   "enrichedAt": "2026-12-11T17:05:00+0000"
   },
   {
    "id": 5446,
@@ -9586,13 +9603,13 @@
      "id": "PUbj03zY36"
     }
    ],
-   "views": 76965,
+   "views": 76985,
    "plot": "Seconda stagione di A Wild Last Boss Appeared!",
    "trailer": "https://www.youtube.com/watch?v=qF7rpSynOk0",
    "malId": 63140,
    "anilistId": 204389,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:51+0000"
+   "enrichedAt": "2026-12-11T17:05:33+0000"
   },
   {
    "id": 3669,
@@ -10699,13 +10716,13 @@
      "id": "XrMHv157Ug"
     }
    ],
-   "views": 19098,
+   "views": 19100,
    "plot": "Quarta stagione di A Will Eternal",
    "trailer": null,
    "malId": 62248,
    "anilistId": 199409,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:26+0000"
+   "enrichedAt": "2026-12-11T17:05:09+0000"
   },
   {
    "id": 620,
@@ -13459,13 +13476,13 @@
      "id": "QrS4Oe8CYU"
     }
    ],
-   "views": 18288,
+   "views": 18290,
    "plot": "Secondo cour di Ace of Diamond Act II 2",
    "trailer": "https://www.youtube.com/watch?v=kLbI4teuPTc",
    "malId": 64505,
    "anilistId": 213658,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:37+0000"
+   "enrichedAt": "2026-12-11T17:05:19+0000"
   },
   {
    "id": 5401,
@@ -13827,7 +13844,24 @@
    "malId": 39184,
    "anilistId": 107651,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:24:53+0000"
+   "enrichedAt": "2026-12-10T23:24:53+0000",
+   "tmdb": {
+    "tmdbId": 96860,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/2QROy0rSIv3bbtPid79vagE6zBl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/1RwbwBhEk1mj0Ov5brt2UcxJIKb.jpg",
+    "vote": 6.4,
+    "overview": "Una compagnia teatrale è costituita da quattro gruppi di giovani attori ed ognuno di essi porta il nome di una stagione. Condotti dalla loro manager, figlia di un esperto impresario caduto in disgrazia, i ragazzi sapranno ravvivare la compagnia teatrale e, migliorando di giorno in giorno la propria recitazione, conquisteranno la fama.",
+    "genres": [
+     "Animazione",
+     "Dramma",
+     "Commedia"
+    ],
+    "year": 2020,
+    "trailer": ""
+   }
   },
   {
    "id": 448,
@@ -22548,7 +22582,24 @@
    "malId": 34051,
    "anilistId": 97636,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:01:27+0000"
+   "enrichedAt": "2026-12-10T23:01:27+0000",
+   "tmdb": {
+    "tmdbId": 69230,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/vHba6T5GKimojrXTLvEETDdFSr7.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ttWM6AwMWsd0fCvtXJ2lnQ3IqEX.jpg",
+    "vote": 6.818,
+    "overview": "\"Akihabara è il quartiere della dissolutezza, dove chiunque può essere se stesso alla luce del sole, mettendo a nudo il proprio corpo o il proprio spirito. Akiba offre di tutto: anime, videogames, maid, idol, oggetti usati, cibo a buon mercato, risse e appuntamenti con ragazze. Ad Akiba tutto è possibile. Questo è il quartiere di Akiba!\"\n\nProgetto anime celebrativo dei 25 anni dello studio Gonzo, è ambientato per le strade del celebre quartiere di Akihabara a Tokyo, invaso dai vampiri. I protagonisti dovranno eliminare i vampiri... svestendoli, in modo da esporli alla luce solare.",
+    "genres": [
+     "Action & Adventure",
+     "Animazione",
+     "Commedia"
+    ],
+    "year": 2017,
+    "trailer": ""
+   }
   },
   {
    "id": 5174,
@@ -32629,13 +32680,13 @@
      "id": "uo0j9M2vuy"
     }
    ],
-   "views": 117671,
+   "views": 117697,
    "plot": "Seconda stagione di Ao Ashi",
    "trailer": "https://www.youtube.com/watch?v=FwaN0d9U2gI",
    "malId": 61603,
    "anilistId": 191788,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:23+0000"
+   "enrichedAt": "2026-12-11T17:05:06+0000"
   },
   {
    "id": 10,
@@ -34436,7 +34487,7 @@
    "malId": 65009,
    "anilistId": 216895,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:21:02+0000"
+   "enrichedAt": "2026-12-11T17:05:44+0000"
   },
   {
    "id": 1228,
@@ -38537,7 +38588,24 @@
    "malId": 40083,
    "anilistId": 111729,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:24:03+0000"
+   "enrichedAt": "2026-12-10T23:24:03+0000",
+   "tmdb": {
+    "tmdbId": 86034,
+    "type": "tv",
+    "match": false,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/3vwcB2MtQA1VZMCljCRSrDzNzdj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fWzHIkoTCnt4oBwHK1g5ljekit0.jpg",
+    "vote": 8.363,
+    "overview": "La vita ordinaria del 17enne otaku Hajime Nagumo viene sconvolta quando lui e i suoi compagni di classe vengono convocati in un mondo fantastico e incaricati di salvare l'umanità. Mentre i suoi compagni di classe sono dotati di impressionanti abilità utili in combattimento, Hajime viene sminuito per aver ottenuto solo un'abilità di trasmutazione inferiore che manca di qualsiasi potere offensivo reale. Durante una spedizione nel Grande Labirinto di Orcus, Hajime viene tradito da uno dei suoi compagni di classe, facendolo precipitare sul fondo di un abisso. Anche se sopravvive alla caduta, Hajime si trova di fronte a mostri minacciosi e disgrazie che lo fanno precipitare in un incubo lugubre. Disperato, decide di combattere per la sua sopravvivenza!",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2019,
+    "trailer": ""
+   }
   },
   {
    "id": 5027,
@@ -41498,13 +41566,13 @@
      "id": "m8wFknNRgn"
     }
    ],
-   "views": 107910,
+   "views": 107937,
    "plot": "Terza stagione di As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
    "trailer": "https://www.youtube.com/watch?v=8_Lxr7vO9l0",
    "malId": 60601,
    "anilistId": 185756,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:39+0000"
+   "enrichedAt": "2026-12-11T17:05:21+0000"
   },
   {
    "id": 1306,
@@ -47778,7 +47846,23 @@
    "malId": 49793,
    "anilistId": 154525,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:14:42+0000"
+   "enrichedAt": "2026-12-11T11:14:42+0000",
+   "tmdb": {
+    "tmdbId": 231502,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/4qP3sbAhUVPr5YjYuhJwMBXb38l.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/8zQWbm1UsvzLLhtZJCTWofACHtC.jpg",
+    "vote": 7.5,
+    "overview": null,
+    "genres": [
+     "Animazione",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2023,
+    "trailer": ""
+   }
   },
   {
    "id": 3672,
@@ -56665,7 +56749,23 @@
    "malId": 54959,
    "anilistId": 163571,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:45:30+0000"
+   "enrichedAt": "2026-12-10T23:45:30+0000",
+   "tmdb": {
+    "tmdbId": 224207,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/rV5YhLd0J1nf0DYUCTKQegAjYLw.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/8BSS4y9oGSBoi117PABLdGs1h9U.jpg",
+    "vote": 8.0,
+    "overview": "Trasferitasi in ritardo all'Accademia femminile Haneoka, la liceale Anon Chihaya cerca disperatamente di fondare una band per integrarsi tra le compagne. Il suo cammino incrocia quello dell'introversa Tomori Takamatsu, ex cantante del gruppo CRYCHIC ancora segnata dalla loro dolorosa separazione. Superando incomprensioni, risentimenti e ferite del passato, le due ragazze recluteranno nuovi membri dando vita alla formazione delle MyGO!!!!!.",
+    "genres": [
+     "Animazione",
+     "Dramma"
+    ],
+    "year": 2023,
+    "trailer": ""
+   }
   },
   {
    "id": 4326,
@@ -56896,7 +56996,23 @@
    "malId": 41782,
    "anilistId": 117765,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:42:20+0000"
+   "enrichedAt": "2026-12-10T23:42:20+0000",
+   "tmdb": {
+    "tmdbId": 922495,
+    "type": "movie",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/nIvcJ2l97RceaQGBBbQvZ8SmXnA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xL84V02VmnvcCc0t3gco1a5WkZy.jpg",
+    "vote": 6.5,
+    "overview": null,
+    "genres": [
+     "Animazione",
+     "Musica"
+    ],
+    "year": 2022,
+    "trailer": ""
+   }
   },
   {
    "id": 7213,
@@ -61238,13 +61354,13 @@
      "id": "pMv8dKgmbR"
     }
    ],
-   "views": 13217,
+   "views": 13218,
    "plot": "Nuovo progetto animato del franchise \"Battle Spirits\".",
    "trailer": "https://www.youtube.com/watch?v=7IM8K2D65zQ",
    "malId": 63818,
    "anilistId": 187990,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:21:03+0000"
+   "enrichedAt": "2026-12-11T17:05:45+0000"
   },
   {
    "id": 1012,
@@ -63762,7 +63878,25 @@
    "malId": 58473,
    "anilistId": 176158,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:20:26+0000"
+   "enrichedAt": "2026-12-11T11:20:26+0000",
+   "tmdb": {
+    "tmdbId": 249545,
+    "type": "tv",
+    "match": false,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/scznNXCiOckibSG5wIxfAEfP6CH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kwczoZpGHJm9Gzk52FWsGWHRhFQ.jpg",
+    "vote": 6.244,
+    "overview": "Nella città labirintica di Luwen, un luogo dove i labirinti pullulano di mostri, si radunano moltissimi avventurieri. Dopo aver perso la vita e essersi reincarnato, il protagonista si risveglia all'interno di uno di questi labirinti.\n\nMa il suo aspetto è quello... di un gattino?! Tuttavia, la verità è un'altra: è in realtà una forma giovane del \"Behemoth\", un mostro di grado S di livello catastrofico!\n\nIncontra Aria, una giovane avventuriera di grado D alle prime armi.\n\nAria, scambiandolo per un gattino lo trova gravemente ferito, lo porta a casa per curarlo e lo chiama \"Tama\" facendolo diventare il suo animale domestico.\n\nColpito dalla gentilezza di Aria, Tama giura di diventare il suo cavaliere e di proteggerla a tutti i costi.\n\nUtilizzando i suoi poteri da mostro, Tama inizia a esplorare i labirinti insieme ad Aria.",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Commedia",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2025,
+    "trailer": ""
+   }
   },
   {
    "id": 5266,
@@ -68778,13 +68912,13 @@
      "id": "zVWPuT"
     }
    ],
-   "views": 75126,
+   "views": 75131,
    "plot": "In questa nuova serie, i professionisti di Beyblade, provenienti da ogni angolo del mondo, si riuniscono per competere nella Pro League, all'interno della celebre X Tower! Il protagonista cercherà in tutti i modi di accedere alla competizione e di sfidare i migliori giocatori.",
    "trailer": "https://www.youtube.com/watch?v=SXdTmFshlFs",
    "malId": 56566,
    "anilistId": 165159,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:13+0000"
+   "enrichedAt": "2026-12-11T17:04:57+0000"
   },
   {
    "id": 2901,
@@ -71119,7 +71253,24 @@
    "malId": 50248,
    "anilistId": 140830,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:39:36+0000"
+   "enrichedAt": "2026-12-10T23:39:36+0000",
+   "tmdb": {
+    "tmdbId": 137390,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/ey4pyW8RVAvoh2Zxs2xj5h0z66e.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2stzsTWDsgkdvwHl2YAA5hXkW3D.jpg",
+    "vote": 6.6,
+    "overview": "Una storia giovanile incentrata su due giovani golfiste di nome Eve e Aoi Amawashi. I due provengono da background completamente diversi e hanno stili di gioco completamente opposti e insieme scuoteranno il mondo del golf.",
+    "genres": [
+     "Animazione",
+     "Commedia",
+     "Dramma"
+    ],
+    "year": 2022,
+    "trailer": ""
+   }
   },
   {
    "id": 4264,
@@ -74475,13 +74626,13 @@
      "id": "UyNhF8xhDo"
     }
    ],
-   "views": 476951,
+   "views": 477109,
    "plot": "Seconda stagione di Black Clover",
    "trailer": "https://www.youtube.com/watch?v=4MYo8FfiXMA",
    "malId": 61967,
    "anilistId": 195604,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:24+0000"
+   "enrichedAt": "2026-12-11T17:05:07+0000"
   },
   {
    "id": 7153,
@@ -74553,13 +74704,13 @@
      "id": "xjET8adPxF"
     }
    ],
-   "views": 27706,
+   "views": 27741,
    "plot": "Seconda stagione di Black Clover",
    "trailer": "https://www.youtube.com/watch?v=4MYo8FfiXMA",
    "malId": 61967,
    "anilistId": 195604,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:56+0000"
+   "enrichedAt": "2026-12-11T17:05:37+0000"
   },
   {
    "id": 2650,
@@ -76544,7 +76695,24 @@
    "malId": 22547,
    "anilistId": 20619,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:10:19+0000"
+   "enrichedAt": "2026-12-10T23:10:19+0000",
+   "tmdb": {
+    "tmdbId": 60814,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/Aheo8qBUXTFSppHdgkZfc7fIovB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/umRuntFGGmaDr9R0opfNnWK1zOi.jpg",
+    "vote": 6.3,
+    "overview": "Alka è un'assassina per il Clan della Spada. È in viaggio per trovare la donna Jin Valel, che ha ucciso il suo maestro Hon senza provare sentimenti, non diversamente da come Alka ha imparato a uccidere nel suo lavoro di assassina. Durante il suo viaggio, Alka incontra tre strane donne, ciascuna una grande guerriera a sé stante e alle prese con il desiderio del suo padrone ucciso di lasciarsi alle spalle la vita di un assassino.",
+    "genres": [
+     "Action & Adventure",
+     "Animazione",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2014,
+    "trailer": ""
+   }
   },
   {
    "id": 2551,
@@ -81957,13 +82125,13 @@
      "id": "Uv4ttX"
     }
    ],
-   "views": 23053,
+   "views": 23064,
    "plot": "Quarto cour di Bleach: Sennen Kessen-hen",
    "trailer": "https://www.youtube.com/watch?v=IJONbpfIlUg",
    "malId": 60636,
    "anilistId": 185874,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:22+0000"
+   "enrichedAt": "2026-12-11T17:05:05+0000"
   },
   {
    "id": 4576,
@@ -82784,7 +82952,25 @@
    "malId": 34451,
    "anilistId": 97886,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:06:24+0000"
+   "enrichedAt": "2026-12-10T23:06:24+0000",
+   "tmdb": {
+    "tmdbId": 62327,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/fGgqy95uloikRFTfewshFXfUak3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/m8b52XWf1jO11Aeaz5vPpAgeqZp.jpg",
+    "vote": 6.962,
+    "overview": "Un giorno, come ormai tutti sappiamo, New York City è scomparsa durante la notte in una nebbia misteriosa. Ora viene chiamata Hellusalem Road ed è diventata un luogo in cui un altro mondo oltre ogni immaginazione è collegato alla nostra realtà. L'equilibrio in questo nuovo mondo, è garantito da una società segreta nota come Libra.",
+    "genres": [
+     "Animazione",
+     "Sci-Fi & Fantasy",
+     "Action & Adventure",
+     "Commedia"
+    ],
+    "year": 2015,
+    "trailer": "https://www.youtube.com/watch?v=m_zgLeieZBU"
+   }
   },
   {
    "id": 7005,
@@ -84618,13 +84804,13 @@
      "id": "ZyrlEtILIu"
     }
    ],
-   "views": 39836,
+   "views": 39850,
    "plot": "Seconda stagione di Blue Box",
    "trailer": "https://www.youtube.com/watch?v=hJ6Y8PAOUk8",
    "malId": 61323,
    "anilistId": 189123,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:24+0000"
+   "enrichedAt": "2026-12-11T17:05:07+0000"
   },
   {
    "id": 7167,
@@ -84706,13 +84892,13 @@
      "id": "TnqnL0bwdt"
     }
    ],
-   "views": 21539,
+   "views": 21556,
    "plot": "Seconda stagione di Blue Box",
    "trailer": "https://www.youtube.com/watch?v=hJ6Y8PAOUk8",
    "malId": 61323,
    "anilistId": 189123,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:21:01+0000"
+   "enrichedAt": "2026-12-11T17:05:42+0000"
   },
   {
    "id": 6567,
@@ -88939,7 +89125,25 @@
    "malId": 59002,
    "anilistId": 178100,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:20:27+0000"
+   "enrichedAt": "2026-12-11T11:20:27+0000",
+   "tmdb": {
+    "tmdbId": 276204,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/ctnnqBBZoJ3O3Mvo6leqYWxjGos.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/vUtfUpXxdrbUTrpsvRF8nPPinPv.jpg",
+    "vote": 6.8,
+    "overview": "Light è un ragazzo che vorrebbe diventare un avventuriero, e nella speranza di ottenere un'abilità che lo aiuti a coronare il suo sogno, si reca al tempio insieme ad una sua amica d'infanzia, Lena. Lì, i due ricevono e mangiano un \"frutto dell'abilità\", ma mentre la ragazza ne sblocca una rara che la rende un'abile spadaccina e un'avventuriera di grado S, Light ne ottiene una adatta ad un contadino. Normalmente, mangiare un secondo frutto è considerato impossibile in quanto avvelenerebbe e infine causerebbe la morte di quella persona, ma Light presto scopre che l'abilità che ha sbloccato gli consente di mangiarne quanti ne vuole e di guadagnare ulteriori capacità oltre a quella iniziale.",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Sci-Fi & Fantasy",
+     "Commedia"
+    ],
+    "year": 2025,
+    "trailer": ""
+   }
   },
   {
    "id": 4358,
@@ -97090,13 +97294,13 @@
      "id": "Ci1Bxv"
     }
    ],
-   "views": 175366,
+   "views": 175493,
    "plot": "Boruto: Naruto Next Generations segue le vicende di Boruto Uzumaki, figlio di Naruto Uzumaki, divenuto oramai il Settimo Hokage di Konoha. Inizialmente vengono seguite le vicende narrate nell'undicesimo film della serie, Boruto: Naruto the Movie, ma finita questa parte la storia proseguirà con saghe inedite, arrivando allo scontro finale, preannunciato dalla prima pagina del primo capitolo, tra Boruto e il misterioso Kawaki.",
    "trailer": "https://www.youtube.com/watch?v=ppLE9xycGm4",
    "malId": 34566,
    "anilistId": 97938,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:25+0000"
+   "enrichedAt": "2026-12-11T17:05:08+0000"
   },
   {
    "id": 523,
@@ -110955,7 +111159,24 @@
    "malId": 37435,
    "anilistId": 101281,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:17:23+0000"
+   "enrichedAt": "2026-12-10T23:17:23+0000",
+   "tmdb": {
+    "tmdbId": 83962,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/mTXHS0EhTMY0gdsmzYDb9HLg2Wp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/kCQXUzThgvRtoyFNdjwXBH21a9r.jpg",
+    "vote": 7.1,
+    "overview": "L'impiegata part time Carole incontra la benestante Tuesday. Entrambe si accorgono di aver trovato la partner musicale che cercavano. Prossimo obiettivo: il successo!",
+    "genres": [
+     "Animazione",
+     "Dramma",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2019,
+    "trailer": ""
+   }
   },
   {
    "id": 2719,
@@ -118971,13 +119192,13 @@
      "id": "51BgC2tVHS"
     }
    ],
-   "views": 24989,
+   "views": 25006,
    "plot": "Secondo cour di Chitose Is in the Ramune Bottle",
    "trailer": "https://www.youtube.com/watch?v=8RHh2AyKRfY",
    "malId": 62484,
    "anilistId": 198727,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:35+0000"
+   "enrichedAt": "2026-12-11T17:05:18+0000"
   },
   {
    "id": 6121,
@@ -142167,7 +142388,7 @@
    "malId": 64344,
    "anilistId": 213068,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:41+0000"
+   "enrichedAt": "2026-12-11T17:05:23+0000"
   },
   {
    "id": 2833,
@@ -145697,13 +145918,13 @@
      "id": "hhD8GxgZuF"
     }
    ],
-   "views": 11299,
+   "views": 11301,
    "plot": "Anno 2079. L'umanità vive in una bolla energetica quando il dottor Robert Palmer ha scoperto un cristallo in grado di fornire tutta l'energia di cui le persone hanno bisogno, o addirittura di più di quella necessaria. Purtroppo non tutti possono beneficiare di questa immensa fonte ed enormi battaglie sotterranee si stanno svolgendo su scala globale. I robot che sono stati utilizzati per sviluppare questa nuova tecnologia sono ben presto stati convertiti in mecha da combattimento per riuscire a prevalere in questa battaglia con una grossa posta in palio. Tuttavia si dice che dentro a questi \"cristalli Palmer\" risieda anche una sorta di energia negativa in piccole quantità e che, utilizzando una iper intelligenza artificiale, si stia tentando di usarla per avere vantaggi durante la guerra. Ma attualmente non è chiaro se questa energia oscura possa essere controllata dai mecha...",
    "trailer": "https://www.youtube.com/watch?v=Tvvs_SlUYgA",
    "malId": 59415,
    "anilistId": 179876,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:36+0000"
+   "enrichedAt": "2026-12-11T17:05:18+0000"
   },
   {
    "id": 6251,
@@ -146507,7 +146728,25 @@
    "malId": 38656,
    "anilistId": 105190,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:20:58+0000"
+   "enrichedAt": "2026-12-10T23:20:58+0000",
+   "tmdb": {
+    "tmdbId": 85942,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/g7stqGU4WYUXyRon46NoNlN3mAY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/2kbBfr1ZGuMETCMf3cC8O5sBlKA.jpg",
+    "vote": 7.505,
+    "overview": "Sudou Kaname, un normale studente delle superiori, riceve un'e-mail di invito a provare una misteriosa app chiamata \"Darwin's Game\". Kaname, all'avvio dell'app, viene coinvolto in un gioco in cui i giocatori si combattono tra loro usando superpoteri chiamati Sigils. Senza conoscere il motivo di tutto ciò, Kaname può sopravvivere a furiose battaglie contro i potenti giocatori che lo attaccano?",
+    "genres": [
+     "Animazione",
+     "Mistero",
+     "Action & Adventure",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2020,
+    "trailer": ""
+   }
   },
   {
    "id": 3614,
@@ -160663,13 +160902,13 @@
      "id": "UxptLJ"
     }
    ],
-   "views": 10237975,
+   "views": 10238166,
    "plot": "Shinichi Kudo è un liceale di sedici anni (diciassette nel corso della serie) e, nonostante la giovane età, è un abilissimo investigatore che spesso collabora con la polizia risolvendo casi molto complicati. Grande fan di Sherlock Holmes sogna di emularne le gesta e di diventare «l’Holmes del nuovo millennio». Un giorno, recatosi con l’amica d’infanzia Ran Mori a Tropical Land, un parco divertimenti, assiste in prima persona ad un sanguinoso caso di omicidio sulle montagne russe riuscendo, poco dopo, a risolverlo ed a smascherare il colpevole. Prima di tornare a casa, assiste ad uno scambio di una ingente somma di denaro tra due uomini; uno di loro è membro di una misteriosa organizzazione criminale ed è vestito completamente di nero. Preso da ciò che stava accadendo davanti ai suoi occhi, Shinichi non si accorge dell’arrivo alle sue spalle di un altro affiliato e finisce col venire scoperto e catturato; essendo un testimone scomodo, i due uomini decidono di ucciderlo somministrandogli una sostanza chiamata APTX4869. Il farmaco, tuttavia, ha un effetto ben diverso sul giovane: lo ringiovanisce di dieci anni.",
    "trailer": null,
    "malId": 235,
    "anilistId": 235,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:12+0000",
+   "enrichedAt": "2026-12-11T17:04:55+0000",
    "tmdb": {
     "tmdbId": 30983,
     "type": "tv",
@@ -160903,13 +161142,13 @@
      "id": "8dVjAHxzzk"
     }
    ],
-   "views": 34746,
+   "views": 34751,
    "plot": "Shinichi Kudo è un liceale di sedici anni (diciassette nel corso della serie) e, nonostante la giovane età, è un abilissimo investigatore che spesso collabora con la polizia risolvendo casi molto complicati. Grande fan di Sherlock Holmes sogna di emularne le gesta e di diventare «l’Holmes del nuovo millennio». Un giorno, recatosi con l’amica d’infanzia Ran Mori a Tropical Land, un parco divertimenti, assiste in prima persona ad un sanguinoso caso di omicidio sulle montagne russe riuscendo, poco dopo, a risolverlo ed a smascherare il colpevole. Prima di tornare a casa, assiste ad uno scambio di una ingente somma di denaro tra due uomini; uno di loro è membro di una misteriosa organizzazione criminale ed è vestito completamente di nero. Preso da ciò che stava accadendo davanti ai suoi occhi, Shinichi non si accorge dell’arrivo alle sue spalle di un altro affiliato e finisce col venire scoperto e catturato; essendo un testimone scomodo, i due uomini decidono di ucciderlo somministrandogli una sostanza chiamata APTX4869. Il farmaco, tuttavia, ha un effetto ben diverso sul giovane: lo ringiovanisce di dieci anni.",
    "trailer": null,
    "malId": 235,
    "anilistId": 235,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:19+0000"
+   "enrichedAt": "2026-12-11T17:05:02+0000"
   },
   {
    "id": 3371,
@@ -165072,13 +165311,13 @@
      "id": "BcGn2pg9H4"
     }
    ],
-   "views": 23902,
+   "views": 24150,
    "plot": "Nell'anno 2031, lo studente di scuola elementare Yuma Ashihara partecipa a un beta test del primo VRMMO-RPG al mondo chiamato \"Actual Magic (AM)\", solo per perdere conoscenza mentre gioca e risvegliarsi in un mondo in cui il gioco e la realtà si sono fusi. Un gioco mortale si svolge quindi nella \"realtà mista\".",
    "trailer": "https://www.youtube.com/watch?v=z_aHrTag3Ig",
    "malId": 63045,
    "anilistId": 203275,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:37+0000"
+   "enrichedAt": "2026-12-11T17:05:19+0000"
   },
   {
    "id": 7197,
@@ -165148,13 +165387,13 @@
      "id": "mT7TONnDGx"
     }
    ],
-   "views": 16216,
+   "views": 16394,
    "plot": "Nell'anno 2031, lo studente di scuola elementare Yuma Ashihara partecipa a un beta test del primo VRMMO-RPG al mondo chiamato \"Actual Magic (AM)\", solo per perdere conoscenza mentre gioca e risvegliarsi in un mondo in cui il gioco e la realtà si sono fusi. Un gioco mortale si svolge quindi nella \"realtà mista\".",
    "trailer": "https://www.youtube.com/watch?v=z_aHrTag3Ig",
    "malId": 63045,
    "anilistId": 203275,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:21:06+0000"
+   "enrichedAt": "2026-12-11T17:05:47+0000"
   },
   {
    "id": 5802,
@@ -173696,7 +173935,24 @@
    "malId": 11783,
    "anilistId": 11783,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:07:21+0000"
+   "enrichedAt": "2026-12-10T23:07:21+0000",
+   "tmdb": {
+    "tmdbId": 44314,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/4briyesPidYOFxvGt9g4dRwef0Y.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dNbuZDcVlzIjfuQ7f9zaYzAaEJU.jpg",
+    "vote": 7.1,
+    "overview": "La trama è ambientata nella Repubblica di Biscotti, che sta affrontando la crisi dovuta al movimento dei Galette Leo Knights. La principessa Millhiore, per difendere la sua nazione, cerca di evocare da un altro mondo un \"eroe\" che loro chiamano Shink, il quale si rivela essere un giovane ragazzo delle scuole superiori che vive sulla terra.",
+    "genres": [
+     "Animazione",
+     "Sci-Fi & Fantasy",
+     "Action & Adventure"
+    ],
+    "year": 2011,
+    "trailer": ""
+   }
   },
   {
    "id": 881,
@@ -173799,7 +174055,24 @@
    "malId": 16385,
    "anilistId": 16385,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:07:21+0000"
+   "enrichedAt": "2026-12-10T23:07:21+0000",
+   "tmdb": {
+    "tmdbId": 44314,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/4briyesPidYOFxvGt9g4dRwef0Y.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/dNbuZDcVlzIjfuQ7f9zaYzAaEJU.jpg",
+    "vote": 7.1,
+    "overview": "La trama è ambientata nella Repubblica di Biscotti, che sta affrontando la crisi dovuta al movimento dei Galette Leo Knights. La principessa Millhiore, per difendere la sua nazione, cerca di evocare da un altro mondo un \"eroe\" che loro chiamano Shink, il quale si rivela essere un giovane ragazzo delle scuole superiori che vive sulla terra.",
+    "genres": [
+     "Animazione",
+     "Sci-Fi & Fantasy",
+     "Action & Adventure"
+    ],
+    "year": 2011,
+    "trailer": ""
+   }
   },
   {
    "id": 4814,
@@ -174802,7 +175075,25 @@
    "malId": 46604,
    "anilistId": 128828,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:38:46+0000"
+   "enrichedAt": "2026-12-10T23:38:46+0000",
+   "tmdb": {
+    "tmdbId": 117310,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/c5GOXlm4kfRdK4w6XXwDGabW6A0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/v2ETaw6qRlcvgWxLHCCfSvlD5S.jpg",
+    "vote": 6.8,
+    "overview": "La storia è ambientata in una linea temporale alternativa della Terra nel 2060. Le conseguenze di un incidente militare che ha provocato una malattia diffusa, così come la recente conclusione di una guerra nucleare, ha spopolato in modo massiccio il pianeta, ha reso gran parte della superficie inabitabile e ridotto le nazioni un tempo all'ombra di loro stesse. Gli androidi usati per il lavoro e il combattimento sono diventati un aspetto importante della vita, e androidi facilmente replicabili e usa e getta noti come Tactical Dolls (T-Dolls) sono usati da compagnie militari private in prima linea in numerose guerre. Nel gioco, il giocatore assume il ruolo di un nuovo comandante in un PMC, comandando alle T-Dolls di combattere contro la nuova minaccia AI.",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Sci-Fi & Fantasy",
+     "War & Politics"
+    ],
+    "year": 2022,
+    "trailer": ""
+   }
   },
   {
    "id": 1615,
@@ -177219,7 +177510,26 @@
    "malId": 37496,
    "anilistId": 101318,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:10:48+0000"
+   "enrichedAt": "2026-12-10T23:10:48+0000",
+   "tmdb": {
+    "tmdbId": 82046,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/4d8fa9HcmHqFaHuuD813Ty2dgyb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wdYK6hre67NzWMXFQfLU0c1DsNi.jpg",
+    "vote": 6.5,
+    "overview": "La città-stato di Lisvalletta, un tempo pacifica, si è ritrovata assalita da una nuova pericolosa droga chiamata Anthem. Gli effetti collaterali del farmaco consentono all'utente di entrare in uno stato di Overdrive, in cui si trasformano in bestie superpotenti con abilità disumane. Con la polizia incapace di fermare questa nuova minaccia, la responsabilità ricade sull'Unità investigativa speciale sui crimini SEVEN-O. Per compensare i pericoli di questo lavoro, gli investigatori lavorano con il sistema brevettato \"Double Decker\", che richiede loro di allearsi in coppie di \"amici poliziotti\".",
+    "genres": [
+     "Action & Adventure",
+     "Commedia",
+     "Mistero",
+     "Sci-Fi & Fantasy",
+     "Animazione"
+    ],
+    "year": 2018,
+    "trailer": ""
+   }
   },
   {
    "id": 1859,
@@ -185668,13 +185978,13 @@
      "id": "no842HCgJB"
     }
    ],
-   "views": 124152,
+   "views": 124179,
    "plot": "Dopo la sconfitta di Majin Buu, la Terra vive un periodo di pace. Ma nell'Universo 7 si risveglia Beerus, il temibile Dio della Distruzione, incuriosito da una profezia che parla di un guerriero Saiyan capace di tenergli testa. Seguendo queste voci, Beerus arriva sulla Terra e incontra Goku e i suoi compagni. Quello che inizia come una semplice sfida si trasforma presto in una minaccia reale: se nessuno riuscirà a soddisfare Beerus, il pianeta verrà distrutto. Per salvare la Terra, Goku e Vegeta dovranno superare i propri limiti e affrontare un potere mai visto prima, dando inizio a una nuova era di battaglie divine.",
    "trailer": "https://www.youtube.com/watch?v=CFgEL7ei8VE",
    "malId": 63367,
    "anilistId": 206814,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:32+0000"
+   "enrichedAt": "2026-12-11T17:05:15+0000"
   },
   {
    "id": 4101,
@@ -189491,7 +189801,24 @@
    "malId": 59662,
    "anilistId": 157692,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:24:36+0000"
+   "enrichedAt": "2026-12-11T11:24:36+0000",
+   "tmdb": {
+    "tmdbId": 107255,
+    "type": "tv",
+    "match": false,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/4VLHu3LGgKJ6wcOtcbsYZJtWZr6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/16oOT4iNCEnYXByMYhNGto5a32g.jpg",
+    "vote": 7.3,
+    "overview": "Lo studente dell'ultimo anno delle superiori, Lu Mingfei, riceve inaspettatamente una lettera di invito dall'Accademia di Cassel. Questo evento fortunato e inaspettato lo lascia inizialmente confuso. Dopo una serie di eventi, Lu Mingfei decide di affrontare l'ignoto e si unisce all'Accademia di Cassel. Tuttavia, una volta lì, scopre che il vero scopo dell'Accademia è la caccia ai draghi. Gli eventi insoliti come la \"Giornata della Libertà\" e gli esami \"3E\" lo convincono che è davvero entrato a far parte di un'organizzazione segreta con l'obiettivo di sterminare i draghi. La successiva missione nella Città di Bronzo lo costringe a confrontarsi con la sua nuova, straordinaria e crudele realtà.",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2022,
+    "trailer": ""
+   }
   },
   {
    "id": 6226,
@@ -189727,7 +190054,24 @@
    "malId": 39519,
    "anilistId": 108356,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:22:38+0000"
+   "enrichedAt": "2026-12-11T11:22:38+0000",
+   "tmdb": {
+    "tmdbId": 99769,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/vj0alCBuOutq55ZhmlLwEkalZpR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aF1uXRZPzlQz9N892QRq0MmjcVf.jpg",
+    "vote": 6.9,
+    "overview": "Ethan è determinato ad annientare il Drago che gli ha rovinato per sempre la vita, ma più demoni affronta e più perde la propria umanità.",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2020,
+    "trailer": ""
+   }
   },
   {
    "id": 3589,
@@ -190873,13 +191217,13 @@
      "id": "zIhD0rOSlB"
     }
    ],
-   "views": 17255,
+   "views": 17260,
    "plot": "Terrence si ritrova nel mondo di Dreamland, un luogo in cui i sogni e gli incubi offrono nuove opportunità.",
    "trailer": "https://www.youtube.com/watch?v=OBK6DLvQJvs",
    "malId": null,
    "anilistId": null,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:21:03+0000"
+   "enrichedAt": "2026-12-11T17:05:44+0000"
   },
   {
    "id": 254,
@@ -191920,7 +192264,7 @@
    "malId": 62238,
    "anilistId": 198560,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:14+0000"
+   "enrichedAt": "2026-12-11T17:04:58+0000"
   },
   {
    "id": 615,
@@ -197699,7 +198043,24 @@
    "malId": 21167,
    "anilistId": 20506,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:19:23+0000"
+   "enrichedAt": "2026-12-10T23:19:23+0000",
+   "tmdb": {
+    "tmdbId": 60819,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/hywo9iVfcydKT9aYX6P34Qta7CY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/jWwvHG1To1MwyVVM2Jt0NxU51PY.jpg",
+    "vote": 7.2,
+    "overview": "Questo mondo ha attraversato molti tramonti e si sta lentamente avvicinando alla fine. All'interno di questo mondo, nei confini occidentali della \"Terra del Crepuscolo\", c'era una nazione che prosperava grazie al suo uso dell'alchimia.\n\nLì, per sopravvivere all'eventuale arrivo della \"Fine del Crepuscolo\", le persone hanno dedicato i loro sforzi per riscoprire e ricreare tecnologie alchemiche perdute.\n\nUno degli eroi è un giovane che ha fatto ricerche sull'alchimia a Central, l'altra una ragazza che vive in una piccola città di frontiera. Il nome di questa ragazza è Escha. Nel processo di usare la sua conoscenza dell'antica alchimia per aiutare gli altri, è stata assegnata al Dipartimento di Sviluppo. Il nome del giovane è Logy. Dopo aver appreso le più recenti tecniche alchemiche a Central, ha chiesto di essere trasferito in questa città a corto di personale.",
+    "genres": [
+     "Animazione",
+     "Sci-Fi & Fantasy",
+     "Commedia"
+    ],
+    "year": 2014,
+    "trailer": ""
+   }
   },
   {
    "id": 1224,
@@ -199937,7 +200298,25 @@
    "malId": 59144,
    "anilistId": 178548,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:20:01+0000"
+   "enrichedAt": "2026-12-11T11:20:01+0000",
+   "tmdb": {
+    "tmdbId": 270474,
+    "type": "tv",
+    "match": false,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/iWQchD5iAc3Ou9zTQnPuNbLPsLB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/aTk5XhDb4vdqVXBiatmpbdDJIVK.jpg",
+    "vote": 6.7,
+    "overview": "Ain è un Valutatore, un'occupazione considerata la più debole e sfortunata, la cui unica abilità è [Valutazione]. I suoi compagni lo trattavano malissimo, deridendolo e chiamandolo “raccoglitore di spazzatura”. Incapace di accettare se stesso, viveva giorni pieni di auto-disprezzo e insicurezze.\n\nIl suo destino cambia radicalmente quando incontra Yuri, uno spirito dell’Albero del Mondo, e Ursula, la saggia protettrice di Yuri.\n\nYuri dona a Ain l’Occhio Spirituale, una straordinaria capacità, e Ursula lo sottopone a un duro allenamento per aiutarlo a padroneggiarlo. Diventando sempre più forte, Ain decide di partire per un viaggio con l’obiettivo di esaudire il desiderio di Yuri: incontrare le altre sorelle dell’Albero del Mondo.\n\nGrazie alla sua naturale gentilezza e al coraggio che ha appena scoperto, Ain affronta e supera numerose sfide nel suo cammino.",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Sci-Fi & Fantasy",
+     "Dramma"
+    ],
+    "year": 2025,
+    "trailer": ""
+   }
   },
   {
    "id": 7029,
@@ -200017,13 +200396,13 @@
      "id": "y7k0qa2smW"
     }
    ],
-   "views": 69264,
+   "views": 69285,
    "plot": "Ume Mizunoe è uno studente di una prestigiosa scuola situata alla periferia della città, che si ritrova costretto a diventare un rappresentante del consiglio studentesco per evitare di ripetere l'anno. Ma i membri di questo consiglio sono un po' particolari: alcuni sono sciocchi, altri sono scontrosi o addirittura spaventosi... ma stranamente tutti quanti risultano carini nel loro comportamento! Ecco che inizia una strana e amichevole vita liceale con dei membri del consiglio studentesco veramente unici.",
    "trailer": "https://www.youtube.com/watch?v=nHiaLaCVxmg",
    "malId": 61578,
    "anilistId": 191656,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:29+0000"
+   "enrichedAt": "2026-12-11T17:05:12+0000"
   },
   {
    "id": 7090,
@@ -200110,13 +200489,13 @@
      "id": "xMxcXFEVuV"
     }
    ],
-   "views": 58486,
+   "views": 58511,
    "plot": "A seguito di una febbre alta, all'età di 10 anni Pia Rockwell si è improvvisamente ricordata della sua vita trascorsa come studentessa universitaria in Giappone. Avendo compreso che sta interpretando il ruolo dell'antagonista in un otome game reverse-harem, ma essendo molto timida e di indole buona, ha intenzione di vivere in questo mondo usando solamente le sue conoscenze in paleontologia. Il suo obiettivo finale è diventare una cittadina comune, scavare fossili, costruire un museo e dirigerlo. Per questo Pia decide di rompere il suo fidanzamento con Rufus, il figlio del Primo Ministro, un ragazzo astuto che non la lascerà andare tanto facilmente.",
    "trailer": "https://www.youtube.com/watch?v=FhfQKnb5MO4",
    "malId": 62753,
    "anilistId": 200455,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:52+0000"
+   "enrichedAt": "2026-12-11T17:05:33+0000"
   },
   {
    "id": 802,
@@ -210518,7 +210897,26 @@
    "malId": 25537,
    "anilistId": 20791,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:24:24+0000"
+   "enrichedAt": "2026-12-10T23:24:24+0000",
+   "tmdb": {
+    "tmdbId": 283984,
+    "type": "movie",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/qr1LvM7tC2NhdxcfYw5S7DDzSTA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xfZ2u86Tui0aTKcPYcKGStzxWZv.jpg",
+    "vote": 7.5,
+    "overview": "La route Heaven's Feel, oltre ad essere l'ultima, è anche la più complessa del gioco, in quanto copre la maggior parte della mitologia e dei retroscena della Guerra, rivelando molte informazioni importanti assenti nei due scenari precedenti. La trama si focalizza sui Master, Shirō, Rin, Sakura ed Illya, su come si relazionano tra di loro e con il Graal stesso. È anche considerata come il \"lato oscuro\" della trama di Fate/stay night, a causa di alcuni accenni di suspense e di orrore. Il suo tema è \"la frizione tra la realtà e l'ideale\" mentre l'eroina principale, nonché interesse amoroso di Shirō, è Matō Sakura.",
+    "genres": [
+     "Azione",
+     "Animazione",
+     "Dramma",
+     "Fantasy",
+     "Romance"
+    ],
+    "year": 2017,
+    "trailer": ""
+   }
   },
   {
    "id": 6330,
@@ -210565,7 +210963,26 @@
    "malId": 25537,
    "anilistId": 20791,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:32:10+0000"
+   "enrichedAt": "2026-12-11T11:32:10+0000",
+   "tmdb": {
+    "tmdbId": 283984,
+    "type": "movie",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/qr1LvM7tC2NhdxcfYw5S7DDzSTA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xfZ2u86Tui0aTKcPYcKGStzxWZv.jpg",
+    "vote": 7.5,
+    "overview": "La route Heaven's Feel, oltre ad essere l'ultima, è anche la più complessa del gioco, in quanto copre la maggior parte della mitologia e dei retroscena della Guerra, rivelando molte informazioni importanti assenti nei due scenari precedenti. La trama si focalizza sui Master, Shirō, Rin, Sakura ed Illya, su come si relazionano tra di loro e con il Graal stesso. È anche considerata come il \"lato oscuro\" della trama di Fate/stay night, a causa di alcuni accenni di suspense e di orrore. Il suo tema è \"la frizione tra la realtà e l'ideale\" mentre l'eroina principale, nonché interesse amoroso di Shirō, è Matō Sakura.",
+    "genres": [
+     "Azione",
+     "Animazione",
+     "Dramma",
+     "Fantasy",
+     "Romance"
+    ],
+    "year": 2017,
+    "trailer": ""
+   }
   },
   {
    "id": 2625,
@@ -210612,7 +211029,26 @@
    "malId": 33049,
    "anilistId": 21718,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:24:25+0000"
+   "enrichedAt": "2026-12-10T23:24:25+0000",
+   "tmdb": {
+    "tmdbId": 390634,
+    "type": "movie",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/n0otz0RAemsjC1JJKyvB29pQTNA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/Amvdexp1W0uqqSEkWlYjM9nDJfa.jpg",
+    "vote": 7.078,
+    "overview": "Shiro approfondisce il suo rapporto con Sakura mentre continua a combattere la Guerra del Santo Graal, sebbene non sia più un Master.",
+    "genres": [
+     "Animazione",
+     "Azione",
+     "Fantasy",
+     "Dramma",
+     "Romance"
+    ],
+    "year": 2019,
+    "trailer": ""
+   }
   },
   {
    "id": 3030,
@@ -210659,7 +211095,26 @@
    "malId": 33049,
    "anilistId": 21718,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:27:47+0000"
+   "enrichedAt": "2026-12-10T23:27:47+0000",
+   "tmdb": {
+    "tmdbId": 390634,
+    "type": "movie",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/n0otz0RAemsjC1JJKyvB29pQTNA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/Amvdexp1W0uqqSEkWlYjM9nDJfa.jpg",
+    "vote": 7.078,
+    "overview": "Shiro approfondisce il suo rapporto con Sakura mentre continua a combattere la Guerra del Santo Graal, sebbene non sia più un Master.",
+    "genres": [
+     "Animazione",
+     "Azione",
+     "Fantasy",
+     "Dramma",
+     "Romance"
+    ],
+    "year": 2019,
+    "trailer": ""
+   }
   },
   {
    "id": 6331,
@@ -210706,7 +211161,26 @@
    "malId": 33050,
    "anilistId": 21719,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:32:10+0000"
+   "enrichedAt": "2026-12-11T11:32:10+0000",
+   "tmdb": {
+    "tmdbId": 390635,
+    "type": "movie",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/fHzr7WpXzSaXy7UGp7apYfQF2Vl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/tLfQZkB4yBlO1h5WMIFLJgHYcZD.jpg",
+    "vote": 7.74,
+    "overview": "Maghi e Spiriti Eroici combattono e si affrontano nella Guerra del Santo Graal, al fine di ottenere la coppa onnipotente in grado di esaudire qualsiasi desiderio. Si tratta di una guerra distorta, dove una ragazza di nome Sakura Matou annega nell'oscurità a causa dei peccati commessi, e un ragazzo di nome Shirou Emiya si lancia nella furiosa battaglia per proteggere la ragazza che ama e fermare la Guerra.",
+    "genres": [
+     "Animazione",
+     "Romance",
+     "Fantasy",
+     "Azione",
+     "Dramma"
+    ],
+    "year": 2020,
+    "trailer": "https://www.youtube.com/watch?v=zL-2io6iqMo"
+   }
   },
   {
    "id": 2646,
@@ -210753,7 +211227,26 @@
    "malId": 33050,
    "anilistId": 21719,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:24:36+0000"
+   "enrichedAt": "2026-12-10T23:24:36+0000",
+   "tmdb": {
+    "tmdbId": 390635,
+    "type": "movie",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/fHzr7WpXzSaXy7UGp7apYfQF2Vl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/tLfQZkB4yBlO1h5WMIFLJgHYcZD.jpg",
+    "vote": 7.74,
+    "overview": "Maghi e Spiriti Eroici combattono e si affrontano nella Guerra del Santo Graal, al fine di ottenere la coppa onnipotente in grado di esaudire qualsiasi desiderio. Si tratta di una guerra distorta, dove una ragazza di nome Sakura Matou annega nell'oscurità a causa dei peccati commessi, e un ragazzo di nome Shirou Emiya si lancia nella furiosa battaglia per proteggere la ragazza che ama e fermare la Guerra.",
+    "genres": [
+     "Animazione",
+     "Romance",
+     "Fantasy",
+     "Azione",
+     "Dramma"
+    ],
+    "year": 2020,
+    "trailer": "https://www.youtube.com/watch?v=zL-2io6iqMo"
+   }
   },
   {
    "id": 270,
@@ -214385,7 +214878,8 @@
     "6",
     "7",
     "8",
-    "9"
+    "9",
+    "10"
    ],
    "episodes": [
     {
@@ -214423,15 +214917,19 @@
     {
      "n": "9",
      "id": "O5Y3YgFkuA"
+    },
+    {
+     "n": "10",
+     "id": "QmNIDUiCnh"
     }
    ],
-   "views": 145128,
+   "views": 145694,
    "plot": "Satoko appartiene ad una famiglia nobile. È una fanciulla bellissima; tutto quello che desidera è sposare l'uomo che suo padre ha scelto per lei, ma come può farlo sapendo che la sua vita è scandita dai ritmi di una malattia letale? Un giorno però viene rapita. Per salvarsi, Satoko fa una proposta al rapitore sotto forma di matrimonio. Questa è la storia di un patto matrimoniale tra due persone che non avrebbero mai dovuto incontrarsi! Sbloccerà l'amore fra di loro?",
    "trailer": "https://www.youtube.com/watch?v=Ex9LrBK-7hk",
    "malId": 63293,
    "anilistId": 205909,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:34+0000"
+   "enrichedAt": "2026-12-11T17:05:17+0000"
   },
   {
    "id": 7156,
@@ -214460,7 +214958,7 @@
     "Sentimentale",
     "Storico"
    ],
-   "vote": 7.9,
+   "vote": 7.91,
    "episodeRunTime": 22,
    "episodesDeclared": 12,
    "episodesNumbers": [
@@ -214469,7 +214967,8 @@
     "3",
     "4",
     "5",
-    "6"
+    "6",
+    "7"
    ],
    "episodes": [
     {
@@ -214495,15 +214994,19 @@
     {
      "n": "6",
      "id": "Bla9J9"
+    },
+    {
+     "n": "7",
+     "id": "v5Kla3DGYp"
     }
    ],
-   "views": 17449,
+   "views": 17536,
    "plot": "Satoko appartiene ad una famiglia nobile. È una fanciulla bellissima; tutto quello che desidera è sposare l'uomo che suo padre ha scelto per lei, ma come può farlo sapendo che la sua vita è scandita dai ritmi di una malattia letale? Un giorno però viene rapita. Per salvarsi, Satoko fa una proposta al rapitore sotto forma di matrimonio. Questa è la storia di un patto matrimoniale tra due persone che non avrebbero mai dovuto incontrarsi! Sbloccerà l'amore fra di loro?",
    "trailer": "https://www.youtube.com/watch?v=Ex9LrBK-7hk",
    "malId": 63293,
    "anilistId": 205909,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:58+0000"
+   "enrichedAt": "2026-12-11T17:05:39+0000"
   },
   {
    "id": 6029,
@@ -220355,13 +220858,13 @@
      "id": "WUtVD3YvKp"
     }
    ],
-   "views": 17739,
+   "views": 17740,
    "plot": "Un giorno, tornando a casa da scuola, Noriko viene inaspettatamente trasportata in uno strano e straordinario mondo fantastico. I suoi guai aumentano esponenzialmente quando viene salvata da un bel giovane di nome Izark. Può sembrare coraggioso, ma dentro Izark si nasconde il male più oscuro che si possa immaginare. E secondo un'antica profezia, Noriko possiede il potere di scatenare quel male. Ora, inesorabilmente legati insieme, questi due improbabili alleati devono navigare in un mondo meraviglioso ma pieno di ostilità.",
    "trailer": "https://www.youtube.com/watch?v=dLRKywRu3iM",
    "malId": 63753,
    "anilistId": 209463,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:30+0000"
+   "enrichedAt": "2026-12-11T17:05:13+0000"
   },
   {
    "id": 5605,
@@ -222318,13 +222821,13 @@
      "id": "WEH6yPUVRf"
     }
    ],
-   "views": 109235,
+   "views": 109265,
    "plot": "Quando la sua classe resta sepolta viva sulla via del ritorno da una gita, il diciottenne Makoto Takatsuki viene trasportato in un altro mondo assieme a tutti loro. Tuttavia, se il resto dei suoi compagni ha acquisito potenti abilità, lui a malapena ha qualche potere. Una bellissima divinità che non ha fedeli è stata imprigionata, ed aspetta qualcuno che vada a salvarla. Nel frattempo incombe la minaccia del risveglio del re dei demoni. A Makoto non resta che salvare la dea e farsi strada in questo isekai costellato di avversità!",
    "trailer": "https://www.youtube.com/watch?v=qlMB8vSpLzc",
    "malId": 63292,
    "anilistId": 205896,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:40+0000"
+   "enrichedAt": "2026-12-11T17:05:23+0000"
   },
   {
    "id": 834,
@@ -226723,13 +227226,13 @@
      "id": "hS1bVlALMO"
     }
    ],
-   "views": 13601,
+   "views": 13623,
    "plot": "Kurumi Fukuga è una studentessa universitaria di 20 anni segnata da un evento traumatico del suo passato. Anni prima, sua madre si era avvicinata al mondo del trading Forex (FX) nella speranza di guadagnare facilmente, ma una grave crisi finanziaria e decisioni sbagliate la portarono ad accumulare un debito enorme. Schiacciata dalla vergogna e dalla disperazione, la donna si tolse la vita, lasciando Kurumi con un profondo senso di colpa e rimpianto. Decisa a dare un significato a quella tragedia, Kurumi sceglie di affrontare lo stesso mondo che ha distrutto la sua famiglia: il mercato FX. Il suo obiettivo è chiaro e ossessivo, recuperare i 20 milioni di yen perduti dalla madre. Tra grafici, operazioni rischiose e continui sbalzi emotivi, Kurumi scopre quanto il trading possa essere crudele e psicologicamente logorante.",
    "trailer": "https://www.youtube.com/watch?v=7rxIZ3z0S4s",
    "malId": 63337,
    "anilistId": 206401,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:28+0000"
+   "enrichedAt": "2026-12-11T17:05:11+0000"
   },
   {
    "id": 1979,
@@ -236762,13 +237265,13 @@
      "id": "SJiBiLTQz2"
     }
    ],
-   "views": 7209,
+   "views": 7212,
    "plot": "Spin-off di Cardfight!! Vanguard incentrato su due ragazze che aspirano a diventare idol.",
    "trailer": null,
    "malId": 64718,
    "anilistId": 214703,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:21:02+0000"
+   "enrichedAt": "2026-12-11T17:05:43+0000"
   },
   {
    "id": 5847,
@@ -240455,7 +240958,24 @@
    "malId": 9969,
    "anilistId": 9969,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:22:41+0000"
+   "enrichedAt": "2026-12-10T23:22:41+0000",
+   "tmdb": {
+    "tmdbId": 57041,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/3BO0H9fXEuQ2f6fuFjxTPpSrhTN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3gVl0IvJMbhOnAvH9V0Q1Y1HnXE.jpg",
+    "vote": 8.1,
+    "overview": "In un futuro non molto lontano la razza aliena degli Amanto è discesa sulla Terra e ha vietato l'uso delle spade, segnando il declino dei samurai. Nella città giapponese di Edo solo Gintoki Sakata è riuscito a mantenere l'anima del samurai e fa da maestro al bonario Shinpachi. Nel disperato tentativo di sbarcare il lunario, Gintoki, Shinpachi e Kagura gestiscono l'Agenzia Tuttofare.",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2006,
+    "trailer": "https://www.youtube.com/watch?v=oTAX6vcukqQ"
+   }
   },
   {
    "id": 4819,
@@ -247815,7 +248335,25 @@
    "malId": 39576,
    "anilistId": 108623,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:20:19+0000"
+   "enrichedAt": "2026-12-10T23:20:19+0000",
+   "tmdb": {
+    "tmdbId": 631132,
+    "type": "movie",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/yuPWl2YTrSgVNpiTe5SEMBw13cj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ySHlkHDbXztjdjRJ0pZN7FXRnaW.jpg",
+    "vote": 7.281,
+    "overview": "Goblin Slayer e il suo gruppo si dirigono verso le montagne innevate a nord dopo aver ricevuto la richiesta dalla Sword Maiden di trovare qualsiasi informazione sul Noble Fencer che è scomparso dopo aver lasciato per uccidere alcuni goblin. Un piccolo villaggio viene attaccato, incontrano una misteriosa cappella e qualcosa su come si comportano questi goblin infastidisce l'assassino di Goblin. Per salvare il Noble Fencer catturato, il Goblin Slayer e il suo gruppo si dirigono verso un'antica fortezza ricoperta di neve per affrontare un potente nemico e un'orda di goblin!",
+    "genres": [
+     "Animazione",
+     "Avventura",
+     "Azione",
+     "Fantasy"
+    ],
+    "year": 2020,
+    "trailer": ""
+   }
   },
   {
    "id": 3721,
@@ -276869,7 +277407,28 @@
    "malId": 40610,
    "anilistId": 112748,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:35:34+0000"
+   "enrichedAt": "2026-12-10T23:35:34+0000",
+   "tmdb": {
+    "tmdbId": 96914,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/a52rirw0eNEI5jFO2zw0fb6LSbo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/sNe8l5iARBanKM5Xagd5HUCAKBP.jpg",
+    "vote": 7.3,
+    "overview": "Nodoka Hanadera, una studentessa malaticcia ma ottimista delle scuole medie, si è appena trasferita a Sukoyaka City, un luogo famoso per la sua atmosfera salutare. Fa subito amicizia con due dei suoi compagni di classe: la gentile ma atletica Chiyu Sawaizumi, la cui famiglia gestisce una locanda termale, e la frizzante e alla moda figlia di un veterinario, Hinata Hiramitsu.\n\nPoco dopo il suo arrivo, Nodoka trova un cucciolo malato in una foresta, circondato da tre magici animali parlanti: Rabbirin, Penguitan e Nyatoran. Le dicono che il cucciolo, la principessa Latte, può essere curato solo sconfiggendo un mostro vicino noto come \"Mega Byogen\" e purificando la terra che ha corrotto. Nonostante sia impotente, Nodoka si rifiuta di arrendersi e lascia che Latte soffra.",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Sci-Fi & Fantasy",
+     "Commedia",
+     "Dramma",
+     "Kids",
+     "Famiglia"
+    ],
+    "year": 2020,
+    "trailer": ""
+   }
   },
   {
    "id": 6684,
@@ -280730,7 +281289,25 @@
    "malId": 19897,
    "anilistId": 19897,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:25:25+0000"
+   "enrichedAt": "2026-12-11T11:25:25+0000",
+   "tmdb": {
+    "tmdbId": 507477,
+    "type": "movie",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/lzqceOAksgnxTbTIe355DYdwdS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/3tXCbPSkNryTr8q1ph0whkCBF7Z.jpg",
+    "vote": 6.5,
+    "overview": "L'imbranato cagnolino amico di Aiko, si innamora a prima vista della cagnetta Anna. Sho Shimada, il padrone di Anna, si trasferisce nella classe di Aiko. Complici una serie di battibecchi e la malattia di Anna, i due si avvicinano l'un l'altra. Tuttavia, all'improvviso, Sho deve trasferirsi in America per studiare violino e si preoccupa perché non riesce a dirlo ad Aiko. La ragazza, che ha sentito parlare di questo fatto dalla madre di lui, vorrebbe costruire insieme a Sho dei bei ricordi nel tempo che resta loro da passare insieme prima della partenza…",
+    "genres": [
+     "Animazione",
+     "Commedia",
+     "Romance",
+     "Dramma"
+    ],
+    "year": 1982,
+    "trailer": "https://www.youtube.com/watch?v=epFIzlNhF7E"
+   }
   },
   {
    "id": 812,
@@ -280930,13 +281507,13 @@
      "id": "NsyTidijDy"
     }
    ],
-   "views": 98655,
+   "views": 98707,
    "plot": "Rose è una giovane strega che vive da sola in una piccola capanna vicino a un lago, dedicandosi alla preparazione di pozioni e rimedi magici. Dopo la morte della nonna, è diventata piuttosto riservata e trascorre le sue giornate immersa nel suo mondo fatato, lontana dalla civiltà. Un giorno fa visita alla sua bottega Harij, un affascinante cavaliere reale per cui Rose nutre un profondo interesse romantico da molti anni… ma non immagina ciò che sta per accadere. Invece di chiederle qualcosa di banale, Harij le fa una richiesta sorprendente: \"Vorrei una pozione d’amore\". Questo semplice desiderio spezza il cuore di Rose, perché scopre che l’uomo che le piace vorrebbe una pozione per qualcun altro… o almeno così sembra. In realtà, Rose aveva già preparato in passato una pozione segreta pensando proprio a lui, ma non aveva mai avuto il coraggio di usarla. Determinata a passare più tempo con Harij, Rose decide di ingannarlo facendogli raccogliere gli ingredienti necessari alla magia, sperando che le visite si prolunghino. Con sua grande sorpresa, però, Harij comincia a tornare ogni giorno non solo per la pozione, ma anche per prendersi cura di lei, portandole cibo e aiutandola nella vita quotidiana.",
    "trailer": "https://www.youtube.com/watch?v=hGRtocAh3iw",
    "malId": 63409,
    "anilistId": 207191,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:38+0000"
+   "enrichedAt": "2026-12-11T17:05:20+0000"
   },
   {
    "id": 5964,
@@ -291654,7 +292231,24 @@
    "malId": 34834,
    "anilistId": 21738,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:45:23+0000"
+   "enrichedAt": "2026-12-10T23:45:23+0000",
+   "tmdb": {
+    "tmdbId": 72300,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/5ClNCqJjCASeEAmJSxZzF3aiXgz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/q7hYONloVCG0AVvzDpzrfpc5C5p.jpg",
+    "vote": 6.2,
+    "overview": "In un giorno di primavera, Liones Yelistratova, Principessa di un piccolo regno, si iscrive in una scuola dell'Hokkaido. L'istituto è un ente formativo specializzato gestito dall'ALCA per la preparazione dei Logicalist, che preservano la pace nel mondo. Liones è assegnata alla sezione S, dove incontra alcuni compagni di classe dalle personalità veramente peculiari, e tra questi Nina. Ecco che una frizzante e dolce quotidianità ha inizio.",
+    "genres": [
+     "Animazione",
+     "Commedia",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2017,
+    "trailer": ""
+   }
   },
   {
    "id": 167,
@@ -299216,13 +299810,13 @@
      "id": "C8tYvfULEq"
     }
    ],
-   "views": 8799,
+   "views": 8803,
    "plot": "Fushigi viaggia attraverso il Giappone alla ricerca della sorella gemella Himitsu, una ragazza capace di trasformare le leggende metropolitane in realtà. Con lui c'è Jimmy, un ex fotografo che, dopo un misterioso incidente, si ritrova nel corpo di un cane con volto umano. Nel loro percorso si imbattono in città sconvolte da apparizioni e fenomeni strani, dove storie di paura e miti locali prendono forma concreta. Caso dopo caso, Fushigi cerca di capire l'origine di questi eventi e di avvicinarsi sempre di più alla sorella scomparsa, mentre il confine tra mondo reale e soprannaturale si fa ogni giorno più fragile.",
    "trailer": null,
    "malId": 63053,
    "anilistId": 203473,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:43+0000"
+   "enrichedAt": "2026-12-11T17:05:25+0000"
   },
   {
    "id": 3472,
@@ -300163,7 +300757,7 @@
    "malId": 62590,
    "anilistId": 199426,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:19+0000"
+   "enrichedAt": "2026-12-11T17:05:03+0000"
   },
   {
    "id": 2477,
@@ -311385,13 +311979,13 @@
      "id": "QvN9NPt41v"
     }
    ],
-   "views": 130553,
+   "views": 130633,
    "plot": "Amona, una giovane evocatrice oscura temuta per i suoi poteri demoniaci, entra in una nuova compagnia guidata dal devoto sacerdote Roni, un uomo tanto integerrimo quanto diffidente verso le arti oscure. Tra i due nasce subito attrito… ma l'ostilità si trasforma rapidamente in un'attrazione irresistibile. Quella che doveva essere una semplice collaborazione si complica fin dal primo giorno, intrecciando missioni pericolose, situazioni imbarazzanti e una relazione tanto passionale quanto imprevedibile. Tra mostri da sconfiggere e sentimenti difficili da ammettere, Amona e Roni dovranno capire se ciò che li lega è solo desiderio… o qualcosa di molto più profondo.",
    "trailer": "https://www.youtube.com/watch?v=-YCols5lYow",
    "malId": 63509,
    "anilistId": 208025,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:54+0000"
+   "enrichedAt": "2026-12-11T17:05:35+0000"
   },
   {
    "id": 5498,
@@ -331269,7 +331863,20 @@
    "malId": 37286,
    "anilistId": 105934,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:32:13+0000"
+   "enrichedAt": "2026-12-10T23:32:13+0000",
+   "tmdb": {
+    "tmdbId": 19625,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": null,
+    "backdrop": null,
+    "vote": 7.0,
+    "overview": null,
+    "genres": [],
+    "year": 2003,
+    "trailer": ""
+   }
   },
   {
    "id": 891,
@@ -360973,13 +361580,13 @@
      "id": "GGvwecl8Hm"
     }
    ],
-   "views": 5904,
+   "views": 5905,
    "plot": "Nuovo progetto animato nell'ambito del franchise \"Keroro\".",
    "trailer": "https://www.youtube.com/watch?v=iMyre5xXDzE",
    "malId": 63157,
    "anilistId": 216557,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:21:00+0000"
+   "enrichedAt": "2026-12-11T17:05:41+0000"
   },
   {
    "id": 6291,
@@ -365738,7 +366345,24 @@
    "malId": 41834,
    "anilistId": 118376,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:33:06+0000"
+   "enrichedAt": "2026-12-10T23:33:06+0000",
+   "tmdb": {
+    "tmdbId": 102871,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/5z2YQG9X4esFFKcKgcbzpImKphn.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/9aN0IOg97Y8syhUmm8vgVMqcFdG.jpg",
+    "vote": 7.7,
+    "overview": "Molto tempo fa, il re di Orvelia, Kyle, sconfisse il re dei demoni Angmund e portò la pace nel mondo. Tuttavia, cento anni dopo, i demoni sono stati avvistati nelle foreste, minacciando nuovamente l'umanità. Una spedizione di esplorazione viene inviata per verificare la notizia, ma solo un membro ritorna. Nel frattempo, Riheet, il leader di un gruppo di mercenari elfi scuri, trama di conquistare Orvelia per vendicarsi degli umani che hanno abbandonato la loro razza un secolo fa. L'apprendista cavaliere Kasel, accompagnato dalla sacerdotessa Frey, parte per salvare Clause, un vecchio amico scomparso nella tragica missione. Tuttavia, lungo la strada, Kasel scopre di essere il figlio del venerato re Kyle e l'unico che può brandire la sacra spada Aea, la stessa che ha ucciso il re dei demoni. Per compiere questo destino, il giovane cavaliere deve imbarcarsi in una pericolosa ricerca, togliere il sigillo alla spada e porre fine alla paura instillata dai demoni.",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2020,
+    "trailer": ""
+   }
   },
   {
    "id": 2168,
@@ -370048,7 +370672,24 @@
    "malId": 34104,
    "anilistId": 97663,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:04:06+0000"
+   "enrichedAt": "2026-12-10T23:04:06+0000",
+   "tmdb": {
+    "tmdbId": 72635,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/8VmNrtmcFUTpQthFkcrVEU55TCF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xAiu8FTFW86u3oqrQy8uuZbe60D.jpg",
+    "vote": 7.014,
+    "overview": "Deceduto in un incidente d'auto, un mecha-otaku si reincarna in un mondo parallelo come Ernesti \"Eru\" Echevarria ma conservando i ricordi della vita precedente. In quel mondo esistono delle grandi armi umanoidi mosse a energia magica chiamate Silhouette Knight, ed Eru punta a diventarne un pilota assieme agli amici Archid e Adeltrud Olter...",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Commedia"
+    ],
+    "year": 2017,
+    "trailer": ""
+   }
   },
   {
    "id": 2714,
@@ -383636,7 +384277,26 @@
    "malId": 25015,
    "anilistId": 20768,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:11:16+0000"
+   "enrichedAt": "2026-12-10T23:11:16+0000",
+   "tmdb": {
+    "tmdbId": 311056,
+    "type": "movie",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/az9l2WrzS79Ga6v6zK9TBsgeaWf.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/eST8x9SrX3UyPycTDzh3CE0TIj1.jpg",
+    "vote": 6.899,
+    "overview": "Primo dei due film dedicati alla serie omonima, questo primo film ripercorre le vicende della serie.  Akihito Kanbara, per metà umano e per metà yōmu, è invulnerabile alle ferite per la sua capacità di guarigione rapida. Un giorno s’imbatte nella studentessa del primo anno Mirai Kuriyama, mentre questa è in procinto di buttarsi giù dal tetto della scuola. La ragazza è tenuta a distanza dagli altri studenti a causa della propria abilità nel manipolare il sangue. A seguito del salvataggio di Mirai da parte di Akihito, gli eventi prendono una brutta piega.",
+    "genres": [
+     "Animazione",
+     "Fantasy",
+     "Azione",
+     "Dramma",
+     "Commedia"
+    ],
+    "year": 2015,
+    "trailer": ""
+   }
   },
   {
    "id": 1392,
@@ -383682,7 +384342,26 @@
    "malId": 28675,
    "anilistId": 20963,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:11:16+0000"
+   "enrichedAt": "2026-12-10T23:11:16+0000",
+   "tmdb": {
+    "tmdbId": 333622,
+    "type": "movie",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/3qiVGW3Nsk4EUIFVcbGuB36rvMZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cRtFsijFloplP2tjvP8ndlqFiqC.jpg",
+    "vote": 7.451,
+    "overview": "Secondo di una coppia di film, mentre il primo ripercorreva le vicende della serie animata questo secondo sposta l'ambientazione di alcuni anni nel futuro rispetto alla stessa.",
+    "genres": [
+     "Animazione",
+     "Azione",
+     "Fantasy",
+     "Dramma",
+     "Commedia"
+    ],
+    "year": 2015,
+    "trailer": ""
+   }
   },
   {
    "id": 419,
@@ -395032,7 +395711,23 @@
    "malId": 24011,
    "anilistId": 20712,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:18:07+0000"
+   "enrichedAt": "2026-12-10T23:18:07+0000",
+   "tmdb": {
+    "tmdbId": 64078,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/bk35ArMdP1giITGafGGTdTYk0kM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/8CIEPTNY3YtwbN2WlNLEPqkHCEQ.jpg",
+    "vote": 5.9,
+    "overview": "L'anime prende le mosse da una novel d’azione e battaglie, che si incentra su Yotaro Hanafusa. Il giovane uomo è uno dei pochi membri superstiti della una brigata di cavalieri “Knights of the World” (I cavalieri del mondo) ancora in armi nel XXI secolo. Egli combatte celando la propria identità dietro una maschera e da tutti è conosciuto come il misterioso cavaliere Lancer. Un giorno incontra Makio Kidoin, e, avendo scoperto che vive da sola, decide di occuparsi della ragazzina.",
+    "genres": [
+     "Action & Adventure",
+     "Animazione"
+    ],
+    "year": 2015,
+    "trailer": ""
+   }
   },
   {
    "id": 5147,
@@ -398318,13 +399013,13 @@
      "id": "bKqFXdKNvG"
     }
    ],
-   "views": 116655,
+   "views": 116698,
    "plot": "È il 1890 quando il magnate Stephen Steel organizza una gara di corsa a cavallo il cui premio per il vincitore sarà l'incredibile somma di cinquanta milioni di dollari! Il percorso si snoda attraverso i mille pericoli degli Stati Uniti, da San Diego a New York, e fra i partecipanti troviamo ogni genere di personaggio, per estrazione sociale e provenienza geografica: inizia così la grande avventura di Gyro Zeppeli e Johnny Joestar!",
    "trailer": "https://www.youtube.com/watch?v=b51C8AbRDGU",
    "malId": 61469,
    "anilistId": 190327,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:17+0000"
+   "enrichedAt": "2026-12-11T17:05:01+0000"
   },
   {
    "id": 6645,
@@ -398423,13 +399118,13 @@
      "id": "vhOLfoCJKB"
     }
    ],
-   "views": 56862,
+   "views": 56893,
    "plot": "È il 1890 quando il magnate Stephen Steel organizza una gara di corsa a cavallo il cui premio per il vincitore sarà l'incredibile somma di cinquanta milioni di dollari! Il percorso si snoda attraverso i mille pericoli degli Stati Uniti, da San Diego a New York, e fra i partecipanti troviamo ogni genere di personaggio, per estrazione sociale e provenienza geografica: inizia così la grande avventura di Gyro Zeppeli e Johnny Joestar!",
    "trailer": "https://www.youtube.com/watch?v=b51C8AbRDGU",
    "malId": 61469,
    "anilistId": 190327,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:18+0000"
+   "enrichedAt": "2026-12-11T17:05:01+0000"
   },
   {
    "id": 3902,
@@ -402792,7 +403487,23 @@
    "malId": 5132,
    "anilistId": 21486,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:25:33+0000"
+   "enrichedAt": "2026-12-11T11:25:33+0000",
+   "tmdb": {
+    "tmdbId": 201793,
+    "type": "tv",
+    "match": false,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/lQDoCvewAjgAzLdjSVnoBtYseKo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/p6tA2agz10LmyyQHfdykwZUp43V.jpg",
+    "vote": 3.7,
+    "overview": null,
+    "genres": [
+     "Commedia",
+     "Animazione"
+    ],
+    "year": 1998,
+    "trailer": ""
+   }
   },
   {
    "id": 6086,
@@ -402894,7 +403605,23 @@
    "malId": 61773,
    "anilistId": 193968,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:24:48+0000"
+   "enrichedAt": "2026-12-11T11:24:48+0000",
+   "tmdb": {
+    "tmdbId": 293010,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/ohEVj2YPIyIJxuT9uw6r4eDMD5Q.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cG0aOH5hyqA81VfXMgMrkHB8BCe.jpg",
+    "vote": 7.088,
+    "overview": "Samara “Sam” Young è una sviluppatrice di Los Angeles che è in procinto di realizzare il suo sogno di lanciare il suo primo videogioco, Ruminate. Capita però che un famoso streamer ne scrive una recensione terribile. Ma ancor peggio, Sam scopre che il suo problematico recensore è il suo nuovo vicino di casa!",
+    "genres": [
+     "Animazione",
+     "Commedia"
+    ],
+    "year": 2025,
+    "trailer": ""
+   }
   },
   {
    "id": 793,
@@ -414094,7 +414821,24 @@
    "malId": 32083,
    "anilistId": 21482,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:03:46+0000"
+   "enrichedAt": "2026-12-10T23:03:46+0000",
+   "tmdb": {
+    "tmdbId": 65211,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/eQnw06qPm6a6NuKT95Nn0vFzHSd.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/siih6CUF5EntxGTxekL9M11vpLP.jpg",
+    "vote": 4.7,
+    "overview": "L’ambientazione di Luck & Logic è quella di un mondo ove ogni aspetto della vita è regolato dal flusso del “Logic” e le persone addette allo studio di questa entità si chiamano “Logicalisti”. Nell'anno 922, nel leggendario mondo di Tetra Heaven, si conclude una lunga guerra tra opposte fazioni di divinità e gli dei appartenenti a quella sconfitta si riversano nel mondo umano, Septpia, attaccandolo. A fronteggiarli ci sono i logicalisti dell’agenzia di polizia ALCA che possono fondersi (Trance) con divinità locali sprigionando nuovi poteri. Coinvolto in uno degli attacchi, il poco talentuoso nell'uso del Logic, Yoshichika Tsurugi, si imbatte nella dea Athena e si unisce a lei per combattere il nemico.",
+    "genres": [
+     "Animazione",
+     "Sci-Fi & Fantasy",
+     "Commedia"
+    ],
+    "year": 2016,
+    "trailer": ""
+   }
   },
   {
    "id": 559,
@@ -424763,13 +425507,13 @@
      "id": "sXOeADFtqb"
     }
    ],
-   "views": 17150,
+   "views": 17160,
    "plot": "Hikaru, Umi e Fuu, tre ragazze provenienti da scuole diverse, si incontrano durante una gita alla Tokyo Tower e vengono improvvisamente trasportate nel mondo magico di Cephiro, dove la volontà può influenzare la realtà. Qui incontrano Guru Clef, che spiega loro di essere state evocate per salvare la Principessa Emeraude, tenuta prigioniera dal sacerdote Zagato. Per portare a termine la missione, dovranno apprendere la magia, ottenere armi e superare diverse prove lungo il loro cammino.",
    "trailer": "https://www.youtube.com/watch?v=67GqhfLw3ys",
    "malId": 59204,
    "anilistId": 178868,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:33+0000"
+   "enrichedAt": "2026-12-11T17:05:16+0000"
   },
   {
    "id": 7157,
@@ -424846,13 +425590,13 @@
      "id": "Dfycfhs95X"
     }
    ],
-   "views": 5539,
+   "views": 5549,
    "plot": "Hikaru, Umi e Fuu, tre ragazze provenienti da scuole diverse, si incontrano durante una gita alla Tokyo Tower e vengono improvvisamente trasportate nel mondo magico di Cephiro, dove la volontà può influenzare la realtà. Qui incontrano Guru Clef, che spiega loro di essere state evocate per salvare la Principessa Emeraude, tenuta prigioniera dal sacerdote Zagato. Per portare a termine la missione, dovranno apprendere la magia, ottenere armi e superare diverse prove lungo il loro cammino.",
    "trailer": "https://www.youtube.com/watch?v=67GqhfLw3ys",
    "malId": 59204,
    "anilistId": 178868,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:58+0000"
+   "enrichedAt": "2026-12-11T17:05:40+0000"
   },
   {
    "id": 1374,
@@ -425400,13 +426144,13 @@
      "id": "3Wih2PwKCf"
     }
    ],
-   "views": 145273,
+   "views": 145323,
    "plot": "In un mondo dove la magia è potere, Lent possiede un dono raro: può prestare i suoi punti magia agli altri. Grazie a lui, il gruppo degli “Skypiercers” è diventato leggendario, finché i suoi compagni, ormai forti abbastanza, non lo scacciano perché lo considerano inutile. Tradito, Lent scopre che il suo dono nasconde un potere segreto: può riprendersi la magia che ha prestato, con gli interessi. Insieme a una fatina tanto carina quanto astuta, decide di vendicarsi e di diventare il più forte di tutti.",
    "trailer": "https://www.youtube.com/watch?v=kXqx3rFSkxc",
    "malId": 62922,
    "anilistId": 202250,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:41+0000"
+   "enrichedAt": "2026-12-11T17:05:24+0000"
   },
   {
    "id": 5209,
@@ -426303,13 +427047,13 @@
      "id": "OG6SVtajHF"
     }
    ],
-   "views": 119250,
+   "views": 119273,
    "plot": "Il protagonista di turno si ritrova un giorno catapultato all'interno del suo Harem Game preferito, Magical★Explorer” o anche Magiero, ma non nei panni dell'eroe che è oggetto delle attenzione delle 12 eroine principali più altrettante contenute nei DLC, bensì in quelli di un personaggio di supporto. Grazie però a un'inaspettata abilità magica egli punterà a scalzare l'eroe designato dal vertice dell'harem...",
    "trailer": "https://www.youtube.com/watch?v=XqrBfyUNYZs",
    "malId": 56733,
    "anilistId": 169581,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:43+0000"
+   "enrichedAt": "2026-12-11T17:05:25+0000"
   },
   {
    "id": 320,
@@ -426499,13 +427243,13 @@
      "id": "uXkd7TTdzE"
     }
    ],
-   "views": 5874,
+   "views": 5875,
    "plot": "Il gioco mortale è tornato! Sedici Ragazze Magiche vengono riunite per affrontare una sfida ad altissimo rischio. Ogni tre giorni, il loro Magical Phone le trascina in una simulazione simile a un RPG, dove dovranno collaborare per sconfiggere nemici, risolvere enigmi e ottenere Magical Candy. Ad attenderle alla fine ci sono ben dieci miliardi di yen, ma il premio spetterà soltanto a chi infliggerà il colpo di grazia. Con una ricompensa così allettante, è solo questione di tempo prima che le ragazze inizino a combattersi tra loro. E quando i loro punti vita raggiungeranno lo zero, il game over sarà solo l'inizio dei loro problemi...",
    "trailer": "https://www.youtube.com/watch?v=iD1hmEvGQmM",
    "malId": 54344,
    "anilistId": 160803,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:31+0000"
+   "enrichedAt": "2026-12-11T17:05:14+0000"
   },
   {
    "id": 1617,
@@ -426815,7 +427559,7 @@
    "malId": 63667,
    "anilistId": 209032,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:39+0000"
+   "enrichedAt": "2026-12-11T17:05:22+0000"
   },
   {
    "id": 1600,
@@ -428684,7 +429428,25 @@
    "malId": 77,
    "anilistId": 77,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:05:51+0000"
+   "enrichedAt": "2026-12-10T23:05:51+0000",
+   "tmdb": {
+    "tmdbId": 19836,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/lelwvo4PpILm4zA9rKZIYT5KOuE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/4ndnfseHaE9kPC9xPp9wN7ghHHq.jpg",
+    "vote": 6.84,
+    "overview": "La piccola Nanoha è una moderna studentessa elementare che vive in una famiglia ideale dove genitori e fratelli sono amorevoli e buonissimi tra di loro, ha due amiche sincere e l'unica cosa che può crearle angoscia è l'arrivo dell'età in cui ci si incomincia ad interrogare sul proprio futuro. Una vita così semplice e perfetta non poteva restare tranquilla, così si ritroverà a diventare la classica maghetta paladina del bene, con immancabile animaletto compreso nel contratto. Come maghetta Nanoha dimostrerà di possedere grandi potenzialità ma nei maggiori momenti di stanchezza e sconforto viene evidenziato che è troppo giovane per avere una carico simile sulle spalle. Fortunatamente per lei il bastone reagirà automaticamente ai pericoli, salvaguardandola nell'adempimento del suo compito, ovvero recuperare i pericolosi e potenti frammenti azzurri, ultima testimonianza di una civiltà leggendaria che aveva toccato il massimo sviluppo magico e tecnologico fino al punto di collassare.",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Dramma",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2004,
+    "trailer": ""
+   }
   },
   {
    "id": 6798,
@@ -454192,13 +454954,13 @@
      "id": "WBiRPT8wgj"
     }
    ],
-   "views": 22845,
+   "views": 22852,
    "plot": "Secondo cour di Mission: Yozakura Family 2",
    "trailer": "https://www.youtube.com/watch?v=059cJjeY19Y",
    "malId": 64503,
    "anilistId": 213657,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:52+0000"
+   "enrichedAt": "2026-12-11T17:05:34+0000"
   },
   {
    "id": 3535,
@@ -464968,7 +465730,25 @@
    "malId": 57864,
    "anilistId": 173533,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:19:06+0000"
+   "enrichedAt": "2026-12-11T11:19:06+0000",
+   "tmdb": {
+    "tmdbId": 322162,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/6UEW1ioAGNWGqdoVR900XI3HpCe.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fe86uue0poUzzfEsNZpAs3CKtig.jpg",
+    "vote": 1.0,
+    "overview": "Durante l’ultimo anno di liceo Koyomi Araragi ha aiutato diverse ragazze della sua città a risolvere problemi legati al soprannaturale. Ora però Araragi è partito per l’università e i suoi amici devono affrontare nuove difficoltà e maledizioni. Yotsugi Ononoki, un tempo un cadavere umano e ora una bambola vivente, si trasferisce a casa di Araragi per sorvegliare sua sorella Tsukihi, che nasconde a sua volta un segreto mistico.",
+    "genres": [
+     "Commedia",
+     "Mistero",
+     "Animazione",
+     "Dramma"
+    ],
+    "year": 2024,
+    "trailer": ""
+   }
   },
   {
    "id": 494,
@@ -476650,13 +477430,13 @@
      "id": "WAt07FGCVg"
     }
    ],
-   "views": 103713,
+   "views": 103789,
    "plot": "Takeru Hidaka è un tranquillo studente liceale che si è appena fidanzato con la dolce Kaori Koga. Tuttavia, l'attenzione del ragazzo è sempre stata catturata da Tomoko Yoshioka, la migliore amica della fidanzata, dotata di un fascino provocante e formoso. L'equilibrio si spezza definitivamente durante un pomeriggio al karaoke: Tomoko si imbuca e, rimasta sola con Takeru, lo seduce apertamente. Nonostante i forti sensi di colpa, il ragazzo cede alla travolgente attrazione fisica, intraprendendo con lei una relazione clandestina. Takeru si ritrova così intrappolato in un pericoloso triangolo amoroso, diviso tra l'affetto per la fidanzata ufficiale e la totale dipendenza dai giochi proibiti della sua migliore amica, in un vortice di tradimenti.",
    "trailer": "https://www.youtube.com/watch?v=E-stx_wwVSs",
    "malId": 64131,
    "anilistId": 211877,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:53+0000"
+   "enrichedAt": "2026-12-11T17:05:34+0000"
   },
   {
    "id": 4539,
@@ -478329,7 +479109,24 @@
    "malId": 60726,
    "anilistId": 186043,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:24:37+0000"
+   "enrichedAt": "2026-12-11T11:24:37+0000",
+   "tmdb": {
+    "tmdbId": 281512,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/cm2zpWJKts0dTLE8PErQtclZaYD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/ttx0PmqmgbSwWbI1th4MvP6G8YX.jpg",
+    "vote": 8.578,
+    "overview": "Nella magica terra di Mariland, la dolce My Melody inaugura una fortunata pasticceria, scatenando l'immediata rivalità della tempestosa Kuromi. In vista di un'importante gara culinaria presieduta dall'enigmatico Chef Pistacchio, le due storiche rivali mettono a dura prova la propria creatività. Quando un'improvvisa minaccia dal Regno delle Nuvole rischia di distruggere il loro mondo, le ragazze dovranno unirsi per salvarlo.",
+    "genres": [
+     "Animazione",
+     "Sci-Fi & Fantasy",
+     "Kids"
+    ],
+    "year": 2025,
+    "trailer": "https://www.youtube.com/watch?v=eX2NtKKQ0Og"
+   }
   },
   {
    "id": 6067,
@@ -496207,7 +497004,24 @@
    "malId": 31,
    "anilistId": 31,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:25:39+0000"
+   "enrichedAt": "2026-12-11T11:25:39+0000",
+   "tmdb": {
+    "tmdbId": 21832,
+    "type": "movie",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/rMGVm0q3iJZ1Rpe0ZLBwO3TEhQ8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/74wyAwiWTGLpJGQIPMKjYjvSyl4.jpg",
+    "vote": 7.407,
+    "overview": "Il film è suddiviso in due parti. La prima parte, Death, ed anche la più lunga, è un lungo montaggio di spezzoni della serie originale, atto a riassumerne i contenuti principali. Death termina la narrazione all'episodio 24, ovvero con la morte dell'ultimo angelo, Kaworu Nagisa, poiché gli episodi 25 e 26 verranno sostituiti dal film \"Neon Genesis Evangelion: The end of Evangelion\". Alla fine di Death vi sono anche la sigla di coda e un intervallo di cinque minuti prima dell'inizio della seconda parte Rebirth, la quale è più corta ma anche più interessante, poiché è da essa che Evangelion si avvia alla conclusione vera e propria. Rebirth è l'inizio del film \"Neon Genesis Evangelion: The end of Evangelion\" e sviluppa gli avvenimenti immediatamente successivi alla morte dell'ultimo angelo.",
+    "genres": [
+     "Animazione",
+     "Dramma",
+     "Fantascienza"
+    ],
+    "year": 1997,
+    "trailer": ""
+   }
   },
   {
    "id": 1399,
@@ -496255,7 +497069,24 @@
    "malId": 31,
    "anilistId": 31,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:11:20+0000"
+   "enrichedAt": "2026-12-10T23:11:20+0000",
+   "tmdb": {
+    "tmdbId": 21832,
+    "type": "movie",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/rMGVm0q3iJZ1Rpe0ZLBwO3TEhQ8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/74wyAwiWTGLpJGQIPMKjYjvSyl4.jpg",
+    "vote": 7.407,
+    "overview": "Il film è suddiviso in due parti. La prima parte, Death, ed anche la più lunga, è un lungo montaggio di spezzoni della serie originale, atto a riassumerne i contenuti principali. Death termina la narrazione all'episodio 24, ovvero con la morte dell'ultimo angelo, Kaworu Nagisa, poiché gli episodi 25 e 26 verranno sostituiti dal film \"Neon Genesis Evangelion: The end of Evangelion\". Alla fine di Death vi sono anche la sigla di coda e un intervallo di cinque minuti prima dell'inizio della seconda parte Rebirth, la quale è più corta ma anche più interessante, poiché è da essa che Evangelion si avvia alla conclusione vera e propria. Rebirth è l'inizio del film \"Neon Genesis Evangelion: The end of Evangelion\" e sviluppa gli avvenimenti immediatamente successivi alla morte dell'ultimo angelo.",
+    "genres": [
+     "Animazione",
+     "Dramma",
+     "Fantascienza"
+    ],
+    "year": 1997,
+    "trailer": ""
+   }
   },
   {
    "id": 6191,
@@ -497596,7 +498427,25 @@
    "malId": 52293,
    "anilistId": 151799,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:22:46+0000"
+   "enrichedAt": "2026-12-11T11:22:46+0000",
+   "tmdb": {
+    "tmdbId": 246862,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/iCKyoA65JrbYytIC4esGQI27EyM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gy5b64sYb2xsyEESVInfeBE1jcC.jpg",
+    "vote": 8.598,
+    "overview": "Le cattive ragazze sono tornate! A Daten City, un regno tra il paradiso e l'inferno, spiriti sinistri noti come \"Ghosts\" si aggirano per le strade nutrendosi dei desideri e dei risentimenti umani. Per annientare queste creature e purificare l'oscurità tornano in azione due figure formidabili: gli angeli caduti Panty e Stocking. Tra missioni folli e forze sovrannaturali, le due sorelle sono pronte a scatenare nuovamente il caos.",
+    "genres": [
+     "Animazione",
+     "Commedia",
+     "Action & Adventure",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2025,
+    "trailer": ""
+   }
   },
   {
    "id": 6048,
@@ -498310,13 +499159,13 @@
      "id": "zoIPxMrbJ8"
     }
    ],
-   "views": 85721,
+   "views": 85758,
    "plot": "Un leggendario guerriero, temuto persino dagli dèi, trascorre la propria vita vincendo ogni battaglia senza mai incontrare un avversario all'altezza. Giunto alla fine dei suoi giorni con un profondo senso di insoddisfazione, si reincarna in un altro mondo nel corpo di Nia Liston, una giovane nobildonna dalla salute fragile e dal fisico debole. Sebbene il suo nuovo corpo sia lontano dall'ideale di un combattente, Nia conserva intatta l'anima, l'esperienza e l'istinto di un guerriero senza pari. In un mondo dominato dalla magia, dalla nobiltà e da rigide convenzioni sociali, deve imparare a sopravvivere, allenarsi e crescere nonostante i limiti imposti dalla sua condizione. Mentre affronta duelli, addestramenti e intrighi, Nia percorre un cammino segnato dal desiderio di tornare sul campo di battaglia e di misurarsi finalmente con nemici degni, decisa a non lasciarsi imprigionare da una vita tranquilla che non le appartiene.",
    "trailer": "https://www.youtube.com/watch?v=gxG4vntLtbk",
    "malId": 63382,
    "anilistId": 206949,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:31+0000"
+   "enrichedAt": "2026-12-11T17:05:14+0000"
   },
   {
    "id": 242,
@@ -509827,7 +510676,25 @@
    "malId": 60347,
    "anilistId": 184718,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:25:20+0000"
+   "enrichedAt": "2026-12-11T11:25:20+0000",
+   "tmdb": {
+    "tmdbId": 286691,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/vekqSSYKAz6ibcR0yPIz9RClqSG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/n62nM0utFaKQiKJPJd1B7ZLhswt.jpg",
+    "vote": 7.0,
+    "overview": "Occhi di gatto è un misterioso trio di ladre di opere d’arte, inseguite incessantemente dal detective Matthew. A sua insaputa, la sorella di mezzo nel trio di ladre è proprio la sua fidanzata, Sheila.",
+    "genres": [
+     "Animazione",
+     "Mistero",
+     "Commedia",
+     "Action & Adventure"
+    ],
+    "year": 2025,
+    "trailer": ""
+   }
   },
   {
    "id": 6206,
@@ -519185,13 +520052,13 @@
      "id": "BwZ1L2"
     }
    ],
-   "views": 51936666,
+   "views": 51936972,
    "plot": "Monkey D. Rufy è un giovane pirata sognatore che da piccolo ha inavvertitamente mangiato il frutto del diavolo Gom Gom che lo rende \"elastico\", permettendogli di allungarsi e deformarsi a piacimento, a scapito, però, della capacità di nuotare. L'obiettivo che lo ha spinto in mare è quello ambizioso di diventare il Re dei pirati. Dovrà, dunque, ritrovare il leggendario \"One Piece\", il magnifico tesoro lasciato dal mitico pirata Gol D. Roger probabilmente sull'isola di Raftel, alla fine della Rotta Maggiore, mai ritrovato e sogno di ogni pirata. Nella sua avventura, Rufy riunirà intorno a lui una ciurma e si troverà in mezzo a situazioni bizzarre e stravaganti, tanto almeno quanto lo sono i personaggi, amici o nemici, presenti nell'universo che lo circonda, che raggiungono spesso livelli assurdi e grotteschi e che donano all'opera un'atmosfera surreale e divertente.",
    "trailer": null,
    "malId": 21,
    "anilistId": 21,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:10+0000",
+   "enrichedAt": "2026-12-11T17:04:54+0000",
    "tmdb": {
     "tmdbId": 37854,
     "type": "tv",
@@ -524005,13 +524872,13 @@
      "id": "CRQHf3"
     }
    ],
-   "views": 34877244,
+   "views": 34877613,
    "plot": "Monkey D. Rufy è un giovane pirata sognatore che da piccolo ha inavvertitamente mangiato il frutto del diavolo Gom Gom che lo rende \"elastico\", permettendogli di allungarsi e deformarsi a piacimento, a scapito, però, della capacità di nuotare. L'obiettivo che lo ha spinto in mare è quello ambizioso di diventare il Re dei pirati. Dovrà, dunque, ritrovare il leggendario \"One Piece\", il magnifico tesoro lasciato dal mitico pirata Gol D. Roger probabilmente sull'isola di Raftel, alla fine della Rotta Maggiore, mai ritrovato e sogno di ogni pirata. Nella sua avventura, Rufy riunirà intorno a lui una ciurma e si troverà in mezzo a situazioni bizzarre e stravaganti, tanto almeno quanto lo sono i personaggi, amici o nemici, presenti nell'universo che lo circonda, che raggiungono spesso livelli assurdi e grotteschi e che donano all'opera un'atmosfera surreale e divertente.",
    "trailer": null,
    "malId": 21,
    "anilistId": 21,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:11+0000"
+   "enrichedAt": "2026-12-11T17:04:55+0000"
   },
   {
    "id": 1671,
@@ -528843,7 +529710,7 @@
    "malId": 63352,
    "anilistId": 206523,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:18+0000"
+   "enrichedAt": "2026-12-11T17:05:02+0000"
   },
   {
    "id": 2058,
@@ -538816,13 +539683,13 @@
      "id": "64U6VVB65w"
     }
    ],
-   "views": 235078,
+   "views": 235153,
    "plot": "Nel mondo reale, Youngwoo Shin è un ragazzo sommerso dai debiti e considerato da tutti un fallito. La sua unica fuga è Satisfy, il gioco di realtà virtuale più famoso del pianeta, dove gioca con l'avatar Grid. Anche lì, però, la sfortuna lo perseguita, lasciandolo bloccato ai livelli più bassi. Tutto cambia quando scopre per caso un libro leggendario e sblocca una classe unica e mai vista: Il Discendente di Pagma. Anche se il suo livello viene resettato a 1, Grid ottiene un potere straordinario: la capacità di forgiare e soprattutto equipaggiare qualsiasi arma o armatura del gioco, ignorando ogni restrizione di livello o classe. Mentre gli altri giocatori puntano su magie e abilità di combattimento, Grid deciderà di scalare le classifiche mondiali e diventare il giocatore più forte di tutti sfruttando un'unica, devastante strategia: il potere assoluto degli oggetti.",
    "trailer": "https://www.youtube.com/watch?v=e1Km0FqUZl0",
    "malId": 64340,
    "anilistId": 212888,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:49+0000"
+   "enrichedAt": "2026-12-11T17:05:30+0000"
   },
   {
    "id": 7155,
@@ -538913,13 +539780,13 @@
      "id": "ynEfJD7SgZ"
     }
    ],
-   "views": 116364,
+   "views": 116438,
    "plot": "Nel mondo reale, Youngwoo Shin è un ragazzo sommerso dai debiti e considerato da tutti un fallito. La sua unica fuga è Satisfy, il gioco di realtà virtuale più famoso del pianeta, dove gioca con l'avatar Grid. Anche lì, però, la sfortuna lo perseguita, lasciandolo bloccato ai livelli più bassi. Tutto cambia quando scopre per caso un libro leggendario e sblocca una classe unica e mai vista: Il Discendente di Pagma. Anche se il suo livello viene resettato a 1, Grid ottiene un potere straordinario: la capacità di forgiare e soprattutto equipaggiare qualsiasi arma o armatura del gioco, ignorando ogni restrizione di livello o classe. Mentre gli altri giocatori puntano su magie e abilità di combattimento, Grid deciderà di scalare le classifiche mondiali e diventare il giocatore più forte di tutti sfruttando un'unica, devastante strategia: il potere assoluto degli oggetti.",
    "trailer": "https://www.youtube.com/watch?v=e1Km0FqUZl0",
    "malId": 64340,
    "anilistId": 212888,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:57+0000"
+   "enrichedAt": "2026-12-11T17:05:38+0000"
   },
   {
    "id": 334,
@@ -542391,7 +543258,25 @@
    "malId": 8795,
    "anilistId": 8795,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:09:08+0000"
+   "enrichedAt": "2026-12-10T23:09:08+0000",
+   "tmdb": {
+    "tmdbId": 42421,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/RPiVM7JIoAsOZEX0rW8tKQFvCR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/zX12leCOrQLCIyNKYXKcVPvAJiY.jpg",
+    "vote": 7.786,
+    "overview": "Panty e Stocking sono degli angeli che sono stati banditi dai cancelli perlacei per essere cattive ragazze sboccate! Ora trascorrono le loro giornate a caccia di fantasmi nell'abisso libidinoso tra Cielo e Terra. A Panty piace il sesso, a Stocking piacciono i dolci e il loro principale è uomo afro-sportivo di nome Garter Belt ha un feticcio che non possiamo menzionare.",
+    "genres": [
+     "Animazione",
+     "Commedia",
+     "Action & Adventure",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2010,
+    "trailer": ""
+   }
   },
   {
    "id": 6572,
@@ -544646,13 +545531,13 @@
      "id": "JO9HefGohY"
     }
    ],
-   "views": 3616,
+   "views": 3617,
    "plot": "All'insaputa dei turisti che affollano la Città Proibita, sei gatti speciali compongono la \"Guardia Imperiale dei Gatti\", un'organizzazione segreta creata per proteggere i tesori nazionali. Di notte, la squadra entra nel Wuhua, la dimensione spirituale custodita nei reperti d'epoca, per difenderne le memorie storiche dalla malvagia entità demoniaca Black Owl. Tra scontri per ripristinare il corretto corso del passato, litigi e momenti di unione, i felini lottano per salvaguardare il patrimonio culturale dell'umanità.",
    "trailer": "https://www.youtube.com/watch?v=3jA-wegMVSQ",
    "malId": 61640,
    "anilistId": 166443,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:56+0000"
+   "enrichedAt": "2026-12-11T17:05:37+0000"
   },
   {
    "id": 5873,
@@ -547921,7 +548806,24 @@
    "malId": 50348,
    "anilistId": 141400,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:41:42+0000"
+   "enrichedAt": "2026-12-10T23:41:42+0000",
+   "tmdb": {
+    "tmdbId": 99080,
+    "type": "tv",
+    "match": false,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/k6fagonjajYZ9fLjSmlQnafHtUJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/cvHprU1PKJ4TMl8OHpPvS6jFLQI.jpg",
+    "vote": 7.9,
+    "overview": "Peter Grill è conosciuto tra la sua gente come il guerriero più forte del mondo. Ha una fidanzata con cui cerca di legare sempre di più, insomma, va tutto bene per lui ma... molte donne desiderano mettere alla luce figli fortissimi e quindi hanno bisogno di lui. Immaginate in che modo...",
+    "genres": [
+     "Animazione",
+     "Commedia",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2020,
+    "trailer": ""
+   }
   },
   {
    "id": 6979,
@@ -549671,7 +550573,24 @@
    "malId": 216,
    "anilistId": 216,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:35:43+0000"
+   "enrichedAt": "2026-12-10T23:35:43+0000",
+   "tmdb": {
+    "tmdbId": 258802,
+    "type": "movie",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/4X4Yd1aq3wNdEz254vdUs0kWMt6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/t4gRq2ttmeX0H4iwN4B0KJ2ejM3.jpg",
+    "vote": 5.5,
+    "overview": "Adattamento animato del terzo gioco. La protagonista è una ragazza di nome Sayaka Takai che lavora in una catena di ristoranti chiamata Pia Carrot. Lì ha conosciuto Akihiko Kannazuki di cui si è innamorata. Durante l'estate però viene temporaneamente trasferita nel locale di nuova apertura vicino alla spiaggia, allontanandola così dal ragazzo. Questo non cambierà certo i suoi sentimenti anzi, diventano di giorno in giorno più forti. Tra le incombenze del locale e le esperienze personali, riusciranno i due ragazzi a dichiararsi?",
+    "genres": [
+     "Romance",
+     "Commedia",
+     "Animazione"
+    ],
+    "year": 2002,
+    "trailer": ""
+   }
   },
   {
    "id": 2097,
@@ -552480,7 +553399,8 @@
     "19",
     "20",
     "21",
-    "22"
+    "22",
+    "23"
    ],
    "episodes": [
     {
@@ -552570,15 +553490,19 @@
     {
      "n": "22",
      "id": "dpKbGJptsZ"
+    },
+    {
+     "n": "23",
+     "id": "WJFSNh5QGe"
     }
    ],
-   "views": 85333,
+   "views": 85492,
    "plot": "Ito Narita è una liceale abituata a vivere come figlia unica, ma la sua vita cambia quando la madre si risposa. Trasferendosi nella nuova casa, scopre di avere quattro fratellastri, tutti diversi tra loro e inizialmente difficili da comprendere. La convivenza è complicata: Ito fatica ad adattarsi e i ragazzi reagiscono in modi contrastanti alla sua presenza. Con il tempo però, attraverso piccoli gesti e momenti condivisi, i rapporti si ammorbidiscono. Ito impara a conoscere le loro fragilità e loro iniziano ad accettarla come parte della famiglia. La storia segue così il percorso di crescita della protagonista, tra affetti nascenti, situazioni quotidiane caotiche e la lenta costruzione di un nuovo equilibrio familiare.",
    "trailer": "https://www.youtube.com/watch?v=P927_ZvgUUg",
    "malId": 63061,
    "anilistId": 203490,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:22+0000"
+   "enrichedAt": "2026-12-11T17:05:05+0000"
   },
   {
    "id": 5613,
@@ -559406,7 +560330,7 @@
    "malId": 53876,
    "anilistId": 158871,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:12+0000",
+   "enrichedAt": "2026-12-11T17:04:56+0000",
    "tmdb": {
     "tmdbId": 220150,
     "type": "tv",
@@ -559905,13 +560829,13 @@
      "id": "VnhihB"
     }
    ],
-   "views": 110000,
+   "views": 110004,
    "plot": "Nuova serie animata Pokémon che racconterà una storia inedita con dei personaggi mai visti prima, tra cui i due nuovi protagonisti, Liko e Roy. I due si mettono in marcia verso avventure mozzafiato nel mondo dei Pokémon. L'opera vedrà alla ribalta Sprigatito, Fuecoco e Quaxly, i primi compagni d’avventura dei videogiochi \"Pokémon Scarlatto\" e \"Pokémon Violetto\", così come il Pokémon leggendario Rayquaza in versione cromatica.",
    "trailer": "https://www.youtube.com/watch?v=_c_hMehCORQ",
    "malId": 53876,
    "anilistId": 158871,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:13+0000"
+   "enrichedAt": "2026-12-11T17:04:57+0000"
   },
   {
    "id": 4214,
@@ -562432,7 +563356,24 @@
    "malId": 34034,
    "anilistId": 97634,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:23:30+0000"
+   "enrichedAt": "2026-12-10T23:23:30+0000",
+   "tmdb": {
+    "tmdbId": 60572,
+    "type": "tv",
+    "match": false,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/uoBwsiZNyOFDBh9WdDhpxc2JERM.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/yYpQV25I7XB6S0POJOScPjxYWV5.jpg",
+    "vote": 7.988,
+    "overview": "A Biancavilla, un ragazzino di nome Ash Ketchum sogna di iniziare un'epica avventura nel mondo dei Pokémon. Ash sta per ricevere un Pokémon dall'esperto locale, il Professor Oak, ma il giorno dell'appuntamento il ragazzino si sveglia tardi e quando arriva scopre che tutti i Pokémon sono già stati assegnati, a eccezione di un Pikachu dalla testa dura.",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 1997,
+    "trailer": ""
+   }
   },
   {
    "id": 2744,
@@ -572480,13 +573421,13 @@
      "id": "Cn9abZaZFZ"
     }
    ],
-   "views": 58514,
+   "views": 58531,
    "plot": "Ageha Yoshina, uno studente delle superiori, trova una misteriosa scheda telefonica rossa con la scritta Psyren. Poco dopo, la sua compagna di classe Sakurako Amamiya, entrata in possesso di una scheda identica, scompare improvvisamente, lasciando dietro di sé solo un disperato messaggio di aiuto. Spinto dalla volontà di salvarla e di scoprire la verità, Ageha decide di usare la scheda. In questo modo viene trasportato in Psyren, un mondo ostile e pericoloso in cui la sopravvivenza è tutt'altro che garantita. Qui incontra altri partecipanti come lui e scopre di poter risvegliare poteri psichici, indispensabili per affrontare le minacce che lo circondano. Tra combattimenti, prove sempre più dure e misteri irrisolti, Ageha dovrà lottare per restare vivo e trovare un modo per riportare a casa Sakurako.",
    "trailer": "https://www.youtube.com/watch?v=fmUpSXFbSK0",
    "malId": 63098,
    "anilistId": 204011,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:45+0000"
+   "enrichedAt": "2026-12-11T17:05:27+0000"
   },
   {
    "id": 7162,
@@ -574035,7 +574976,24 @@
    "malId": 32772,
    "anilistId": 21644,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:06:09+0000"
+   "enrichedAt": "2026-12-10T23:06:09+0000",
+   "tmdb": {
+    "tmdbId": 80573,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/atrm2xEEJfosSN9DdiOuxc0oOLI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/k6ODUwcIt7JFqjmhCwZ79XSwHAQ.jpg",
+    "vote": 4.0,
+    "overview": "Puzzle & Dragons Cross si svolge in un mondo in cui gli esseri umani e i draghi coesistono. In questo mondo, i cosiddetti Domatori di Draghi sono considerati dei veri e propri eroi. Questi domatori di draghi hanno infatti il compito di proteggere la pace, utilizzando le creature per salvaguardare l'incolumità  della popolazione, contro i mostri e altre minacce.",
+    "genres": [
+     "Animazione",
+     "Sci-Fi & Fantasy",
+     "Action & Adventure"
+    ],
+    "year": 2016,
+    "trailer": ""
+   }
   },
   {
    "id": 5962,
@@ -574605,7 +575563,24 @@
    "malId": 6633,
    "anilistId": 6633,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:28:41+0000"
+   "enrichedAt": "2026-12-10T23:28:41+0000",
+   "tmdb": {
+    "tmdbId": 45502,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/wAjTCWXJTi3XJwPfLHqhZW9eV7R.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qcQgVhceE89q426fzapYPmrreUy.jpg",
+    "vote": 6.1,
+    "overview": "La storia è ambientata in un regno fantastico chiamato Gainos in cui ogni quattro anni si tiene il Queen's Blade, un torneo in cui delle combattenti si sfidano per ottenere il titolo di regina. Le partecipanti devono avere più di tredici anni e possono provenire da ogni luogo, consapevoli però che si tratta di sfide spietate in cui anche la morte dell'avversario è permessa e non vi sono limiti nell'utilizzo delle armi. Tra le partecipanti c'è anche Reina, una ragazza appartenente a una famiglia nobiliare ma stanca della vita di corte, che deciderà di lasciare la sua casa per dirigersi nel luogo del torneo. Lungo la strada sarà costretta ad affrontare tante sfide minori e ciò le servirà per capire che per poter partecipare a dei combattimenti di tale entità dovrà allenarsi molto più duramente di quanto fatto finora.",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2009,
+    "trailer": ""
+   }
   },
   {
    "id": 3139,
@@ -574677,7 +575652,24 @@
    "malId": 7740,
    "anilistId": 7740,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:28:41+0000"
+   "enrichedAt": "2026-12-10T23:28:41+0000",
+   "tmdb": {
+    "tmdbId": 45502,
+    "type": "tv",
+    "match": false,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/wAjTCWXJTi3XJwPfLHqhZW9eV7R.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qcQgVhceE89q426fzapYPmrreUy.jpg",
+    "vote": 6.1,
+    "overview": "La storia è ambientata in un regno fantastico chiamato Gainos in cui ogni quattro anni si tiene il Queen's Blade, un torneo in cui delle combattenti si sfidano per ottenere il titolo di regina. Le partecipanti devono avere più di tredici anni e possono provenire da ogni luogo, consapevoli però che si tratta di sfide spietate in cui anche la morte dell'avversario è permessa e non vi sono limiti nell'utilizzo delle armi. Tra le partecipanti c'è anche Reina, una ragazza appartenente a una famiglia nobiliare ma stanca della vita di corte, che deciderà di lasciare la sua casa per dirigersi nel luogo del torneo. Lungo la strada sarà costretta ad affrontare tante sfide minori e ciò le servirà per capire che per poter partecipare a dei combattimenti di tale entità dovrà allenarsi molto più duramente di quanto fatto finora.",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2009,
+    "trailer": ""
+   }
   },
   {
    "id": 3143,
@@ -574953,7 +575945,24 @@
    "malId": 4719,
    "anilistId": 4719,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:28:39+0000"
+   "enrichedAt": "2026-12-10T23:28:39+0000",
+   "tmdb": {
+    "tmdbId": 45502,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/wAjTCWXJTi3XJwPfLHqhZW9eV7R.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qcQgVhceE89q426fzapYPmrreUy.jpg",
+    "vote": 6.1,
+    "overview": "La storia è ambientata in un regno fantastico chiamato Gainos in cui ogni quattro anni si tiene il Queen's Blade, un torneo in cui delle combattenti si sfidano per ottenere il titolo di regina. Le partecipanti devono avere più di tredici anni e possono provenire da ogni luogo, consapevoli però che si tratta di sfide spietate in cui anche la morte dell'avversario è permessa e non vi sono limiti nell'utilizzo delle armi. Tra le partecipanti c'è anche Reina, una ragazza appartenente a una famiglia nobiliare ma stanca della vita di corte, che deciderà di lasciare la sua casa per dirigersi nel luogo del torneo. Lungo la strada sarà costretta ad affrontare tante sfide minori e ciò le servirà per capire che per poter partecipare a dei combattimenti di tale entità dovrà allenarsi molto più duramente di quanto fatto finora.",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2009,
+    "trailer": ""
+   }
   },
   {
    "id": 3136,
@@ -575025,7 +576034,24 @@
    "malId": 6704,
    "anilistId": 6704,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:28:40+0000"
+   "enrichedAt": "2026-12-10T23:28:40+0000",
+   "tmdb": {
+    "tmdbId": 45502,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/wAjTCWXJTi3XJwPfLHqhZW9eV7R.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/qcQgVhceE89q426fzapYPmrreUy.jpg",
+    "vote": 6.1,
+    "overview": "La storia è ambientata in un regno fantastico chiamato Gainos in cui ogni quattro anni si tiene il Queen's Blade, un torneo in cui delle combattenti si sfidano per ottenere il titolo di regina. Le partecipanti devono avere più di tredici anni e possono provenire da ogni luogo, consapevoli però che si tratta di sfide spietate in cui anche la morte dell'avversario è permessa e non vi sono limiti nell'utilizzo delle armi. Tra le partecipanti c'è anche Reina, una ragazza appartenente a una famiglia nobiliare ma stanca della vita di corte, che deciderà di lasciare la sua casa per dirigersi nel luogo del torneo. Lungo la strada sarà costretta ad affrontare tante sfide minori e ciò le servirà per capire che per poter partecipare a dei combattimenti di tale entità dovrà allenarsi molto più duramente di quanto fatto finora.",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2009,
+    "trailer": ""
+   }
   },
   {
    "id": 3140,
@@ -579308,13 +580334,13 @@
      "id": "L0jpe03JFW"
     }
    ],
-   "views": 14595,
+   "views": 14598,
    "plot": "Terza stagione di Ranma ½ (2024)",
    "trailer": "https://www.youtube.com/watch?v=3uLb6c-4ni0",
    "malId": 63801,
    "anilistId": 209872,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:27+0000"
+   "enrichedAt": "2026-12-11T17:05:10+0000"
   },
   {
    "id": 7158,
@@ -579404,13 +580430,13 @@
      "id": "j6KR4KhjRo"
     }
    ],
-   "views": 18232,
+   "views": 18243,
    "plot": "Terza stagione di Ranma ½ (2024)",
    "trailer": "https://www.youtube.com/watch?v=3uLb6c-4ni0",
    "malId": 63801,
    "anilistId": 209872,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:59+0000"
+   "enrichedAt": "2026-12-11T17:05:40+0000"
   },
   {
    "id": 2294,
@@ -584502,13 +585528,13 @@
      "id": "dZntr1Y6uJ"
     }
    ],
-   "views": 90127,
+   "views": 90141,
    "plot": "Al suo risveglio, Takahiro Satō si ritrova all'interno di una nave spaziale che è simile a quella presente nel suo videogioco preferito: un universo pieno di battaglie spaziali, colonie interstellari e pericoli di ogni tipo che ti attendono nella vastità dello spazio. Takahiro, seppur inizialmente confuso, decide di vivere come \"Hiro il mercenario\", navigando con una navicella truccata ed una ragazza per ogni braccio! Ci sono pirati spaziali da combattere, ragazze da salvare e guai da affrontare (e da cui si spera di uscire)... Hiro ha deciso di vivere la sua nuova vita al massimo!",
    "trailer": "https://www.youtube.com/watch?v=Z9ofT53sz2U",
    "malId": 60948,
    "anilistId": 186541,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:44+0000"
+   "enrichedAt": "2026-12-11T17:05:26+0000"
   },
   {
    "id": 4593,
@@ -587487,13 +588513,13 @@
      "id": "S382yuj52T"
     }
    ],
-   "views": 50529,
+   "views": 50563,
    "plot": "Yuri Suzuki è una normale ragazza giapponese che, all’improvviso, viene trascinata nel passato fino all’antico Impero Ittita. Scopre di essere stata evocata dalla regina Nakia, che intende usarla come sacrificio in un rituale per eliminare i principi ereditari e assicurare il trono a suo figlio. Salvata dal principe Kail, Yuri entra in un mondo fatto di intrighi politici, guerre e lotte di potere. Mentre cerca un modo per tornare nel suo tempo, si ritrova coinvolta sempre più profondamente nelle vicende del regno e nel rapporto con Kail, che cambia il corso della sua vita.",
    "trailer": "https://www.youtube.com/watch?v=qpFcQ1Bek08",
    "malId": 63489,
    "anilistId": 207809,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:20+0000"
+   "enrichedAt": "2026-12-11T17:05:04+0000"
   },
   {
    "id": 3547,
@@ -588721,13 +589747,13 @@
      "id": "SoI2FmcFBM"
     }
    ],
-   "views": 120622,
+   "views": 120764,
    "plot": "Seconda stagione di Reincarnated as a Sword",
    "trailer": "https://www.youtube.com/watch?v=Yt364dCCxIE",
    "malId": 53913,
    "anilistId": 159042,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:55+0000"
+   "enrichedAt": "2026-12-11T17:05:36+0000"
   },
   {
    "id": 7227,
@@ -589751,13 +590777,13 @@
      "id": "78pTFa"
     }
    ],
-   "views": 45422,
+   "views": 45427,
    "plot": "Wang Lin, un giovane della campagna, decide di intraprendere la via dell’immortalità. La sua ricerca non mira solo alla longevità, ma anche a liberarsi delle minacce che lo circondano. Convinto del valore dell'uomo, inizia il suo percorso di crescita spirituale e potenziamento personale nonostante le capacità inizialmente modeste. Attraverso sfide e difficoltà, con la sua intelligenza e determinazione, riesce gradualmente a raggiungere l'apice, guadagnandosi fama e rispetto nel mondo dei praticanti grazie esclusivamente alle proprie forze.",
    "trailer": null,
    "malId": 55809,
    "anilistId": 137653,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:15+0000"
+   "enrichedAt": "2026-12-11T17:04:59+0000"
   },
   {
    "id": 5857,
@@ -593088,7 +594114,7 @@
    "malId": 60153,
    "anilistId": 183231,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:20+0000"
+   "enrichedAt": "2026-12-11T17:05:03+0000"
   },
   {
    "id": 5042,
@@ -597373,13 +598399,13 @@
      "id": "2ribTFrrRR"
     }
    ],
-   "views": 61159,
+   "views": 61179,
    "plot": "\"Contessa Romelia. Rompo il nostro fidanzamento\". Queste furono le prime parole del principe Henri subito dopo aver sconfitto il Re dei Demoni. Al suo fianco c'erano la santa Elizabeth, la saggia Ekaterina e la spadaccina orientale Lu Hime... tutte quante la puntano con aria accusatrice definendola \"inutile\". Ma Henri e le sue compagne non sapevano che Romelia possedeva un potere miracoloso chiamato \"Grazia\", in grado di conferire fortuna a chi la circonda. Nonostante l'abbandono del fidanzato e delle sue compagne, Romelia non si è arresa. La sua terra natale è ancora infestata dalle forze del Re dei Demoni e molte persone sono tenute prigioniere e utilizzate come schiavi. Per salvarle la ragazza si è imbarcata in una missione piena di difficoltà: per prima cosa non aveva un esercito con cui combattere, non aveva nessun guaritore che potesse curare le ferite e le mancavano i fondi per finanziare tutto. Ma Romelia è determinata a risolvere ogni problema, non importa se dovrà usare le maniere forti. Risorgendo dalle ceneri, una nobildonna decaduta si erge per salvare l'umanità!",
    "trailer": "https://www.youtube.com/watch?v=PxXPcoo8uGM",
    "malId": 59787,
    "anilistId": 180894,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:45+0000"
+   "enrichedAt": "2026-12-11T17:05:27+0000"
   },
   {
    "id": 1206,
@@ -602817,7 +603843,23 @@
    "malId": 21561,
    "anilistId": 20556,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:18:04+0000"
+   "enrichedAt": "2026-12-10T23:18:04+0000",
+   "tmdb": {
+    "tmdbId": 60832,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/j5ylIGxjD4XNggqKvTEIVwNdnst.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/xOCt7AWQLwYu6FLJKt7r6miFAXf.jpg",
+    "vote": 5.1,
+    "overview": "Rinnegato dal padre, Jugo Yama è scappato di casa sull'isola di Nanae. Comincia a vivere da solo, solo per scoprire che la sua stanza è infestata dal fantasma di Nanana Ryugajo. È stata uccisa dieci anni fa e il suo assassino deve essere trovato prima che possa riposare in pace. Prima della sua morte, Nanana raccoglieva cose da tutto il mondo e le nascondeva in tutta l'isola. Usando i misteriosi poteri di questi oggetti nascosti, dovrebbero essere in grado di trovare il colpevole. Quando Jugo inizia la sua caccia alla sua collezione, però, scopre di non essere l'unico a cercare.",
+    "genres": [
+     "Animazione",
+     "Action & Adventure"
+    ],
+    "year": 2014,
+    "trailer": ""
+   }
   },
   {
    "id": 929,
@@ -615980,13 +617022,13 @@
      "id": "tQUEPiknOi"
     }
    ],
-   "views": 27577,
+   "views": 27594,
    "plot": "Seconda stagione di Sasaki and Peeps",
    "trailer": "https://www.youtube.com/watch?v=gY0hpk9E7p8",
    "malId": 58518,
    "anilistId": 176314,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:46+0000"
+   "enrichedAt": "2026-12-11T17:05:28+0000"
   },
   {
    "id": 3919,
@@ -623819,7 +624861,24 @@
    "malId": 11123,
    "anilistId": 11123,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:02:14+0000"
+   "enrichedAt": "2026-12-10T23:02:14+0000",
+   "tmdb": {
+    "tmdbId": 42554,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/kv8Ds7MWYi3R057TNFsqeBWV2oF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hrbDqvBkKYbWiiW96V2PH8jAa8W.jpg",
+    "vote": 5.8,
+    "overview": "Sekai-ichi Hatsukoi racconta la storia di Onodera Ritsu che dalla compagnia editoriale del padre viene trasferito alla Marukawa Shoten. Assegnato alla divisione Shoujo Manga, incontra l'ultima persona che si sarebbe aspettato di vedere: Takano Masamune, capo della sua divisione che inaspettatamente lo bacia. In realtà Takano è Saga, senpai e amore dei tempi del liceo, che però dopo che Ritsu gli confessò il suo amore lo scaricò senza spiegazioni'",
+    "genres": [
+     "Animazione",
+     "Dramma",
+     "Commedia"
+    ],
+    "year": 2011,
+    "trailer": ""
+   }
   },
   {
    "id": 1763,
@@ -653875,13 +654934,13 @@
      "id": "gV7Buqjs6W"
     }
    ],
-   "views": 112590,
+   "views": 112627,
    "plot": "Akira Yagami, un impiegato di 29 anni, muore dopo aver salvato un bambino da un incidente. Al suo risveglio scopre di essersi reincarnato in un altro mondo… come un goblin, una delle creature più deboli e destinate a una vita brevissima. A differenza degli altri goblin, che vivono solo pochi giorni, Akira ottiene però un'abilità unica che gli permette di vivere molto più a lungo e di ereditare le capacità dei suoi simili. Grazie alla sua esperienza da umano e a questa rara opportunità, inizia così un percorso di crescita in un mondo fantasy pieno di pericoli, cercando di sopravvivere e di dimostrare che anche un goblin può cambiare il proprio destino.",
    "trailer": "https://www.youtube.com/watch?v=ynr8tFWrK4c",
    "malId": 63712,
    "anilistId": 209219,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:49+0000"
+   "enrichedAt": "2026-12-11T17:05:31+0000"
   },
   {
    "id": 6223,
@@ -661501,13 +662560,13 @@
      "id": "P22EHu71IA"
     }
    ],
-   "views": 28273,
+   "views": 28284,
    "plot": "Terza stagione di Spare Me, Great Lord!",
    "trailer": "https://www.youtube.com/watch?v=CNZ_MPRP-L4",
    "malId": 60597,
    "anilistId": 199353,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:21:00+0000"
+   "enrichedAt": "2026-12-11T17:05:42+0000"
   },
   {
    "id": 6806,
@@ -666395,7 +667454,7 @@
    "malId": 63042,
    "anilistId": 202957,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:16+0000"
+   "enrichedAt": "2026-12-11T17:05:00+0000"
   },
   {
    "id": 2110,
@@ -674111,13 +675170,13 @@
      "id": "0mOtpNY8qp"
     }
    ],
-   "views": 25506,
+   "views": 25515,
    "plot": "Il protagonista e il suo amico Jowy fanno parte della Brigata Giovanile degli Unicorni, un gruppo di giovani soldati coinvolto in un lungo conflitto di confine tra il Regno di Highland e le Città-Stato di Jowstown. Solo pochi mesi prima, le due fazioni avevano finalmente siglato un accordo di pace, ponendo fine agli scontri e accogliendo con sollievo la fine della guerra. Tuttavia, dietro questa fragile tregua, le tensioni non sono mai realmente svanite. Nell'ombra, le fiamme di un nuovo conflitto continuano a covare, minacciando di trasformare la pace appena conquistata in una guerra ancora più devastante.",
    "trailer": "https://www.youtube.com/watch?v=m4T9VcBD0vo",
    "malId": 61140,
    "anilistId": 187316,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:38+0000"
+   "enrichedAt": "2026-12-11T17:05:20+0000"
   },
   {
    "id": 1151,
@@ -677009,13 +678068,13 @@
      "id": "g81-ak"
     }
    ],
-   "views": 18139,
+   "views": 18163,
    "plot": "In un incidente, un ragazzo qualunque, Wang Xiaoxiu, ottiene un sistema spaziale chiamato \"Cubo dei Superpoteri\" da una civiltà cosmica di alta latitudine, acquisendo poteri straordinari. Quando Shen Yao, la ragazza più bella della scuola e suo amore segreto, gli confessa i suoi sentimenti, il teppista Sun Jun, anch’egli innamorato di lei, si infuria. Wang Xiaoxiu affronta la situazione con intelligenza e poteri, ma ciò scatena nuove disgrazie. Shen Yao viene rapita e portata in un mondo di esseri straordinari, e Wang parte per salvarla. Combattendo in un universo bizzarro, scopre il vero significato della giustizia e diventa un guerriero leggendario.",
    "trailer": "https://www.youtube.com/watch?v=1DVuBfQ3los",
    "malId": 60057,
    "anilistId": 166442,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:21:05+0000"
+   "enrichedAt": "2026-12-11T17:05:46+0000"
   },
   {
    "id": 2907,
@@ -678440,13 +679499,13 @@
      "id": "EBOl8GjWRd"
     }
    ],
-   "views": 27594,
+   "views": 27595,
    "plot": "La storia è incentrata su una coppia di poliziotti di Chinjuku: Meguru Chojo dagli enormi poteri psichici e la giovane esperta di judo Nao Ippongi. La bizzarra coppia manterrà l'ordine con ogni mezzo necessario.",
    "trailer": "https://www.youtube.com/watch?v=oIvGIBRbpWU",
    "malId": 62696,
    "anilistId": 200294,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:33+0000"
+   "enrichedAt": "2026-12-11T17:05:15+0000"
   },
   {
    "id": 5989,
@@ -689880,13 +690939,13 @@
      "id": "S0GkukZ0MA"
     }
    ],
-   "views": 16007,
+   "views": 16011,
    "plot": "Nagi Taira è un assassino dotato di un'abilità incredibile costretto su una sedia a rotelle dopo aver protetto sua sorella da un proiettile. Il giovane vive in uno stato di perenne stordimento; l'unico momento in cui riesce a ripristinare la sua coscienza, per un breve lasso temporale, è quando percepisce l'intento omicida verso di lui. Intenzionato a risvegliarsi completamente, Nagi inizia la \"riabilitazione\" su una sedia a rotelle modificata contro ogni sorta di potenti nemici.",
    "trailer": "https://www.youtube.com/watch?v=ihAvU833DHA",
    "malId": 63751,
    "anilistId": 209499,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:48+0000"
+   "enrichedAt": "2026-12-11T17:05:30+0000"
   },
   {
    "id": 7188,
@@ -689970,13 +691029,13 @@
      "id": "WeVXiwOI64"
     }
    ],
-   "views": 16001,
+   "views": 16004,
    "plot": "Nagi Taira è un assassino dotato di un'abilità incredibile costretto su una sedia a rotelle dopo aver protetto sua sorella da un proiettile. Il giovane vive in uno stato di perenne stordimento; l'unico momento in cui riesce a ripristinare la sua coscienza, per un breve lasso temporale, è quando percepisce l'intento omicida verso di lui. Intenzionato a risvegliarsi completamente, Nagi inizia la \"riabilitazione\" su una sedia a rotelle modificata contro ogni sorta di potenti nemici.",
    "trailer": "https://www.youtube.com/watch?v=ihAvU833DHA",
    "malId": 63751,
    "anilistId": 209499,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:21:04+0000"
+   "enrichedAt": "2026-12-11T17:05:46+0000"
   },
   {
    "id": 2116,
@@ -700425,13 +701484,13 @@
      "id": "PpJQ5m"
     }
    ],
-   "views": 12529,
+   "views": 12563,
    "plot": "Lingxiao Fan è un talentuoso maestro di spiriti e capo della setta Lingxiao. Durante una competizione tra le principali sette, viene tradito e divorato dal suo stesso spirito animale, una balena chiamata Kun. Al suo risveglio, si ritrova nel corpo di un adolescente di nome Fengmang Liu, prigioniero nella residenza Bai. Nel frattempo, la sua setta è sull'orlo del collasso. Determinato a scoprire la verità dietro il tradimento e a ricostruire la sua setta, Lingxiao Fan intraprende una nuova avventura insieme ai suoi spiriti rimasti e a nuovi alleati come Ling Gu, Xi Cheng e Tong Yue.",
    "trailer": "https://www.youtube.com/watch?v=nzb1TinO88w",
    "malId": 60572,
    "anilistId": 191974,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:21:06+0000"
+   "enrichedAt": "2026-12-11T17:05:47+0000"
   },
   {
    "id": 761,
@@ -702298,7 +703357,7 @@
     "Slice of Life",
     "Storico"
    ],
-   "vote": 8.59,
+   "vote": 8.6,
    "episodeRunTime": 24,
    "episodesDeclared": 12,
    "episodesNumbers": [
@@ -702360,13 +703419,13 @@
      "id": "wLDrXru2Xl"
     }
    ],
-   "views": 173660,
+   "views": 174952,
    "plot": "Terza stagione di The Apothecary Diaries",
    "trailer": "https://www.youtube.com/watch?v=YvNvvUeCztE",
    "malId": 61987,
    "anilistId": 195516,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:25+0000"
+   "enrichedAt": "2026-12-11T17:05:08+0000"
   },
   {
    "id": 7154,
@@ -702405,7 +703464,8 @@
     "4",
     "5",
     "6",
-    "7"
+    "7",
+    "8"
    ],
    "episodes": [
     {
@@ -702435,15 +703495,19 @@
     {
      "n": "7",
      "id": "llNFfHwqaW"
+    },
+    {
+     "n": "8",
+     "id": "ATviL8kb2g"
     }
    ],
-   "views": 25284,
+   "views": 25473,
    "plot": "Terza stagione di The Apothecary Diaries",
    "trailer": "https://www.youtube.com/watch?v=YvNvvUeCztE",
    "malId": 61987,
    "anilistId": 195516,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:57+0000"
+   "enrichedAt": "2026-12-11T17:05:38+0000"
   },
   {
    "id": 3719,
@@ -705293,13 +706357,13 @@
      "id": "thqovjWVE7"
     }
    ],
-   "views": 46729,
+   "views": 46752,
    "plot": "Sōta Oshio è uno studente delle superiori che aiuta nel caffè di famiglia. La sua routine cambia quando si avvicina a Koharu Satō, una compagna di scuola tanto bella quanto temuta per il suo atteggiamento freddo e tagliente, che tiene tutti a distanza. Dopo averla aiutata in un momento difficile, Oshio scopre però che dietro quella maschera si nasconde un lato completamente diverso. Se con gli altri Satō resta severa e inavvicinabile, con lui si mostra dolce, impacciata e sorprendentemente sincera. Tra giornate a scuola, il lavoro al caffè e piccoli momenti condivisi, il loro rapporto si approfondisce poco alla volta.",
    "trailer": "https://www.youtube.com/watch?v=8XgKVzuLmJw",
    "malId": 63754,
    "anilistId": 209502,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:47+0000"
+   "enrichedAt": "2026-12-11T17:05:29+0000"
   },
   {
    "id": 5696,
@@ -708447,13 +709511,13 @@
      "id": "lIGileELCA"
     }
    ],
-   "views": 15676,
+   "views": 15682,
    "plot": "Seconda stagione di The Detective is Already Dead",
    "trailer": "https://www.youtube.com/watch?v=8AnNxEp733c",
    "malId": 52480,
    "anilistId": 152677,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:40+0000"
+   "enrichedAt": "2026-12-11T17:05:22+0000"
   },
   {
    "id": 5894,
@@ -711225,13 +712289,13 @@
      "id": "2HgFUfC3MR"
     }
    ],
-   "views": 561628,
+   "views": 562048,
    "plot": "Durante la \"cerimonia della benedizione divina\", il quindicenne Elma, che proviene da una casata di utilizzatori della Spada Sacra, manifesta invece la classe considerata difettosa del Cavaliere Pesante. Per questa ragione viene privato della sua posizione come prossimo capofamiglia della casata Edvan ed esiliato. La classe del Cavaliere Pesante ha delle statistiche poco bilanciate e delle abilità piuttosto inutili, inoltre, gira voce che solo i codardi e i pigri la ottengano, ma Elma sa che non si tratta solo di questo. Essendo un ragazzo che si è reincarnato in un videogioco a cui aveva giocato in passato, sa bene che in realtà la classe del Cavaliere Pesante è in realtà la più forte che esista. Usando la sua intelligenza e le conoscenze della sua precedente vita, Elma inizia la sua avventura nel mondo in cui si è reincarnato.",
    "trailer": "https://www.youtube.com/watch?v=uC13b3_8riU",
    "malId": 59741,
    "anilistId": 180136,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:21+0000"
+   "enrichedAt": "2026-12-11T17:05:04+0000"
   },
   {
    "id": 5003,
@@ -715895,7 +716959,7 @@
     "Magia",
     "Scolastico"
    ],
-   "vote": 6.8,
+   "vote": 6.79,
    "episodeRunTime": 24,
    "episodesDeclared": 12,
    "episodesNumbers": [
@@ -715952,13 +717016,13 @@
      "id": "J8uFi39oaF"
     }
    ],
-   "views": 72453,
+   "views": 72575,
    "plot": "Seconda stagione di The Iceblade Sorcerer Shall Rule the World",
    "trailer": "https://www.youtube.com/watch?v=oxkxyAcKv2g",
    "malId": 64254,
    "anilistId": 212503,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:34+0000"
+   "enrichedAt": "2026-12-11T17:05:16+0000"
   },
   {
    "id": 3647,
@@ -719236,13 +720300,13 @@
      "id": "Re9pt7MX2u"
     }
    ],
-   "views": 144411,
+   "views": 144478,
    "plot": "Rain è un mago con un'abilità unica: può assegnare \"punti di potenziamento\" a qualsiasi oggetto, migliorando armi, armature e strumenti fino a renderli estremamente potenti. Per anni ha sostenuto la sua gilda rafforzando l'equipaggiamento dei compagni, ma una volta raggiunto il limite dei potenziamenti viene allontanato senza riconoscenza, considerato inutile. Ferito dal tradimento, Rain annulla tutti i potenziamenti concessi in passato e recupera un'enorme quantità di potere. Usandolo su se stesso e sui propri oggetti, scopre di poter creare equipaggiamento di livello incredibilmente alto, persino superiore a quello leggendario. Così decide di lasciarsi tutto alle spalle e iniziare una nuova vita da avventuriero, vivendo in libertà e sfruttando la sua abilità \"cheat\" in un mondo fantasy ricco di incontri e sfide.",
    "trailer": "https://www.youtube.com/watch?v=BJXBr_aFF8s",
    "malId": 63431,
    "anilistId": 207329,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:50+0000"
+   "enrichedAt": "2026-12-11T17:05:32+0000"
   },
   {
    "id": 4152,
@@ -721850,7 +722914,24 @@
    "malId": 58714,
    "anilistId": 177104,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:19:30+0000"
+   "enrichedAt": "2026-12-11T11:19:30+0000",
+   "tmdb": {
+    "tmdbId": 258580,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/179Ea4uk878hK022jfxZVZ0jLX6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/fy229btO53qlYFo1gzrH2cM6jwX.jpg",
+    "vote": 7.7,
+    "overview": "Noel è un ragazzo che è cresciuto idolatrando il nonno, un leggendario avventuriero di classe \"Seeker\". Deciso a seguire le sue orme rimane sgomento quando scopre di essere un \"Talker\", una classe di supporto che è ritenuta la più debole e di scarso utilizzo. Ma Noel possiede un'ambizione e un'intelligenza senza pari e decide di trovare una nuova strada per far conoscere il suo nome al mondo: trovare degli alleati potenti con cui formare un clan e diventarne il capo. Con le sue astute strategie, sconcerta i nemici e guida i propri compagni verso vette più alte senza risparmiarsi nei mezzi che usa per raggiungere il proprio obiettivo.",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2024,
+    "trailer": ""
+   }
   },
   {
    "id": 4986,
@@ -723172,13 +724253,13 @@
      "id": "tClkzl6cEE"
     }
    ],
-   "views": 6588,
+   "views": 6602,
    "plot": "Seguito di The Prince of Tennis II U-17 World Cup Semifinal",
    "trailer": "https://www.youtube.com/watch?v=LLCVfhquaAU",
    "malId": 62534,
    "anilistId": 199068,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:47+0000"
+   "enrichedAt": "2026-12-11T17:05:29+0000"
   },
   {
    "id": 2648,
@@ -724381,7 +725462,7 @@
     "Sentimentale",
     "Slice of Life"
    ],
-   "vote": 8.67,
+   "vote": 8.65,
    "episodeRunTime": 25,
    "episodesDeclared": 13,
    "episodesNumbers": [
@@ -724443,13 +725524,13 @@
      "id": "2uEa3OTAu8"
     }
    ],
-   "views": 48185,
+   "views": 48309,
    "plot": "Seconda stagione di The Ramparts of Ice",
    "trailer": "https://www.youtube.com/watch?v=VvzeL7UMCE8",
    "malId": 64534,
    "anilistId": 213805,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:27+0000"
+   "enrichedAt": "2026-12-11T17:05:09+0000"
   },
   {
    "id": 7026,
@@ -724541,13 +725622,13 @@
      "id": "GypeBjzgEY"
     }
    ],
-   "views": 35571,
+   "views": 35666,
    "plot": "Seconda stagione di The Ramparts of Ice",
    "trailer": "https://www.youtube.com/watch?v=VvzeL7UMCE8",
    "malId": 64534,
    "anilistId": 213805,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:28+0000"
+   "enrichedAt": "2026-12-11T17:05:10+0000"
   },
   {
    "id": 5516,
@@ -729278,7 +730359,7 @@
    "malId": 64326,
    "anilistId": 212799,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:44+0000"
+   "enrichedAt": "2026-12-11T17:05:26+0000"
   },
   {
    "id": 7168,
@@ -729365,13 +730446,13 @@
      "id": "yETlrURaSh"
     }
    ],
-   "views": 9249,
+   "views": 9253,
    "plot": "Al centro di un continente formato da otto nazioni si trova il pacifico Regno di Marronnier. La carismatica generalessa del regno, Baribara, ha sette figli. Ciascuno di loro è un valoroso cavaliere ed è dotato di una bizzarra caratteristica innata, come non riuscire mai a dormire, saper addestrare le bestie o essere sempre affamato. Nonostante le loro stravaganti personalità, tutti condividono lo stesso grande obiettivo, ovvero salvare eroicamente una splendida principessa. Per stringere solide alleanze e mantenere la pace nel continente, i sette fratelli vengono inviati come ambasciatori diplomatici nei sette regni confinanti. Inizia così per ognuno di loro un viaggio ricco di insidie politiche, avventure e, soprattutto, l'incontro con la propria metà del destino.",
    "trailer": "https://www.youtube.com/watch?v=wk26nTxUzPY",
    "malId": 64326,
    "anilistId": 212799,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:21:01+0000"
+   "enrichedAt": "2026-12-11T17:05:43+0000"
   },
   {
    "id": 2787,
@@ -729575,7 +730656,23 @@
    "malId": 60629,
    "anilistId": 179333,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:21:19+0000"
+   "enrichedAt": "2026-12-11T11:21:19+0000",
+   "tmdb": {
+    "tmdbId": 279120,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/pJ8ls5yuBPPYdS7kbZd3yzJdxKx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/hqYwmjCnzXwLlEk0O2psygJQYsi.jpg",
+    "vote": 6.0,
+    "overview": "Dopo essere entrato all'università, Ryota si trasferisce in una casa condivisa dove incontra due compagni di condivisione incredibilmente belli, Momoka e Kanade. Mentre i tre iniziano a convivere insieme, concordano su una \"regola segreta\". \"Se è solo per un minuto, puoi toccare quello che vuoi\". Inizia così la nuova vita di Ryota nella casa condivisa, dove la dolce tentazione si trova dietro ogni porta...!",
+    "genres": [
+     "Animazione",
+     "Commedia"
+    ],
+    "year": 2025,
+    "trailer": ""
+   }
   },
   {
    "id": 5670,
@@ -732572,13 +733669,13 @@
      "id": "hy3pZOgp2v"
     }
    ],
-   "views": 72402,
+   "views": 72424,
    "plot": "Peru è un giovane apprendista nella creazione di maschere che un giorno perde il controllo a causa dell'influsso di una maschera maledetta, finendo per uccidere sia il suo maestro che i suoi compagni durante un tragico momento di furia. Consumato dal senso di colpa, Peru inizia un viaggio con l'obiettivo di distruggere tutte le maschere leggendarie che erano state create dal suo maestro, finendo per incrociare il proprio cammino con alleati improbabili e nemici mortali. Ciò che ne scaturisce è un'avvincente lotta per la redenzione, dove il destino dell'anima di Peru e quello del mondo stesso sono appesi a un filo.",
    "trailer": "https://www.youtube.com/watch?v=Q7L3azqt44Q",
    "malId": 61999,
    "anilistId": 195571,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:55+0000"
+   "enrichedAt": "2026-12-11T17:05:36+0000"
   },
   {
    "id": 4753,
@@ -733912,13 +735009,13 @@
      "id": "pZl49yjCsV"
     }
    ],
-   "views": 51054,
+   "views": 51075,
    "plot": "Rona è stata cacciata di casa. Sola e disperata scopre di possedere in realtà una skill unica di classe SSS: “Internet”. Questa skill le permette di accedere ai “siti guida” di questo mondo. Grazie alla sua abilità può produrre oggetti di valore in maniera illimitata, guadagnare materiali rarissimi e fare tante altre cose.",
    "trailer": "https://www.youtube.com/watch?v=snJZD9vxfHY",
    "malId": 64084,
    "anilistId": 211778,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:46+0000"
+   "enrichedAt": "2026-12-11T17:05:28+0000"
   },
   {
    "id": 4920,
@@ -735922,7 +737019,7 @@
    "malId": 52684,
    "anilistId": 153499,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:16+0000"
+   "enrichedAt": "2026-12-11T17:04:59+0000"
   },
   {
    "id": 6882,
@@ -736412,7 +737509,25 @@
    "malId": 9941,
    "anilistId": 9941,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:36:52+0000"
+   "enrichedAt": "2026-12-10T23:36:52+0000",
+   "tmdb": {
+    "tmdbId": 39659,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/zHMtytj08QR8NkP8Nj9JBid21uD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/buSADMJdGIngbPFk9ddoP6RQYnI.jpg",
+    "vote": 6.8,
+    "overview": "In una New York alternativa protetta dai NEXT, una squadra di supereroi, il veterano Wild Tigre è costretto a collaborare con il principale Barnaby Brooks Jr.",
+    "genres": [
+     "Action & Adventure",
+     "Animazione",
+     "Commedia",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2011,
+    "trailer": ""
+   }
   },
   {
    "id": 3766,
@@ -736686,7 +737801,25 @@
    "malId": 41595,
    "anilistId": 117197,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:36:54+0000"
+   "enrichedAt": "2026-12-10T23:36:54+0000",
+   "tmdb": {
+    "tmdbId": 39659,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/zHMtytj08QR8NkP8Nj9JBid21uD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/buSADMJdGIngbPFk9ddoP6RQYnI.jpg",
+    "vote": 6.8,
+    "overview": "In una New York alternativa protetta dai NEXT, una squadra di supereroi, il veterano Wild Tigre è costretto a collaborare con il principale Barnaby Brooks Jr.",
+    "genres": [
+     "Action & Adventure",
+     "Animazione",
+     "Commedia",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2011,
+    "trailer": ""
+   }
   },
   {
    "id": 4151,
@@ -737044,7 +738177,24 @@
    "malId": 12015,
    "anilistId": 12015,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:36:53+0000"
+   "enrichedAt": "2026-12-10T23:36:53+0000",
+   "tmdb": {
+    "tmdbId": 178592,
+    "type": "movie",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/jZ4vRNIlXwXwEJTsHgy6j29DCU4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/gzBVylQP2AbjacSj1oHeZR08u2g.jpg",
+    "vote": 6.4,
+    "overview": null,
+    "genres": [
+     "Animazione",
+     "Azione",
+     "Fantascienza"
+    ],
+    "year": 2012,
+    "trailer": ""
+   }
   },
   {
    "id": 3751,
@@ -737091,7 +738241,24 @@
    "malId": 12017,
    "anilistId": 12017,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:36:54+0000"
+   "enrichedAt": "2026-12-10T23:36:54+0000",
+   "tmdb": {
+    "tmdbId": 258807,
+    "type": "movie",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/gem98F4dwAtcLvn755J4utAywtB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/6tdr4b6N831sonGMaxiyAugfPc3.jpg",
+    "vote": 6.2,
+    "overview": null,
+    "genres": [
+     "Azione",
+     "Animazione",
+     "Fantascienza"
+    ],
+    "year": 2014,
+    "trailer": ""
+   }
   },
   {
    "id": 158,
@@ -745628,7 +746795,7 @@
     "Shounen",
     "Soprannaturale"
    ],
-   "vote": 8.32,
+   "vote": 8.33,
    "episodeRunTime": 24,
    "episodesDeclared": 13,
    "episodesNumbers": [
@@ -745685,13 +746852,13 @@
      "id": "n9cujv80X9"
     }
    ],
-   "views": 119668,
+   "views": 119807,
    "plot": "Seguito di Tokyo Revengers: Tenjiku Arc",
    "trailer": "https://www.youtube.com/watch?v=Nm21TTXUkf4",
    "malId": 59088,
    "anilistId": 178083,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:29+0000"
+   "enrichedAt": "2026-12-11T17:05:12+0000"
   },
   {
    "id": 7187,
@@ -745721,7 +746888,7 @@
     "Shounen",
     "Soprannaturale"
    ],
-   "vote": 7.86,
+   "vote": 7.87,
    "episodeRunTime": 24,
    "episodesDeclared": 13,
    "episodesNumbers": [
@@ -745778,13 +746945,13 @@
      "id": "oKtAZh5lsq"
     }
    ],
-   "views": 52352,
+   "views": 52388,
    "plot": "Seguito di Tokyo Revengers: Tenjiku Arc",
    "trailer": "https://www.youtube.com/watch?v=Nm21TTXUkf4",
    "malId": 59088,
    "anilistId": 178083,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:21:04+0000"
+   "enrichedAt": "2026-12-11T17:05:45+0000"
   },
   {
    "id": 6130,
@@ -750234,7 +751401,8 @@
     "7",
     "8",
     "9",
-    "10"
+    "10",
+    "11"
    ],
    "episodes": [
     {
@@ -750276,15 +751444,19 @@
     {
      "n": "10",
      "id": "EBC3Ejb9Rk"
+    },
+    {
+     "n": "11",
+     "id": "hwbwvHMAlm"
     }
    ],
-   "views": 65139,
+   "views": 65477,
    "plot": "Seconda stagione di Tougen Anki",
    "trailer": "https://www.youtube.com/watch?v=ZmCOHpUBXo0",
    "malId": 63181,
    "anilistId": 204650,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:50+0000"
+   "enrichedAt": "2026-12-11T17:05:31+0000"
   },
   {
    "id": 7159,
@@ -750316,7 +751488,7 @@
     "Shounen",
     "Soprannaturale"
    ],
-   "vote": 7.44,
+   "vote": 7.72,
    "episodeRunTime": 23,
    "episodesDeclared": 12,
    "episodesNumbers": [
@@ -750338,13 +751510,13 @@
      "id": "0OlPrx"
     }
    ],
-   "views": 2897,
+   "views": 2906,
    "plot": "Seconda stagione di Tougen Anki",
    "trailer": "https://www.youtube.com/watch?v=ZmCOHpUBXo0",
    "malId": 63181,
    "anilistId": 204650,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:59+0000"
+   "enrichedAt": "2026-12-11T17:05:41+0000"
   },
   {
    "id": 2688,
@@ -768400,7 +769572,7 @@
    "malId": 62907,
    "anilistId": 202079,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:30+0000"
+   "enrichedAt": "2026-12-11T17:05:13+0000"
   },
   {
    "id": 4628,
@@ -776779,13 +777951,13 @@
      "id": "MRd6ouPmVs"
     }
    ],
-   "views": 15293,
+   "views": 15297,
    "plot": "Akira vive una vita tranquilla insieme alla sorella maggiore Haruka e alla madre, che gestisce un caffè. La famiglia, tuttavia, nasconde un segreto: Haruka ha ereditato dal padre un potere chiamato \"Engine\" e lo tiene nascosto agli altri. Akira, d'altra parte, non ha ereditato il potere del padre e soffre di un complesso d'inferiorità a questo proposito. Nel frattempo, strani eventi iniziano a verificarsi in tutto il mondo.",
    "trailer": "https://www.youtube.com/watch?v=JqjXaJysS5w",
    "malId": 63764,
    "anilistId": 209562,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:51+0000"
+   "enrichedAt": "2026-12-11T17:05:32+0000"
   },
   {
    "id": 3236,
@@ -777419,7 +778591,25 @@
    "malId": 61942,
    "anilistId": 195322,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:33:00+0000"
+   "enrichedAt": "2026-12-11T11:33:00+0000",
+   "tmdb": {
+    "tmdbId": 280110,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/xSYojwle5RdwhglSTqR1HSm3lA4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/baZ0pGbBGjCBhIqsFyOSTpJyUnQ.jpg",
+    "vote": 7.677,
+    "overview": "Koichi Haimawari è un noioso universitario che aspira a diventare un eroe, ma ha rinunciato al suo sogno. Malgrado l'80% della popolazione mondiale possieda poteri chiamati Quirk, sono pochi gli individui prescelti a ergersi a difesa degli umani. Tutto cambia per Koichi quando lui e Pop☆Step vengono salvati dal vigilante Knuckleduster e vengono reclutati da lui per diventare loro stessi dei vigilanti!",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Dramma",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2025,
+    "trailer": ""
+   }
   },
   {
    "id": 4919,
@@ -779699,7 +780889,25 @@
    "malId": 46095,
    "anilistId": 128546,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:36:30+0000"
+   "enrichedAt": "2026-12-10T23:36:30+0000",
+   "tmdb": {
+    "tmdbId": 116725,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/xRakd62ihUP19NBgWyJzjO26NxE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/l372EedVWYviMym1dboZoWxIgOe.jpg",
+    "vote": 8.024,
+    "overview": "Nel prossimo futuro, Vivy, una diva tipo AI, è salita sul palco ogni giorno con la speranza di mettere il suo cuore nella sua canzone. Un giorno, l'A.I. Matsumoto, che afferma di essere arrivato da 100 anni nel futuro, si presenta a Vivy con una richiesta importante...",
+    "genres": [
+     "Animazione",
+     "Action & Adventure",
+     "Dramma",
+     "Sci-Fi & Fantasy"
+    ],
+    "year": 2021,
+    "trailer": "https://www.youtube.com/watch?v=qWwZK_MhizU"
+   }
   },
   {
    "id": 2610,
@@ -780374,7 +781582,23 @@
    "malId": 37509,
    "anilistId": 101337,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:16:29+0000"
+   "enrichedAt": "2026-12-10T23:16:29+0000",
+   "tmdb": {
+    "tmdbId": 83099,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/3s3N01PW9TtDl36OEmNcGHsJYNg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/wD3wR0qgP0ql4aVjzu6NbRO6PZI.jpg",
+    "vote": 7.2,
+    "overview": "La storia riprende dieci anni dopo gli eventi della serie precedente e ha come protagonista un ragazzo di nome Yukiya con la passione per la musica house, che gli è stata trasmessa sin dalla primissima infanzia da un famoso DJ. Il ragazzo non fa altro che passare il suo tempo a mixare in solitudine e caricare i suoi pezzi online tramite video. Vuole trasmettere la sua passione al pubblico, spera che il suo talento venga riconosciuto e per far risaltare ancora di più il suo talento farà utilizzo dei suoi poteri di Hand Shakers, cosa che gli costerà molto cara dato che gli altri Hand Shakers inizieranno a dargli la caccia con l'obiettivo di impadronirsi dei suoi poteri.",
+    "genres": [
+     "Animazione",
+     "Action & Adventure"
+    ],
+    "year": 2019,
+    "trailer": ""
+   }
   },
   {
    "id": 2781,
@@ -790079,7 +791303,7 @@
    "malId": 64180,
    "anilistId": 212144,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:54+0000"
+   "enrichedAt": "2026-12-11T17:05:35+0000"
   },
   {
    "id": 5815,
@@ -793447,7 +794671,22 @@
    "malId": 50429,
    "anilistId": 141855,
    "enriched": true,
-   "enrichedAt": "2026-12-10T23:44:38+0000"
+   "enrichedAt": "2026-12-10T23:44:38+0000",
+   "tmdb": {
+    "tmdbId": 232420,
+    "type": "tv",
+    "match": false,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/rRw35c5oMciPycccoIhq57YfgQT.jpg",
+    "backdrop": null,
+    "vote": 0.0,
+    "overview": null,
+    "genres": [
+     "Talk"
+    ],
+    "year": 2023,
+    "trailer": ""
+   }
   },
   {
    "id": 5158,
@@ -810744,7 +811983,7 @@
    "malId": 60651,
    "anilistId": 186151,
    "enriched": true,
-   "enrichedAt": "2026-12-11T15:20:14+0000",
+   "enrichedAt": "2026-12-11T17:04:58+0000",
    "tmdb": {
     "tmdbId": 289422,
     "type": "tv",
@@ -820885,7 +822124,24 @@
    "malId": 55514,
    "anilistId": 165445,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:21:25+0000"
+   "enrichedAt": "2026-12-11T11:21:25+0000",
+   "tmdb": {
+    "tmdbId": 254853,
+    "type": "tv",
+    "match": true,
+    "source": "title",
+    "poster": "https://image.tmdb.org/t/p/original/c0kCofjIASHZz09Rfc6fFMUogix.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/rN555e3fN2oFTTt03aA52BYC6sw.jpg",
+    "vote": 7.235,
+    "overview": "Dopo aver visto respinti i propri storyboard, l'aspirante mangaka Chika lascia la scrivania per intraprendere un viaggio spontaneo. Affidandosi a un sondaggio sui social media, la ragazza decide di partire verso destinazioni casuali suggerite dagli utenti. Tra imprevisti e incontri inaspettati, Chika affronta ogni tappa alla ricerca di nuova ispirazione, legami e una maggiore consapevolezza di sé.",
+    "genres": [
+     "Animazione",
+     "Dramma",
+     "Commedia"
+    ],
+    "year": 2025,
+    "trailer": ""
+   }
   },
   {
    "id": 5854,
