@@ -14,6 +14,7 @@ jobs:
       TMDB_KEY_PRESENT: ${{ secrets.SECRET_API_KEY != '' }}
       ENRICH_ENABLED: 'true'   # 'false' = catalogo generato SOLO dalle card, zero pagine /play/
       ENRICH_BATCH: '1500'     # max pagine /play/ per run (0 = illimitato): ogni run resta ~30-40 min
+      TMDB_BATCH: '2500'       # max ricerche TMDB per run (0 = illimitato): il primo pass completo richiede 2-3 run
 
     steps:
       - name: Checkout repository
@@ -39,11 +40,11 @@ jobs:
         continue-on-error: true  # se interrotto, gli shard gia' salvati restano validi e gli output vengono comunque generati
 
       - name: Fase 3 - Arricchimento TMDB (opzionale)
-        if: ${{ env.TMDB_KEY_PRESENT == 'true' && env.ENRICH_ENABLED == 'true' }}
+        if: ${{ env.TMDB_KEY_PRESENT == 'true' }}
         run: python scripts/tmdb_enrich.py
         env:
           SECRET_API_KEY: ${{ secrets.SECRET_API_KEY }}
-        timeout-minutes: 120
+        timeout-minutes: 90
         continue-on-error: true
 
       - name: Fase 4 - Genera output
