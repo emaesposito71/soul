@@ -33,7 +33,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from config import CATALOG_JSON_PATH, PROJECT_ROOT  # noqa: E402
+from config import CATALOG_JSON_PATH, PROJECT_ROOT, clean_title  # noqa: E402
 
 OUTPUT_PATH = PROJECT_ROOT / "anime.json"
 
@@ -60,8 +60,24 @@ def compact_entry(anime: dict) -> dict:
 
     tmdb = anime.get("tmdb") or {}
     poster = tmdb.get("poster") or anime.get("cover") or ""
-    backdrop = tmdb.get("backdrop") or anime.get("cover") or ""
+    # il backdrop passa alla web app SOLO quando e' un vero pannello TMDB:
+    # la regola della web app (backdrop == poster -> card verticale) degrada
+    # in automatico alle copertine AnimeWorld per gli anime non matchati
+    backdrop = tmdb.get("backdrop") or poster
     trailer_key = yt_key(tmdb.get("trailer") or anime.get("trailer"))
+    # voto su scala TMDB come film e serie: cosi' "Piu' votati" e i badge sono
+    # coerenti fra le sezioni; AnimeWorld resta il fallback per i non matchati
+    rating = tmdb.get("vote") or anime.get("vote") or 0
+    plot = anime.get("plot") or tmdb.get("overview") or ""
+    year = anime.get("year") or tmdb.get("year") or 0
+    genres = [g for g in (anime.get("genres") or []) if g] or [g for g in (tmdb.get("genres") or []) if g]
+    if not date_ts and year:
+        # record in attesa di enrichment: l'anno TMDB basta per l'ordinamento
+        # "Piu' recenti" e la riga "Novita'"
+        try:
+            date_ts = int(datetime(int(year), 1, 1).timestamp())
+        except (ValueError, TypeError):
+            date_ts = 0
 
     # pseudo-stagione unica: gli anime su AnimeWorld non hanno stagioni interne
     episodes = anime.get("episodes") or []
@@ -72,20 +88,22 @@ def compact_entry(anime: dict) -> dict:
     return {
         "id": anime.get("id"),
         "kind": "anime",
-        "title": anime.get("name") or anime.get("jtitle") or "N/D",
+        # titolo senza suffissi "(ITA)"/"(CR)": la web app mostra gia' il
+        # badge ITA / Sub ITA dedicato
+        "title": clean_title(anime.get("name") or anime.get("jtitle") or "N/D"),
         "jtitle": anime.get("jtitle") or "",
-        "year": anime.get("year") or 0,
+        "year": year,
         "date": date_ts,
-        "genre": (anime.get("genres") or ["Anime"])[0],
-        "genres": [g for g in (anime.get("genres") or []) if g],
+        "genre": genres[0] if genres else "Anime",
+        "genres": genres,
         "poster": poster,
         "backdrop": backdrop,
-        "plot": anime.get("plot") or "",
+        "plot": plot,
         "cast": "",
         "director": anime.get("studio") or "",
         "studio": anime.get("studio") or "",
         "trailer": trailer_key,
-        "rating": anime.get("vote") or 0,
+        "rating": rating,
         "runtime": anime.get("episodeRunTime") or 0,
         "status": (anime.get("status") or {}).get("name") or "",
         "dub": bool(anime.get("dub")),

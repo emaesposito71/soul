@@ -7,6 +7,7 @@ viene determinato dalla posizione di questo file (scripts/../).
 """
 
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -77,6 +78,27 @@ SHARD_SIZE = int(os.getenv("SHARD_SIZE", "1000"))
 TMDB_API_KEY = os.getenv("SECRET_API_KEY") or os.getenv("TMDB_API_KEY") or ""
 TMDB_LANG = os.getenv("TMDB_LANG", "it-IT")
 TMDB_DELAY = float(os.getenv("TMDB_DELAY", "0.25"))
+# Record TMDB per run: spezza il primo pass (~6900 titoli) in 2-3 run brevi.
+# Ogni run committa i propri shard e la successiva riprende dai restanti.
+TMDB_BATCH = int(os.getenv("TMDB_BATCH", "2500"))
+
+# ---------------------------------------------------------------------------
+# Titoli
+# ---------------------------------------------------------------------------
+
+# Suffissi di lingua/distribuzione nei titoli AnimeWorld che falsano il match
+# TMDB e sporcano il titolo mostrato: "Naruto (ITA)", "Rossana (SUB-ITA)",
+# "Frieren (CR)"... La web app mostra gia' ITA / Sub ITA come badge dedicato.
+TITLE_SUFFIX_RE = re.compile(
+    r"\s*\((?:sub[-\s]?ita|ita|dub|eng|jap|cr|netflix|first|clean|de|es|fr)\)\s*$",
+    re.IGNORECASE,
+)
+
+
+def clean_title(title: str) -> str:
+    """Toglie i suffissi "(ITA)", "(SUB-ITA)", "(CR)"... da un titolo."""
+    return TITLE_SUFFIX_RE.sub("", title or "").strip()
+
 
 # ---------------------------------------------------------------------------
 # Utility

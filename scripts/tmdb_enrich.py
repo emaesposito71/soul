@@ -5,13 +5,21 @@ Attivo SOLO se esiste la variabile d'ambiente SECRET_API_KEY (o TMDB_API_KEY)
 con una chiave API TMDB v3 (gratuita: https://www.themoviedb.org/settings/api),
 esattamente come nella repo di riferimento.
 
-Aggiunge ai record gia' arricchiti un blocco "tmdb" con:
-  poster (hi-res), backdrop, voto TMDB, trailer YouTube ITA, id TMDB.
-Il match avviene per titolo + anno (ricerca TV o Movie in base alla
-categoria AnimeWorld); i match incerti restano comunque marcati con
-"match": false e non sovrascrivono i metadati AnimeWorld.
+Elabora TUTTO il catalogo (record arricchiti e in attesa): aggiunge a ogni
+record matchato un blocco "tmdb" con:
+  poster (hi-res), backdrop, voto TMDB, trailer YouTube ITA, generi, anno, id.
+E' il blocco che fa passare le card e l'hero degli anime al look panoramico
+usato da film e serie nella web app.
 
-Uso (dopo enrich_catalog.py):
+Il match avviene per titolo normalizzato + anno (ricerca TV o Movie in base
+alla categoria AnimeWorld); i match incerti restano marcati con
+"match": false e non sovrascrivono i metadati AnimeWorld. I record con anno
+(nell'enrichment) accettano match piu' permissivi di quelli in attesa.
+
+Ogni run processa al massimo TMDB_BATCH record (default 2500, ~50 min):
+la run successiva riprende dai restanti, con gli shard gia' salvati.
+
+Uso (dopo dump_catalog.py, in parallelo o a valle di enrich_catalog.py):
     SECRET_API_KEY=xxxx python scripts/tmdb_enrich.py
 """
 
@@ -31,10 +39,11 @@ from config import (  # noqa: E402
     ENRICHED_DIR,
     SHARD_SIZE,
     TMDB_API_KEY,
+    TMDB_BATCH,
     TMDB_DELAY,
     TMDB_LANG,
+    clean_title,
 )
-from aw_client import AnimeWorldClient  # noqa: E402
 
 TMDB_BASE = "https://api.themoviedb.org/3"
 IMG_BASE = "https://image.tmdb.org/t/p/original"
@@ -70,21 +79,34 @@ def tmdb_get(session: requests.Session, path: str, **params) -> dict | None:
 
 
 def similarity(a: str, b: str) -> float:
-    return difflib.SequenceMatcher(None, (a or "").lower(), (b or "").lower()).ratio()
+    # NB: SequenceMatcher(None, "", "").ratio() restituisce 1.0: due campi
+    # vuoti NON devono contare come match perfetto (record senza jtitle)
+    if not a or not b:
+        return 0.0
+    return difflib.SequenceMatcher(None, a.lower(), b.lower()).ratio()
+
+
+# Suffissi di lingua/distribuzione nei titoli AnimeWorld che falsano il
+# match TMDB: "Naruto (ITA)", "Rossana (ITA)", "X (SUB-ITA)", "Y (CR)"...
+# (la funzione clean_title vive in config.py, condivisa con export_pwa)
 
 
 def best_match(rec: dict, results: list) -> dict | None:
     """Scelta del match migliore: similarita' del titolo, bonus se l'anno combacia."""
-    name = rec.get("name") or ""
-    jtitle = rec.get("jtitle") or ""
+    name = clean_title(rec.get("name") or "")
+    jtitle = clean_title(rec.get("jtitle") or "")
     year = rec.get("year")
     best = None
     best_score = 0.0
     for item in results:
-        title_field = item.get("name") or item.get("title") or ""
-        orig_field = item.get("original_name") or item.get("original_title") or ""
-        score = max(similarity(name, title_field), similarity(jtitle, title_field),
-                    similarity(name, orig_field) * 0.95)
+        title_field = clean_title(item.get("name") or item.get("title") or "")
+        orig_field = clean_title(item.get("original_name") or item.get("original_title") or "")
+        score = max(
+            similarity(name, title_field),
+            similarity(jtitle, title_field),
+            similarity(name, orig_field) * 0.95,
+            similarity(jtitle, orig_field) * 0.95,
+        )
         if year:
             date_field = item.get("first_air_date") or item.get("release_date") or ""
             if date_field[:4] == str(year):
@@ -119,7 +141,9 @@ def fetch_tmdb_block(session: requests.Session, rec: dict) -> dict | None:
         return None
 
     match = best_match(rec, data["results"])
-    if not match or match["score"] < 0.45:
+    if not match or match["score"] < (0.45 if year else 0.62):
+        # senza anno a disposizione (record in attesa di enrichment) il match
+        # si basa solo sul titolo: soglia piu' severa per evitare falsi match
         return None
     item = match["item"]
     tmdb_id = item.get("id")
@@ -140,6 +164,10 @@ def fetch_tmdb_block(session: requests.Session, rec: dict) -> dict | None:
                 trailer = f"https://www.youtube.com/watch?v={video['key']}"
                 break
 
+    genres = [g.get("name") for g in (detail.get("genres") or []) if g.get("name")]
+    air = detail.get("first_air_date") or detail.get("release_date") or ""
+    tmdb_year = int(air[:4]) if len(air) >= 4 and air[:4].isdigit() else None
+
     return {
         "tmdbId": tmdb_id,
         "type": "movie" if is_movie else "tv",
@@ -148,6 +176,8 @@ def fetch_tmdb_block(session: requests.Session, rec: dict) -> dict | None:
         "backdrop": IMG_BASE + detail["backdrop_path"] if detail.get("backdrop_path") else None,
         "vote": detail.get("vote_average"),
         "overview": detail.get("overview") or None,
+        "genres": genres,
+        "year": tmdb_year,
         "trailer": trailer,
     }
 
@@ -156,7 +186,8 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Arricchimento TMDB (opzionale)")
     parser.add_argument("--force", action="store_true",
                         help="Ri-cerca su TMDB anche i record gia' arricchiti")
-    parser.add_argument("--limit", type=int, default=0, help="Numero massimo di record da elaborare")
+    parser.add_argument("--limit", type=int, default=TMDB_BATCH,
+                        help=f"Numero massimo di record per run (default {TMDB_BATCH}, 0 = illimitato)")
     parser.add_argument("--quiet", action="store_true")
     args = parser.parse_args()
 
@@ -171,28 +202,31 @@ def main() -> None:
 
     cards = {str(c["id"]): c for c in json.loads(CARDS_PATH.read_text(encoding="utf-8"))}
     enriched = load_enriched()
-    print(f"[tmdb] Record arricchiti AnimeWorld: {len(enriched)}")
+    print(f"[tmdb] Record nel catalogo: {len(enriched)}")
 
     session = requests.Session()
     session.headers.update({"Accept": "application/json"})
 
     targets = []
     for key, rec in enriched.items():
-        if not rec.get("enriched"):
-            continue  # solo record AnimeWorld completi
         if args.force or not isinstance(rec.get("tmdb"), dict):
             targets.append((key, rec))
+    # prima i record arricchiti (match piu' affidabile: anno + trama), poi
+    # quelli in attesa: cosi' le prime run coprono il grosso del catalogo
+    targets.sort(key=lambda kr: 0 if kr[1].get("enriched") else 1)
     if args.limit > 0:
         targets = targets[: args.limit]
-    print(f"[tmdb] Da cercare su TMDB: {len(targets)}")
+    pending = sum(1 for _, rec in targets if not rec.get("enriched"))
+    print(f"[tmdb] Da cercare su TMDB: {len(targets)} ({len(targets) - pending} arricchiti, {pending} in attesa)")
 
     done = 0
     for idx, (key, rec) in enumerate(targets, 1):
         card = cards.get(key) or {}
-        # ripristina i campi card necessari al match
+        # ripristina i campi card necessari al match (le card non hanno anno:
+        # i record in attesa di enrichment matchano solo sul titolo, con
+        # soglia piu' severa gestita dentro fetch_tmdb_block)
         for field in ("name", "jtitle"):
             rec.setdefault(field, card.get(field))
-        rec.setdefault("year", card.get("year"))
 
         block = fetch_tmdb_block(session, rec)
         if block:
