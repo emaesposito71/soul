@@ -26404,7 +26404,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/dungeons-and-television.amhXs",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:33+0000",
+  "enrichedAt": "2026-12-11T15:20:14+0000",
   "category": "ONA",
   "audio": "Giapponese",
   "releaseDateRaw": "09 Agosto 2025",
@@ -29290,7 +29290,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/renegade-immortal.yuHs1",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:33+0000",
+  "enrichedAt": "2026-12-11T15:20:15+0000",
   "category": "ONA",
   "audio": "Cinese",
   "releaseDateRaw": "25 Settembre 2023",
@@ -29447,7 +29447,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 45421,
+  "views": 45422,
   "plot": "Wang Lin, un giovane della campagna, decide di intraprendere la via dell’immortalità. La sua ricerca non mira solo alla longevità, ma anche a liberarsi delle minacce che lo circondano. Convinto del valore dell'uomo, inizia il suo percorso di crescita spirituale e potenziamento personale nonostante le capacità inizialmente modeste. Attraverso sfide e difficoltà, con la sua intelligenza e determinazione, riesce gradualmente a raggiungere l'apice, guadagnandosi fama e rispetto nel mondo dei praticanti grazie esclusivamente alle proprie forze.",
   "trailer": null,
   "malId": 55809,
@@ -30796,7 +30796,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/throne-of-seal-2.eVWn8",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:34+0000",
+  "enrichedAt": "2026-12-11T15:20:16+0000",
   "category": "ONA",
   "audio": "Cinese",
   "releaseDateRaw": "10 Novembre 2022",
@@ -47446,7 +47446,23 @@
   "trailer": null,
   "malId": 189,
   "anilistId": 189,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 30992,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/iRY2uBOJp1JJTGkwwp9vIt98KfN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/kcE0oKf6Lt5bYriMLJyEeyXhJ2i.jpg",
+   "vote": 6.833,
+   "overview": "Il diciannovenne Keitaro, che vive nella prefettura di Kanagawa, tenta in ogni modo di superare i test d'ingresso per entrare nella più prestigiosa Università di Tokyo (la Todai) per via di una promessa fatta da bambino ad una sua amica di giochi di cui non ricorda più il nome: la promessa consisteva nel fatto di riuscire a diventar studenti di quell'università al fine di essere felici per sempre insieme. Dopo aver fallito l'esame per ben due volte i genitori non son più disposti a sostenerlo ed egli pertanto, deciso ad ogni costo a metter in atto il suo proposito accetta di lavorare come custode nella pensione Hinata, un dormitorio femminile a conduzione familiare di proprietà della nonna.",
+   "genres": [
+    "Animazione",
+    "Commedia",
+    "Dramma"
+   ],
+   "year": 2000,
+   "trailer": ""
+  }
  },
  "6390": {
   "id": 6390,
@@ -47564,7 +47580,23 @@
   "trailer": null,
   "malId": 191,
   "anilistId": 191,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 37047,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/6cNhwxu2MkKYPcfY5osTe3bwsb9.jpg",
+   "backdrop": null,
+   "vote": 5.828,
+   "overview": "Gli esami sono vicini e i nostri Ronins sono immersi nello studio mentre il Natale si avvicina. Una leggenda dice che se una persona si dichiara per la Vigilia di Natale, potrà vivere felicemente con la persona che ama. In un clima natalizio, sorretto come sempre da splendide animazioni ambientate in una città decorata e grazie ad una e sempre fantastica colonna sonora, Keitaro e Naru vivono questa nuova avventura che segnerà un passo decisivo nel loro rapporto.",
+   "genres": [
+    "Animazione",
+    "Commedia",
+    "Romance"
+   ],
+   "year": 2000,
+   "trailer": ""
+  }
  },
  "6392": {
   "id": 6392,
@@ -47623,7 +47655,23 @@
   "trailer": null,
   "malId": 191,
   "anilistId": 191,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 37047,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/6cNhwxu2MkKYPcfY5osTe3bwsb9.jpg",
+   "backdrop": null,
+   "vote": 5.828,
+   "overview": "Gli esami sono vicini e i nostri Ronins sono immersi nello studio mentre il Natale si avvicina. Una leggenda dice che se una persona si dichiara per la Vigilia di Natale, potrà vivere felicemente con la persona che ama. In un clima natalizio, sorretto come sempre da splendide animazioni ambientate in una città decorata e grazie ad una e sempre fantastica colonna sonora, Keitaro e Naru vivono questa nuova avventura che segnerà un passo decisivo nel loro rapporto.",
+   "genres": [
+    "Animazione",
+    "Commedia",
+    "Romance"
+   ],
+   "year": 2000,
+   "trailer": ""
+  }
  },
  "6393": {
   "id": 6393,
@@ -47686,7 +47734,24 @@
   "trailer": null,
   "malId": 192,
   "anilistId": 192,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 44685,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/bVe9atHB7ZU3L5nW3yKOsuhPBDv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/iazLCJ7W5ClT35j4Hfeo6uCv7PU.jpg",
+   "vote": 5.8,
+   "overview": "L'esame di ammissione è finalmente arrivato. Peccato che Keitaro decide di mettersi a sognare proprio durante la prova. Disperato fa tutto velocemente negli ultimi 5 minuti restanti e afflitto dalla nuova occasione probabilmente persa decide di fuggire. Si imbarca quindi su una nave diretta alle isole di Pararakelse dove incontra Seta. Appena scoperta la sua destinazione, Naru si precipita a recuperlarlo seguita poi dalle altre ragazze dell'Hinata. Ha inizio cosi una nuova avventura decisamente esotica che ci riserverÃ Â moltissime sorprese !",
+   "genres": [
+    "Commedia",
+    "Romance",
+    "Animazione",
+    "Musica"
+   ],
+   "year": 2001,
+   "trailer": ""
+  }
  },
  "6394": {
   "id": 6394,
@@ -47872,7 +47937,25 @@
   "trailer": "https://www.youtube.com/watch?v=Om_UdToxqqE",
   "malId": 13203,
   "anilistId": 13203,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 45860,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/bAeI4HxXZgq6qJ9ZEmPCy7TbolA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/jHBmrBhwW8FEYWruPQTHpTlZuAD.jpg",
+   "vote": 7.209,
+   "overview": "La serie è incentrata soprattutto sul personaggio di Fujiko Mine, parlando del suo passato. La narrazione parte col suo primo incontro/scontro con Lupin III, entrambi interessati alla formula segreta di una potente droga. Fujiko conoscerà poi anche Daisuke Jigen e Goemon Ishikawa, suoi futuri soci insieme a Lupin, e l'ispettore Koichi Zenigata.",
+   "genres": [
+    "Action & Adventure",
+    "Animazione",
+    "Commedia",
+    "Dramma",
+    "Crime"
+   ],
+   "year": 2012,
+   "trailer": ""
+  }
  },
  "6396": {
   "id": 6396,
@@ -47999,7 +48082,25 @@
   "trailer": "https://www.youtube.com/watch?v=Om_UdToxqqE",
   "malId": 13203,
   "anilistId": 13203,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 45860,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/bAeI4HxXZgq6qJ9ZEmPCy7TbolA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/jHBmrBhwW8FEYWruPQTHpTlZuAD.jpg",
+   "vote": 7.209,
+   "overview": "La serie è incentrata soprattutto sul personaggio di Fujiko Mine, parlando del suo passato. La narrazione parte col suo primo incontro/scontro con Lupin III, entrambi interessati alla formula segreta di una potente droga. Fujiko conoscerà poi anche Daisuke Jigen e Goemon Ishikawa, suoi futuri soci insieme a Lupin, e l'ispettore Koichi Zenigata.",
+   "genres": [
+    "Action & Adventure",
+    "Animazione",
+    "Commedia",
+    "Dramma",
+    "Crime"
+   ],
+   "year": 2012,
+   "trailer": ""
+  }
  },
  "6397": {
   "id": 6397,
@@ -48117,7 +48218,24 @@
   "trailer": "https://www.youtube.com/watch?v=Skw43XwX6oc",
   "malId": 23293,
   "anilistId": 20978,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 260516,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/aEqjkQJSIZ4ZbQfL0aHWqR7JqZc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/2c72ElZ8UkgwVp2w8TJ1AbIGCO2.jpg",
+   "vote": 7.329,
+   "overview": "Lupin e Jigen si infiltrano a Est Doroa per catturare il tesoro segreto Little Comet. Queen Malta, una cantante di Est Doroa, è stata appena assassinata nella vicina Ovest Doroa, scatenando una situazione di forte tensione alla frontiera. Il duo riesce a rubare Little Comet ma durante la loro fuga, un cecchino prende di mira Jigen:  si tratta di Yael Okuzaki, un potente assassino che prepara le tombe per i suoi obiettivi ancora prima di averli uccisi. Si dice che nessun target di Yael Okuzaki sia mai sopravvissuto dopo che l’uomo ne ha preparato la tomba.",
+   "genres": [
+    "Animazione",
+    "Avventura",
+    "Azione",
+    "Crime"
+   ],
+   "year": 2014,
+   "trailer": ""
+  }
  },
  "6399": {
   "id": 6399,
@@ -48299,7 +48417,24 @@
   "trailer": null,
   "malId": 34021,
   "anilistId": 97619,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 456611,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/8FH8gbcaLTJlDVZWDiJME8V5ZdO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/pHIF6Uc79qcquP5LEz22yPUpSOc.jpg",
+   "vote": 7.796,
+   "overview": "Nuovo capitolo per il ladro più famoso del mondo. In questo lungometraggio il nostro protagonista è lo spadaccino Goemon e la sua vita nei primi anni in compagnia del ladro Lupin III.",
+   "genres": [
+    "Animazione",
+    "Azione",
+    "Crime",
+    "Dramma"
+   ],
+   "year": 2017,
+   "trailer": ""
+  }
  },
  "6402": {
   "id": 6402,
@@ -48547,7 +48682,25 @@
   "trailer": "https://www.youtube.com/watch?v=OIzHw0gVB0g",
   "malId": 40082,
   "anilistId": 110413,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 614587,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/qPczqmjWI3yoDFnpYvNg5EiLMGm.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/sk5KCRdQ0GVP6fngh03PVkRMBb6.jpg",
+   "vote": 7.283,
+   "overview": "Lupin III avrà a che fare con una donna di nome Leticia per scoprire i segreti del Diario di Bresson, legati all'eredità di suo nonno, Lupin I.",
+   "genres": [
+    "Avventura",
+    "Animazione",
+    "Commedia",
+    "Crime",
+    "Mistero"
+   ],
+   "year": 2019,
+   "trailer": "https://www.youtube.com/watch?v=RwtYhuDoi9E"
+  }
  },
  "6406": {
   "id": 6406,
@@ -48886,7 +49039,23 @@
   "trailer": "https://www.youtube.com/watch?v=SRYZgp2VliQ",
   "malId": 56906,
   "anilistId": 170110,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 208493,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/50OsbGp6AWw4za2aAM82vKburcg.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/xi5O2Cxmss0pY7QgTBzUvSu9Ugk.jpg",
+   "vote": 8.119,
+   "overview": "Da sempre vittima di un pesante bullismo, il giovane Tenjo Yuuta vive tristemente in isolamento nella casa ereditata dal nonno defunto. Un giorno, mentre pulisce l'abitazione, il ragazzo esplora per la prima volta una stanza segreta, scoprendo l'esistenza di una misteriosa porta. Oltrepassata la soglia, Yuuta troverà un accesso diretto a un altro mondo, ottenendo abilità straordinarie che cambieranno per sempre anche la sua vita reale.",
+   "genres": [
+    "Animazione",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "year": 2023,
+   "trailer": ""
+  }
  },
  "6409": {
   "id": 6409,
@@ -49032,7 +49201,22 @@
   "trailer": "https://www.youtube.com/watch?v=oLXSfFqTnXg",
   "malId": 63019,
   "anilistId": 202955,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 306762,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/3TTYHRN5rdzsQo0Yv6P3Q3lYuLv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/7mfU2mO1t4d43mBsm4Z3Q2grGy6.jpg",
+   "vote": 9.0,
+   "overview": "Nella Londra di inizio '900, una giovane giapponese si iscrive a una celebre scuola d'arte, rimanendo spiazzata quando la rivalità con un compagno talentuoso si trasforma in amore.",
+   "genres": [
+    "Animazione",
+    "Dramma"
+   ],
+   "year": 2026,
+   "trailer": "https://www.youtube.com/watch?v=HZmGGFam918"
+  }
  },
  "6410": {
   "id": 6410,
@@ -49264,7 +49448,22 @@
   "trailer": "https://www.youtube.com/watch?v=oXeYSCXSFhs",
   "malId": 58919,
   "anilistId": 177687,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 1295026,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/jNNXUIYxx3ds9iBu1Om0APt65FD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/qtZYZeE9Ijx8bvWSBy5dI9Y3Wkg.jpg",
+   "vote": 7.8,
+   "overview": "Togashi è nato per essere veloce. Non ha nessun altro talento particolare a parte la sua capacità di correre velocemente. Questa sua caratteristica gli ha dato un posto a scuola, fa da ponte con i suoi amici, è tutto quello che ha. Un giorno, Togashi incontra un altro ragazzo che corre per sfuggire alle avversità della sua vita. Non è particolarmente veloce, ma Togashi riconosce la sua passione. Una passione contagiosa, euforica, e gradualmente Togashi inizia a sentire lo stesso eccitamento e bisogno di dare tutto sé stesso per la corsa.",
+   "genres": [
+    "Animazione",
+    "Dramma"
+   ],
+   "year": 2025,
+   "trailer": "https://www.youtube.com/watch?v=9H8wuvoRUWQ"
+  }
  },
  "6414": {
   "id": 6414,
@@ -49576,7 +49775,24 @@
   "trailer": "https://www.youtube.com/watch?v=pv8A7eubPQQ",
   "malId": 57555,
   "anilistId": 171627,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 1218925,
+   "type": "movie",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/2tWxSWFoMdhUlzE9wVnPHr8rmED.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
+   "vote": 8.552,
+   "overview": "In una brutale guerra tra diavoli, cacciatori e nemici segreti, una misteriosa ragazza di nome Reze è entrata nel mondo di Denji, che affronta la sua battaglia più mortale, alimentata dall'amore in un mondo in cui la sopravvivenza non conosce regole.",
+   "genres": [
+    "Animazione",
+    "Azione",
+    "Romance",
+    "Fantasy"
+   ],
+   "year": 2025,
+   "trailer": "https://www.youtube.com/watch?v=kWeQAfyJPnQ"
+  }
  },
  "6418": {
   "id": 6418,
@@ -50402,7 +50618,21 @@
   "trailer": "https://www.youtube.com/watch?v=1VYoBwKC2bA",
   "malId": 59868,
   "anilistId": 183744,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 247205,
+   "type": "tv",
+   "match": true,
+   "poster": "https://image.tmdb.org/t/p/original/o8AcsVZMt3JZDnMTApNakyXhIls.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/t3DvGuDdJVHY29doz1gk2JAB0QA.jpg",
+   "vote": 7.5,
+   "overview": null,
+   "genres": [
+    "Reality"
+   ],
+   "year": 2024,
+   "trailer": ""
+  }
  },
  "6427": {
   "id": 6427,
@@ -50704,7 +50934,23 @@
   "trailer": "https://www.youtube.com/watch?v=ruX3rIj3--w",
   "malId": 57658,
   "anilistId": 172463,
-  "available": true
+  "available": true,
+  "tmdb": {
+   "tmdbId": 95479,
+   "type": "tv",
+   "match": false,
+   "poster": "https://image.tmdb.org/t/p/original/zKFkzRn1UyE11Jv9CJjVmvmQFvR.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/original/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg",
+   "vote": 8.574,
+   "overview": "Dotato di una straordinaria forza fisica, il liceale Yuji Itadori ingoia il dito dello Spettro  Bifronte per salvare il suo amico, diventando l'ospite di Ryomen Sukuna, il Re delle Maledizioni. Sotto la tutela del potente stregone Satoru Gojo, Yuji entra nell'Istituto di Magia di Tokyo. Il ragazzo intraprenderà un pericoloso cammino per raccogliere tutte le dita di Sukuna ed esorcizzarlo per sempre.",
+   "genres": [
+    "Animazione",
+    "Sci-Fi & Fantasy",
+    "Action & Adventure"
+   ],
+   "year": 2020,
+   "trailer": "https://www.youtube.com/watch?v=tmGLFXiSsbo"
+  }
  },
  "6429": {
   "id": 6429,
@@ -60114,7 +60360,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/star-detective-precure.quYaR",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:34+0000",
+  "enrichedAt": "2026-12-11T15:20:16+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "01 Febbraio 2026",
@@ -60626,7 +60872,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/a-tale-of-the-secret-saint.QTLvI",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:34+0000",
+  "enrichedAt": "2026-12-11T15:20:17+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "03 Ottobre 2026",
@@ -60718,7 +60964,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 83790,
+  "views": 83791,
   "plot": "Fia è nata in una famiglia di cavalieri e sogna di diventarlo un giorno anche lei. Anche se dimostra meno talento di tutti gli altri membri della sua famiglia, Fia non perde le speranze e si allena tutti i giorni con tutta sé stessa per raggiungere il suo obiettivo. Quando arriva finalmente il momento per lei di dimostrare il suo valore sconfiggendo un demone di basso rango, si trova invece ad affrontare un drago. Dopo aver ricevuto una grave ferita dalla creatura, Fia ricorda la sua vita passata come la potente Santa che sconfisse il Re dei Demoni... e che rimase uccisa dopo essere stata torturata dal braccio destro di quest'ultimo. Per paura di rivivere una simile esperienza, Fia decide di nascondere la sua identità ed usare i suoi riacquistati poteri per realizzare il suo sogno.",
   "trailer": "https://www.youtube.com/watch?v=9oBywQ403ZA",
   "malId": 61153,
@@ -78145,7 +78391,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/le-bizzarre-avventure-di-jojo-steel-ball-run.Wtwgu",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:35+0000",
+  "enrichedAt": "2026-12-11T15:20:17+0000",
   "category": "ONA",
   "audio": "Giapponese",
   "releaseDateRaw": "19 Marzo 2026",
@@ -78254,7 +78500,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 116641,
+  "views": 116655,
   "plot": "È il 1890 quando il magnate Stephen Steel organizza una gara di corsa a cavallo il cui premio per il vincitore sarà l'incredibile somma di cinquanta milioni di dollari! Il percorso si snoda attraverso i mille pericoli degli Stati Uniti, da San Diego a New York, e fra i partecipanti troviamo ogni genere di personaggio, per estrazione sociale e provenienza geografica: inizia così la grande avventura di Gyro Zeppeli e Johnny Joestar!",
   "trailer": "https://www.youtube.com/watch?v=b51C8AbRDGU",
   "malId": 61469,
@@ -78271,7 +78517,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/le-bizzarre-avventure-di-jojo-steel-ball-run-ita.tblVT",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:35+0000",
+  "enrichedAt": "2026-12-11T15:20:18+0000",
   "category": "ONA",
   "audio": "Italiano",
   "releaseDateRaw": "19 Marzo 2026",
@@ -78380,7 +78626,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 56849,
+  "views": 56862,
   "plot": "È il 1890 quando il magnate Stephen Steel organizza una gara di corsa a cavallo il cui premio per il vincitore sarà l'incredibile somma di cinquanta milioni di dollari! Il percorso si snoda attraverso i mille pericoli degli Stati Uniti, da San Diego a New York, e fra i partecipanti troviamo ogni genere di personaggio, per estrazione sociale e provenienza geografica: inizia così la grande avventura di Gyro Zeppeli e Johnny Joestar!",
   "trailer": "https://www.youtube.com/watch?v=b51C8AbRDGU",
   "malId": 61469,
@@ -80230,7 +80476,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/onegai-aipri.xMK9p",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:36+0000",
+  "enrichedAt": "2026-12-11T15:20:18+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "05 Aprile 2026",
@@ -81423,7 +81669,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/detective-conan-ag.D2-hr",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:36+0000",
+  "enrichedAt": "2026-12-11T15:20:19+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "08 Gennaio 1996",
@@ -85450,7 +85696,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/hotel-inhumans-2.c1pc8",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:37+0000",
+  "enrichedAt": "2026-12-11T15:20:19+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "04 Ottobre 2026",
@@ -92263,7 +92509,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/rilakkuma.UDw7r",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:37+0000",
+  "enrichedAt": "2026-12-11T15:20:20+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "04 Aprile 2026",
@@ -102621,7 +102867,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/anatolia-story.aLRxA",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:38+0000",
+  "enrichedAt": "2026-12-11T15:20:20+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "08 Luglio 2026",
@@ -105733,7 +105979,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/the-exiled-heavy-knight-knows-how-to-game-the-system.3eEys",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:38+0000",
+  "enrichedAt": "2026-12-11T15:20:21+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "03 Luglio 2026",
@@ -105890,7 +106136,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 561579,
+  "views": 561628,
   "plot": "Durante la \"cerimonia della benedizione divina\", il quindicenne Elma, che proviene da una casata di utilizzatori della Spada Sacra, manifesta invece la classe considerata difettosa del Cavaliere Pesante. Per questa ragione viene privato della sua posizione come prossimo capofamiglia della casata Edvan ed esiliato. La classe del Cavaliere Pesante ha delle statistiche poco bilanciate e delle abilità piuttosto inutili, inoltre, gira voce che solo i codardi e i pigri la ottengano, ma Elma sa che non si tratta solo di questo. Essendo un ragazzo che si è reincarnato in un videogioco a cui aveva giocato in passato, sa bene che in realtà la classe del Cavaliere Pesante è in realtà la più forte che esista. Usando la sua intelligenza e le conoscenze della sua precedente vita, Elma inizia la sua avventura nel mondo in cui si è reincarnato.",
   "trailer": "https://www.youtube.com/watch?v=uC13b3_8riU",
   "malId": 59741,
@@ -105907,7 +106153,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/uchi-no-otouto-domo-ga-sumimasen.xXQtu",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:39+0000",
+  "enrichedAt": "2026-12-11T15:20:22+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "04 Luglio 2026",
@@ -106058,7 +106304,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 85329,
+  "views": 85333,
   "plot": "Ito Narita è una liceale abituata a vivere come figlia unica, ma la sua vita cambia quando la madre si risposa. Trasferendosi nella nuova casa, scopre di avere quattro fratellastri, tutti diversi tra loro e inizialmente difficili da comprendere. La convivenza è complicata: Ito fatica ad adattarsi e i ragazzi reagiscono in modi contrastanti alla sua presenza. Con il tempo però, attraverso piccoli gesti e momenti condivisi, i rapporti si ammorbidiscono. Ito impara a conoscere le loro fragilità e loro iniziano ad accettarla come parte della famiglia. La storia segue così il percorso di crescita della protagonista, tra affetti nascenti, situazioni quotidiane caotiche e la lenta costruzione di un nuovo equilibrio familiare.",
   "trailer": "https://www.youtube.com/watch?v=P927_ZvgUUg",
   "malId": 63061,
@@ -112531,7 +112777,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/bleach-sennen-kessen-hen-kashin-tan-ita.fMZom",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:39+0000",
+  "enrichedAt": "2026-12-11T15:20:22+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "25 Luglio 2026",
@@ -112620,7 +112866,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 23050,
+  "views": 23053,
   "plot": "Quarto cour di Bleach: Sennen Kessen-hen",
   "trailer": "https://www.youtube.com/watch?v=IJONbpfIlUg",
   "malId": 60636,
@@ -113909,7 +114155,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/im-looking-for-zombie.PuzK7",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:40+0000",
+  "enrichedAt": "2026-12-11T15:20:23+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "03 Ottobre 2026",
@@ -114012,7 +114258,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/ao-ashi-2.RaLLQ",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:40+0000",
+  "enrichedAt": "2026-12-11T15:20:23+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "04 Ottobre 2026",
@@ -114091,7 +114337,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 117670,
+  "views": 117671,
   "plot": "Seconda stagione di Ao Ashi",
   "trailer": "https://www.youtube.com/watch?v=FwaN0d9U2gI",
   "malId": 61603,
@@ -114108,7 +114354,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/blue-box-2.3Jh2F",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:41+0000",
+  "enrichedAt": "2026-12-11T15:20:24+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "04 Ottobre 2026",
@@ -114194,7 +114440,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 39827,
+  "views": 39836,
   "plot": "Seconda stagione di Blue Box",
   "trailer": "https://www.youtube.com/watch?v=hJ6Y8PAOUk8",
   "malId": 61323,
@@ -114827,7 +115073,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/black-clover-2.tYyeV",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:41+0000",
+  "enrichedAt": "2026-12-11T15:20:24+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "03 Ottobre 2026",
@@ -114918,7 +115164,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 476903,
+  "views": 476951,
   "plot": "Seconda stagione di Black Clover",
   "trailer": "https://www.youtube.com/watch?v=4MYo8FfiXMA",
   "malId": 61967,
@@ -117067,7 +117313,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/boruto-naruto-next-generations-ita.nkY4h",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:42+0000",
+  "enrichedAt": "2026-12-11T15:20:25+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "05 Aprile 2017",
@@ -117858,7 +118104,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 175355,
+  "views": 175366,
   "plot": "Boruto: Naruto Next Generations segue le vicende di Boruto Uzumaki, figlio di Naruto Uzumaki, divenuto oramai il Settimo Hokage di Konoha. Inizialmente vengono seguite le vicende narrate nell'undicesimo film della serie, Boruto: Naruto the Movie, ma finita questa parte la storia proseguirà con saghe inedite, arrivando allo scontro finale, preannunciato dalla prima pagina del primo capitolo, tra Boruto e il misterioso Kawaki.",
   "trailer": "https://www.youtube.com/watch?v=ppLE9xycGm4",
   "malId": 34566,
@@ -117985,7 +118231,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/the-apothecary-diaries-3.Zj5rt",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:42+0000",
+  "enrichedAt": "2026-12-11T15:20:25+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "02 Ottobre 2026",
@@ -118011,7 +118257,7 @@
     "name": "Storico"
    }
   ],
-  "vote": 8.6,
+  "vote": 8.59,
   "episodeRunTime": 24,
   "episodesDeclared": 12,
   "episodes": [
@@ -118054,6 +118300,10 @@
    {
     "n": "10",
     "id": "rEs7j4io8c"
+   },
+   {
+    "n": "11",
+    "id": "wLDrXru2Xl"
    }
   ],
   "episodesNumbers": [
@@ -118066,13 +118316,14 @@
    "7",
    "8",
    "9",
-   "10"
+   "10",
+   "11"
   ],
   "status": {
    "code": 0,
    "name": "In corso"
   },
-  "views": 173491,
+  "views": 173660,
   "plot": "Terza stagione di The Apothecary Diaries",
   "trailer": "https://www.youtube.com/watch?v=YvNvvUeCztE",
   "malId": 61987,
@@ -118979,7 +119230,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/a-will-eternal-final-season.deFIJ",
   "enriched": true,
-  "enrichedAt": "2026-12-11T15:01:43+0000",
+  "enrichedAt": "2026-12-11T15:20:26+0000",
   "category": "ONA",
   "audio": "Cinese",
   "releaseDateRaw": "22 Luglio 2026",
@@ -119120,7 +119371,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 19095,
+  "views": 19098,
   "plot": "Quarta stagione di A Will Eternal",
   "trailer": null,
   "malId": 62248,
