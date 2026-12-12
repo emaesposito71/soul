@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-12T20:44:59Z",
+  "generatedAt": "2026-12-12T21:26:29Z",
   "source": "AnimeWorld",
   "sourceUrl": "https://www.animeworld.ac/",
   "tool": "animeworld-catalog",
@@ -8,7 +8,7 @@
   "totalIta": 1343,
   "totalSubIta": 5580,
   "enriched": 6923,
-  "tmdbEnriched": 4033
+  "tmdbEnriched": 4031
  },
  "animes": [
   {
@@ -481093,12 +481093,7 @@
    "malId": 61440,
    "anilistId": 190054,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:38:30+0000",
-   "tmdb": {
-    "backdrop": "https://image.tmdb.org/t/p/original/7uyRCBMQIWwJSWIR2aCrvPjbPzi.jpg",
-    "source": "manual_artwork",
-    "artworkSource": "https://www.themoviedb.org/tv/196944-my-happy-marriage"
-   }
+   "enrichedAt": "2026-12-11T11:38:30+0000"
   },
   {
    "id": 7192,
@@ -481157,12 +481152,7 @@
    "malId": 61440,
    "anilistId": 190054,
    "enriched": true,
-   "enrichedAt": "2026-12-11T11:39:14+0000",
-   "tmdb": {
-    "backdrop": "https://image.tmdb.org/t/p/original/7uyRCBMQIWwJSWIR2aCrvPjbPzi.jpg",
-    "source": "manual_artwork",
-    "artworkSource": "https://www.themoviedb.org/tv/196944-my-happy-marriage"
-   }
+   "enrichedAt": "2026-12-11T11:39:14+0000"
   },
   {
    "id": 5569,
@@ -532650,9 +532640,14 @@
    "enriched": true,
    "enrichedAt": "2026-12-10T23:09:50+0000",
    "tmdb": {
-    "backdrop": "https://image.tmdb.org/t/p/original/wUd2LAPrr0lGzhiIkMScTsoG0g4.jpg",
-    "source": "manual_artwork",
-    "artworkSource": "https://www.themoviedb.org/tv/69298-one-room/images/backdrops"
+    "tmdbId": 133758,
+    "type": "tv",
+    "match": false,
+    "poster": "https://image.tmdb.org/t/p/original/zJqY43JDDZGbRuTkaoNMhF6vIAM.jpg",
+    "backdrop": null,
+    "vote": 10.0,
+    "overview": null,
+    "trailer": ""
    }
   },
   {
@@ -626394,9 +626389,14 @@
    "enriched": true,
    "enrichedAt": "2026-12-10T23:04:25+0000",
    "tmdb": {
-    "backdrop": "https://image.tmdb.org/t/p/original/ymVEFzNG7kzM5I12QWADN6Tl267.jpg",
-    "source": "manual_artwork",
-    "artworkSource": "https://www.themoviedb.org/tv/38112-the-qwaser-of-stigmata/images/backdrops"
+    "tmdbId": 76346,
+    "type": "tv",
+    "match": true,
+    "poster": "https://image.tmdb.org/t/p/original/8yRdYUfw1QRE7ww2OfEjbZEZlXs.jpg",
+    "backdrop": null,
+    "vote": 10.0,
+    "overview": null,
+    "trailer": ""
    }
   },
   {
