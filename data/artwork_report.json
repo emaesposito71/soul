@@ -1,14 +1,16 @@
 {
   "source": "https://raw.githubusercontent.com/Kometa-Team/Anime-IDs/master/anime_ids.json",
-  "generatedAt": 1797111260,
+  "generatedAt": 1797112730,
   "total": 6923,
   "counts": {
     "unique_tvdb_mapping": 5397,
+    "already_resolved": 2481,
     "no_mapping": 1526,
-    "eligible": 5397,
-    "run_ok": 2481,
-    "run_not_found": 18,
-    "run_no_backdrop": 1
+    "retry_later": 19,
+    "eligible": 2897,
+    "run_ok": 2452,
+    "run_not_found": 31,
+    "run_no_backdrop": 17
   },
   "warning": "Le mappature sono comunitarie; un match serie non identifica necessariamente la stagione o lo special."
 }

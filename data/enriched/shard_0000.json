@@ -574,7 +574,21 @@
   "malId": 738,
   "anilistId": 738,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:48+0000"
+  "tmdbAt": "2026-12-11T17:05:48+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "80830",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 84980,
+   "backdrop": "https://image.tmdb.org/t/p/original/bKFyxWvs7zJz0PX0EBFGuLngqJc.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 84980,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/bKFyxWvs7zJz0PX0EBFGuLngqJc.jpg"
+  }
  },
  "6": {
   "id": 6,
@@ -1717,7 +1731,21 @@
   "malId": 121,
   "anilistId": 121,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:49+0000"
+  "tmdbAt": "2026-12-11T17:05:49+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "75579",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 37863,
+   "backdrop": "https://image.tmdb.org/t/p/original/baQdSpsFReJUxUiQb7CnQYwbqqG.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 37863,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/baQdSpsFReJUxUiQb7CnQYwbqqG.jpg"
+  }
  },
  "12": {
   "id": 12,
@@ -1956,7 +1984,21 @@
   "malId": 31904,
   "anilistId": 21445,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:49+0000"
+  "tmdbAt": "2026-12-11T17:05:49+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "305073",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 65439,
+   "backdrop": "https://image.tmdb.org/t/p/original/mhQcxQMyNpuW6OUZ0lN7W3eioGh.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 65439,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/mhQcxQMyNpuW6OUZ0lN7W3eioGh.jpg"
+  }
  },
  "14": {
   "id": 14,
@@ -2623,7 +2665,21 @@
   "malId": 4224,
   "anilistId": 4224,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:49+0000"
+  "tmdbAt": "2026-12-11T17:05:49+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "83277",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 42916,
+   "backdrop": "https://image.tmdb.org/t/p/original/82hAXKATyuldbt4PxSNnHHy2BVO.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 42916,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/82hAXKATyuldbt4PxSNnHHy2BVO.jpg"
+  }
  },
  "18": {
   "id": 18,
@@ -4413,7 +4469,21 @@
   "malId": 27663,
   "anilistId": 20854,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:49+0000"
+  "tmdbAt": "2026-12-11T17:05:49+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "278152",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 60844,
+   "backdrop": "https://image.tmdb.org/t/p/original/3m4VV8eiG3dp6FxSy36xVU2DMq6.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 60844,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/3m4VV8eiG3dp6FxSy36xVU2DMq6.jpg"
+  }
  },
  "29": {
   "id": 29,
@@ -6197,7 +6267,21 @@
   "malId": 30654,
   "anilistId": 21170,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:50+0000"
+  "tmdbAt": "2026-12-11T17:05:50+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "283947",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 62110,
+   "backdrop": "https://image.tmdb.org/t/p/original/62pIwEsYX2dtlyMJjDSM6zpDTU2.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 62110,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/62pIwEsYX2dtlyMJjDSM6zpDTU2.jpg"
+  }
  },
  "41": {
   "id": 41,
@@ -6455,7 +6539,21 @@
   "malId": 6676,
   "anilistId": 6676,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:50+0000"
+  "tmdbAt": "2026-12-11T17:05:50+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "87981",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 42425,
+   "backdrop": "https://image.tmdb.org/t/p/original/pGCKkACejNJ5rN710X09EOfRTxJ.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 42425,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/pGCKkACejNJ5rN710X09EOfRTxJ.jpg"
+  }
  },
  "44": {
   "id": 44,
@@ -9486,7 +9584,21 @@
   "malId": 9253,
   "anilistId": 9253,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:50+0000"
+  "tmdbAt": "2026-12-11T17:05:50+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "244061",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 42509,
+   "backdrop": "https://image.tmdb.org/t/p/original/36Ech63X2KU8JUXIBAo167kIC2k.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 42509,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/36Ech63X2KU8JUXIBAo167kIC2k.jpg"
+  }
  },
  "65": {
   "id": 65,
@@ -11683,7 +11795,21 @@
   "malId": 32313,
   "anilistId": 21540,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:51+0000"
+  "tmdbAt": "2026-12-11T17:05:51+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "299491",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 65932,
+   "backdrop": "https://image.tmdb.org/t/p/original/rYLyiKiRlRCtQb22Me9LJfCPTP.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 65932,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/rYLyiKiRlRCtQb22Me9LJfCPTP.jpg"
+  }
  },
  "80": {
   "id": 80,
@@ -13739,7 +13865,21 @@
   "malId": 27787,
   "anilistId": 20876,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:51+0000"
+  "tmdbAt": "2026-12-11T17:05:51+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "275670",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 62640,
+   "backdrop": "https://image.tmdb.org/t/p/original/cY7FuCOp9RdbOrZ6rmTvnOpknSJ.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 62640,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/cY7FuCOp9RdbOrZ6rmTvnOpknSJ.jpg"
+  }
  },
  "94": {
   "id": 94,
@@ -15222,7 +15362,21 @@
   "malId": 25649,
   "anilistId": 20796,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:51+0000"
+  "tmdbAt": "2026-12-11T17:05:51+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "84230",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 37548,
+   "backdrop": "https://image.tmdb.org/t/p/original/jF0xYXXpb2ceinHzTZU54FoBOeP.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 37548,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/jF0xYXXpb2ceinHzTZU54FoBOeP.jpg"
+  }
  },
  "104": {
   "id": 104,
@@ -17015,7 +17169,21 @@
   "malId": 7593,
   "anilistId": 7593,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:52+0000"
+  "tmdbAt": "2026-12-11T17:05:52+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "84768",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 45998,
+   "backdrop": "https://image.tmdb.org/t/p/original/porr8fbCNEth5B2t6f5L2YfZc2C.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 45998,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/porr8fbCNEth5B2t6f5L2YfZc2C.jpg"
+  }
  },
  "117": {
   "id": 117,
@@ -17342,7 +17510,21 @@
   "malId": 16498,
   "anilistId": 16498,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:52+0000"
+  "tmdbAt": "2026-12-11T17:05:52+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "267440",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 1429,
+   "backdrop": "https://image.tmdb.org/t/p/original/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 1429,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg"
+  }
  },
  "119": {
   "id": 119,
@@ -21518,7 +21700,21 @@
   "malId": 5114,
   "anilistId": 5114,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:53+0000"
+  "tmdbAt": "2026-12-11T17:05:53+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "85249",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 31911,
+   "backdrop": "https://image.tmdb.org/t/p/original/2UG177tWHy7xRmMKWJHB7nAUmKd.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 31911,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/2UG177tWHy7xRmMKWJHB7nAUmKd.jpg"
+  }
  },
  "143": {
   "id": 143,
@@ -21636,7 +21832,21 @@
   "malId": 34126,
   "anilistId": 97665,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:53+0000"
+  "tmdbAt": "2026-12-11T17:05:53+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "301165",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 66101,
+   "backdrop": "https://image.tmdb.org/t/p/original/9Otcgt1bULYSZl4Jhc1e95eh3io.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 66101,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/9Otcgt1bULYSZl4Jhc1e95eh3io.jpg"
+  }
  },
  "144": {
   "id": 144,
@@ -22226,7 +22436,21 @@
   "malId": 31637,
   "anilistId": 21364,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:53+0000"
+  "tmdbAt": "2026-12-11T17:05:53+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "295222",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 63663,
+   "backdrop": "https://image.tmdb.org/t/p/original/bGcZVRnWUudHbnR1HzzBYolkFHH.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 63663,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/bGcZVRnWUudHbnR1HzzBYolkFHH.jpg"
+  }
  },
  "150": {
   "id": 150,
@@ -23701,7 +23925,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/one-piece-subita.qzG-LE",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:33:29+0000",
+  "enrichedAt": "2026-12-12T21:57:57+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "20 Ottobre 1999",
@@ -29650,7 +29874,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 51942526,
+  "views": 51942622,
   "plot": "Monkey D. Rufy è un giovane pirata sognatore che da piccolo ha inavvertitamente mangiato il frutto del diavolo Gom Gom che lo rende \"elastico\", permettendogli di allungarsi e deformarsi a piacimento, a scapito, però, della capacità di nuotare. L'obiettivo che lo ha spinto in mare è quello ambizioso di diventare il Re dei pirati. Dovrà, dunque, ritrovare il leggendario \"One Piece\", il magnifico tesoro lasciato dal mitico pirata Gol D. Roger probabilmente sull'isola di Raftel, alla fine della Rotta Maggiore, mai ritrovato e sogno di ogni pirata. Nella sua avventura, Rufy riunirà intorno a lui una ciurma e si troverà in mezzo a situazioni bizzarre e stravaganti, tanto almeno quanto lo sono i personaggi, amici o nemici, presenti nell'universo che lo circonda, che raggiungono spesso livelli assurdi e grotteschi e che donano all'opera un'atmosfera surreale e divertente.",
   "trailer": null,
   "malId": 21,
@@ -32845,7 +33069,21 @@
   "malId": 25777,
   "anilistId": 20958,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:53+0000"
+  "tmdbAt": "2026-12-11T17:05:53+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "267440",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 1429,
+   "backdrop": "https://image.tmdb.org/t/p/original/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 1429,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg"
+  }
  },
  "173": {
   "id": 173,
@@ -33741,7 +33979,21 @@
   "malId": 33362,
   "anilistId": 97820,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:54+0000"
+  "tmdbAt": "2026-12-11T17:05:54+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "299742",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 71003,
+   "backdrop": "https://image.tmdb.org/t/p/original/9xHwJDTkyGdsMXDSSwokQSlp49q.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 71003,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/9xHwJDTkyGdsMXDSSwokQSlp49q.jpg"
+  }
  },
  "180": {
   "id": 180,
@@ -35203,7 +35455,21 @@
   "malId": 34055,
   "anilistId": 97643,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:54+0000"
+  "tmdbAt": "2026-12-11T17:05:54+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "307111",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 66053,
+   "backdrop": "https://image.tmdb.org/t/p/original/fjCymH4xdWonDJEXBqLRLKsmKCs.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 66053,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/fjCymH4xdWonDJEXBqLRLKsmKCs.jpg"
+  }
  },
  "190": {
   "id": 190,
@@ -39042,7 +39308,21 @@
   "malId": 32829,
   "anilistId": 21666,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:54+0000"
+  "tmdbAt": "2026-12-11T17:05:54+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "315092",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 68146,
+   "backdrop": "https://image.tmdb.org/t/p/original/wckZWH6AJknqbnXuYaUVNzLC9GE.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 68146,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/wckZWH6AJknqbnXuYaUVNzLC9GE.jpg"
+  }
  },
  "200": {
   "id": 200,
@@ -39845,7 +40125,21 @@
   "malId": 13807,
   "anilistId": 13807,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:55+0000"
+  "tmdbAt": "2026-12-11T17:05:55+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "271988",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 61178,
+   "backdrop": "https://image.tmdb.org/t/p/original/hdJvh2K7nljN5E81ANPQ6Pjp89L.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 61178,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/hdJvh2K7nljN5E81ANPQ6Pjp89L.jpg"
+  }
  },
  "206": {
   "id": 206,
@@ -40883,7 +41177,21 @@
   "malId": 22265,
   "anilistId": 20614,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:55+0000"
+  "tmdbAt": "2026-12-11T17:05:55+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "270065",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 61456,
+   "backdrop": "https://image.tmdb.org/t/p/original/cW4UIp68lE64xlChC9ckjp5DVjQ.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 61456,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/cW4UIp68lE64xlChC9ckjp5DVjQ.jpg"
+  }
  },
  "214": {
   "id": 214,
@@ -41548,7 +41856,21 @@
   "malId": 16894,
   "anilistId": 16894,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:55+0000"
+  "tmdbAt": "2026-12-11T17:05:55+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "257765",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 45783,
+   "backdrop": "https://image.tmdb.org/t/p/original/fOyOP702oDeGyM2H4I8mQ5pdKne.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 45783,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/fOyOP702oDeGyM2H4I8mQ5pdKne.jpg"
+  }
  },
  "218": {
   "id": 218,
@@ -41728,7 +42050,21 @@
   "malId": 24415,
   "anilistId": 20725,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:56+0000"
+  "tmdbAt": "2026-12-11T17:05:56+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "257765",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 45783,
+   "backdrop": "https://image.tmdb.org/t/p/original/fOyOP702oDeGyM2H4I8mQ5pdKne.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 45783,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/fOyOP702oDeGyM2H4I8mQ5pdKne.jpg"
+  }
  },
  "219": {
   "id": 219,
@@ -42292,7 +42628,21 @@
   "malId": 227,
   "anilistId": 227,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:56+0000"
+  "tmdbAt": "2026-12-11T17:05:56+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "78878",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 5895,
+   "backdrop": "https://image.tmdb.org/t/p/original/uiBb01nmHwyVTSILSMKJ4WIvijc.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 5895,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/uiBb01nmHwyVTSILSMKJ4WIvijc.jpg"
+  }
  },
  "223": {
   "id": 223,
@@ -42760,7 +43110,21 @@
   "malId": 1818,
   "anilistId": 1818,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:56+0000"
+  "tmdbAt": "2026-12-11T17:05:56+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "79995",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 34791,
+   "backdrop": "https://image.tmdb.org/t/p/original/9345bFQXPCyIJLQemkpI5zFJCOp.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 34791,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/9345bFQXPCyIJLQemkpI5zFJCOp.jpg"
+  }
  },
  "228": {
   "id": 228,
@@ -43008,7 +43372,21 @@
   "malId": 27655,
   "anilistId": 20853,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:56+0000"
+  "tmdbAt": "2026-12-11T17:05:56+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "279827",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 61259,
+   "backdrop": "https://image.tmdb.org/t/p/original/bgJhgarn4MU1rfF2jE39TVTmjAF.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 61259,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/bgJhgarn4MU1rfF2jE39TVTmjAF.jpg"
+  }
  },
  "230": {
   "id": 230,
@@ -43322,7 +43700,21 @@
   "malId": 4477,
   "anilistId": 4477,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:57+0000"
+  "tmdbAt": "2026-12-11T17:05:57+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "80005",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 45527,
+   "backdrop": "https://image.tmdb.org/t/p/original/v6K9BEzL5cjq8yYABSYR4aP61dK.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 45527,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/v6K9BEzL5cjq8yYABSYR4aP61dK.jpg"
+  }
  },
  "232": {
   "id": 232,
@@ -44758,7 +45150,21 @@
   "malId": 28891,
   "anilistId": 20992,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:57+0000"
+  "tmdbAt": "2026-12-11T17:05:57+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "278157",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 60863,
+   "backdrop": "https://image.tmdb.org/t/p/original/zr1MDQCPVB5uJEHxiO6Tukn4OjH.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 60863,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/zr1MDQCPVB5uJEHxiO6Tukn4OjH.jpg"
+  }
  },
  "241": {
   "id": 241,
@@ -45964,7 +46370,21 @@
   "malId": 1914,
   "anilistId": 1914,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:58+0000"
+  "tmdbAt": "2026-12-11T17:05:58+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "80979",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 42980,
+   "backdrop": "https://image.tmdb.org/t/p/original/7JQM43WI68BKAYVBxfVEnmTKCA1.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 42980,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/7JQM43WI68BKAYVBxfVEnmTKCA1.jpg"
+  }
  },
  "247": {
   "id": 247,
@@ -46811,7 +47231,21 @@
   "malId": 19221,
   "anilistId": 19221,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:58+0000"
+  "tmdbAt": "2026-12-11T17:05:58+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "272314",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 72798,
+   "backdrop": "https://image.tmdb.org/t/p/original/sLQsNQ0fOhaODBMu6yQk11j7otu.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 72798,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/sLQsNQ0fOhaODBMu6yQk11j7otu.jpg"
+  }
  },
  "253": {
   "id": 253,
@@ -46926,7 +47360,21 @@
   "malId": 28825,
   "anilistId": 20987,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:58+0000"
+  "tmdbAt": "2026-12-11T17:05:58+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "293121",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 67126,
+   "backdrop": "https://image.tmdb.org/t/p/original/pfvlAC6kIRJ6987jVo4MW44b3Ex.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 67126,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/pfvlAC6kIRJ6987jVo4MW44b3Ex.jpg"
+  }
  },
  "254": {
   "id": 254,
@@ -47191,7 +47639,21 @@
   "malId": 19111,
   "anilistId": 19111,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:58+0000"
+  "tmdbAt": "2026-12-11T17:05:58+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "264533",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 53721,
+   "backdrop": "https://image.tmdb.org/t/p/original/5ZheCj2EtBkgF5uzfRBTFE3yKFl.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 53721,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/5ZheCj2EtBkgF5uzfRBTFE3yKFl.jpg"
+  }
  },
  "256": {
   "id": 256,
@@ -47957,7 +48419,21 @@
   "malId": 2155,
   "anilistId": 2155,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:59+0000"
+  "tmdbAt": "2026-12-11T17:05:59+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "84464",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 45205,
+   "backdrop": "https://image.tmdb.org/t/p/original/mA0a2posAFJEAzbhEHD1UOLAkc4.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 45205,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/mA0a2posAFJEAzbhEHD1UOLAkc4.jpg"
+  }
  },
  "262": {
   "id": 262,
@@ -51350,7 +51826,21 @@
   "malId": 1535,
   "anilistId": 1535,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:59+0000"
+  "tmdbAt": "2026-12-11T17:05:59+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "79481",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 13916,
+   "backdrop": "https://image.tmdb.org/t/p/original/z8IPicmEKXUO4I2UDdMEqw7RqOE.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 13916,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/z8IPicmEKXUO4I2UDdMEqw7RqOE.jpg"
+  }
  },
  "282": {
   "id": 282,
@@ -51907,7 +52397,21 @@
   "malId": 33419,
   "anilistId": 21839,
   "available": true,
-  "tmdbAt": "2026-12-11T17:05:59+0000"
+  "tmdbAt": "2026-12-11T17:05:59+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "289796",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 65928,
+   "backdrop": "https://image.tmdb.org/t/p/original/uTxVa3q7eyQfU7Z6Wm0PAzDK1TG.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 65928,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/uTxVa3q7eyQfU7Z6Wm0PAzDK1TG.jpg"
+  }
  },
  "286": {
   "id": 286,
@@ -55162,7 +55666,21 @@
   "malId": 34978,
   "anilistId": 98420,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:00+0000"
+  "tmdbAt": "2026-12-11T17:06:00+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "315092",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 68146,
+   "backdrop": "https://image.tmdb.org/t/p/original/wckZWH6AJknqbnXuYaUVNzLC9GE.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 68146,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/wckZWH6AJknqbnXuYaUVNzLC9GE.jpg"
+  }
  },
  "311": {
   "id": 311,
@@ -55793,7 +56311,21 @@
   "malId": 334,
   "anilistId": 334,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:00+0000"
+  "tmdbAt": "2026-12-11T17:06:00+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "72421",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 35507,
+   "backdrop": "https://image.tmdb.org/t/p/original/qrOqhEdAc8kSjyCCUIzy9tXnJDe.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 35507,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/qrOqhEdAc8kSjyCCUIzy9tXnJDe.jpg"
+  }
  },
  "313": {
   "id": 313,
@@ -56973,7 +57505,21 @@
   "malId": 33003,
   "anilistId": 21340,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:00+0000"
+  "tmdbAt": "2026-12-11T17:06:00+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "316815",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 68079,
+   "backdrop": "https://image.tmdb.org/t/p/original/upIaC4KJO2GZTo1axxX5WLKBAVH.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 68079,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/upIaC4KJO2GZTo1axxX5WLKBAVH.jpg"
+  }
  },
  "321": {
   "id": 321,
@@ -58591,7 +59137,21 @@
   "malId": 3457,
   "anilistId": 3457,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:00+0000"
+  "tmdbAt": "2026-12-11T17:06:00+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "81816",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 17149,
+   "backdrop": "https://image.tmdb.org/t/p/original/ty7HU48KEZzvoLuUVraUQSTsnbF.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 17149,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/ty7HU48KEZzvoLuUVraUQSTsnbF.jpg"
+  }
  },
  "328": {
   "id": 328,
@@ -58723,7 +59283,21 @@
   "malId": 4752,
   "anilistId": 4752,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:01+0000"
+  "tmdbAt": "2026-12-11T17:06:01+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "81816",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 17149,
+   "backdrop": "https://image.tmdb.org/t/p/original/ty7HU48KEZzvoLuUVraUQSTsnbF.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 17149,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/ty7HU48KEZzvoLuUVraUQSTsnbF.jpg"
+  }
  },
  "329": {
   "id": 329,
@@ -62484,7 +63058,21 @@
   "malId": 170,
   "anilistId": 170,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:01+0000"
+  "tmdbAt": "2026-12-11T17:06:01+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "72491",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 42573,
+   "backdrop": "https://image.tmdb.org/t/p/original/eklM8HZeGKB5KMKRqkuff0yW0Oq.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 42573,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/eklM8HZeGKB5KMKRqkuff0yW0Oq.jpg"
+  }
  },
  "351": {
   "id": 351,
@@ -63069,7 +63657,21 @@
   "malId": 22,
   "anilistId": 22,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:01+0000"
+  "tmdbAt": "2026-12-11T17:06:01+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "73532",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 27845,
+   "backdrop": "https://image.tmdb.org/t/p/original/7apk7MDXON2zZ2ntXgaIusHrUNa.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 27845,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/7apk7MDXON2zZ2ntXgaIusHrUNa.jpg"
+  }
  },
  "354": {
   "id": 354,
@@ -63395,7 +63997,21 @@
   "malId": 28539,
   "anilistId": 21426,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:02+0000"
+  "tmdbAt": "2026-12-11T17:06:02+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "279980",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 63453,
+   "backdrop": "https://image.tmdb.org/t/p/original/2exXThXfl4wr2h5qJ1sve93gQj5.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 63453,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/2exXThXfl4wr2h5qJ1sve93gQj5.jpg"
+  }
  },
  "357": {
   "id": 357,
@@ -65813,7 +66429,21 @@
   "malId": 15195,
   "anilistId": 15195,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:03+0000"
+  "tmdbAt": "2026-12-11T17:06:03+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "88161",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 35138,
+   "backdrop": "https://image.tmdb.org/t/p/original/4Weg8hccl09H3rv9KCZz7fXSgob.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 35138,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/4Weg8hccl09H3rv9KCZz7fXSgob.jpg"
+  }
  },
  "370": {
   "id": 370,
@@ -67538,7 +68168,21 @@
   "malId": 32494,
   "anilistId": 21578,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:03+0000"
+  "tmdbAt": "2026-12-11T17:06:03+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "311149",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 66979,
+   "backdrop": "https://image.tmdb.org/t/p/original/vtzEqPNWIroLlPVta9fL3AGKvrD.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 66979,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/vtzEqPNWIroLlPVta9fL3AGKvrD.jpg"
+  }
  },
  "383": {
   "id": 383,
@@ -68478,7 +69122,21 @@
   "malId": 34076,
   "anilistId": 97642,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:03+0000"
+  "tmdbAt": "2026-12-11T17:06:03+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "269876",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 61338,
+   "backdrop": "https://image.tmdb.org/t/p/original/cNZT0ELbKlLQqu0qANyI6c8yS3J.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 61338,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/cNZT0ELbKlLQqu0qANyI6c8yS3J.jpg"
+  }
  },
  "389": {
   "id": 389,
@@ -70435,7 +71093,21 @@
   "malId": 877,
   "anilistId": 877,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:03+0000"
+  "tmdbAt": "2026-12-11T17:06:03+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "80742",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 56568,
+   "backdrop": "https://image.tmdb.org/t/p/original/oDjjcXWIWBbeb6hDE28y4LpTaJd.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 56568,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/oDjjcXWIWBbeb6hDE28y4LpTaJd.jpg"
+  }
  },
  "402": {
   "id": 402,
@@ -71706,7 +72378,21 @@
   "malId": 225,
   "anilistId": 225,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:04+0000"
+  "tmdbAt": "2026-12-11T17:06:04+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "79275",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 12697,
+   "backdrop": "https://image.tmdb.org/t/p/original/xLoQu249IIlQtFsFgF6VZhMYWfz.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 12697,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/xLoQu249IIlQtFsFgF6VZhMYWfz.jpg"
+  }
  },
  "404": {
   "id": 404,
@@ -73645,7 +74331,21 @@
   "malId": 34106,
   "anilistId": 97670,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:04+0000"
+  "tmdbAt": "2026-12-11T17:06:04+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "289903",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 62601,
+   "backdrop": "https://image.tmdb.org/t/p/original/3fBRFTy6qKksHhJt9DzKJMmlh4w.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 62601,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/3fBRFTy6qKksHhJt9DzKJMmlh4w.jpg"
+  }
  },
  "418": {
   "id": 418,
@@ -75732,7 +76432,21 @@
   "malId": 31181,
   "anilistId": 21262,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:05+0000"
+  "tmdbAt": "2026-12-11T17:06:05+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "102261",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 46195,
+   "backdrop": "https://image.tmdb.org/t/p/original/cHII6sQ91q8H5EMONKCwCQMauCP.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 46195,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/cHII6sQ91q8H5EMONKCwCQMauCP.jpg"
+  }
  },
  "433": {
   "id": 433,
@@ -76062,7 +76776,21 @@
   "malId": 30,
   "anilistId": 30,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:05+0000"
+  "tmdbAt": "2026-12-11T17:06:05+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "70350",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 890,
+   "backdrop": "https://image.tmdb.org/t/p/original/awR8ZpAmieF0Pnc1AXxcCbEUjug.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 890,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/awR8ZpAmieF0Pnc1AXxcCbEUjug.jpg"
+  }
  },
  "435": {
   "id": 435,
@@ -76979,7 +77707,13 @@
   "malId": 22763,
   "anilistId": 20697,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:06+0000"
+  "tmdbAt": "2026-12-11T17:06:06+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "82099",
+   "checkedAt": 1797112730,
+   "status": "not_found"
+  }
  },
  "447": {
   "id": 447,
@@ -80498,7 +81232,21 @@
   "malId": 34580,
   "anilistId": 97979,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:06+0000"
+  "tmdbAt": "2026-12-11T17:06:06+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "328826",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 72511,
+   "backdrop": "https://image.tmdb.org/t/p/original/umYgFCvCpKcBl42EPzKQULCWSnh.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 72511,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/umYgFCvCpKcBl42EPzKQULCWSnh.jpg"
+  }
  },
  "474": {
   "id": 474,
@@ -80871,7 +81619,21 @@
   "malId": 32447,
   "anilistId": 21568,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:07+0000"
+  "tmdbAt": "2026-12-11T17:06:07+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "329824",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 72513,
+   "backdrop": "https://image.tmdb.org/t/p/original/zKBZmGyWqOT01yBdwNRrN7DiIqf.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 72513,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/zKBZmGyWqOT01yBdwNRrN7DiIqf.jpg"
+  }
  },
  "477": {
   "id": 477,
@@ -80941,7 +81703,21 @@
   "malId": 35247,
   "anilistId": 21745,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:07+0000"
+  "tmdbAt": "2026-12-11T17:06:07+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "102261",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 46195,
+   "backdrop": "https://image.tmdb.org/t/p/original/cHII6sQ91q8H5EMONKCwCQMauCP.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 46195,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/cHII6sQ91q8H5EMONKCwCQMauCP.jpg"
+  }
  },
  "478": {
   "id": 478,
@@ -81287,7 +82063,21 @@
   "malId": 33726,
   "anilistId": 87498,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:07+0000"
+  "tmdbAt": "2026-12-11T17:06:07+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "80587",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 34660,
+   "backdrop": "https://image.tmdb.org/t/p/original/ypxQFuwYXa0yDBvl3zjwh8dY7Ie.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 34660,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/ypxQFuwYXa0yDBvl3zjwh8dY7Ie.jpg"
+  }
  },
  "481": {
   "id": 481,
@@ -83564,7 +84354,21 @@
   "malId": 44067,
   "anilistId": 126347,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:08+0000"
+  "tmdbAt": "2026-12-11T17:06:08+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "381536",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 101099,
+   "backdrop": "https://image.tmdb.org/t/p/original/sYRl90qkg2LePROZUl4Hho2vVI8.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 101099,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/sYRl90qkg2LePROZUl4Hho2vVI8.jpg"
+  }
  },
  "499": {
   "id": 499,
@@ -84249,7 +85053,21 @@
   "malId": 322,
   "anilistId": 322,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:08+0000"
+  "tmdbAt": "2026-12-11T17:06:08+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "79233",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 34208,
+   "backdrop": "https://image.tmdb.org/t/p/original/bGUQFK9GWbATsIo2fkMVQeBk1DE.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 34208,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/bGUQFK9GWbATsIo2fkMVQeBk1DE.jpg"
+  }
  },
  "505": {
   "id": 505,
@@ -84499,7 +85317,21 @@
   "malId": 34414,
   "anilistId": 97875,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:08+0000"
+  "tmdbAt": "2026-12-11T17:06:08+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "315103",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 68115,
+   "backdrop": "https://image.tmdb.org/t/p/original/kA0PPNoPfqV2B9sLMfzR4IzDMbd.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 68115,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/kA0PPNoPfqV2B9sLMfzR4IzDMbd.jpg"
+  }
  },
  "507": {
   "id": 507,
@@ -85400,7 +86232,21 @@
   "malId": 205,
   "anilistId": 205,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:09+0000"
+  "tmdbAt": "2026-12-11T17:06:09+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "79089",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 1063,
+   "backdrop": "https://image.tmdb.org/t/p/original/aZRGh7ccNAdqQWhHypvlT9UuXjZ.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 1063,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/aZRGh7ccNAdqQWhHypvlT9UuXjZ.jpg"
+  }
  },
  "513": {
   "id": 513,
@@ -85867,7 +86713,21 @@
   "malId": 387,
   "anilistId": 387,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:09+0000"
+  "tmdbAt": "2026-12-11T17:06:09+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "79105",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 34164,
+   "backdrop": "https://image.tmdb.org/t/p/original/sC7DcOOWmQ2WNEVDjLY0t8rEwqS.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 34164,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/sC7DcOOWmQ2WNEVDjLY0t8rEwqS.jpg"
+  }
  },
  "516": {
   "id": 516,
@@ -87575,7 +88435,21 @@
   "malId": 30279,
   "anilistId": 21088,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:09+0000"
+  "tmdbAt": "2026-12-11T17:06:09+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "250022",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 52891,
+   "backdrop": "https://image.tmdb.org/t/p/original/dw577aCpZs62KpZ5osWcZuRVplv.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 52891,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/dw577aCpZs62KpZ5osWcZuRVplv.jpg"
+  }
  },
  "529": {
   "id": 529,
@@ -88032,7 +88906,21 @@
   "malId": 29093,
   "anilistId": 21005,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:10+0000"
+  "tmdbAt": "2026-12-11T17:06:10+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "281949",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 61422,
+   "backdrop": "https://image.tmdb.org/t/p/original/wD6fq0XXD4U1qM0l0iHWEN7hBzg.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 61422,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/wD6fq0XXD4U1qM0l0iHWEN7hBzg.jpg"
+  }
  },
  "533": {
   "id": 533,
@@ -88344,7 +89232,21 @@
   "malId": 74,
   "anilistId": 74,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:10+0000"
+  "tmdbAt": "2026-12-11T17:06:10+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "84392",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 23375,
+   "backdrop": "https://image.tmdb.org/t/p/original/oCnVslQxyg0H5tWERFEQkDnqC4w.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 23375,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/oCnVslQxyg0H5tWERFEQkDnqC4w.jpg"
+  }
  },
  "535": {
   "id": 535,
@@ -88737,7 +89639,21 @@
   "malId": 31173,
   "anilistId": 21258,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:10+0000"
+  "tmdbAt": "2026-12-11T17:06:10+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "295205",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 63087,
+   "backdrop": "https://image.tmdb.org/t/p/original/m7pLRHLnuM37mLzycgcCz01TvAS.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 63087,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/m7pLRHLnuM37mLzycgcCz01TvAS.jpg"
+  }
  },
  "538": {
   "id": 538,
@@ -89516,7 +90432,21 @@
   "malId": 32094,
   "anilistId": 21497,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:10+0000"
+  "tmdbAt": "2026-12-11T17:06:10+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "304479",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 65206,
+   "backdrop": "https://image.tmdb.org/t/p/original/5z9hXqyRUVgDWi5hAUDh4elPaML.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 65206,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/5z9hXqyRUVgDWi5hAUDh4elPaML.jpg"
+  }
  },
  "540": {
   "id": 540,
@@ -89627,7 +90557,21 @@
   "malId": 33019,
   "anilistId": 21744,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:11+0000"
+  "tmdbAt": "2026-12-11T17:06:11+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "304479",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 65206,
+   "backdrop": "https://image.tmdb.org/t/p/original/5z9hXqyRUVgDWi5hAUDh4elPaML.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 65206,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/5z9hXqyRUVgDWi5hAUDh4elPaML.jpg"
+  }
  },
  "541": {
   "id": 541,
@@ -92593,7 +93537,21 @@
   "malId": 813,
   "anilistId": 813,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:11+0000"
+  "tmdbAt": "2026-12-11T17:06:11+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "81472",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 12971,
+   "backdrop": "https://image.tmdb.org/t/p/original/ydf1CeiBLfdxiyNTpskM0802TKl.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 12971,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/ydf1CeiBLfdxiyNTpskM0802TKl.jpg"
+  }
  },
  "553": {
   "id": 553,
@@ -93469,7 +94427,21 @@
   "malId": 20847,
   "anilistId": 20448,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:12+0000"
+  "tmdbAt": "2026-12-11T17:06:12+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "173271",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 36697,
+   "backdrop": "https://image.tmdb.org/t/p/original/b4SHDDUluls6huC0hq9lC3wP4vx.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 36697,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/b4SHDDUluls6huC0hq9lC3wP4vx.jpg"
+  }
  },
  "558": {
   "id": 558,
@@ -94487,7 +95459,21 @@
   "malId": 7791,
   "anilistId": 7791,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:12+0000"
+  "tmdbAt": "2026-12-11T17:06:12+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "87501",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 42253,
+   "backdrop": "https://image.tmdb.org/t/p/original/pYa81GUfKspR81chpcyVuTDqPCC.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 42253,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/pYa81GUfKspR81chpcyVuTDqPCC.jpg"
+  }
  },
  "565": {
   "id": 565,
@@ -94725,7 +95711,21 @@
   "malId": 10464,
   "anilistId": 10464,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:12+0000"
+  "tmdbAt": "2026-12-11T17:06:12+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "116001",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 56783,
+   "backdrop": "https://image.tmdb.org/t/p/original/q7lCDChv5xXZ5rhRanm0zEawHo2.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 56783,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/q7lCDChv5xXZ5rhRanm0zEawHo2.jpg"
+  }
  },
  "567": {
   "id": 567,
@@ -94989,7 +95989,21 @@
   "malId": 10080,
   "anilistId": 10080,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:13+0000"
+  "tmdbAt": "2026-12-11T17:06:13+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "195711",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 56351,
+   "backdrop": "https://image.tmdb.org/t/p/original/ZxQglWQ4w98DXm70ydAwyzi7lZ.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 56351,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/ZxQglWQ4w98DXm70ydAwyzi7lZ.jpg"
+  }
  },
  "569": {
   "id": 569,
@@ -97608,7 +98622,21 @@
   "malId": 21439,
   "anilistId": 20662,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:13+0000"
+  "tmdbAt": "2026-12-11T17:06:13+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "250070",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 46095,
+   "backdrop": "https://image.tmdb.org/t/p/original/hNM8BrWhWh44fDhJQuBsjLoK6ck.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 46095,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/hNM8BrWhWh44fDhJQuBsjLoK6ck.jpg"
+  }
  },
  "584": {
   "id": 584,
@@ -97736,7 +98764,21 @@
   "malId": 31178,
   "anilistId": 21260,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:13+0000"
+  "tmdbAt": "2026-12-11T17:06:13+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "250070",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 46095,
+   "backdrop": "https://image.tmdb.org/t/p/original/hNM8BrWhWh44fDhJQuBsjLoK6ck.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 46095,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/hNM8BrWhWh44fDhJQuBsjLoK6ck.jpg"
+  }
  },
  "585": {
   "id": 585,
@@ -100478,7 +101520,21 @@
   "malId": 2787,
   "anilistId": 2787,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:13+0000"
+  "tmdbAt": "2026-12-11T17:06:13+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "78962",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 22634,
+   "backdrop": "https://image.tmdb.org/t/p/original/5bOYtdiBKBnrbfPTwZaAEJOfDmW.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 22634,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/5bOYtdiBKBnrbfPTwZaAEJOfDmW.jpg"
+  }
  },
  "595": {
   "id": 595,
@@ -100665,7 +101721,21 @@
   "malId": 6773,
   "anilistId": 6773,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:14+0000"
+  "tmdbAt": "2026-12-11T17:06:14+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "78962",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 22634,
+   "backdrop": "https://image.tmdb.org/t/p/original/5bOYtdiBKBnrbfPTwZaAEJOfDmW.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 22634,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/5bOYtdiBKBnrbfPTwZaAEJOfDmW.jpg"
+  }
  },
  "596": {
   "id": 596,
@@ -101324,7 +102394,21 @@
   "malId": 2923,
   "anilistId": 2923,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:14+0000"
+  "tmdbAt": "2026-12-11T17:06:14+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "81427",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 14451,
+   "backdrop": "https://image.tmdb.org/t/p/original/6htIjVL46IZoTvX2KfXRbTVGrBb.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 14451,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/6htIjVL46IZoTvX2KfXRbTVGrBb.jpg"
+  }
  },
  "599": {
   "id": 599,
@@ -101634,7 +102718,21 @@
   "malId": 5262,
   "anilistId": 5262,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:14+0000"
+  "tmdbAt": "2026-12-11T17:06:14+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "81427",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 14451,
+   "backdrop": "https://image.tmdb.org/t/p/original/6htIjVL46IZoTvX2KfXRbTVGrBb.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 14451,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/6htIjVL46IZoTvX2KfXRbTVGrBb.jpg"
+  }
  },
  "600": {
   "id": 600,
@@ -102679,7 +103777,21 @@
   "malId": 10191,
   "anilistId": 10191,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:15+0000"
+  "tmdbAt": "2026-12-11T17:06:15+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "250326",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 43256,
+   "backdrop": "https://image.tmdb.org/t/p/original/o3uFTvVxwtNELwsnWAQ08lAxQfe.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 43256,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/o3uFTvVxwtNELwsnWAQ08lAxQfe.jpg"
+  }
  },
  "602": {
   "id": 602,
@@ -103838,7 +104950,21 @@
   "malId": 223,
   "anilistId": 223,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:15+0000"
+  "tmdbAt": "2026-12-11T17:06:15+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "76666",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 12609,
+   "backdrop": "https://image.tmdb.org/t/p/original/30L49n4Dhn7dzuGG50GV3ybMhC3.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 12609,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/30L49n4Dhn7dzuGG50GV3ybMhC3.jpg"
+  }
  },
  "604": {
   "id": 604,
@@ -105422,7 +106548,21 @@
   "malId": 31049,
   "anilistId": 21236,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:15+0000"
+  "tmdbAt": "2026-12-11T17:06:15+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "339076",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 67667,
+   "backdrop": "https://image.tmdb.org/t/p/original/w7PYFLVjf19azUbkJmFxid0sIt3.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 67667,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/w7PYFLVjf19azUbkJmFxid0sIt3.jpg"
+  }
  },
  "615": {
   "id": 615,
@@ -107184,7 +108324,21 @@
   "malId": 481,
   "anilistId": 481,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:15+0000"
+  "tmdbAt": "2026-12-11T17:06:15+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "76894",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 902,
+   "backdrop": "https://image.tmdb.org/t/p/original/gJYZBM200Flldo6im3EEdXslR1j.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 902,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/gJYZBM200Flldo6im3EEdXslR1j.jpg"
+  }
  },
  "620": {
   "id": 620,
@@ -108375,7 +109529,21 @@
   "malId": 22043,
   "anilistId": 20626,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:16+0000"
+  "tmdbAt": "2026-12-11T17:06:16+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "114801",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 46261,
+   "backdrop": "https://image.tmdb.org/t/p/original/bifZUqMGfI2WdPMLKQAiTsJbwCj.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 46261,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/bifZUqMGfI2WdPMLKQAiTsJbwCj.jpg"
+  }
  },
  "625": {
   "id": 625,
@@ -108795,7 +109963,21 @@
   "malId": 10015,
   "anilistId": 10015,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:16+0000"
+  "tmdbAt": "2026-12-11T17:06:16+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "248049",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 45854,
+   "backdrop": "https://image.tmdb.org/t/p/original/8jgvqyz76ydAwLrntGn3jTaYr7S.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 45854,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/8jgvqyz76ydAwLrntGn3jTaYr7S.jpg"
+  }
  },
  "626": {
   "id": 626,
@@ -110314,7 +111496,21 @@
   "malId": 1575,
   "anilistId": 1575,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:16+0000"
+  "tmdbAt": "2026-12-11T17:06:16+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "79525",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 31724,
+   "backdrop": "https://image.tmdb.org/t/p/original/5hS2OIuZSKGkR8R5l3bY5zh04Ce.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 31724,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/5hS2OIuZSKGkR8R5l3bY5zh04Ce.jpg"
+  }
  },
  "632": {
   "id": 632,
@@ -113160,7 +114356,21 @@
   "malId": 2131,
   "anilistId": 2131,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:17+0000"
+  "tmdbAt": "2026-12-11T17:06:17+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "79549",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 42870,
+   "backdrop": "https://image.tmdb.org/t/p/original/sYi6THlw18Z05AuYXjFkpX5x72U.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 42870,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/sYi6THlw18Z05AuYXjFkpX5x72U.jpg"
+  }
  },
  "650": {
   "id": 650,
@@ -113896,7 +115106,21 @@
   "malId": 21177,
   "anilistId": 20509,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:17+0000"
+  "tmdbAt": "2026-12-11T17:06:17+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "275631",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 65616,
+   "backdrop": "https://image.tmdb.org/t/p/original/6O0lKgcqQBfzuaWUjcLZZU5rklh.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 65616,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/6O0lKgcqQBfzuaWUjcLZZU5rklh.jpg"
+  }
  },
  "657": {
   "id": 657,
@@ -114755,7 +115979,21 @@
   "malId": 6987,
   "anilistId": 6987,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:17+0000"
+  "tmdbAt": "2026-12-11T17:06:17+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "467259",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 73108,
+   "backdrop": "https://image.tmdb.org/t/p/original/3iyp1VkwRzQW6yfpMIG6KQ4pjjZ.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 73108,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/3iyp1VkwRzQW6yfpMIG6KQ4pjjZ.jpg"
+  }
  },
  "661": {
   "id": 661,
@@ -115346,7 +116584,21 @@
   "malId": 12487,
   "anilistId": 12487,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:18+0000"
+  "tmdbAt": "2026-12-11T17:06:18+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "252345",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 57528,
+   "backdrop": "https://image.tmdb.org/t/p/original/cw7UKVTl019BfOQ18GlHiqsz53T.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 57528,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/cw7UKVTl019BfOQ18GlHiqsz53T.jpg"
+  }
  },
  "665": {
   "id": 665,
@@ -115954,7 +117206,21 @@
   "malId": 967,
   "anilistId": 967,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:18+0000"
+  "tmdbAt": "2026-12-11T17:06:18+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "79156",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 56387,
+   "backdrop": "https://image.tmdb.org/t/p/original/hGRQM3wpjo3zrXN04wBEhWRK3ep.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 56387,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/hGRQM3wpjo3zrXN04wBEhWRK3ep.jpg"
+  }
  },
  "666": {
   "id": 666,
@@ -116379,7 +117645,21 @@
   "malId": 31737,
   "anilistId": 21390,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:18+0000"
+  "tmdbAt": "2026-12-11T17:06:18+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "293996",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 64671,
+   "backdrop": "https://image.tmdb.org/t/p/original/kDKXiQBEVU7QmKJ0o4GzvWZPONg.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 64671,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/kDKXiQBEVU7QmKJ0o4GzvWZPONg.jpg"
+  }
  },
  "669": {
   "id": 669,
@@ -117721,7 +119001,13 @@
   "malId": 403,
   "anilistId": 403,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:18+0000"
+  "tmdbAt": "2026-12-11T17:06:18+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "80654",
+   "checkedAt": 1797112730,
+   "status": "not_found"
+  }
  },
  "676": {
   "id": 676,
@@ -119297,7 +120583,21 @@
   "malId": 20,
   "anilistId": 20,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:19+0000"
+  "tmdbAt": "2026-12-11T17:06:19+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "78857",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 46260,
+   "backdrop": "https://image.tmdb.org/t/p/original/mpsYIytXhDXjI9yYC1Fp1S3PxsS.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 46260,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/mpsYIytXhDXjI9yYC1Fp1S3PxsS.jpg"
+  }
  },
  "680": {
   "id": 680,
@@ -119547,7 +120847,13 @@
   "malId": 2684,
   "anilistId": 2684,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:19+0000"
+  "tmdbAt": "2026-12-11T17:06:19+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "80503",
+   "checkedAt": 1797112730,
+   "status": "not_found"
+  }
  },
  "682": {
   "id": 682,
@@ -120593,7 +121899,21 @@
   "malId": 25681,
   "anilistId": 20801,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:20+0000"
+  "tmdbAt": "2026-12-11T17:06:20+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "262106",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 62741,
+   "backdrop": "https://image.tmdb.org/t/p/original/cttisz5q4LHwyRYlIj9S7oQa27v.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 62741,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/cttisz5q4LHwyRYlIj9S7oQa27v.jpg"
+  }
  },
  "689": {
   "id": 689,
@@ -123398,7 +124718,21 @@
   "malId": 10030,
   "anilistId": 10030,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:21+0000"
+  "tmdbAt": "2026-12-11T17:06:21+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "193811",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 36041,
+   "backdrop": "https://image.tmdb.org/t/p/original/ykRIm63qSZiYqWbZZzBMe9EFGYY.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 36041,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/ykRIm63qSZiYqWbZZzBMe9EFGYY.jpg"
+  }
  },
  "713": {
   "id": 713,
@@ -123724,7 +125058,21 @@
   "malId": 12365,
   "anilistId": 12365,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:21+0000"
+  "tmdbAt": "2026-12-11T17:06:21+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "193811",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 36041,
+   "backdrop": "https://image.tmdb.org/t/p/original/ykRIm63qSZiYqWbZZzBMe9EFGYY.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 36041,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/ykRIm63qSZiYqWbZZzBMe9EFGYY.jpg"
+  }
  },
  "715": {
   "id": 715,
@@ -124184,7 +125532,21 @@
   "malId": 8449,
   "anilistId": 8449,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:21+0000"
+  "tmdbAt": "2026-12-11T17:06:21+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "193831",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 38057,
+   "backdrop": "https://image.tmdb.org/t/p/original/atuFMe8NIas4ZKmwutpTE541l3b.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 38057,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/atuFMe8NIas4ZKmwutpTE541l3b.jpg"
+  }
  },
  "719": {
   "id": 719,
@@ -125797,7 +127159,21 @@
   "malId": 35180,
   "anilistId": 98478,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:22+0000"
+  "tmdbAt": "2026-12-11T17:06:22+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "306269",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 65336,
+   "backdrop": "https://image.tmdb.org/t/p/original/mLzJpP9YRexGbvgiqunirAM5HAA.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 65336,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/mLzJpP9YRexGbvgiqunirAM5HAA.jpg"
+  }
  },
  "726": {
   "id": 726,
@@ -128545,7 +129921,21 @@
   "malId": 35376,
   "anilistId": 98572,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:22+0000"
+  "tmdbAt": "2026-12-11T17:06:22+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "293121",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 67126,
+   "backdrop": "https://image.tmdb.org/t/p/original/pfvlAC6kIRJ6987jVo4MW44b3Ex.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 67126,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/pfvlAC6kIRJ6987jVo4MW44b3Ex.jpg"
+  }
  },
  "744": {
   "id": 744,
@@ -128806,7 +130196,21 @@
   "malId": 35075,
   "anilistId": 98438,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:22+0000"
+  "tmdbAt": "2026-12-11T17:06:22+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "275613",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 61529,
+   "backdrop": "https://image.tmdb.org/t/p/original/mU9oVlqvyQtKIQIcdZ9CjGwuQLJ.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 61529,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/mU9oVlqvyQtKIQIcdZ9CjGwuQLJ.jpg"
+  }
  },
  "746": {
   "id": 746,
@@ -130746,7 +132150,21 @@
   "malId": 34973,
   "anilistId": 98349,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:23+0000"
+  "tmdbAt": "2026-12-11T17:06:23+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "306407",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 65383,
+   "backdrop": "https://image.tmdb.org/t/p/original/nCEastc2t3njgwTLnLE7YkBjuLJ.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 65383,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/nCEastc2t3njgwTLnLE7YkBjuLJ.jpg"
+  }
  },
  "761": {
   "id": 761,
@@ -131524,7 +132942,21 @@
   "malId": 35067,
   "anilistId": 98565,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:23+0000"
+  "tmdbAt": "2026-12-11T17:06:23+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "300989",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 71785,
+   "backdrop": "https://image.tmdb.org/t/p/original/kdTRIa25We8UDRNuBC9fhXRlHGY.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 71785,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/kdTRIa25We8UDRNuBC9fhXRlHGY.jpg"
+  }
  },
  "767": {
   "id": 767,
@@ -132922,7 +134354,21 @@
   "malId": 30694,
   "anilistId": 21175,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:24+0000"
+  "tmdbAt": "2026-12-11T17:06:24+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "295068",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 62715,
+   "backdrop": "https://image.tmdb.org/t/p/original/qA2UwUQbj05aeBMCuC0mHSQ4loE.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 62715,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/qA2UwUQbj05aeBMCuC0mHSQ4loE.jpg"
+  }
  },
  "773": {
   "id": 773,
@@ -133883,7 +135329,21 @@
   "malId": 6165,
   "anilistId": 6165,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:24+0000"
+  "tmdbAt": "2026-12-11T17:06:24+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "84553",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 28502,
+   "backdrop": "https://image.tmdb.org/t/p/original/eKYNWVBYviuVfNB9c0e3aPaJR9U.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 28502,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/eKYNWVBYviuVfNB9c0e3aPaJR9U.jpg"
+  }
  },
  "781": {
   "id": 781,
@@ -133998,7 +135458,21 @@
   "malId": 9756,
   "anilistId": 9756,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:25+0000"
+  "tmdbAt": "2026-12-11T17:06:25+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "219181",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 39218,
+   "backdrop": "https://image.tmdb.org/t/p/original/uyGH4YtKi7iSyAxKWLFdQWc7oXT.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 39218,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/uyGH4YtKi7iSyAxKWLFdQWc7oXT.jpg"
+  }
  },
  "782": {
   "id": 782,
@@ -134426,7 +135900,21 @@
   "malId": 1210,
   "anilistId": 1210,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:25+0000"
+  "tmdbAt": "2026-12-11T17:06:25+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "79415",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 42821,
+   "backdrop": "https://image.tmdb.org/t/p/original/5jtc5va1gDiRi9pjnGqgCN1W0hF.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 42821,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/5jtc5va1gDiRi9pjnGqgCN1W0hF.jpg"
+  }
  },
  "787": {
   "id": 787,
@@ -136819,7 +138307,21 @@
   "malId": 18055,
   "anilistId": 18055,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:25+0000"
+  "tmdbAt": "2026-12-11T17:06:25+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "264527",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 48623,
+   "backdrop": "https://image.tmdb.org/t/p/original/oEXcPY2UpL6sicWct4xP9wYxfQT.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 48623,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/oEXcPY2UpL6sicWct4xP9wYxfQT.jpg"
+  }
  },
  "805": {
   "id": 805,
@@ -140000,7 +141502,21 @@
   "malId": 36246,
   "anilistId": 100262,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:26+0000"
+  "tmdbAt": "2026-12-11T17:06:26+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "301920",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 69084,
+   "backdrop": "https://image.tmdb.org/t/p/original/9jPiGnf6EH7VVKm720vpk865Yqn.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 69084,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/9jPiGnf6EH7VVKm720vpk865Yqn.jpg"
+  }
  },
  "816": {
   "id": 816,
@@ -140927,7 +142443,21 @@
   "malId": 154,
   "anilistId": 154,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:26+0000"
+  "tmdbAt": "2026-12-11T17:06:26+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "79857",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 40143,
+   "backdrop": "https://image.tmdb.org/t/p/original/f7DC5Qu0MJBtbAK9zCOU2rzz6NG.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 40143,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/f7DC5Qu0MJBtbAK9zCOU2rzz6NG.jpg"
+  }
  },
  "819": {
   "id": 819,
@@ -141461,7 +142991,21 @@
   "malId": 14751,
   "anilistId": 14751,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:26+0000"
+  "tmdbAt": "2026-12-11T17:06:26+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "275039",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 61339,
+   "backdrop": "https://image.tmdb.org/t/p/original/ECOqfXXo4gfeqwOr3y2uJ5Up6g.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 61339,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/ECOqfXXo4gfeqwOr3y2uJ5Up6g.jpg"
+  }
  },
  "823": {
   "id": 823,
@@ -143064,7 +144608,21 @@
   "malId": 71,
   "anilistId": 71,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:27+0000"
+  "tmdbAt": "2026-12-11T17:06:27+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "78914",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 39379,
+   "backdrop": "https://image.tmdb.org/t/p/original/r5jl8KCfUtAqB1tvCJ7wxCew1ZK.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 39379,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/r5jl8KCfUtAqB1tvCJ7wxCew1ZK.jpg"
+  }
  },
  "835": {
   "id": 835,
@@ -144869,7 +146427,21 @@
   "malId": 28223,
   "anilistId": 20931,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:28+0000"
+  "tmdbAt": "2026-12-11T17:06:28+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "289177",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 61901,
+   "backdrop": "https://image.tmdb.org/t/p/original/k6GynBEvx2u8v2tUOMh9hHJ4myd.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 61901,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/k6GynBEvx2u8v2tUOMh9hHJ4myd.jpg"
+  }
  },
  "848": {
   "id": 848,
@@ -145127,7 +146699,21 @@
   "malId": 1,
   "anilistId": 1,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:28+0000"
+  "tmdbAt": "2026-12-11T17:06:28+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "76885",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 30991,
+   "backdrop": "https://image.tmdb.org/t/p/original/A4PHx94G7mvM3b8vsDJ5HEaQ6uv.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 30991,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/A4PHx94G7mvM3b8vsDJ5HEaQ6uv.jpg"
+  }
  },
  "850": {
   "id": 850,
@@ -145760,7 +147346,21 @@
   "malId": 35182,
   "anilistId": 98599,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:28+0000"
+  "tmdbAt": "2026-12-11T17:06:28+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "286853",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 61930,
+   "backdrop": "https://image.tmdb.org/t/p/original/2C9dc5S3b8bUhcncAkEpgdyn52D.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 61930,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/2C9dc5S3b8bUhcncAkEpgdyn52D.jpg"
+  }
  },
  "856": {
   "id": 856,
@@ -146677,7 +148277,21 @@
   "malId": 24629,
   "anilistId": 20744,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:28+0000"
+  "tmdbAt": "2026-12-11T17:06:28+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "284794",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 72921,
+   "backdrop": "https://image.tmdb.org/t/p/original/iwH2UFSSnNbspFOsILfkUmE0CnO.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 72921,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/iwH2UFSSnNbspFOsILfkUmE0CnO.jpg"
+  }
  },
  "862": {
   "id": 862,
@@ -147318,7 +148932,21 @@
   "malId": 27991,
   "anilistId": 20913,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:29+0000"
+  "tmdbAt": "2026-12-11T17:06:29+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "261249",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 45799,
+   "backdrop": "https://image.tmdb.org/t/p/original/bYo6FuWOWJuZTu7dqo5H3M1b7z4.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 45799,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/bYo6FuWOWJuZTu7dqo5H3M1b7z4.jpg"
+  }
  },
  "868": {
   "id": 868,
@@ -149233,7 +150861,21 @@
   "malId": 16910,
   "anilistId": 16910,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:29+0000"
+  "tmdbAt": "2026-12-11T17:06:29+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "268055",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 53808,
+   "backdrop": "https://image.tmdb.org/t/p/original/iWW7A17Js672Df0ZUCIg7KtFCqH.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 53808,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/iWW7A17Js672Df0ZUCIg7KtFCqH.jpg"
+  }
  },
  "878": {
   "id": 878,
@@ -151370,7 +153012,21 @@
   "malId": 889,
   "anilistId": 889,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:30+0000"
+  "tmdbAt": "2026-12-11T17:06:30+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "79604",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 12598,
+   "backdrop": "https://image.tmdb.org/t/p/original/9Sz85jzgFAt2NUWV6e9AfJUSRkM.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 12598,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/9Sz85jzgFAt2NUWV6e9AfJUSRkM.jpg"
+  }
  },
  "895": {
   "id": 895,
@@ -151889,7 +153545,21 @@
   "malId": 790,
   "anilistId": 790,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:31+0000"
+  "tmdbAt": "2026-12-11T17:06:31+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "79228",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 1097,
+   "backdrop": "https://image.tmdb.org/t/p/original/jGAgj9QztYjSsYCnZhDMgBUzQKU.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 1097,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/jGAgj9QztYjSsYCnZhDMgBUzQKU.jpg"
+  }
  },
  "899": {
   "id": 899,
@@ -153603,7 +155273,21 @@
   "malId": 1946,
   "anilistId": 1946,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:31+0000"
+  "tmdbAt": "2026-12-11T17:06:31+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "84609",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 34821,
+   "backdrop": "https://image.tmdb.org/t/p/original/nKbv3s5ogs4mjqUCtNFn7A0bPTH.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 34821,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/nKbv3s5ogs4mjqUCtNFn7A0bPTH.jpg"
+  }
  },
  "911": {
   "id": 911,
@@ -153718,7 +155402,21 @@
   "malId": 36318,
   "anilistId": 100294,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:31+0000"
+  "tmdbAt": "2026-12-11T17:06:31+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "328670",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 70311,
+   "backdrop": "https://image.tmdb.org/t/p/original/9fOVK3e3SXQgkjPkCtEN5SRdpEg.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 70311,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/9fOVK3e3SXQgkjPkCtEN5SRdpEg.jpg"
+  }
  },
  "912": {
   "id": 912,
@@ -154183,7 +155881,21 @@
   "malId": 35333,
   "anilistId": 98574,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:32+0000"
+  "tmdbAt": "2026-12-11T17:06:32+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "313488",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 67063,
+   "backdrop": "https://image.tmdb.org/t/p/original/tRQMZPYWQTOygIeGZ7rmmQaeq1z.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 67063,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/tRQMZPYWQTOygIeGZ7rmmQaeq1z.jpg"
+  }
  },
  "916": {
   "id": 916,
@@ -155113,7 +156825,21 @@
   "malId": 33354,
   "anilistId": 97881,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:32+0000"
+  "tmdbAt": "2026-12-11T17:06:32+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "70668",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 35790,
+   "backdrop": "https://image.tmdb.org/t/p/original/w6a3S1E5p3UfFcP3jkieXlAY5mz.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 35790,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/w6a3S1E5p3UfFcP3jkieXlAY5mz.jpg"
+  }
  },
  "924": {
   "id": 924,
@@ -157488,7 +159214,21 @@
   "malId": 34612,
   "anilistId": 98034,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:32+0000"
+  "tmdbAt": "2026-12-11T17:06:32+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "313435",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 67676,
+   "backdrop": "https://image.tmdb.org/t/p/original/hI76O9slOz3vPkhQWWQoN36WyhG.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 67676,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/hI76O9slOz3vPkhQWWQoN36WyhG.jpg"
+  }
  },
  "941": {
   "id": 941,
@@ -159314,7 +161054,21 @@
   "malId": 36049,
   "anilistId": 99734,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:33+0000"
+  "tmdbAt": "2026-12-11T17:06:33+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "303725",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 65523,
+   "backdrop": "https://image.tmdb.org/t/p/original/43nMoj910U4KWrzdNDPgr0iChRF.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 65523,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/43nMoj910U4KWrzdNDPgr0iChRF.jpg"
+  }
  },
  "956": {
   "id": 956,
@@ -159768,7 +161522,21 @@
   "malId": 35757,
   "anilistId": 99148,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:33+0000"
+  "tmdbAt": "2026-12-11T17:06:33+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "324710",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 71005,
+   "backdrop": "https://image.tmdb.org/t/p/original/7cCvD67ckdKKZ90lz2qgRa1nbFK.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 71005,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/7cCvD67ckdKKZ90lz2qgRa1nbFK.jpg"
+  }
  },
  "963": {
   "id": 963,
@@ -159984,7 +161752,21 @@
   "malId": 34658,
   "anilistId": 99939,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:34+0000"
+  "tmdbAt": "2026-12-11T17:06:34+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "335088",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 95317,
+   "backdrop": "https://image.tmdb.org/t/p/original/c3IhyxZ6lpwYHHQpxpja8r3zbtW.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 95317,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/c3IhyxZ6lpwYHHQpxpja8r3zbtW.jpg"
+  }
  },
  "967": {
   "id": 967,
@@ -160167,7 +161949,21 @@
   "malId": 36914,
   "anilistId": 100729,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:34+0000"
+  "tmdbAt": "2026-12-11T17:06:34+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "353666",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 90677,
+   "backdrop": "https://image.tmdb.org/t/p/original/s6ukZz0Mk7RkQDfC4PM7uOnhLlC.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 90677,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/s6ukZz0Mk7RkQDfC4PM7uOnhLlC.jpg"
+  }
  },
  "969": {
   "id": 969,
@@ -160239,7 +162035,21 @@
   "malId": 36688,
   "anilistId": 100451,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:34+0000"
+  "tmdbAt": "2026-12-11T17:06:34+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "284719",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 64163,
+   "backdrop": "https://image.tmdb.org/t/p/original/dXGaX995fsbiqJgFRj0CEJKxZVV.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 64163,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/dXGaX995fsbiqJgFRj0CEJKxZVV.jpg"
+  }
  },
  "970": {
   "id": 970,
@@ -160299,7 +162109,21 @@
   "malId": 36915,
   "anilistId": 100728,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:34+0000"
+  "tmdbAt": "2026-12-11T17:06:34+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "353666",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 90677,
+   "backdrop": "https://image.tmdb.org/t/p/original/s6ukZz0Mk7RkQDfC4PM7uOnhLlC.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 90677,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/s6ukZz0Mk7RkQDfC4PM7uOnhLlC.jpg"
+  }
  },
  "971": {
   "id": 971,
@@ -160637,7 +162461,21 @@
   "malId": 34540,
   "anilistId": 98298,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:35+0000"
+  "tmdbAt": "2026-12-11T17:06:35+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "76703",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 60572,
+   "backdrop": "https://image.tmdb.org/t/p/original/yYpQV25I7XB6S0POJOScPjxYWV5.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 60572,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/yYpQV25I7XB6S0POJOScPjxYWV5.jpg"
+  }
  },
  "975": {
   "id": 975,
@@ -161153,7 +162991,21 @@
   "malId": 36848,
   "anilistId": 100811,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:35+0000"
+  "tmdbAt": "2026-12-11T17:06:35+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "307812",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 69203,
+   "backdrop": "https://image.tmdb.org/t/p/original/nQ5QLoZcO7sMNlqIrGzhHOP2gi2.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 69203,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/nQ5QLoZcO7sMNlqIrGzhHOP2gi2.jpg"
+  }
  },
  "980": {
   "id": 980,
@@ -162438,7 +164290,21 @@
   "malId": 26023,
   "anilistId": 20824,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:36+0000"
+  "tmdbAt": "2026-12-11T17:06:36+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "257521",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 45254,
+   "backdrop": "https://image.tmdb.org/t/p/original/87bpdbzhwrR3HmPVyVNeMlRVDn0.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 45254,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/87bpdbzhwrR3HmPVyVNeMlRVDn0.jpg"
+  }
  },
  "990": {
   "id": 990,
@@ -163180,7 +165046,21 @@
   "malId": 9656,
   "anilistId": 9656,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:36+0000"
+  "tmdbAt": "2026-12-11T17:06:36+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "117801",
+   "checkedAt": 1797112730,
+   "status": "ok",
+   "tmdbId": 68854,
+   "backdrop": "https://image.tmdb.org/t/p/original/nh0BS0sLXozmkTpOe1Ve33MyxlK.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 68854,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/nh0BS0sLXozmkTpOe1Ve33MyxlK.jpg"
+  }
  },
  "995": {
   "id": 995,
