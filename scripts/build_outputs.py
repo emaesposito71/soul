@@ -25,6 +25,7 @@ from config import (  # noqa: E402
     ENRICHED_DIR,
     PLAYLIST_JSON_PATH,
     PLAYLIST_M3U_PATH,
+    DATA_DIR,
 )
 
 ENRICHED_DIR_GLOB = ENRICHED_DIR / "shard_*.json"
@@ -50,6 +51,8 @@ def load_records() -> dict:
         except Exception as exc:
             print(f"[build] ATTENZIONE shard corrotto {path.name}: {exc}", file=sys.stderr)
 
+    overrides_path = DATA_DIR / "artwork_overrides.json"
+    overrides = json.loads(overrides_path.read_text(encoding="utf-8")) if overrides_path.exists() else {}
     records: dict = {}
     for card in cards:
         key = str(card["id"])
@@ -61,6 +64,15 @@ def load_records() -> dict:
         if "id" not in rec:
             rec["id"] = card["id"]
         rec.setdefault("awUrl", f"https://www.animeworld.ac/play/{rec['slug']}.{rec['identifier']}")
+        override = overrides.get(key)
+        # L'ID MAL impedisce di applicare la correzione a una scheda diversa
+        # se AnimeWorld dovesse mai riutilizzare un ID.
+        if override and str(rec.get("malId")) == str(override.get("malId")):
+            # Non riutilizzare i metadati del match errato o della serie madre.
+            rec["tmdb"] = {"backdrop": override["backdrop"], "source": "manual_artwork",
+                           "artworkSource": override["source"]}
+        elif override:
+            print(f"[build] Override {key} ignorato: malId non corrisponde", file=sys.stderr)
         records[key] = rec
     return records
 

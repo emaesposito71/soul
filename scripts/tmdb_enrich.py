@@ -1,5 +1,5 @@
 """
-tmdb_enrich.py (v2) - Arricchimento TMDB con match esatto via MyAnimeList ID.
+tmdb_enrich.py (v2) - Arricchimento TMDB con ricerca prudente per titolo.
 
 Attivo SOLO se esiste la variabile d'ambiente SECRET_API_KEY (o TMDB_API_KEY)
 con una chiave API TMDB v3 (gratuita: https://www.themoviedb.org/settings/api).
@@ -8,20 +8,8 @@ Elabora il catalogo (record arricchiti e in attesa): aggiunge a ogni record
 matchato un blocco "tmdb" con poster (hi-res), backdrop, voto TMDB, trailer
 YouTube ITA, generi, anno, id.
 
-STRATEGIA DI MATCH (v2), in ordine di affidabilita':
-  1. malId -> TMDB /find/{malId}?external_source=mal_id : match ESATTO in
-     1 richiesta, senza ricerca fuzzy (il 95% dei record senza TMDB ha malId)
-  2. ricerca per titolo (name -> senza anno -> jtitle) con query HTML-unescaped
-     e match per similarita' + bonus anno (come nella v1)
-
-PERCHE' LA V2: la v1 matchava SOLO sul titolo. I titoli AnimeWorld contengono
-entita' HTML pre-escape ("&#x27;" per l'apostrofo, "&quot;" per le virgolette)
-che avvelenano la query TMDB, e titoli tipo "3-gatsu no Lion 2" non superano
-la soglia di similarita' ("March Comes in Like a Lion" su TMDB). Quegli
-stessi record venivano ritentati a ogni run con lo stesso esito negativo:
-ogni run sistemava solo una manciata di titoli e il batch (2500) non si
-saturava mai. Il match via MAL ID risolve alla radice: e' una mappa ufficiale
-TMDB <-> MAL, senza ambiguita'.
+La ricerca usa i titoli: TMDB /find non supporta mal_id. I match incerti
+vengono scartati; stagioni e special possono richiedere una mappatura manuale.
 
 GESTIONE DEI FALLITI: i record che restano senza match vengono marcati con
 "tmdbAt" (data del tentativo) e ritentati solo dopo TMDB_RETRY_DAYS giorni
@@ -168,65 +156,38 @@ def best_match(rec: dict, results: list) -> dict | None:
     return {"item": best, "score": best_score}
 
 
-def find_by_mal_id(session: requests.Session, mal_id) -> tuple | None:
-    """Match esatto tramite il MyAnimeList ID del record.
-
-    TMDB mantiene una mappa ufficiale MAL <-> TMDB (/find con external_source
-    mal_id): niente similarita', niente soglie. Ritorna (item, kind) dove kind
-    e' 'movie' o 'tv' in base alla lista in cui il risultato compare.
-    """
-    if not mal_id:
-        return None
-    data = tmdb_get(session, f"/find/{mal_id}", external_source="mal_id", language=TMDB_LANG)
-    if not data:
-        return None
-    tv = data.get("tv_results") or []
-    mv = data.get("movie_results") or []
-    if tv:
-        return tv[0], "tv"
-    if mv:
-        return mv[0], "movie"
-    return None
-
-
 def fetch_tmdb_block(session: requests.Session, rec: dict) -> dict | None:
     """Cerca l'anime su TMDB e costruisce il blocco tmdb del record."""
     is_movie = (rec.get("category") or "").strip().lower() in ("movie", "film")
-    year = rec.get("year")
-    name = unesc(rec.get("name"))
-    jtitle = unesc(rec.get("jtitle"))
+    name = clean_title(unesc(rec.get("name")))
+    jtitle = clean_title(unesc(rec.get("jtitle")))
 
-    # 1) match esatto via MAL ID (quasi tutti i record in ritardo lo hanno)
-    mal_hit = find_by_mal_id(session, rec.get("malId"))
-    if mal_hit is not None:
-        item, kind = mal_hit
-        score, exact, source = 1.0, True, "mal"
-    else:
-        # 2) ricerca per titolo con query pulite (senza entita' HTML)
-        search_path = "/search/movie" if is_movie else "/search/tv"
-        params = {"query": name or jtitle or "", "language": TMDB_LANG}
-        if year:
-            params["year" if is_movie else "first_air_date_year"] = year
-
-        data = tmdb_get(session, search_path, **params)
-        if not data or not data.get("results"):
-            # secondo tentativo senza anno, poi con il titolo giapponese
-            params.pop("year", None)
-            params.pop("first_air_date_year", None)
-            data = tmdb_get(session, search_path, **params)
-        if (not data or not data.get("results")) and jtitle and jtitle != name:
-            data = tmdb_get(session, search_path, query=jtitle, language=TMDB_LANG)
-        if not data or not data.get("results"):
+    # Ricerca senza restringere all'anno: TMDB assegna alle stagioni
+    # l'anno di inizio della serie, non quello della singola stagione.
+    search_path = "/search/movie" if is_movie else "/search/tv"
+    candidates = {}
+    for query in dict.fromkeys(q for q in (name, jtitle) if q):
+        data = tmdb_get(session, search_path, query=query, language=TMDB_LANG)
+        if data is None:
             return None
+        for item in data.get("results") or []:
+            if item.get("id"):
+                candidates[item["id"]] = item
+    # Titoli identici, senza bonus anno. Un titolo simile come "One Room"
+    # non basta per "One Room 2": scarta anche eventuali omonimi.
+    def normalized(text):
+        return " ".join(unesc(text).casefold().split())
 
-        match = best_match({"name": name, "jtitle": jtitle, "year": year}, data["results"])
-        if not match or match["score"] < (0.45 if year else 0.62):
-            # senza anno a disposizione (record in attesa di enrichment) il match
-            # si basa solo sul titolo: soglia piu' severa per evitare falsi match
-            return None
-        item = match["item"]
-        kind = "movie" if is_movie else "tv"
-        score, exact, source = match["score"], False, "title"
+    titles = {normalized(t) for t in (name, jtitle) if t}
+    ranked = [item for item in candidates.values() if titles & {
+        normalized(item.get(field)) for field in
+        ("name", "title", "original_name", "original_title") if item.get(field)
+    }]
+    if len(ranked) != 1:
+        return None
+    item = ranked[0]
+    kind = "movie" if is_movie else "tv"
+    source = "title"
 
     tmdb_id = item.get("id")
     detail = tmdb_get(session, f"/{kind}/{tmdb_id}",
@@ -253,7 +214,7 @@ def fetch_tmdb_block(session: requests.Session, rec: dict) -> dict | None:
     return {
         "tmdbId": tmdb_id,
         "type": kind,
-        "match": exact or score >= 0.7,
+        "match": True,
         "source": source,
         "poster": IMG_BASE + detail["poster_path"] if detail.get("poster_path") else None,
         "backdrop": IMG_BASE + detail["backdrop_path"] if detail.get("backdrop_path") else None,
