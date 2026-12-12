@@ -241,7 +241,16 @@
     "Commedia"
    ],
    "year": 2011,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "249869",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 45953,
+   "backdrop": "https://image.tmdb.org/t/p/original/wCddnZyWgx7xwHVoTeOWppVkFHu.jpg"
   }
  },
  "4003": {
@@ -374,7 +383,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2018,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "358612",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 79141,
+   "backdrop": "https://image.tmdb.org/t/p/original/80AhZSbY4eYe7HZnmkqX18ZcAFj.jpg"
   }
  },
  "4004": {
@@ -590,7 +608,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2018,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "358612",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 79141,
+   "backdrop": "https://image.tmdb.org/t/p/original/80AhZSbY4eYe7HZnmkqX18ZcAFj.jpg"
   }
  },
  "4006": {
@@ -723,7 +750,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2018,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "358612",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 79141,
+   "backdrop": "https://image.tmdb.org/t/p/original/80AhZSbY4eYe7HZnmkqX18ZcAFj.jpg"
   }
  },
  "4007": {
@@ -1379,6 +1415,12 @@
    ],
    "year": 2010,
    "trailer": ""
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "414312",
+   "checkedAt": 1797111260,
+   "status": "not_found"
   }
  },
  "4015": {
@@ -1506,19 +1548,16 @@
   "tmdb": {
    "tmdbId": 105009,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/npovUdl9Y9I3eyJTCEtlvavDsmc.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
-   "vote": 8.404,
-   "overview": "La vita del giovane Takemichi Hanagaki tocca il fondo quando apprende che l'unica ragazza avuta in passato, Hinata Tachibana, è stata uccisa dalla spietata banda della Tokyo Manji Gang. Vittima di un incidente, il ragazzo viaggia improvvisamente indietro nel tempo di dodici anni. Tornato ai tempi delle scuole medie, Takemichi decide di infiltrarsi nella gang per salvarla e cambiare il futuro.",
-   "genres": [
-    "Animazione",
-    "Action & Adventure",
-    "Crime",
-    "Dramma"
-   ],
-   "year": 2021,
-   "trailer": "https://www.youtube.com/watch?v=fsOTnl6lnGA"
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "393478",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 105009,
+   "backdrop": "https://image.tmdb.org/t/p/original/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg"
   }
  },
  "4016": {
@@ -1735,7 +1774,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "412826",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 139512,
+   "backdrop": "https://image.tmdb.org/t/p/original/c0oFoz7PttzMLsQOQn54Lcu8V9d.jpg"
   }
  },
  "4018": {
@@ -1861,7 +1909,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "402652",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 120155,
+   "backdrop": "https://image.tmdb.org/t/p/original/ocD60FGKpPLYAqPbaHgDof0nmxk.jpg"
   }
  },
  "4019": {
@@ -2052,7 +2109,16 @@
     "Mistero"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "407306",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 117933,
+   "backdrop": "https://image.tmdb.org/t/p/original/p2eZlGwd8OjkWpwD2hSoBiIlHBZ.jpg"
   }
  },
  "4020": {
@@ -2174,7 +2240,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "402038",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 124572,
+   "backdrop": "https://image.tmdb.org/t/p/original/dvVvzd6XZDOIThJJmsxzg8h2Zd5.jpg"
   }
  },
  "4021": {
@@ -2301,7 +2376,16 @@
     "Dramma"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "410063",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 133733,
+   "backdrop": "https://image.tmdb.org/t/p/original/ck9dE7kwAuxXwswo3OWEeOerRSj.jpg"
   }
  },
  "4022": {
@@ -2470,18 +2554,18 @@
   "anilistId": 137633,
   "available": true,
   "tmdb": {
-   "tmdbId": 152512,
+   "tmdbId": 130765,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/zWI9UgqyJ6KmiYii9sclhgDWnYR.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/xc17KU4uoBtzKgjbHnIMxXkqk0X.jpg",
-   "vote": 7.7,
-   "overview": "La più calda storia d'amore sportiva tra Park Tae-yang, un appassionato giocatore professionista di badminton, e Park Tae-joon, che considera il gioco del badminton un lavoro!",
-   "genres": [
-    "Dramma"
-   ],
-   "year": 2022,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/rRMmxFRKyRkiob2EbN6Z8vFBLVG.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "408348",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 130765,
+   "backdrop": "https://image.tmdb.org/t/p/original/rRMmxFRKyRkiob2EbN6Z8vFBLVG.jpg"
   }
  },
  "4023": {
@@ -2573,7 +2657,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "413555",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 138190,
+   "backdrop": "https://image.tmdb.org/t/p/original/a69AAQO2cHTYiR50Z8SmHwIF8rD.jpg"
   }
  },
  "4024": {
@@ -2703,7 +2796,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2021,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "400015",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 112624,
+   "backdrop": "https://image.tmdb.org/t/p/original/tPJEjEqZJfa2jYhy0SqRYM1oaQU.jpg"
   }
  },
  "4025": {
@@ -3320,19 +3422,16 @@
   "tmdb": {
    "tmdbId": 62745,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/afGt9Agsm7YakvBm7oCazebprLr.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/xHzLhMzsAg3OcrfyZlYMmRTfCJC.jpg",
-   "vote": 7.346,
-   "overview": "Il dungeon è un posto misterioso della città di Orario dove gli avventurieri vanno alla ricerca di fama e ricchezze, rischiando al tempo stesso di incorrere in una morte violenta. Mostri e trappole sono piazzati ovunque e, secondo diverse leggende e dicerie, più ci si addentra in esso, più i piani diventano grandi e i nemici forti.",
-   "genres": [
-    "Animazione",
-    "Sci-Fi & Fantasy",
-    "Commedia",
-    "Action & Adventure"
-   ],
-   "year": 2015,
-   "trailer": "https://www.youtube.com/watch?v=PPjiWv0oi4w"
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/xHzLhMzsAg3OcrfyZlYMmRTfCJC.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "289882",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 62745,
+   "backdrop": "https://image.tmdb.org/t/p/original/xHzLhMzsAg3OcrfyZlYMmRTfCJC.jpg"
   }
  },
  "4031": {
@@ -3979,7 +4078,16 @@
     "Dramma"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "402125",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 122826,
+   "backdrop": "https://image.tmdb.org/t/p/original/eDG3Omokvq14lOKrM1KvO9u9spE.jpg"
   }
  },
  "4037": {
@@ -4101,19 +4209,16 @@
   "tmdb": {
    "tmdbId": 85368,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/ucG23No69U0lCrWlo5QpYGzFMp0.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/3jWeadSVRZOe6mjcA4PkcaL4gFb.jpg",
-   "vote": 6.9,
-   "overview": "Lord El-Melloi II è stato il Waver Velvet che ha partecipato alla guerra per la conquista del Santo Graal narrata in Fate/Zero. Ora opera nell'ambito dell'associazione inglese dei maghi occupandosi di vari casi e misteri con l'assistenza della sua apprendista Gray. Quando va a reclamare l'eredità del castello di Aldra, viene coinvolto in una gara ad enigmi organizzata dal precedente proprietario per mettere alla prova i possibili eredi. L'anime adatterà l'arco narrativo del \"Rail Zeppelin\" insieme a parti di storia originali.",
-   "genres": [
-    "Animazione",
-    "Action & Adventure",
-    "Mistero",
-    "Sci-Fi & Fantasy"
-   ],
-   "year": 2019,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/3jWeadSVRZOe6mjcA4PkcaL4gFb.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "357492",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 85368,
+   "backdrop": "https://image.tmdb.org/t/p/original/3jWeadSVRZOe6mjcA4PkcaL4gFb.jpg"
   }
  },
  "4039": {
@@ -4266,7 +4371,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2020,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "371437",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 94904,
+   "backdrop": "https://image.tmdb.org/t/p/original/cErFnClnNFtxjljACfo3knIvOeG.jpg"
   }
  },
  "4041": {
@@ -4387,7 +4501,16 @@
     "Commedia"
    ],
    "year": 2021,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "411329",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 123684,
+   "backdrop": "https://image.tmdb.org/t/p/original/6BPh9lPOqyzenBTFlDUqDl6Fgh4.jpg"
   }
  },
  "4042": {
@@ -4582,7 +4705,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "412374",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 138357,
+   "backdrop": "https://image.tmdb.org/t/p/original/ohgC4YPhYO4mjTW64JRK0abx6lQ.jpg"
   }
  },
  "4045": {
@@ -4823,7 +4955,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2021,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "408919",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 121947,
+   "backdrop": "https://image.tmdb.org/t/p/original/38IHZ6GQLcY4Uft7AUtyU9TsCC0.jpg"
   }
  },
  "4047": {
@@ -5000,7 +5141,16 @@
     "Commedia"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "414669",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 133387,
+   "backdrop": "https://image.tmdb.org/t/p/original/tN8OCeLW08RDRQtdpnYY3MQTh8i.jpg"
   }
  },
  "4048": {
@@ -5126,7 +5276,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2021,
-   "trailer": "https://www.youtube.com/watch?v=BEcvdeWeMOE"
+   "trailer": "https://www.youtube.com/watch?v=BEcvdeWeMOE",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "396876",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 111576,
+   "backdrop": "https://image.tmdb.org/t/p/original/reKIbMr7sgC4pHRcApJS7PAO1c0.jpg"
   }
  },
  "4049": {
@@ -5622,7 +5781,16 @@
     "Commedia"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "413411",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 137643,
+   "backdrop": "https://image.tmdb.org/t/p/original/nCUmfAEzINEtf8SEM5lpxd8S7aw.jpg"
   }
  },
  "4054": {
@@ -5994,7 +6162,16 @@
     "Commedia"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "401902",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 122287,
+   "backdrop": "https://image.tmdb.org/t/p/original/4mS2p8DF8EpzbMzW2cq2nDZ4la4.jpg"
   }
  },
  "4058": {
@@ -6124,7 +6301,16 @@
     "Commedia"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "412312",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 138180,
+   "backdrop": "https://image.tmdb.org/t/p/original/ciE8ynkvgE1GC1olKv5Q78TdD7N.jpg"
   }
  },
  "4059": {
@@ -6254,7 +6440,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "402640",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 117886,
+   "backdrop": "https://image.tmdb.org/t/p/original/fFNs90Cpe1Wi2rSWDfyXqs0K6zP.jpg"
   }
  },
  "4060": {
@@ -6815,7 +7010,16 @@
     "Dramma"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "411914",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 137390,
+   "backdrop": "https://image.tmdb.org/t/p/original/2stzsTWDsgkdvwHl2YAA5hXkW3D.jpg"
   }
  },
  "4064": {
@@ -7015,7 +7219,16 @@
     "Dramma"
    ],
    "year": 2012,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "259635",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 46437,
+   "backdrop": "https://image.tmdb.org/t/p/original/5CGM0vQpq0QBcslUXqoo0unlGPZ.jpg"
   }
  },
  "4065": {
@@ -7134,19 +7347,16 @@
   "tmdb": {
    "tmdbId": 123250,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/yvgSonbC67Ltc2TAHiF1TmdJ424.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/uAQeQ123KrbJDqdxrrvFvI9kPLF.jpg",
-   "vote": 6.7,
-   "overview": "La storia segue Alvin, un cavaliere con una pazienza da santo per le persone fastidiose, e Karla, un elfo oscuro guaritore con una lingua tagliente e una personalità marcia che parla sempre senza prima pensare.",
-   "genres": [
-    "Animazione",
-    "Commedia",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "year": 2022,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/uAQeQ123KrbJDqdxrrvFvI9kPLF.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "401935",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 123250,
+   "backdrop": "https://image.tmdb.org/t/p/original/uAQeQ123KrbJDqdxrrvFvI9kPLF.jpg"
   }
  },
  "4066": {
@@ -7249,7 +7459,16 @@
     "Mistero"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "412354",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 138183,
+   "backdrop": "https://image.tmdb.org/t/p/original/5MuHglMHocWxTy3FkEZRoVJvzs2.jpg"
   }
  },
  "4067": {
@@ -7617,7 +7836,16 @@
     "Action & Adventure"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "402726",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 108891,
+   "backdrop": "https://image.tmdb.org/t/p/original/9qboi1jAeIFfgbCtA686kYQGTx.jpg"
   }
  },
  "4070": {
@@ -7677,19 +7905,16 @@
   "tmdb": {
    "tmdbId": 56998,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/bKRK0jDz9jccNcqus2LP5mIhA24.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/ivWNDYPxDMjc82ajeSPuyq70hu9.jpg",
-   "vote": 8.144,
-   "overview": "Durante una normale giornata di scuola scoppia una pandemia che trasforma gli esseri umani in zombie, eufemisticamente chiamati dai protagonisti della storia \"loro\". La storia ruota intorno a Takashi Komuro, uno studente giapponese della Fujimi High School, che sopravvive allo scoppio iniziale della pandemia insieme ad alcuni suoi compagni e all'infermiera della scuola.",
-   "genres": [
-    "Animazione",
-    "Action & Adventure",
-    "Dramma",
-    "Sci-Fi & Fantasy"
-   ],
-   "year": 2010,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/ivWNDYPxDMjc82ajeSPuyq70hu9.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "171591",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 56998,
+   "backdrop": "https://image.tmdb.org/t/p/original/ivWNDYPxDMjc82ajeSPuyq70hu9.jpg"
   }
  },
  "4071": {
@@ -7758,7 +7983,16 @@
     "Dramma"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "413474",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 156269,
+   "backdrop": "https://image.tmdb.org/t/p/original/9cWfWzTm6W8BYOEn1gYTU625V9e.jpg"
   }
  },
  "4072": {
@@ -7986,7 +8220,16 @@
     "Action & Adventure"
    ],
    "year": 2017,
-   "trailer": "https://www.youtube.com/watch?v=rsqjS51zh14"
+   "trailer": "https://www.youtube.com/watch?v=rsqjS51zh14",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "321670",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 70590,
+   "backdrop": "https://image.tmdb.org/t/p/original/ard57H2UJfk9Ls50rib5lKHBiK.jpg"
   }
  },
  "4074": {
@@ -8087,7 +8330,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 1989,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "84348",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 113157,
+   "backdrop": "https://image.tmdb.org/t/p/original/pQUvJlR6WtfRx7TnsDXDrXHqRg6.jpg"
   }
  },
  "4075": {
@@ -8765,7 +9017,16 @@
     "Commedia"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "409329",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 123818,
+   "backdrop": "https://image.tmdb.org/t/p/original/3dxRcmUj41YR5TQjgjNy9o8l5UR.jpg"
   }
  },
  "4082": {
@@ -8884,18 +9145,16 @@
   "tmdb": {
    "tmdbId": 127327,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/A99G8PDEToveNpCSRLuUVplyuYS.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/9mkJbteNh8qo3U0Ldw4iQRnuDL4.jpg",
-   "vote": 6.3,
-   "overview": "A tarda notte, uno spirito bambina disturba una ragazza mentre lavora.",
-   "genres": [
-    "Animazione",
-    "Commedia",
-    "Sci-Fi & Fantasy"
-   ],
-   "year": 2022,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/9mkJbteNh8qo3U0Ldw4iQRnuDL4.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "412391",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 127327,
+   "backdrop": "https://image.tmdb.org/t/p/original/9mkJbteNh8qo3U0Ldw4iQRnuDL4.jpg"
   }
  },
  "4083": {
@@ -9021,7 +9280,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "407519",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 119631,
+   "backdrop": "https://image.tmdb.org/t/p/original/uOWHuasTpabR3zenQ3Arw2N4o0a.jpg"
   }
  },
  "4084": {
@@ -9147,7 +9415,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "415681",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 156911,
+   "backdrop": "https://image.tmdb.org/t/p/original/9vaqobbZ4GaualdBPqq3WaMXbWE.jpg"
   }
  },
  "4085": {
@@ -9230,7 +9507,16 @@
     "Dramma"
    ],
    "year": 2020,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "370931",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 94523,
+   "backdrop": "https://image.tmdb.org/t/p/original/bYxnvBgl1mY2Qu26Zmg4zINrhgo.jpg"
   }
  },
  "4086": {
@@ -9667,7 +9953,16 @@
     "Famiglia"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "414107",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 156197,
+   "backdrop": "https://image.tmdb.org/t/p/original/tq4guiLRy8g00GeK9TWImzHPBmP.jpg"
   }
  },
  "4088": {
@@ -10079,7 +10374,16 @@
     "Animazione"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "412579",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 138882,
+   "backdrop": "https://image.tmdb.org/t/p/original/1hZZT3KpcLPofviiaU7cSocKYGa.jpg"
   }
  },
  "4093": {
@@ -10257,21 +10561,18 @@
   "anilistId": 116756,
   "available": true,
   "tmdb": {
-   "tmdbId": 829920,
-   "type": "movie",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/ohN1tPAcLjcNaU3bQut2DpVlJ8Y.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/e3FcsFvnf5g04kvlokN2qu1e3zf.jpg",
-   "vote": 6.9,
-   "overview": null,
-   "genres": [
-    "Animazione",
-    "Azione",
-    "Avventura",
-    "Fantasy"
-   ],
-   "year": 2021,
-   "trailer": ""
+   "tmdbId": 90677,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/s6ukZz0Mk7RkQDfC4PM7uOnhLlC.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "353666",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 90677,
+   "backdrop": "https://image.tmdb.org/t/p/original/s6ukZz0Mk7RkQDfC4PM7uOnhLlC.jpg"
   }
  },
  "4095": {
@@ -10475,7 +10776,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "415061",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 156218,
+   "backdrop": "https://image.tmdb.org/t/p/original/isDxdNdRCfTrmsNCWvrLKbUOtsa.jpg"
   }
  },
  "4096": {
@@ -10545,19 +10855,18 @@
   "anilistId": 21660,
   "available": true,
   "tmdb": {
-   "tmdbId": 70590,
+   "tmdbId": 62745,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/iKNeAEH3cmXCeQRnE09yBk8NDAM.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/ard57H2UJfk9Ls50rib5lKHBiK.jpg",
-   "vote": 6.8,
-   "overview": "Dopo essere scesi su questo mondo, gli dei hanno creato delle gilde dove gli avventurieri possono mettere alla prova il loro coraggio. Queste gilde, conosciute come \"familia\", danno agli avventurieri la possibilità di esplorare, raccogliere, cacciare o semplicemente divertirsi.\n\nDungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka Gaiden: Sword Oratoria inizia ad Orario, la vivace città delle avventure. La principessa della spada, Ais Wallenstein, e il mago novizio, Lefiya Viridis, sono membri della Loki Familia, esperti nella caccia ai mostri. Con il resto del loro gruppo, si recano alla torre di Babele nella speranza di esplorare il dungeon sottostante. Sede di potenti mostri, il dungeon soddisferà il desiderio di Ais di padroneggiare le sue abilità con la spada, mentre porterà Lefiya più vicina al suo sogno di succedere a Riveria Ljos Alf, vice-capitano della Loki Familia, come il mago più potente del paese.",
-   "genres": [
-    "Animazione",
-    "Action & Adventure"
-   ],
-   "year": 2017,
-   "trailer": "https://www.youtube.com/watch?v=rsqjS51zh14"
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/xHzLhMzsAg3OcrfyZlYMmRTfCJC.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "289882",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 62745,
+   "backdrop": "https://image.tmdb.org/t/p/original/xHzLhMzsAg3OcrfyZlYMmRTfCJC.jpg"
   }
  },
  "4097": {
@@ -10668,18 +10977,16 @@
   "tmdb": {
    "tmdbId": 123670,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/pbBCMwz4fsah7zON2qEkUvmgaZ3.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/9MCEGgfBOABzkkLR5clWsZtIC5r.jpg",
-   "vote": 6.333,
-   "overview": "In Shin-Kyoto, le persone combattono per diventare il nuovo signore al governo in una battaglia di intensi giochi di carte!",
-   "genres": [
-    "Animazione",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "year": 2021,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/9MCEGgfBOABzkkLR5clWsZtIC5r.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "401918",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 123670,
+   "backdrop": "https://image.tmdb.org/t/p/original/9MCEGgfBOABzkkLR5clWsZtIC5r.jpg"
   }
  },
  "4098": {
@@ -10996,7 +11303,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2020,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "378522",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 98823,
+   "backdrop": "https://image.tmdb.org/t/p/original/qsL4S4Wfq3bhECdwRe5bhVYrTys.jpg"
   }
  },
  "4099": {
@@ -11046,21 +11362,18 @@
   "anilistId": 143080,
   "available": true,
   "tmdb": {
-   "tmdbId": 919609,
-   "type": "movie",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/vWtvRhnenl2g8qypSlOOlDIPLgP.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/isM7fjukRUKR4OXLcVMbdPjMHtY.jpg",
-   "vote": 6.404,
-   "overview": null,
-   "genres": [
-    "Animazione",
-    "Commedia",
-    "Mistero",
-    "Crime"
-   ],
-   "year": 2022,
-   "trailer": ""
+   "tmdbId": 116727,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/m7RQ7l2FnCTEnH58Zm8SQzJGYQH.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "397208",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 116727,
+   "backdrop": "https://image.tmdb.org/t/p/original/m7RQ7l2FnCTEnH58Zm8SQzJGYQH.jpg"
   }
  },
  "4100": {
@@ -11195,7 +11508,16 @@
     "Mistero"
    ],
    "year": 2017,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "329822",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 72517,
+   "backdrop": "https://image.tmdb.org/t/p/original/d3yNn379emGP8xztqeOsB9oLNG2.jpg"
   }
  },
  "4101": {
@@ -11503,7 +11825,16 @@
     "Commedia"
    ],
    "year": 2020,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "381406",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 98986,
+   "backdrop": "https://image.tmdb.org/t/p/original/kvSyOSTiLB4FVxV0m4IakctfiK5.jpg"
   }
  },
  "4105": {
@@ -11642,7 +11973,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2020,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "368565",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 93653,
+   "backdrop": "https://image.tmdb.org/t/p/original/ujypWFhRcrb4KXjsp1edGomN2RI.jpg"
   }
  },
  "4106": {
@@ -11773,23 +12113,18 @@
   "anilistId": 101166,
   "available": true,
   "tmdb": {
-   "tmdbId": 553835,
-   "type": "movie",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/4MXqMU2n4kgGgoaiw8gGxCSYUc7.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/zlpKUEE4A5LjaTmEz37pw2VZQug.jpg",
-   "vote": 7.7,
-   "overview": "Nella città di Orario, sotto un'alta torre, si trova un misterioso sotterraneo pieno di insidie e solo gli avventurieri che formano una partnership con gli dei hanno qualche speranza di sconfiggere i mostri che vi si trovano all'interno. Come se non bastasse, lontano dalla città, tra le rovine di un antico borgo, sorge una nuova minaccia. Per sventarla, la dea Artemide è venuta a Orario in cerca di un campione ma a sorpresa la scelta non cadrà su Ais Wallenstein (la leggendaria Principessa della Spada) o su Ottar (il guerriero più forte che sia mai entrato nel sotterraneo) ma verso Bell Cranel, un avventuriero principiante in coppia con una dea di basso livello.",
-   "genres": [
-    "Animazione",
-    "Azione",
-    "Avventura",
-    "Commedia",
-    "Fantasy",
-    "Romance"
-   ],
-   "year": 2019,
-   "trailer": ""
+   "tmdbId": 62745,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/xHzLhMzsAg3OcrfyZlYMmRTfCJC.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "289882",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 62745,
+   "backdrop": "https://image.tmdb.org/t/p/original/xHzLhMzsAg3OcrfyZlYMmRTfCJC.jpg"
   }
  },
  "4108": {
@@ -11914,19 +12249,18 @@
   "anilistId": 101167,
   "available": true,
   "tmdb": {
-   "tmdbId": 70590,
+   "tmdbId": 62745,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/iKNeAEH3cmXCeQRnE09yBk8NDAM.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/ard57H2UJfk9Ls50rib5lKHBiK.jpg",
-   "vote": 6.8,
-   "overview": "Dopo essere scesi su questo mondo, gli dei hanno creato delle gilde dove gli avventurieri possono mettere alla prova il loro coraggio. Queste gilde, conosciute come \"familia\", danno agli avventurieri la possibilità di esplorare, raccogliere, cacciare o semplicemente divertirsi.\n\nDungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka Gaiden: Sword Oratoria inizia ad Orario, la vivace città delle avventure. La principessa della spada, Ais Wallenstein, e il mago novizio, Lefiya Viridis, sono membri della Loki Familia, esperti nella caccia ai mostri. Con il resto del loro gruppo, si recano alla torre di Babele nella speranza di esplorare il dungeon sottostante. Sede di potenti mostri, il dungeon soddisferà il desiderio di Ais di padroneggiare le sue abilità con la spada, mentre porterà Lefiya più vicina al suo sogno di succedere a Riveria Ljos Alf, vice-capitano della Loki Familia, come il mago più potente del paese.",
-   "genres": [
-    "Animazione",
-    "Action & Adventure"
-   ],
-   "year": 2017,
-   "trailer": "https://www.youtube.com/watch?v=rsqjS51zh14"
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/xHzLhMzsAg3OcrfyZlYMmRTfCJC.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "289882",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 62745,
+   "backdrop": "https://image.tmdb.org/t/p/original/xHzLhMzsAg3OcrfyZlYMmRTfCJC.jpg"
   }
  },
  "4109": {
@@ -12035,16 +12369,16 @@
   "tmdb": {
    "tmdbId": 87473,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/46wAXa5YKpYrwK2NyxprCOqVC66.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/8hKmysAkHRjNeAaMcpXXmWDXdCS.jpg",
-   "vote": 5.4,
-   "overview": "Kaito Jin è uno studente delle superiori che, da Tokyo, si è trasferito ad Aichi. Qui incontra Monaka Yatogami, la quale possiede un forte accento di Nagoya, e grazie a lei inizia a conoscere Nagoya iscrivendosi al club di fotografia.",
-   "genres": [
-    "Animazione"
-   ],
-   "year": 2019,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/8hKmysAkHRjNeAaMcpXXmWDXdCS.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "360553",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 87473,
+   "backdrop": "https://image.tmdb.org/t/p/original/8hKmysAkHRjNeAaMcpXXmWDXdCS.jpg"
   }
  },
  "4111": {
@@ -12145,7 +12479,16 @@
     "Crime"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "416843",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 195053,
+   "backdrop": "https://image.tmdb.org/t/p/original/AtNw5nXnON4oChajNC521wXQmVl.jpg"
   }
  },
  "4112": {
@@ -12211,21 +12554,18 @@
   "anilistId": 100643,
   "available": true,
   "tmdb": {
-   "tmdbId": 573730,
-   "type": "movie",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/fafAHApFOMPRJFawlMP46lGKSWl.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/tQprwIKzFx83JpM5dVrGRC4UpF.jpg",
-   "vote": 7.831,
-   "overview": "Continuano con questo film le avventure epiche di Riko e Reg, con la loro nuova amica Nanachi. Insieme discendono il terribile quinto strato dell'Abisso, il Mare dei Cadaveri, e qui incontreranno il misterioso Bondrewd, un leggendario Fischietto Bianco le cui ombre si aggrovigliano nel passato di Nanachi. Bondrewd si mostra particolarmente gentile ma i coraggiosi avventurieri sanno che nell'enigmatico Abisso le cose non sono sempre come sembrano...",
-   "genres": [
-    "Animazione",
-    "Avventura",
-    "Fantasy",
-    "Mistero"
-   ],
-   "year": 2020,
-   "trailer": "https://www.youtube.com/watch?v=TpSggCXK92E"
+   "tmdbId": 72636,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/uzp513qTcHsAavlCJ58x5d73bzy.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "326109",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 72636,
+   "backdrop": "https://image.tmdb.org/t/p/original/uzp513qTcHsAavlCJ58x5d73bzy.jpg"
   }
  },
  "4113": {
@@ -12408,7 +12748,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2019,
-   "trailer": "https://www.youtube.com/watch?v=loSba_4FkJI"
+   "trailer": "https://www.youtube.com/watch?v=loSba_4FkJI",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "369144",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 91801,
+   "backdrop": "https://image.tmdb.org/t/p/original/d8bAI2EDM7L2q94wDZfjb82KRoh.jpg"
   }
  },
  "4114": {
@@ -12539,7 +12888,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "402637",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 117889,
+   "backdrop": "https://image.tmdb.org/t/p/original/tP1pjJuBQOrEoYx3FtIl5mfhV5K.jpg"
   }
  },
  "4115": {
@@ -12684,7 +13042,16 @@
     "Dramma"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "397280",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 118017,
+   "backdrop": "https://image.tmdb.org/t/p/original/pOWRyG0gQnkcKwQmXBu8W2PHx6T.jpg"
   }
  },
  "4116": {
@@ -12809,7 +13176,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "391008",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 112169,
+   "backdrop": "https://image.tmdb.org/t/p/original/aRAm1DQhfxrxuWG2SNCCVEev7gi.jpg"
   }
  },
  "4117": {
@@ -12925,7 +13301,16 @@
     "Commedia"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "410466",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 134581,
+   "backdrop": "https://image.tmdb.org/t/p/original/wZ7GS3eVx0I3EcpN8KNmM5vlHgS.jpg"
   }
  },
  "4118": {
@@ -13577,18 +13962,16 @@
   "tmdb": {
    "tmdbId": 194774,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/qP7RkMd5WZPOOueY0Vv8g6oMv8j.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/a9Y9xwkrqE4vOK12qfZejZXgDjb.jpg",
-   "vote": 7.293,
-   "overview": "Accademia di Magia di Ortigia. Alto, sul punto di essere bocciato al corso di magia evocativa e di dover ripetere l'anno, si imbatte in un grimorio e traccia un cerchio magico, evocando il demone sigillato Vermeil e facendone il suo famiglio. Lei è un \"diavolo\" temuto fin dall'antichità e possiede un enorme potere di provocare disastri. Vermeil, in quanto famiglio, ha bisogno di energia magica quotidiana, che ottiene da Alto attraverso baci appassionati. Lilia, l'amica d'infanzia di Alto, è invidiosa della loro relazione, mentre anche gli studenti sono sorpresi dall'inedito famiglio. Inizia la fantasia della strada reale di un mago sull'orlo del fallimento e di una sorella diavolo malsana!",
-   "genres": [
-    "Animazione",
-    "Commedia",
-    "Sci-Fi & Fantasy"
-   ],
-   "year": 2022,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/a9Y9xwkrqE4vOK12qfZejZXgDjb.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "417658",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 194774,
+   "backdrop": "https://image.tmdb.org/t/p/original/a9Y9xwkrqE4vOK12qfZejZXgDjb.jpg"
   }
  },
  "4123": {
@@ -13928,7 +14311,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "416145",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 157345,
+   "backdrop": "https://image.tmdb.org/t/p/original/vIJNNMH07Q4enSSamFZxv1QX8B3.jpg"
   }
  },
  "4126": {
@@ -14053,7 +14445,16 @@
     "Commedia"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "418499",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 155241,
+   "backdrop": "https://image.tmdb.org/t/p/original/1v0d63laCR7iMSGBPREYHTE69IQ.jpg"
   }
  },
  "4127": {
@@ -14428,7 +14829,16 @@
     "Commedia"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "416684",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 154901,
+   "backdrop": "https://image.tmdb.org/t/p/original/npmWi3hufXRIXfHtviyaCxNfRP8.jpg"
   }
  },
  "4133": {
@@ -14548,19 +14958,18 @@
   "anilistId": 129196,
   "available": true,
   "tmdb": {
-   "tmdbId": 70590,
+   "tmdbId": 62745,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/iKNeAEH3cmXCeQRnE09yBk8NDAM.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/ard57H2UJfk9Ls50rib5lKHBiK.jpg",
-   "vote": 6.8,
-   "overview": "Dopo essere scesi su questo mondo, gli dei hanno creato delle gilde dove gli avventurieri possono mettere alla prova il loro coraggio. Queste gilde, conosciute come \"familia\", danno agli avventurieri la possibilità di esplorare, raccogliere, cacciare o semplicemente divertirsi.\n\nDungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka Gaiden: Sword Oratoria inizia ad Orario, la vivace città delle avventure. La principessa della spada, Ais Wallenstein, e il mago novizio, Lefiya Viridis, sono membri della Loki Familia, esperti nella caccia ai mostri. Con il resto del loro gruppo, si recano alla torre di Babele nella speranza di esplorare il dungeon sottostante. Sede di potenti mostri, il dungeon soddisferà il desiderio di Ais di padroneggiare le sue abilità con la spada, mentre porterà Lefiya più vicina al suo sogno di succedere a Riveria Ljos Alf, vice-capitano della Loki Familia, come il mago più potente del paese.",
-   "genres": [
-    "Animazione",
-    "Action & Adventure"
-   ],
-   "year": 2017,
-   "trailer": "https://www.youtube.com/watch?v=rsqjS51zh14"
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/xHzLhMzsAg3OcrfyZlYMmRTfCJC.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "289882",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 62745,
+   "backdrop": "https://image.tmdb.org/t/p/original/xHzLhMzsAg3OcrfyZlYMmRTfCJC.jpg"
   }
  },
  "4134": {
@@ -14976,7 +15385,16 @@
     "Dramma"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "418183",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 195924,
+   "backdrop": "https://image.tmdb.org/t/p/original/xgh3QCuhNXuJhjQE93rSLAZxMre.jpg"
   }
  },
  "4137": {
@@ -15108,7 +15526,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "418265",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 196040,
+   "backdrop": "https://image.tmdb.org/t/p/original/3tcC0twOnd6fs7jLG3kiaseR6Fw.jpg"
   }
  },
  "4138": {
@@ -15254,7 +15681,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "393301",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 114477,
+   "backdrop": "https://image.tmdb.org/t/p/original/6KQTkktt5Ku1skBlY81AodWBewL.jpg"
   }
  },
  "4139": {
@@ -15389,7 +15825,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "405214",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 127714,
+   "backdrop": "https://image.tmdb.org/t/p/original/piMRImsn3ZQerFmPdAoXgmOpc7R.jpg"
   }
  },
  "4140": {
@@ -15510,7 +15955,16 @@
     "Commedia"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "409723",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 133197,
+   "backdrop": "https://image.tmdb.org/t/p/original/Aih5qC3SlrCsCJsSpSSZp2GFDcU.jpg"
   }
  },
  "4141": {
@@ -15656,7 +16110,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "416588",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 157842,
+   "backdrop": "https://image.tmdb.org/t/p/original/TT1kfBoM5KGS42kXq8Tn4MXOtj.jpg"
   }
  },
  "4142": {
@@ -15787,7 +16250,16 @@
     "Commedia"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "414057",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 154494,
+   "backdrop": "https://image.tmdb.org/t/p/original/xIBS2ZIvQZbf6xBMzCi3ml2FSyp.jpg"
   }
  },
  "4143": {
@@ -16147,7 +16619,16 @@
     "Action & Adventure"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "416802",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 158131,
+   "backdrop": "https://image.tmdb.org/t/p/original/112P7OA36akZrbEAecMGGRBmYeC.jpg"
   }
  },
  "4146": {
@@ -16285,7 +16766,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "411821",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 135334,
+   "backdrop": "https://image.tmdb.org/t/p/original/9kwmwW7TnG7yjrlqbZgp8hGK9M7.jpg"
   }
  },
  "4147": {
@@ -16472,7 +16962,16 @@
     "Action & Adventure"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "407520",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 119495,
+   "backdrop": "https://image.tmdb.org/t/p/original/htD5SJpPOvkmAowU80KrWnN59WO.jpg"
   }
  },
  "4148": {
@@ -16552,7 +17051,16 @@
     "Action & Adventure"
    ],
    "year": 2013,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "267440",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 1429,
+   "backdrop": "https://image.tmdb.org/t/p/original/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg"
   }
  },
  "4149": {
@@ -17444,7 +17952,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "413515",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 153482,
+   "backdrop": "https://image.tmdb.org/t/p/original/tSMA78z6CVKdn4dleQUElFsks08.jpg"
   }
  },
  "4158": {
@@ -17574,7 +18091,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "410378",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 134667,
+   "backdrop": "https://image.tmdb.org/t/p/original/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg"
   }
  },
  "4159": {
@@ -17721,7 +18247,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "407998",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 130456,
+   "backdrop": "https://image.tmdb.org/t/p/original/buvtC33f53NogKdPIH7EeZlrn5w.jpg"
   }
  },
  "4160": {
@@ -17905,18 +18440,16 @@
   "tmdb": {
    "tmdbId": 61441,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/iV1EtFWsdS8a1fSiF5ashiCISPg.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/3t5i6QjBmi8VPqTtYfvkzWPnqzO.jpg",
-   "vote": 7.2,
-   "overview": "L'otaku Sakamichi Onoda si è appena iscritto al liceo e vorrebbe entrare nel club di anime. La sua speranza è dunque di poter fare amicizia con i membri del club di anime ma scopre che è stato sciolto. Al fine di riaprire il club cerca di trovare altre 4 persone con la voglia di metter su un club del genere. Fin da quando era un ragazzino, Onoda ha cavalcato la sua Mamachari, una bicicletta ingombrante utilizzata principalmente per brevi percorsi, per gioco, andare a fare la spesa o per scorrazzare ad Akihabara ogni settimana per comprare oggetti otaku. Shunsuke Imaizumi, un ciclista, durante i suoi allenamenti nota Onoda in sella alla sua bicicletta su una strada ripida. Un altro ciclista, la matricola Shokichi Naruko, specializzato in gare su strada, si reca ad Akihabara per comprare alcuni modelli di Gundam per i suoi fratelli minori e incontra Onoda. L'abilità in bicicletta di questo povero otaku balza subito agli occhi del navigato ciclista, catturandone l'attenzione.",
-   "genres": [
-    "Commedia",
-    "Animazione",
-    "Dramma"
-   ],
-   "year": 2013,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/3t5i6QjBmi8VPqTtYfvkzWPnqzO.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "272309",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 61441,
+   "backdrop": "https://image.tmdb.org/t/p/original/3t5i6QjBmi8VPqTtYfvkzWPnqzO.jpg"
   }
  },
  "4161": {
@@ -18018,7 +18551,16 @@
     "Animazione"
    ],
    "year": 2024,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "369026",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 93241,
+   "backdrop": "https://image.tmdb.org/t/p/original/9VF97vk4WPOAZ9s8nqK3PJYJgnN.jpg"
   }
  },
  "4162": {
@@ -18454,18 +18996,16 @@
   "tmdb": {
    "tmdbId": 46412,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/a1PI8JYTiGqzkw1WBsno9Mp4sI1.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/61wohujGWIWPRFxereT1o7uCArN.jpg",
-   "vote": 7.212,
-   "overview": "In un’epoca futura (ma con tecnologia medievale), caratterizzata da estenuanti ed infinite guerre di potere tra regni confinanti, in una sorta di mondo nel quale le persone hanno orecchie canine e lunghe code (la guerra è per gli animali), un uomo, dal volto parzialmente celato a causa di una maschera metallica impossibile a togliersi, si risveglia in uno sperduto villaggio di contadini senza ricordare più nulla circa la sua identità e passato. Qui, viene accudito da Eruru, una aspirante guaritrice rimasta orfana, Aruru, sorellina più piccola e schiva e dalla loro nonna. Benché nel villaggio inizialmente tutti lo guardino con un certo scetticismo, ben presto l'affetto della nuova famiglia, la sua indole al comando, il suo coraggio nell'aiutare gli abitanti nel momento del pericolo lo faranno ben volere da tutti. Ma rimane da capire chi o cosa esso sia in realtà..",
-   "genres": [
-    "Animazione",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "year": 2006,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/61wohujGWIWPRFxereT1o7uCArN.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "79880",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 46412,
+   "backdrop": "https://image.tmdb.org/t/p/original/61wohujGWIWPRFxereT1o7uCArN.jpg"
   }
  },
  "4167": {
@@ -18594,7 +19134,16 @@
     "Commedia"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "415240",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 129516,
+   "backdrop": "https://image.tmdb.org/t/p/original/zHcOjSiEOtV553eK2ldZJevUHvO.jpg"
   }
  },
  "4168": {
@@ -18716,7 +19265,16 @@
     "Dramma"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "411850",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 137194,
+   "backdrop": "https://image.tmdb.org/t/p/original/1r2FwN9jSpunRAaTWcBR381JNzy.jpg"
   }
  },
  "4169": {
@@ -18786,20 +19344,18 @@
   "anilistId": 126819,
   "available": true,
   "tmdb": {
-   "tmdbId": 114211,
+   "tmdbId": 57041,
    "type": "tv",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/s3WpYtOnj6CXwDXz8oSOALdvUvk.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/x6FUozVILpH6AVfGGTdq3z4NRXf.jpg",
-   "vote": 7.9,
-   "overview": null,
-   "genres": [
-    "Animazione",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "year": 2021,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/3gVl0IvJMbhOnAvH9V0Q1Y1HnXE.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "79895",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 57041,
+   "backdrop": "https://image.tmdb.org/t/p/original/3gVl0IvJMbhOnAvH9V0Q1Y1HnXE.jpg"
   }
  },
  "4170": {
@@ -18942,7 +19498,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "415677",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 156898,
+   "backdrop": "https://image.tmdb.org/t/p/original/3KoMq6ll73zwb3ZiY04DmgAozDl.jpg"
   }
  },
  "4171": {
@@ -19234,19 +19799,18 @@
   "anilistId": 40454,
   "available": true,
   "tmdb": {
-   "tmdbId": 70590,
+   "tmdbId": 62745,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/iKNeAEH3cmXCeQRnE09yBk8NDAM.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/ard57H2UJfk9Ls50rib5lKHBiK.jpg",
-   "vote": 6.8,
-   "overview": "Dopo essere scesi su questo mondo, gli dei hanno creato delle gilde dove gli avventurieri possono mettere alla prova il loro coraggio. Queste gilde, conosciute come \"familia\", danno agli avventurieri la possibilità di esplorare, raccogliere, cacciare o semplicemente divertirsi.\n\nDungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka Gaiden: Sword Oratoria inizia ad Orario, la vivace città delle avventure. La principessa della spada, Ais Wallenstein, e il mago novizio, Lefiya Viridis, sono membri della Loki Familia, esperti nella caccia ai mostri. Con il resto del loro gruppo, si recano alla torre di Babele nella speranza di esplorare il dungeon sottostante. Sede di potenti mostri, il dungeon soddisferà il desiderio di Ais di padroneggiare le sue abilità con la spada, mentre porterà Lefiya più vicina al suo sogno di succedere a Riveria Ljos Alf, vice-capitano della Loki Familia, come il mago più potente del paese.",
-   "genres": [
-    "Animazione",
-    "Action & Adventure"
-   ],
-   "year": 2017,
-   "trailer": "https://www.youtube.com/watch?v=rsqjS51zh14"
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/xHzLhMzsAg3OcrfyZlYMmRTfCJC.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "289882",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 62745,
+   "backdrop": "https://image.tmdb.org/t/p/original/xHzLhMzsAg3OcrfyZlYMmRTfCJC.jpg"
   }
  },
  "4173": {
@@ -19330,7 +19894,16 @@
     "Action & Adventure"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "387060",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 99772,
+   "backdrop": "https://image.tmdb.org/t/p/original/7Iorh0CtvK85oX96BdP2jXziir5.jpg"
   }
  },
  "4174": {
@@ -19465,7 +20038,16 @@
     "Crime"
    ],
    "year": 2002,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "73749",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 1095,
+   "backdrop": "https://image.tmdb.org/t/p/original/2rvFW70UeOMCTXGmYHij1bwHCiu.jpg"
   }
  },
  "4175": {
@@ -20271,7 +20853,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2013,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "272129",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 61440,
+   "backdrop": "https://image.tmdb.org/t/p/original/cw8B3TTL8LSmAu31Db9MzFNJ273.jpg"
   }
  },
  "4181": {
@@ -20686,7 +21277,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "406592",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 129195,
+   "backdrop": "https://image.tmdb.org/t/p/original/prz10dLj89r3pP7CBA1TKq73ZzW.jpg"
   }
  },
  "4186": {
@@ -21797,18 +22397,16 @@
   "tmdb": {
    "tmdbId": 39434,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/5O6LnQGqoEUitoqHcimBBvjxyEK.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/kyoFwkQH1l4QHfULW0CEdD2VPkE.jpg",
-   "vote": 8.178,
-   "overview": "Anni dopo la tragica morte della piccola Meiko \"Menma\" Honma, lo storico gruppo d'infanzia dei \"Super Peace Busters\" si è ormai completamente dissolto. La vita del recluso Jinta Yadomi viene sconvolta dall'improvvisa apparizione del fantasma di Menma, visibile solo a lui. Per esaudire un dimenticato desiderio della ragazza e permetterle di passare oltre, Jinta dovrà tentare di riunire i vecchi compagni ormai divisi.",
-   "genres": [
-    "Animazione",
-    "Dramma",
-    "Mistero"
-   ],
-   "year": 2011,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/kyoFwkQH1l4QHfULW0CEdD2VPkE.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "247958",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 39434,
+   "backdrop": "https://image.tmdb.org/t/p/original/kyoFwkQH1l4QHfULW0CEdD2VPkE.jpg"
   }
  },
  "4197": {
@@ -22179,7 +22777,16 @@
     "Mistero"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "420225",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 202160,
+   "backdrop": "https://image.tmdb.org/t/p/original/wOFDBVfmrSsDDdBnDxm1SAv1kVo.jpg"
   }
  },
  "4201": {
@@ -22317,7 +22924,16 @@
     "Dramma"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "412806",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 139287,
+   "backdrop": "https://image.tmdb.org/t/p/original/4MvUUdfM93CZP1ucanAZ2KQAecU.jpg"
   }
  },
  "4202": {
@@ -22446,7 +23062,16 @@
     "Commedia"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "414221",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 154743,
+   "backdrop": "https://image.tmdb.org/t/p/original/xT61K3zhGTix0O3H5BEcDLGDkk9.jpg"
   }
  },
  "4203": {
@@ -22589,7 +23214,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "419854",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 201363,
+   "backdrop": "https://image.tmdb.org/t/p/original/wYmKsoCc9dckmE305sZNlSq4ikX.jpg"
   }
  },
  "4204": {
@@ -22715,7 +23349,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "410147",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 133938,
+   "backdrop": "https://image.tmdb.org/t/p/original/50CUkSThRy6rW3OnxO18C7xM6pu.jpg"
   }
  },
  "4205": {
@@ -24311,19 +24954,16 @@
   "tmdb": {
    "tmdbId": 154524,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/eXdT1D7FvApXs1Us5gAWb2dHP5M.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/kIzT3YT94UadPzBNzN2UV4zf5Bm.jpg",
-   "vote": 6.8,
-   "overview": "La storia narra le bizzarre avventure di un gruppo di liceali che vivono a Tomobiki, località immaginaria nel distretto cittadino di Nerima, Tokyo, dove frequentano l'omonimo liceo. La vicenda in particolare ruota intorno ad Ataru Moroboshi, un ragazzo estremamente sfortunato e donnaiolo, e a Lamù, figlia del grande capo degli Oni giunto dallo spazio per invadere la Terra. Vestita unicamente dal suo bikini tigrato, Lamù si innamora di Ataru dopo aver frainteso una sua frase per una proposta di matrimonio.",
-   "genres": [
-    "Animazione",
-    "Commedia",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "year": 2022,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/kIzT3YT94UadPzBNzN2UV4zf5Bm.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "414096",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 154524,
+   "backdrop": "https://image.tmdb.org/t/p/original/kIzT3YT94UadPzBNzN2UV4zf5Bm.jpg"
   }
  },
  "4213": {
@@ -24448,7 +25088,16 @@
     "Commedia"
    ],
    "year": 2018,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "339278",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 76139,
+   "backdrop": "https://image.tmdb.org/t/p/original/6uRgtLkSY25hx41m1TzC7BMCSmh.jpg"
   }
  },
  "4214": {
@@ -24522,18 +25171,16 @@
   "tmdb": {
    "tmdbId": 199966,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/99nYJWinv53mLZAFPplAg34fIZC.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/oT3WRNCnJ8dC2j0UmVU80lXRPik.jpg",
-   "vote": 7.286,
-   "overview": "Nell'antica regione di Hisui, un'epoca in cui gli esseri umani guardano ai Pokémon con timore e sospetto, il giovane Alec torna con la memoria al suo passato. Durante un'escursione con il padre falegname, il piccolo Alec si smarrisce nei boschi innevati e fa un incontro inaspettato con uno Zorua di Hisui. L'evento cambierà per sempre la sua percezione nei confronti di queste creature.",
-   "genres": [
-    "Animazione",
-    "Famiglia",
-    "Action & Adventure"
-   ],
-   "year": 2022,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/oT3WRNCnJ8dC2j0UmVU80lXRPik.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "419457",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 199966,
+   "backdrop": "https://image.tmdb.org/t/p/original/oT3WRNCnJ8dC2j0UmVU80lXRPik.jpg"
   }
  },
  "4215": {
@@ -24644,17 +25291,16 @@
   "tmdb": {
    "tmdbId": 158293,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/xuqsm5RM9cJYloufbqxvPR4P3NX.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/9DidWNT1fkqeKu2SpSjgo1iUZUg.jpg",
-   "vote": 6.034,
-   "overview": "Ittoki Sakuraba è un ragazzo all'apparenza estremamente ordinario ma che un giorno scoprire di essere il 19° erede dei ninja Iga, rimanendo, a suo malagrado, presto invischiato nella guerra tra i ninja Iga e i Kōga.",
-   "genres": [
-    "Animazione",
-    "Action & Adventure"
-   ],
-   "year": 2022,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/9DidWNT1fkqeKu2SpSjgo1iUZUg.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "416902",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 158293,
+   "backdrop": "https://image.tmdb.org/t/p/original/9DidWNT1fkqeKu2SpSjgo1iUZUg.jpg"
   }
  },
  "4216": {
@@ -24891,7 +25537,16 @@
     "Commedia"
    ],
    "year": 2013,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "264523",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 53918,
+   "backdrop": "https://image.tmdb.org/t/p/original/kvW2bbdcy890C7iqMHDF8INZL86.jpg"
   }
  },
  "4218": {
@@ -25081,18 +25736,16 @@
   "tmdb": {
    "tmdbId": 195966,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/vG14o43Bb4zrhDeURQIyht5JALO.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/2p4WlvOrdKjno5YRZ6IDQ7xixNy.jpg",
-   "vote": 6.2,
-   "overview": null,
-   "genres": [
-    "Animazione",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "year": 2022,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/2p4WlvOrdKjno5YRZ6IDQ7xixNy.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "418203",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 195966,
+   "backdrop": "https://image.tmdb.org/t/p/original/2p4WlvOrdKjno5YRZ6IDQ7xixNy.jpg"
   }
  },
  "4220": {
@@ -25300,17 +25953,16 @@
   "tmdb": {
    "tmdbId": 156510,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/XZLV3LnpcMIO41dkAPF8AbutWe.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/fXSESaKpHadFjisHuyurnLOxh4n.jpg",
-   "vote": 7.043,
-   "overview": "Eliana è una giovane ragazza di nobili origini alla quale piace leggere e trascorrere le giornate immersa nella lettura. È fidanzata con il principe ereditario, Christopher, e un giorno viene a conoscenza del fatto che in passato il principe nutriva dei sentimenti per una ragazza. Eliana non riesce a fare a meno di pensare alla ragazza e inizia a prepararsi per quando il fidanzamento verrà rotto!",
-   "genres": [
-    "Animazione",
-    "Dramma"
-   ],
-   "year": 2022,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/fXSESaKpHadFjisHuyurnLOxh4n.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "415310",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 156510,
+   "backdrop": "https://image.tmdb.org/t/p/original/fXSESaKpHadFjisHuyurnLOxh4n.jpg"
   }
  },
  "4222": {
@@ -25530,7 +26182,16 @@
     "Commedia"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "420549",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 202770,
+   "backdrop": "https://image.tmdb.org/t/p/original/n4Z9I4caIhTPd6MVvNVxfADvJPR.jpg"
   }
  },
  "4224": {
@@ -25752,21 +26413,18 @@
   "anilistId": 126659,
   "available": true,
   "tmdb": {
-   "tmdbId": 768744,
-   "type": "movie",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/6P3WlVBSVCzpPNQcl8sGGRYEzwE.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/g3pIN5kRvmtcdtzjsJomZ1sw2QO.jpg",
-   "vote": 7.585,
-   "overview": "Un misterioso gruppo chiamato Humarize crede fermamente nella teoria della Quirk Singularity Doomsday, secondo la quale quando i quirk si mescolano ulteriormente con le generazioni future, questo potere porterà alla fine dell'umanità. Per salvare tutti, i Pro-Eroi di tutto il mondo chiedono agli eroi in formazione della UA Academy di aiutarli e di formare una squadra di eroi selezionati a livello mondiale.",
-   "genres": [
-    "Animazione",
-    "Azione",
-    "Avventura",
-    "Fantascienza"
-   ],
-   "year": 2021,
-   "trailer": "https://www.youtube.com/watch?v=T4sLZ0OZMyk"
+   "tmdbId": 65930,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/3ILMlmC30QUnYkY3XEBOyJ82Dqu.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "305074",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 65930,
+   "backdrop": "https://image.tmdb.org/t/p/original/3ILMlmC30QUnYkY3XEBOyJ82Dqu.jpg"
   }
  },
  "4227": {
@@ -25836,22 +26494,18 @@
   "anilistId": 141902,
   "available": true,
   "tmdb": {
-   "tmdbId": 900667,
-   "type": "movie",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/5gwCD72Xp1GFfRT7ZClNVmwy3ap.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/wghKvEjM7UzQzQcKnGbDjOyQO13.jpg",
-   "vote": 7.203,
-   "overview": "Uta: la cantante più amata al mondo. La sua voce, con cui canta nascondendo la sua vera identità, è stata descritta come \"ultraterrena\". Apparirà in pubblico per la prima volta in un concerto dal vivo. I fan di Uta, insieme a pirati eccitati, alla Marina che osserva da vicino e alla Ciurma di Cappello di Paglia che è semplicemente venuta per godersi la sua performance, si riuniscono per ascoltare la voce che il mondo intero stava aspettando. La storia inizia con il fatto scioccante che lei è la \"figlia di Shanks\". Uta sale sul palco, con il solito desiderio di \"Rendere felice il mondo con la mia musica\". C'è Gordon, un personaggio misterioso che conosce il passato di Uta e intravede l'ombra di Shanks. Su Elegia, l'isola della musica, Luffy e Uta si riuniscono per la prima volta dall'ultima volta che si sono incontrati 12 anni fa nel Villaggio di Foosha.",
-   "genres": [
-    "Animazione",
-    "Avventura",
-    "Azione",
-    "Fantasy",
-    "Musica"
-   ],
-   "year": 2022,
-   "trailer": "https://www.youtube.com/watch?v=JDPVNDLAQ8A"
+   "tmdbId": 37854,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/v38qp4bySLTXYu3MF8r5GD51FN3.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "81797",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 37854,
+   "backdrop": "https://image.tmdb.org/t/p/original/v38qp4bySLTXYu3MF8r5GD51FN3.jpg"
   }
  },
  "4228": {
@@ -26381,7 +27035,16 @@
     "Dramma"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "421069",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 203737,
+   "backdrop": "https://image.tmdb.org/t/p/original/s76eYQi6hcAcOVYpVd9hofdyt11.jpg"
   }
  },
  "4233": {
@@ -26519,7 +27182,16 @@
     "Action & Adventure"
    ],
    "year": 1995,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "82699",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 22831,
+   "backdrop": "https://image.tmdb.org/t/p/original/uwgtqwQ1gJkniMPHEK3ib4zXS63.jpg"
   }
  },
  "4235": {
@@ -26632,7 +27304,16 @@
     "Crime"
    ],
    "year": 2022,
-   "trailer": "https://www.youtube.com/watch?v=LxpC_NClTco"
+   "trailer": "https://www.youtube.com/watch?v=LxpC_NClTco",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "384541",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 105248,
+   "backdrop": "https://image.tmdb.org/t/p/original/bknKZO7DWVYKeByuJMnGI46PFZg.jpg"
   }
  },
  "4236": {
@@ -26764,7 +27445,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "421092",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 203780,
+   "backdrop": "https://image.tmdb.org/t/p/original/nxAgYhmytuUdAnAkpXsOea8dkse.jpg"
   }
  },
  "4237": {
@@ -26954,7 +27644,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2008,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "82803",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 36587,
+   "backdrop": "https://image.tmdb.org/t/p/original/ojEA4oOaGm659au0gIoTrlZk7fj.jpg"
   }
  },
  "4238": {
@@ -27288,7 +27987,16 @@
     "Dramma"
    ],
    "year": 2006,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "80050",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 34760,
+   "backdrop": "https://image.tmdb.org/t/p/original/8sneuWGzzWgY39YA4dipmCnDXju.jpg"
   }
  },
  "4241": {
@@ -27481,19 +28189,16 @@
   "tmdb": {
    "tmdbId": 194831,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/gauTV02Ek752FrbSlFKjlpWSiCr.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/cBCb40cX8539PVKFXZ7N6aJlHsu.jpg",
-   "vote": 6.3,
-   "overview": "Kikuru Madan è un giovane cacciatore di mostri dalle eccellenti prestazioni che un giorno decide di lasciare il suo lavoro per paura di sprecare la sua stessa giovinezza, avendo saputo che uno dei suoi amici si è sposato. Enome, la receptionist della Gilda, chiede a Kikuru di accompagnare Hitamu Kyan per proteggerla e insegnarle a lavorare. Il ragazzo accetta, ignaro della goffaggine di Hitamu.",
-   "genres": [
-    "Animazione",
-    "Commedia",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "year": 2022,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/cBCb40cX8539PVKFXZ7N6aJlHsu.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "417674",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 194831,
+   "backdrop": "https://image.tmdb.org/t/p/original/cBCb40cX8539PVKFXZ7N6aJlHsu.jpg"
   }
  },
  "4243": {
@@ -28237,7 +28942,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "415280",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 156450,
+   "backdrop": "https://image.tmdb.org/t/p/original/7UM7DjoQSR6HxfDUb1SVZIuIOx6.jpg"
   }
  },
  "4247": {
@@ -28546,7 +29260,16 @@
     "Commedia"
    ],
    "year": 2008,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "83315",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 37100,
+   "backdrop": "https://image.tmdb.org/t/p/original/arXxo0e7GvnIva22ZPE4eev0XAG.jpg"
   }
  },
  "4250": {
@@ -29909,7 +30632,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "418279",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 128237,
+   "backdrop": "https://image.tmdb.org/t/p/original/87WbN1Ia1L4p75gkOuwbOlU5MsB.jpg"
   }
  },
  "4263": {
@@ -30373,18 +31105,16 @@
   "tmdb": {
    "tmdbId": 60863,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/2SYVA8CA0E65DRFXEg34QpUYUu3.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/zr1MDQCPVB5uJEHxiO6Tukn4OjH.jpg",
-   "vote": 8.6,
-   "overview": "Dopo aver assistito a una partita di pallavolo, il giovane Shouyou Hinata si pone come personale obiettivo di diventare \"Il piccolo Gigante\" di quello sport. Entrato nel club di pallavolo della sua scuola media, affronta insieme alla squadra il torneo interscolastico ma lui e i suoi compagni devono inchinarsi di fronte a una forte squadra guidata da un formidabile giocatore di nome Tobio Kageyama. Desideroso di arrivare ai vertici e di prendersi la rivincita su Kageyama, Shouyou continua a praticare la pallavolo anche alla sua entrata alle superiori, dove però trova nel club scolastico proprio il suo rivale Kageyama.",
-   "genres": [
-    "Animazione",
-    "Commedia",
-    "Dramma"
-   ],
-   "year": 2014,
-   "trailer": "https://www.youtube.com/watch?v=6sTSYQ-7xIo"
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/zr1MDQCPVB5uJEHxiO6Tukn4OjH.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "278157",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 60863,
+   "backdrop": "https://image.tmdb.org/t/p/original/zr1MDQCPVB5uJEHxiO6Tukn4OjH.jpg"
   }
  },
  "4267": {
@@ -30870,7 +31600,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2024,
-   "trailer": "https://www.youtube.com/watch?v=ZiCq0Osa0D0"
+   "trailer": "https://www.youtube.com/watch?v=ZiCq0Osa0D0",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "389597",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 127532,
+   "backdrop": "https://image.tmdb.org/t/p/original/xMNH87maNLt9n2bMDYeI6db5VFm.jpg"
   }
  },
  "4273": {
@@ -31005,7 +31744,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": "https://www.youtube.com/watch?v=iUy2vgVVWW0"
+   "trailer": "https://www.youtube.com/watch?v=iUy2vgVVWW0",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "422039",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 205366,
+   "backdrop": "https://image.tmdb.org/t/p/original/b5GmAO53qLj5OHFkJaSkFrR12Ef.jpg"
   }
  },
  "4274": {
@@ -31123,19 +31871,18 @@
   "anilistId": 140187,
   "available": true,
   "tmdb": {
-   "tmdbId": 205493,
+   "tmdbId": 67249,
    "type": "tv",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/etVlxcNUsJLE4qhJON3VwZSzwFW.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/x3kTIGpx66VUTlUsPASyfjAlp98.jpg",
-   "vote": 7.5,
-   "overview": null,
-   "genres": [
-    "Animazione",
-    "Commedia"
-   ],
-   "year": 2022,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/jL12R06O32PEGRxX3ihvbdOxtif.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "254899",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 67249,
+   "backdrop": "https://image.tmdb.org/t/p/original/jL12R06O32PEGRxX3ihvbdOxtif.jpg"
   }
  },
  "4275": {
@@ -32111,7 +32858,16 @@
     "Animazione"
    ],
    "year": 2023,
-   "trailer": "https://www.youtube.com/watch?v=5wosH3NFPkg"
+   "trailer": "https://www.youtube.com/watch?v=5wosH3NFPkg",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "421855",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 205050,
+   "backdrop": "https://image.tmdb.org/t/p/original/xcgdODcDuzngTXRtV7AtnAFpWzu.jpg"
   }
  },
  "4281": {
@@ -32173,21 +32929,18 @@
   "anilistId": 101102,
   "available": true,
   "tmdb": {
-   "tmdbId": 431808,
-   "type": "movie",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/v5waYdxdV6oMBdXufNtSk1hidWZ.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/vbzV4SdWURDHvl8o0ZfrxvaTzc7.jpg",
-   "vote": 6.5,
-   "overview": "Nagisa torna nella sua vecchia scuola dopo diversi anni dal diploma e vi ritrova Karma. I due ricordano insieme l'anno passato insieme a Korosensei.  Una compilation della serie TV Ansatsu Kyoushitsu, con scene di epilogo solo anime non originariamente nel manga.",
-   "genres": [
-    "Azione",
-    "Animazione",
-    "Commedia",
-    "Dramma"
-   ],
-   "year": 2016,
-   "trailer": ""
+   "tmdbId": 62110,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/62pIwEsYX2dtlyMJjDSM6zpDTU2.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "283947",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 62110,
+   "backdrop": "https://image.tmdb.org/t/p/original/62pIwEsYX2dtlyMJjDSM6zpDTU2.jpg"
   }
  },
  "4282": {
@@ -32312,7 +33065,16 @@
     "Commedia"
    ],
    "year": 2022,
-   "trailer": "https://www.youtube.com/watch?v=g8DC9os4Ey4"
+   "trailer": "https://www.youtube.com/watch?v=g8DC9os4Ey4",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "413522",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 119100,
+   "backdrop": "https://image.tmdb.org/t/p/original/riRJGnbb18zVBEXpov8GJKnBczj.jpg"
   }
  },
  "4283": {
@@ -32569,7 +33331,16 @@
     "Action & Adventure"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "418364",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 196400,
+   "backdrop": "https://image.tmdb.org/t/p/original/8A5sNxppHn68k1FtEiEIBTu73yv.jpg"
   }
  },
  "4285": {
@@ -32688,19 +33459,16 @@
   "tmdb": {
    "tmdbId": 99080,
    "type": "tv",
-   "match": false,
-   "source": "title",
-   "poster": "https://image.tmdb.org/t/p/original/k6fagonjajYZ9fLjSmlQnafHtUJ.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/cvHprU1PKJ4TMl8OHpPvS6jFLQI.jpg",
-   "vote": 7.9,
-   "overview": "Peter Grill è conosciuto tra la sua gente come il guerriero più forte del mondo. Ha una fidanzata con cui cerca di legare sempre di più, insomma, va tutto bene per lui ma... molte donne desiderano mettere alla luce figli fortissimi e quindi hanno bisogno di lui. Immaginate in che modo...",
-   "genres": [
-    "Animazione",
-    "Commedia",
-    "Sci-Fi & Fantasy"
-   ],
-   "year": 2020,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/cvHprU1PKJ4TMl8OHpPvS6jFLQI.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "379923",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 99080,
+   "backdrop": "https://image.tmdb.org/t/p/original/cvHprU1PKJ4TMl8OHpPvS6jFLQI.jpg"
   }
  },
  "4287": {
@@ -33101,7 +33869,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2017,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "329992",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 72505,
+   "backdrop": "https://image.tmdb.org/t/p/original/4TI2ZiYBfPi6c7oi4y49R19SbEj.jpg"
   }
  },
  "4290": {
@@ -33226,7 +34003,16 @@
     "Commedia"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "401950",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 121702,
+   "backdrop": "https://image.tmdb.org/t/p/original/bzG9AongeMWW75U2Gn0rjoSymki.jpg"
   }
  },
  "4291": {
@@ -33416,7 +34202,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2019,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "351487",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 90855,
+   "backdrop": "https://image.tmdb.org/t/p/original/lA3MKdT3QOrYGe5dg7Uzuceu8zZ.jpg"
   }
  },
  "4293": {
@@ -33543,6 +34338,12 @@
    ],
    "year": 2021,
    "trailer": ""
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "400398",
+   "checkedAt": 1797111260,
+   "status": "not_found"
   }
  },
  "4294": {
@@ -33672,7 +34473,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "414845",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 155942,
+   "backdrop": "https://image.tmdb.org/t/p/original/6c1tMSLoWmy0rPic1j0cihExfmP.jpg"
   }
  },
  "4295": {
@@ -33997,7 +34807,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "412957",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 194718,
+   "backdrop": "https://image.tmdb.org/t/p/original/uxOlf8zRKQ6TnEN1QxiORcJKcDf.jpg"
   }
  },
  "4297": {
@@ -34124,7 +34943,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": "https://www.youtube.com/watch?v=oEHanU-ZKnA"
+   "trailer": "https://www.youtube.com/watch?v=oEHanU-ZKnA",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "404525",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 194665,
+   "backdrop": "https://image.tmdb.org/t/p/original/1zIKzZRIwXJuBUKVIqPirZpwQjB.jpg"
   }
  },
  "4298": {
@@ -34254,7 +35082,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "419502",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 200777,
+   "backdrop": "https://image.tmdb.org/t/p/original/oL459mgvcnc3jL90K7zkfvXQu0.jpg"
   }
  },
  "4299": {
@@ -34396,7 +35233,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "422564",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 206324,
+   "backdrop": "https://image.tmdb.org/t/p/original/6Z8uMC4Bj30dbYKc3LkQbpXx4eA.jpg"
   }
  },
  "4300": {
@@ -34543,7 +35389,16 @@
     "Dramma"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "417570",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 128824,
+   "backdrop": "https://image.tmdb.org/t/p/original/tBfiCVZHqbWTy7pPhjmhazEtxy9.jpg"
   }
  },
  "4301": {
@@ -34659,7 +35514,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "414908",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 156013,
+   "backdrop": "https://image.tmdb.org/t/p/original/6e3Hi3CXWRUK81iqkorlAAHLOtg.jpg"
   }
  },
  "4302": {
@@ -34794,7 +35658,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "415378",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 156563,
+   "backdrop": "https://image.tmdb.org/t/p/original/bIDluxG4VMc8oqe3tSHcTBjSHIn.jpg"
   }
  },
  "4303": {
@@ -34928,7 +35801,16 @@
     "Commedia"
    ],
    "year": 2023,
-   "trailer": "https://www.youtube.com/watch?v=X3_8bmUtA_U"
+   "trailer": "https://www.youtube.com/watch?v=X3_8bmUtA_U",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "421994",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 205308,
+   "backdrop": "https://image.tmdb.org/t/p/original/9pzMn0ZpzpZVgaTEwMnklp6MnOP.jpg"
   }
  },
  "4304": {
@@ -35047,18 +35929,16 @@
   "tmdb": {
    "tmdbId": 154098,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/cXCPM1CfZ7q5yTpALRtFM7Hty9X.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/sFjuR5cbEJ0YU0VP5uYg9fWB5dG.jpg",
-   "vote": 7.1,
-   "overview": "“Sortilegio d’Amore” è un celebre gioco otome, una visual novel pensata idealmente per il pubblico femminile, ma Kobayashi, sua grande fan, ama più di ogni altro personaggio l’antagonista Lieselotte. Cercando di convincere l’amico Endo a giocarlo gli propone di fare una sorta di telecronaca degli eventi del gioco, ma non può immaginare che un personaggio del gioco riuscirà a sentirli!",
-   "genres": [
-    "Animazione",
-    "Commedia",
-    "Sci-Fi & Fantasy"
-   ],
-   "year": 2023,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/sFjuR5cbEJ0YU0VP5uYg9fWB5dG.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "422405",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 154098,
+   "backdrop": "https://image.tmdb.org/t/p/original/sFjuR5cbEJ0YU0VP5uYg9fWB5dG.jpg"
   }
  },
  "4305": {
@@ -35188,7 +36068,16 @@
     "Dramma"
    ],
    "year": 2021,
-   "trailer": "https://www.youtube.com/watch?v=9TV_6LyEGIw"
+   "trailer": "https://www.youtube.com/watch?v=9TV_6LyEGIw",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "385278",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 105556,
+   "backdrop": "https://image.tmdb.org/t/p/original/8dNNxQMx4hOLwihNoAyDkreboiP.jpg"
   }
  },
  "4306": {
@@ -35544,7 +36433,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "418218",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 195990,
+   "backdrop": "https://image.tmdb.org/t/p/original/gPKfi8LWohOPMjvjEpYbVldMGAN.jpg"
   }
  },
  "4309": {
@@ -35727,7 +36625,16 @@
     "Action & Adventure"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "412843",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 139161,
+   "backdrop": "https://image.tmdb.org/t/p/original/j7kiiordLiUIRDmCavDyIKrta59.jpg"
   }
  },
  "4311": {
@@ -36027,7 +36934,16 @@
     "Commedia"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "419448",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 199928,
+   "backdrop": "https://image.tmdb.org/t/p/original/aZYB0Yky2fXAfksxkSG2pEgsjeQ.jpg"
   }
  },
  "4313": {
@@ -36170,7 +37086,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "423094",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 207493,
+   "backdrop": "https://image.tmdb.org/t/p/original/k3V9eGCWmiOTKSQTBjG48pJhDHd.jpg"
   }
  },
  "4314": {
@@ -36448,7 +37373,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2016,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "305075",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 65931,
+   "backdrop": "https://image.tmdb.org/t/p/original/79lc4Rocfnn9RIv1YlHC0jeBsqf.jpg"
   }
  },
  "4317": {
@@ -36772,7 +37706,16 @@
     "Dramma"
    ],
    "year": 2019,
-   "trailer": "https://www.youtube.com/watch?v=8L6JHf7WUOo"
+   "trailer": "https://www.youtube.com/watch?v=8L6JHf7WUOo",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "353712",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 83095,
+   "backdrop": "https://image.tmdb.org/t/p/original/de6iC707SwuMsE3y2fo5OHCOsvj.jpg"
   }
  },
  "4319": {
@@ -36908,7 +37851,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "421893",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 205111,
+   "backdrop": "https://image.tmdb.org/t/p/original/drvc6qe6bTeVDbeB7ndBzbcOMfv.jpg"
   }
  },
  "4320": {
@@ -37046,7 +37998,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "422675",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 206748,
+   "backdrop": "https://image.tmdb.org/t/p/original/6rVO9Vkxw1IVudmrcqxfsBLwkAE.jpg"
   }
  },
  "4321": {
@@ -37374,7 +38335,16 @@
     "Animazione"
    ],
    "year": 2022,
-   "trailer": "https://www.youtube.com/watch?v=-rFci3eGc6Y"
+   "trailer": "https://www.youtube.com/watch?v=-rFci3eGc6Y",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "418001",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 195530,
+   "backdrop": "https://image.tmdb.org/t/p/original/gm2IfEvI6wphjmLbAwV32LopadU.jpg"
   }
  },
  "4324": {
@@ -37581,7 +38551,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2010,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "140751",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 36243,
+   "backdrop": "https://image.tmdb.org/t/p/original/xF2v9Piv8HidnAH6uXwehz0efvp.jpg"
   }
  },
  "4326": {
@@ -37649,7 +38628,16 @@
     "Dramma"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "420867",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 203340,
+   "backdrop": "https://image.tmdb.org/t/p/original/jmJTiXzUcfCRCNw3cX6XOZtehgF.jpg"
   }
  },
  "4327": {
@@ -37788,7 +38776,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "423653",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 208493,
+   "backdrop": "https://image.tmdb.org/t/p/original/xi5O2Cxmss0pY7QgTBzUvSu9Ugk.jpg"
   }
  },
  "4329": {
@@ -37909,7 +38906,16 @@
     "Commedia"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "419278",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 198152,
+   "backdrop": "https://image.tmdb.org/t/p/original/15r7AEj3rxEAjGbdPv7zafeX7Ub.jpg"
   }
  },
  "4330": {
@@ -38047,7 +39053,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2021,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "402636",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 117706,
+   "backdrop": "https://image.tmdb.org/t/p/original/szgcMnJSa7HgM0UufecKsPC1Fbg.jpg"
   }
  },
  "4331": {
@@ -38357,7 +39372,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "402644",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 117024,
+   "backdrop": "https://image.tmdb.org/t/p/original/nyDD170GAVprVlquYYln0mGD83v.jpg"
   }
  },
  "4333": {
@@ -38412,18 +39436,18 @@
   "anilistId": 146140,
   "available": true,
   "tmdb": {
-   "tmdbId": 219261,
+   "tmdbId": 69236,
    "type": "tv",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/paXxlRHIqa7ctXwOhMkP4KcGX6J.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/a0GHHfZIxbmqpzoqgMC2ow1lHja.jpg",
-   "vote": 4.9,
-   "overview": null,
-   "genres": [
-    "Animazione"
-   ],
-   "year": 2022,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/tuUr8vsN3eoSXj9Ed12Bsc8HVT7.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "320002",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 69236,
+   "backdrop": "https://image.tmdb.org/t/p/original/tuUr8vsN3eoSXj9Ed12Bsc8HVT7.jpg"
   }
  },
  "4334": {
@@ -38552,7 +39576,16 @@
     "Commedia"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "423787",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 208730,
+   "backdrop": "https://image.tmdb.org/t/p/original/vy4ogEDRNuwIzMa9Sz0JihnKlqV.jpg"
   }
  },
  "4335": {
@@ -38842,7 +39875,16 @@
     "Crime"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "421676",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 204716,
+   "backdrop": "https://image.tmdb.org/t/p/original/nj9QiFpCdR8nxWFTBRaMMtVpvm2.jpg"
   }
  },
  "4338": {
@@ -38961,18 +40003,16 @@
   "tmdb": {
    "tmdbId": 196285,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/q5FIdhZVXAES26E2lMYUk0dfQRx.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/6XJ0XJbL14YkThOe1iU5TJKU5l3.jpg",
-   "vote": 7.724,
-   "overview": "Machio Hiraku muore dopo aver trascorso la vita in un letto d'ospedale, ma il dio che governa l'universo gli offre una seconda occasione per scusarsi dell'esistenza crudele che ha vissuto fino a quel momento. Così Hiraku decide che vorrebbe sperimentare una vita contadina e si risveglia ringiovanito in un altro mondo col potere di evocare qualsiasi attrezzo agricolo e usarlo senza mai stancarsi.",
-   "genres": [
-    "Animazione",
-    "Commedia",
-    "Sci-Fi & Fantasy"
-   ],
-   "year": 2023,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/6XJ0XJbL14YkThOe1iU5TJKU5l3.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "418367",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 196285,
+   "backdrop": "https://image.tmdb.org/t/p/original/6XJ0XJbL14YkThOe1iU5TJKU5l3.jpg"
   }
  },
  "4339": {
@@ -39163,7 +40203,16 @@
     "Action & Adventure"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "423030",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 209077,
+   "backdrop": "https://image.tmdb.org/t/p/original/8uoNGqXeJCBoG2gLOsKW3qUDuaI.jpg"
   }
  },
  "4340": {
@@ -39826,7 +40875,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2012,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "262954",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 45790,
+   "backdrop": "https://image.tmdb.org/t/p/original/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg"
   }
  },
  "4345": {
@@ -39952,7 +41010,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2012,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "262954",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 45790,
+   "backdrop": "https://image.tmdb.org/t/p/original/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg"
   }
  },
  "4346": {
@@ -40215,7 +41282,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "413542",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 153697,
+   "backdrop": "https://image.tmdb.org/t/p/original/eN6t5HUzcziDV1HxMhasrRi6ZY0.jpg"
   }
  },
  "4348": {
@@ -40572,7 +41648,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2017,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "316842",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 73833,
+   "backdrop": "https://image.tmdb.org/t/p/original/KI2sFvqJHzc95WM7dcX9kM8tY1.jpg"
   }
  },
  "4352": {
@@ -40701,7 +41786,16 @@
     "Commedia"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "423154",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 209217,
+   "backdrop": "https://image.tmdb.org/t/p/original/xi5aMibFBXBFdo1PYJcFylPhWFd.jpg"
   }
  },
  "4353": {
@@ -41012,7 +42106,16 @@
     "Animazione"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "423731",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 112696,
+   "backdrop": "https://image.tmdb.org/t/p/original/iX1zZ3kqnQZ6dDFHasnqmkJVeYQ.jpg"
   }
  },
  "4357": {
@@ -41320,7 +42423,16 @@
     "Commedia"
    ],
    "year": 2020,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "385077",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 100049,
+   "backdrop": "https://image.tmdb.org/t/p/original/rnf2BDKeF1sxPEPhAcdvL0auuxr.jpg"
   }
  },
  "4362": {
@@ -41603,7 +42715,16 @@
     "Mistero"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "402607",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 156688,
+   "backdrop": "https://image.tmdb.org/t/p/original/xMXey1bzzycMCDjflCMvpeMlC4o.jpg"
   }
  },
  "4364": {
@@ -42046,21 +43167,18 @@
   "anilistId": 130558,
   "available": true,
   "tmdb": {
-   "tmdbId": 808604,
-   "type": "movie",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/t5AlOjywdZvokwqq0wJ9AsyF2RI.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/fVQYZ9dBwNboIhOvimp4HFyNxzN.jpg",
-   "vote": 7.344,
-   "overview": null,
-   "genres": [
-    "Animazione",
-    "Commedia",
-    "Fantascienza",
-    "Fantasy"
-   ],
-   "year": 2021,
-   "trailer": ""
+   "tmdbId": 53787,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/9ZfSM7eZVLbjYdZB31tlUi2egR8.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "79839",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 53787,
+   "backdrop": "https://image.tmdb.org/t/p/original/9ZfSM7eZVLbjYdZB31tlUi2egR8.jpg"
   }
  },
  "4368": {
@@ -42187,17 +43305,16 @@
   "tmdb": {
    "tmdbId": 91764,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/eBJWsby7xOLIKRpVaw28zPsb2LG.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/cFrLAsCYifsl2XuJcyvBXAybrOR.jpg",
-   "vote": 6.9,
-   "overview": "Orphen, uno stregone che un tempo era stato il migliore studente della celebre Torre di Fang, ora fa l'usuraio e passa le giornate a rincorrere i suoi clienti senza speranza; almeno fino quando un suo cliente gli svela un piano per fare soldi: la frode matrimoniale. Coinvolto contro il suo volere nel piano, Orphen si imbatte in un mostro che cercava da tanto tempo, dal giorno in cui ha lasciato la Torre di Fang. Hanno così fine i giorni pacifici di Orphen, che farà di tutto per proteggere il mostro da coloro che vogliono ucciderlo.",
-   "genres": [
-    "Animazione",
-    "Action & Adventure"
-   ],
-   "year": 2020,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/cFrLAsCYifsl2XuJcyvBXAybrOR.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "372939",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 91764,
+   "backdrop": "https://image.tmdb.org/t/p/original/cFrLAsCYifsl2XuJcyvBXAybrOR.jpg"
   }
  },
  "4369": {
@@ -42331,7 +43448,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2020,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "380477",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 102086,
+   "backdrop": "https://image.tmdb.org/t/p/original/jbLMslpwVWaGYgBcE4Cu51L7HPB.jpg"
   }
  },
  "4370": {
@@ -42464,7 +43590,16 @@
     "Commedia"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "420084",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 201889,
+   "backdrop": "https://image.tmdb.org/t/p/original/amEDdlhTQXpdMwRka9kPNs9wriz.jpg"
   }
  },
  "4371": {
@@ -42590,7 +43725,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": "https://www.youtube.com/watch?v=8pMQ_DbJe08"
+   "trailer": "https://www.youtube.com/watch?v=8pMQ_DbJe08",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "416998",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 158373,
+   "backdrop": "https://image.tmdb.org/t/p/original/bGRKHQsmLUz2hQB8W3nYnCIc9Y0.jpg"
   }
  },
  "4372": {
@@ -42945,19 +44089,18 @@
   "anilistId": 155211,
   "available": true,
   "tmdb": {
-   "tmdbId": 70590,
+   "tmdbId": 62745,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/iKNeAEH3cmXCeQRnE09yBk8NDAM.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/ard57H2UJfk9Ls50rib5lKHBiK.jpg",
-   "vote": 6.8,
-   "overview": "Dopo essere scesi su questo mondo, gli dei hanno creato delle gilde dove gli avventurieri possono mettere alla prova il loro coraggio. Queste gilde, conosciute come \"familia\", danno agli avventurieri la possibilità di esplorare, raccogliere, cacciare o semplicemente divertirsi.\n\nDungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka Gaiden: Sword Oratoria inizia ad Orario, la vivace città delle avventure. La principessa della spada, Ais Wallenstein, e il mago novizio, Lefiya Viridis, sono membri della Loki Familia, esperti nella caccia ai mostri. Con il resto del loro gruppo, si recano alla torre di Babele nella speranza di esplorare il dungeon sottostante. Sede di potenti mostri, il dungeon soddisferà il desiderio di Ais di padroneggiare le sue abilità con la spada, mentre porterà Lefiya più vicina al suo sogno di succedere a Riveria Ljos Alf, vice-capitano della Loki Familia, come il mago più potente del paese.",
-   "genres": [
-    "Animazione",
-    "Action & Adventure"
-   ],
-   "year": 2017,
-   "trailer": "https://www.youtube.com/watch?v=rsqjS51zh14"
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/xHzLhMzsAg3OcrfyZlYMmRTfCJC.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "289882",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 62745,
+   "backdrop": "https://image.tmdb.org/t/p/original/xHzLhMzsAg3OcrfyZlYMmRTfCJC.jpg"
   }
  },
  "4376": {
@@ -43031,21 +44174,18 @@
   "anilistId": 124140,
   "available": true,
   "tmdb": {
-   "tmdbId": 761898,
-   "type": "movie",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/42bx3b2eQPofU86vBDfWM6IqHfI.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/qKVOTKPPtvoXd75L1HOSBPLtKWS.jpg",
-   "vote": 7.871,
-   "overview": "6 novembre 2022: viene lanciato il primo VRMMORPG al mondo, Sword Art Online. I giocatori si ritrovano improvvisamente intrappolati all'interno del gioco dal Game Master, con una regola spietata: chi muore nel gioco, muore anche nella realtà. Molto tempo prima che la \"Saetta\" e lo \"Spadaccino Nero\" diventassero leggenda, seguiamo le vicende di Asuna. Ragazza estranea al mondo dei videogame, si ritrova a lottare per la sopravvivenza nel castello galleggiante di Aincrad, affrontando incontri fatidici e decisioni estreme prima dell'incontro che cambierà per sempre il suo destino.",
-   "genres": [
-    "Animazione",
-    "Azione",
-    "Fantasy",
-    "Fantascienza"
-   ],
-   "year": 2021,
-   "trailer": "https://www.youtube.com/watch?v=tXpNzvuT6SQ"
+   "tmdbId": 45782,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/wJi7fRmHw0wRMldUY28sSzXpp4G.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "259640",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 45782,
+   "backdrop": "https://image.tmdb.org/t/p/original/wJi7fRmHw0wRMldUY28sSzXpp4G.jpg"
   }
  },
  "4377": {
@@ -43303,7 +44443,16 @@
     "Dramma"
    ],
    "year": 2012,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "259635",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 46437,
+   "backdrop": "https://image.tmdb.org/t/p/original/5CGM0vQpq0QBcslUXqoo0unlGPZ.jpg"
   }
  },
  "4379": {
@@ -43429,7 +44578,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "425368",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 211093,
+   "backdrop": "https://image.tmdb.org/t/p/original/no9uH0TpquI6GrmmBcCU2kKRNYr.jpg"
   }
  },
  "4380": {
@@ -43563,7 +44721,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "421514",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 204519,
+   "backdrop": "https://image.tmdb.org/t/p/original/nGwKfxQ6ewF8zszw5qKbnigGqAJ.jpg"
   }
  },
  "4381": {
@@ -43684,7 +44851,16 @@
     "Animazione"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "426861",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 210899,
+   "backdrop": "https://image.tmdb.org/t/p/original/axAMkNIcbyHVJj3B04LElzNmsFd.jpg"
   }
  },
  "4382": {
@@ -43817,7 +44993,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2020,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "381536",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 101099,
+   "backdrop": "https://image.tmdb.org/t/p/original/sYRl90qkg2LePROZUl4Hho2vVI8.jpg"
   }
  },
  "4383": {
@@ -44021,7 +45206,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2021,
-   "trailer": "https://www.youtube.com/watch?v=3-vS0TzONnQ"
+   "trailer": "https://www.youtube.com/watch?v=3-vS0TzONnQ",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "388645",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 104711,
+   "backdrop": "https://image.tmdb.org/t/p/original/1c1SDpDayNCr4EkC6dQH7Eun4BR.jpg"
   }
  },
  "4384": {
@@ -44147,7 +45341,16 @@
     "Mistero"
    ],
    "year": 2023,
-   "trailer": "https://www.youtube.com/watch?v=HvBaIjgW-Mc"
+   "trailer": "https://www.youtube.com/watch?v=HvBaIjgW-Mc",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "421452",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 204412,
+   "backdrop": "https://image.tmdb.org/t/p/original/rHvVnMQ4OtcZl7ipJ8mBmAOe39c.jpg"
   }
  },
  "4385": {
@@ -44285,7 +45488,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "419500",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 200750,
+   "backdrop": "https://image.tmdb.org/t/p/original/dTw1gHrpoVP5mPFwm9KwKge2UQP.jpg"
   }
  },
  "4387": {
@@ -44932,7 +46144,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "425474",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 211709,
+   "backdrop": "https://image.tmdb.org/t/p/original/sA6L9bRLVpFEtralQY5UQmgsHOD.jpg"
   }
  },
  "4392": {
@@ -45155,7 +46376,16 @@
     "Dramma"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "423362",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 207965,
+   "backdrop": "https://image.tmdb.org/t/p/original/lQSFvNAq0CCpToL3tN0WH8KaSqA.jpg"
   }
  },
  "4394": {
@@ -45282,7 +46512,16 @@
     "Commedia"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "415188",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 131366,
+   "backdrop": "https://image.tmdb.org/t/p/original/7Y5Jnq89taomGJvDqy4VTbzuE0m.jpg"
   }
  },
  "4395": {
@@ -45421,7 +46660,16 @@
     "Action & Adventure"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "415821",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 194986,
+   "backdrop": "https://image.tmdb.org/t/p/original/7hdvBiy99fcgMr48eTKonL3ISWS.jpg"
   }
  },
  "4396": {
@@ -45559,7 +46807,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "421378",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 204266,
+   "backdrop": "https://image.tmdb.org/t/p/original/6dErjmx17e8kZn5zHAqLrbcTesV.jpg"
   }
  },
  "4397": {
@@ -45682,19 +46939,16 @@
   "tmdb": {
    "tmdbId": 72636,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/4Bh9qzB1Kau4RDaVQXVFdoJ0HcE.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/uzp513qTcHsAavlCJ58x5d73bzy.jpg",
-   "vote": 8.349,
-   "overview": "Più di 1900 anni fa fu scoperta una gigantesca fossa. Con un diametro di 1000 metri e una profondità a tutt'oggi sconosciuta, la voragine misteriosa ha ammaliato le persone. Col passare degli anni, attirati dall'aura di mistero e dalle numerose leggende, in tanti sono stati inghiottiti dalla voragine, che è l'ultimo antro inesplorato del mondo. Il suo nome... è Abisso.",
-   "genres": [
-    "Animazione",
-    "Dramma",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "year": 2017,
-   "trailer": "https://www.youtube.com/watch?v=TpSggCXK92E"
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/uzp513qTcHsAavlCJ58x5d73bzy.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "326109",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 72636,
+   "backdrop": "https://image.tmdb.org/t/p/original/uzp513qTcHsAavlCJ58x5d73bzy.jpg"
   }
  },
  "4398": {
@@ -45844,7 +47098,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2025,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "426199",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 212766,
+   "backdrop": "https://image.tmdb.org/t/p/original/A5iF6SHKXE1oPQcLVCKatDDwdNc.jpg"
   }
  },
  "4399": {
@@ -45902,20 +47165,18 @@
   "anilistId": 21114,
   "available": true,
   "tmdb": {
-   "tmdbId": 334372,
-   "type": "movie",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/aeUViOBU6H09EsUpPNh4O1x7GFt.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/rACHuh9fPcX8uK5ZYL2W8Rw6B2r.jpg",
-   "vote": 6.8,
-   "overview": null,
-   "genres": [
-    "Azione",
-    "Animazione",
-    "Commedia"
-   ],
-   "year": 2015,
-   "trailer": ""
+   "tmdbId": 61441,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/3t5i6QjBmi8VPqTtYfvkzWPnqzO.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "272309",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 61441,
+   "backdrop": "https://image.tmdb.org/t/p/original/3t5i6QjBmi8VPqTtYfvkzWPnqzO.jpg"
   }
  },
  "4400": {
@@ -45973,19 +47234,18 @@
   "anilistId": 21806,
   "available": true,
   "tmdb": {
-   "tmdbId": 403895,
-   "type": "movie",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/qhe6F5rUa0s0wkJXrCVBiiiS0L3.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/h6ad9499yWKpihA2R1HE7DR6y4s.jpg",
-   "vote": 6.0,
-   "overview": "La storia sarà divisa in due parti, una incentrata su Yūsuke Makishima e l'altra su Jinpachi Tōdō. La storia di Makishima spiegherà come è entrato a far parte del club di ciclismo della Sōhoku al primo anno delle superiori, e come è stato deriso dai suoi compagni di scuola più anziani per il suo strano stile nel pedalare la bici. La storia di Tōdō rivelerà come è entrato a far parte della squadra di ciclismo nel secondo anno delle medie, quando un amico l'aveva sfidato a una gara, ma aveva inizialmente rifiutato perché non voleva rovinarsi la sua pettinatura a causa dell'elmetto.",
-   "genres": [
-    "Animazione",
-    "Dramma"
-   ],
-   "year": 2016,
-   "trailer": ""
+   "tmdbId": 61441,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/3t5i6QjBmi8VPqTtYfvkzWPnqzO.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "272309",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 61441,
+   "backdrop": "https://image.tmdb.org/t/p/original/3t5i6QjBmi8VPqTtYfvkzWPnqzO.jpg"
   }
  },
  "4401": {
@@ -46250,7 +47510,16 @@
     "Mistero"
    ],
    "year": 2015,
-   "trailer": "https://www.youtube.com/watch?v=JkDDJYGMoRE"
+   "trailer": "https://www.youtube.com/watch?v=JkDDJYGMoRE",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "289177",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 61901,
+   "backdrop": "https://image.tmdb.org/t/p/original/k6GynBEvx2u8v2tUOMh9hHJ4myd.jpg"
   }
  },
  "4403": {
@@ -46316,20 +47585,18 @@
   "anilistId": 14353,
   "available": true,
   "tmdb": {
-   "tmdbId": 186919,
-   "type": "movie",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/9AJ8LdRLQN77PAwgGCQ7p1ZF3Wz.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/rNSQoUBzW8qXHniyYxN2OrwlKI7.jpg",
-   "vote": 7.243,
-   "overview": "Un giovane ed un anziano giungono in un misterioso locale dove saranno costretti a mettere in gioco le proprie vite in una particolare partita di biliardo.",
-   "genres": [
-    "Animazione",
-    "Dramma",
-    "Mistero"
-   ],
-   "year": 2013,
-   "trailer": ""
+   "tmdbId": 61901,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/k6GynBEvx2u8v2tUOMh9hHJ4myd.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "289177",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 61901,
+   "backdrop": "https://image.tmdb.org/t/p/original/k6GynBEvx2u8v2tUOMh9hHJ4myd.jpg"
   }
  },
  "4404": {
@@ -46657,7 +47924,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2017,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "319455",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 69283,
+   "backdrop": "https://image.tmdb.org/t/p/original/kjHZ4DqqMcQUa5J7zv2xt3kUDPh.jpg"
   }
  },
  "4407": {
@@ -46884,20 +48160,18 @@
   "anilistId": 11977,
   "available": true,
   "tmdb": {
-   "tmdbId": 152042,
-   "type": "movie",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/txjNyzmFO1PZnRMR0GYRlSCF9d9.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/4YbVJmtXjRL3tmbVHbhZoHqCOka.jpg",
-   "vote": 7.591,
-   "overview": "Due studentesse Madoka Kaname e Sayaka Miki, sono avvicinate da uno strano essere di nome Kyubey, questi offre loro di diventare delle giovani maghe... ma Homura Akemi, un loro compagna di scuola, cercherà in tutti i modi di impedire loro di sottoscrivere un tale contratto. In questo mondo nascosti ai più esistono creature che possiedono il potere di concedere un desiderio a una ragazza da loro prescelta. Tuttavia quest'ultima per poterlo esprimere deve scegliere di sottoscrivere un contratto e diventare così una maga. Il loro scopo è di lottare contro le streghe, creature malvagie nate da maledizioni, responsabili di omicidi, suicidi ed ogni genere di crudeltà.",
-   "genres": [
-    "Thriller",
-    "Animazione",
-    "Fantasy"
-   ],
-   "year": 2012,
-   "trailer": "https://www.youtube.com/watch?v=SwEHthUKgkQ"
+   "tmdbId": 39218,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/uyGH4YtKi7iSyAxKWLFdQWc7oXT.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "219181",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 39218,
+   "backdrop": "https://image.tmdb.org/t/p/original/uyGH4YtKi7iSyAxKWLFdQWc7oXT.jpg"
   }
  },
  "4409": {
@@ -47121,21 +48395,18 @@
   "anilistId": 20691,
   "available": true,
   "tmdb": {
-   "tmdbId": 379088,
-   "type": "movie",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/kxre16Eszj70iRhm7UVLfND2ts1.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/sUnJT97Fp9uHkwwhuIzAxtxs3wO.jpg",
-   "vote": 8.081,
-   "overview": "L'opera è ambientata in un mondo dove i superstiti dell'umanità vivono all'interno di città circondate da enormi mura difensive a causa dell'improvvisa comparsa dei Giganti, enormi creature umanoidi che divorano gli uomini senza un apparente motivo. La storia ruota attorno al giovane Eren Jaeger e a sua sorella adottiva Mikasa Ackermann, le cui vite vengono stravolte dall'attacco di un gigante colossale che conduce alla distruzione della loro città e alla morte della loro madre",
-   "genres": [
-    "Animazione",
-    "Azione",
-    "Avventura",
-    "Fantasy"
-   ],
-   "year": 2014,
-   "trailer": "https://www.youtube.com/watch?v=PS8LQi1NVsY"
+   "tmdbId": 1429,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "267440",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 1429,
+   "backdrop": "https://image.tmdb.org/t/p/original/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg"
   }
  },
  "4412": {
@@ -47209,21 +48480,18 @@
   "anilistId": 20692,
   "available": true,
   "tmdb": {
-   "tmdbId": 330081,
-   "type": "movie",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/r1Vw2VNCENU7rl217A2bdDgmpjy.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/dSHJ9JRiuGwhhdS819ifScoYx7x.jpg",
-   "vote": 8.168,
-   "overview": "Eren scopre che è stato rinchiuso per molto tempo nei sotterranei della sede della commissione e che verrà sottoposto al giudizio della corte marziale, presieduta dal comandante supremo Dallis Zacklay, l'uomo a capo di tutti i tre Corpi militari. Mentre il Corpo di Guarnigione ha del tutto rinunciato ad avanzare pretese su Eren per il terrore che la sua trasformazione in Gigante suscita in molti dei suoi uomini, il Corpo di Gendarmeria desidera studiarlo minuziosamente per poi eliminarlo. La sua unica speranza di salvezza è costituita dal Corpo di Ricerca, nel quale Erin desidera entrare da tempo. Il Corpo lo utilizzerebbe infatti in battaglia per eliminare il maggior numero possibile di nemici...",
-   "genres": [
-    "Animazione",
-    "Azione",
-    "Fantasy",
-    "Avventura"
-   ],
-   "year": 2015,
-   "trailer": "https://www.youtube.com/watch?v=PS8LQi1NVsY"
+   "tmdbId": 1429,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "267440",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 1429,
+   "backdrop": "https://image.tmdb.org/t/p/original/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg"
   }
  },
  "4413": {
@@ -47746,18 +49014,16 @@
   "tmdb": {
    "tmdbId": 45782,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/uVSZc6AsDWbf9PJFFBNuHtdQ1Ww.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/wJi7fRmHw0wRMldUY28sSzXpp4G.jpg",
-   "vote": 8.1,
-   "overview": "Gli appassionati di videogame di mezzo mondo si contendono le 10.000 copie disponibili per il lancio di un nuovo gioco di ruolo online ambientato in una sofisticata realtà virtuale. Ma presto i giocatori si rendono conto di essere entrati in un incubo: intrappolati in una realtà virtuale dalla quale non possono uscire, per tornare liberi devono completare il gioco superandone tutti i livelli.",
-   "genres": [
-    "Animazione",
-    "Sci-Fi & Fantasy",
-    "Action & Adventure"
-   ],
-   "year": 2012,
-   "trailer": "https://www.youtube.com/watch?v=UCIzLSQu5vc"
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/wJi7fRmHw0wRMldUY28sSzXpp4G.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "259640",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 45782,
+   "backdrop": "https://image.tmdb.org/t/p/original/wJi7fRmHw0wRMldUY28sSzXpp4G.jpg"
   }
  },
  "4417": {
@@ -47951,7 +49217,16 @@
     "Action & Adventure"
    ],
    "year": 2021,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "391006",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 112163,
+   "backdrop": "https://image.tmdb.org/t/p/original/cT0o6RFi36TkMFG1wWyTyGb2jrR.jpg"
   }
  },
  "4419": {
@@ -48707,22 +49982,18 @@
   "anilistId": 21403,
   "available": true,
   "tmdb": {
-   "tmdbId": 413594,
-   "type": "movie",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/xpTXoIW6iI4AjPZWZGz1OSD94Nq.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/yFZG86Zvdy6JuIlMW9eHxlVkct5.jpg",
-   "vote": 7.718,
-   "overview": "2022: più di diecimila giocatori si collegano a un gioco virtuale e vi rimangono letteralmente intrappolati perché qui “Game Over” significa morire, non solo nel gioco, ma anche nella vita reale. Quel gioco si chiama SWORD ART ONLINE e solo un eroe riuscirà a liberare i giocatori intrappolati e a mettere fine all’incubo. Quattro anni dopo, nel 2026, viene sviluppato un nuovo gioco MMO basato sulla realtà aumentata: è Ordinal Scale e permette ai giocatori di immergersi completamente nel mondo reale, tanto da diventare in breve tempo il gioco più popolare di sempre. Però strani fatti cominciano ad accadere e un malvagio complotto pare infestare il gioco…",
-   "genres": [
-    "Animazione",
-    "Azione",
-    "Avventura",
-    "Fantasy",
-    "Fantascienza"
-   ],
-   "year": 2017,
-   "trailer": "https://www.youtube.com/watch?v=Vnd5v4W4OC8"
+   "tmdbId": 45782,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/wJi7fRmHw0wRMldUY28sSzXpp4G.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "259640",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 45782,
+   "backdrop": "https://image.tmdb.org/t/p/original/wJi7fRmHw0wRMldUY28sSzXpp4G.jpg"
   }
  },
  "4424": {
@@ -48792,22 +50063,18 @@
   "anilistId": 21403,
   "available": true,
   "tmdb": {
-   "tmdbId": 413594,
-   "type": "movie",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/xpTXoIW6iI4AjPZWZGz1OSD94Nq.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/yFZG86Zvdy6JuIlMW9eHxlVkct5.jpg",
-   "vote": 7.718,
-   "overview": "2022: più di diecimila giocatori si collegano a un gioco virtuale e vi rimangono letteralmente intrappolati perché qui “Game Over” significa morire, non solo nel gioco, ma anche nella vita reale. Quel gioco si chiama SWORD ART ONLINE e solo un eroe riuscirà a liberare i giocatori intrappolati e a mettere fine all’incubo. Quattro anni dopo, nel 2026, viene sviluppato un nuovo gioco MMO basato sulla realtà aumentata: è Ordinal Scale e permette ai giocatori di immergersi completamente nel mondo reale, tanto da diventare in breve tempo il gioco più popolare di sempre. Però strani fatti cominciano ad accadere e un malvagio complotto pare infestare il gioco…",
-   "genres": [
-    "Animazione",
-    "Azione",
-    "Avventura",
-    "Fantasy",
-    "Fantascienza"
-   ],
-   "year": 2017,
-   "trailer": "https://www.youtube.com/watch?v=Vnd5v4W4OC8"
+   "tmdbId": 45782,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/wJi7fRmHw0wRMldUY28sSzXpp4G.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "259640",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 45782,
+   "backdrop": "https://image.tmdb.org/t/p/original/wJi7fRmHw0wRMldUY28sSzXpp4G.jpg"
   }
  },
  "4425": {
@@ -48934,7 +50201,16 @@
     "Commedia"
    ],
    "year": 2005,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "80819",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 24856,
+   "backdrop": "https://image.tmdb.org/t/p/original/zOp5VrB445xaS75Ee1hIpqYwVXi.jpg"
   }
  },
  "4426": {
@@ -49266,7 +50542,16 @@
     "Crime"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "426294",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 212963,
+   "backdrop": "https://image.tmdb.org/t/p/original/ztR4oaMzDh4hzeMdgBn6iD3Uswi.jpg"
   }
  },
  "4431": {
@@ -49395,7 +50680,16 @@
     "Action & Adventure"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "425520",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 211297,
+   "backdrop": "https://image.tmdb.org/t/p/original/n2o3bfjTaiAQELubWwPkMNzQ0kH.jpg"
   }
  },
  "4432": {
@@ -49530,7 +50824,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "415138",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 135335,
+   "backdrop": "https://image.tmdb.org/t/p/original/gtUqkXVxfS4sz4lMvoTes7Djx1r.jpg"
   }
  },
  "4433": {
@@ -49661,7 +50964,16 @@
     "Commedia"
    ],
    "year": 2023,
-   "trailer": "https://www.youtube.com/watch?v=3sEQHWvRGFY"
+   "trailer": "https://www.youtube.com/watch?v=3sEQHWvRGFY",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "426572",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 213402,
+   "backdrop": "https://image.tmdb.org/t/p/original/47cdJm6WGJqCsdE6QvPh6fLKwuo.jpg"
   }
  },
  "4434": {
@@ -49868,7 +51180,16 @@
     "Commedia"
    ],
    "year": 2018,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "352408",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 82684,
+   "backdrop": "https://image.tmdb.org/t/p/original/eJOy7YWAHgOS3V477sdTsq4v9jp.jpg"
   }
  },
  "4435": {
@@ -50027,17 +51348,16 @@
   "tmdb": {
    "tmdbId": 102655,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/cdwGRZbx3bf1HPGINlztepouVAV.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/kANQdiIPfPOG970FG1eROltGeAZ.jpg",
-   "vote": 5.5,
-   "overview": "Tornato in Giappone dall'estero, Rinku Aimoto si trasferisce alla Yoba Academy, dove il DJing è popolare. È profondamente commossa da un concerto di DJ che vede lì e decide di formare un'unità tutta sua con Maho Akashi, Muni Oonaruto e Rei Togetsu.\n\nMentre interagiscono con le altre unità DJ come Peaky P-key e Photon Maiden, Rinku e le sue amiche mirano al palcoscenico più alto!",
-   "genres": [
-    "Commedia",
-    "Animazione"
-   ],
-   "year": 2020,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/kANQdiIPfPOG970FG1eROltGeAZ.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "386713",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 102655,
+   "backdrop": "https://image.tmdb.org/t/p/original/kANQdiIPfPOG970FG1eROltGeAZ.jpg"
   }
  },
  "4437": {
@@ -50156,17 +51476,16 @@
   "tmdb": {
    "tmdbId": 195081,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/eJURdOPus3gX48hazRNVeULxJU3.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/jiKtn560NRQ3KUxSA2KBpJd25i.jpg",
-   "vote": 5.632,
-   "overview": "Un giorno un ragazzo si ritrova nel corpo di un cane. Una sua compagna di classe lo trova portandolo a casa sua. La ragazza a scuola si dimostra sempre fredda ma è molto affettuosa nei confronti del suo nuovo animale domestico.",
-   "genres": [
-    "Animazione",
-    "Commedia"
-   ],
-   "year": 2023,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/jiKtn560NRQ3KUxSA2KBpJd25i.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "418185",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 195081,
+   "backdrop": "https://image.tmdb.org/t/p/original/jiKtn560NRQ3KUxSA2KBpJd25i.jpg"
   }
  },
  "4438": {
@@ -50297,7 +51616,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2020,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "386572",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 97782,
+   "backdrop": "https://image.tmdb.org/t/p/original/iF7igCcBrVEW77JNBSnThXpwu9g.jpg"
   }
  },
  "4439": {
@@ -50434,7 +51762,16 @@
     "Commedia"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "419490",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 200732,
+   "backdrop": "https://image.tmdb.org/t/p/original/syHtjbWQdYGdgyT6l6VCxo9dI8o.jpg"
   }
  },
  "4440": {
@@ -50576,7 +51913,16 @@
     "Action & Adventure"
    ],
    "year": 2013,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "267440",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 1429,
+   "backdrop": "https://image.tmdb.org/t/p/original/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg"
   }
  },
  "4441": {
@@ -50702,7 +52048,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "412626",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 138948,
+   "backdrop": "https://image.tmdb.org/t/p/original/vinxuhciaCzxxvABqHxNWaZZGc2.jpg"
   }
  },
  "4442": {
@@ -50829,7 +52184,16 @@
     "Dramma"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "421061",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 203704,
+   "backdrop": "https://image.tmdb.org/t/p/original/tI4A1Md9J5QHARl60TsMpekSsvg.jpg"
   }
  },
  "4443": {
@@ -51409,7 +52773,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": "https://www.youtube.com/watch?v=Rs26PE00Pqs"
+   "trailer": "https://www.youtube.com/watch?v=Rs26PE00Pqs",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "427239",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 214540,
+   "backdrop": "https://image.tmdb.org/t/p/original/tNiN29L1IaLK5uQIGMgtQvUKQVt.jpg"
   }
  },
  "4449": {
@@ -51546,7 +52919,16 @@
     "Commedia"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "424435",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 209707,
+   "backdrop": "https://image.tmdb.org/t/p/original/2EHQwcx2tfoherw54h0lhx2K7b.jpg"
   }
  },
  "4450": {
@@ -51672,7 +53054,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "412573",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 120470,
+   "backdrop": "https://image.tmdb.org/t/p/original/A0638X8DojupL7zGof212Y0EyYa.jpg"
   }
  },
  "4451": {
@@ -51868,7 +53259,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2012,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "262954",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 45790,
+   "backdrop": "https://image.tmdb.org/t/p/original/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg"
   }
  },
  "4453": {
@@ -52004,7 +53404,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2012,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "262954",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 45790,
+   "backdrop": "https://image.tmdb.org/t/p/original/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg"
   }
  },
  "4454": {
@@ -52110,7 +53519,16 @@
     "Animazione"
    ],
    "year": 2022,
-   "trailer": "https://www.youtube.com/watch?v=6XQwmO8j0eI"
+   "trailer": "https://www.youtube.com/watch?v=6XQwmO8j0eI",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "425285",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 210942,
+   "backdrop": "https://image.tmdb.org/t/p/original/vjvL4LCLMxOcFOuaYLPQMtAEFJ0.jpg"
   }
  },
  "4455": {
@@ -52300,7 +53718,16 @@
     "Dramma"
    ],
    "year": 2017,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "318860",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 69295,
+   "backdrop": "https://image.tmdb.org/t/p/original/sU6DrTHuB298q0eyq4fotlLYS3a.jpg"
   }
  },
  "4457": {
@@ -52421,7 +53848,16 @@
     "Dramma"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "427708",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 215198,
+   "backdrop": "https://image.tmdb.org/t/p/original/wYB8yVDscOHzZoLKAX1NSTu5pBk.jpg"
   }
  },
  "4458": {
@@ -52512,21 +53948,18 @@
   "anilistId": 137819,
   "available": true,
   "tmdb": {
-   "tmdbId": 130996,
+   "tmdbId": 36243,
    "type": "tv",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/f2aJ4vHz1hnKFjtfF5YFD0hj6HY.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/hQPxYEoF9e2fpU9BMc3dPKMrCD3.jpg",
-   "vote": 7.844,
-   "overview": "È il 12 agosto. Dopo che il telecomando dell'unico condizionatore della sua pensione viene inavvertitamente distrutto da una cola rovesciata, \"Io\" escogita un piano per tornare al giorno prima con una macchina del tempo e recuperare il telecomando prima che si rompa. Tuttavia, il suo amico burlone Ozu non può resistere a giocare con gli eventi passati, anche se ciò significa portare l'universo sull'orlo della distruzione. Ora \"Io\" si trova a correre contro il tempo per evitare il disastro.",
-   "genres": [
-    "Animazione",
-    "Commedia",
-    "Dramma",
-    "Sci-Fi & Fantasy"
-   ],
-   "year": 2022,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/xF2v9Piv8HidnAH6uXwehz0efvp.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "140751",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 36243,
+   "backdrop": "https://image.tmdb.org/t/p/original/xF2v9Piv8HidnAH6uXwehz0efvp.jpg"
   }
  },
  "4459": {
@@ -52648,7 +54081,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "427872",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 196042,
+   "backdrop": "https://image.tmdb.org/t/p/original/hMmRxlw9GsF3eGoJSo3Yw3H1GWn.jpg"
   }
  },
  "4460": {
@@ -52889,7 +54331,16 @@
     "Action & Adventure"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "420657",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 203040,
+   "backdrop": "https://image.tmdb.org/t/p/original/3g8fsosj03C2rl0Jfeermtu0rCR.jpg"
   }
  },
  "4462": {
@@ -53004,19 +54455,16 @@
   "tmdb": {
    "tmdbId": 215799,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/kWcPCM2WY5bbK1BaL7FZKtH7vsX.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/i85E4CjsDaiyWE3qhsgbRGdDPnL.jpg",
-   "vote": 7.1,
-   "overview": "Ormai privati del proprio nascondiglio e dei leader supremi, i Dusters superstiti stipulano un accordo segreto con i Ranger per partecipare allo scontro domenicale, nel quale sono destinati a recitare la parte dei perdenti. Stanco di questa farsa umiliante e senza via d'uscita, il soldato Fighter D decide finalmente di farsi avanti per cambiare le regole del gioco una volta per tutte.",
-   "genres": [
-    "Animazione",
-    "Sci-Fi & Fantasy",
-    "Action & Adventure",
-    "Commedia"
-   ],
-   "year": 2024,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/i85E4CjsDaiyWE3qhsgbRGdDPnL.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "428030",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 215799,
+   "backdrop": "https://image.tmdb.org/t/p/original/i85E4CjsDaiyWE3qhsgbRGdDPnL.jpg"
   }
  },
  "4463": {
@@ -53248,7 +54696,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2019,
-   "trailer": "https://www.youtube.com/watch?v=plVRklWz0co"
+   "trailer": "https://www.youtube.com/watch?v=plVRklWz0co",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "348545",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 85937,
+   "backdrop": "https://image.tmdb.org/t/p/original/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg"
   }
  },
  "4465": {
@@ -53549,7 +55006,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2019,
-   "trailer": "https://www.youtube.com/watch?v=sjcDCDrv0Eo"
+   "trailer": "https://www.youtube.com/watch?v=sjcDCDrv0Eo",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "355774",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 86031,
+   "backdrop": "https://image.tmdb.org/t/p/original/lN13BPAEnc5iXmoxxBQHOZ1ScfZ.jpg"
   }
  },
  "4467": {
@@ -53615,21 +55081,18 @@
   "anilistId": 13271,
   "available": true,
   "tmdb": {
-   "tmdbId": 211755,
-   "type": "movie",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/8a4U81HycewwOm8XaQI63uCUdn7.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/9YRUkJkGAsxPhwtVdWpnwDeYbMF.jpg",
-   "vote": 7.042,
-   "overview": "Kurapika è diventato un cacciatore per vendicarsi del gruppo criminale di classe A Phantom Troupe che ha massacrato il suo clan per i loro occhi unici. Gli occhi del clan Kurta diventano scarlatti nei momenti di rabbia o agitazione emotiva e sono considerati i tesori più belli del mondo. Kurapika continua a inseguire la Compagnia Fantasma, ma un gruppo sconosciuto ha rubato i suoi \"occhi scarlatti\". Con l'aiuto di Gon, Killua e Leorio, la vita di Kurapika è stata salvata. Tuttavia, la Phantom Troupe si presenta davanti a loro e blocca la loro strada. La vera identità di quella con il tatuaggio del ragno n ° 4 sta per essere svelata",
-   "genres": [
-    "Animazione",
-    "Avventura",
-    "Fantasy",
-    "Azione"
-   ],
-   "year": 2013,
-   "trailer": ""
+   "tmdbId": 46298,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/bFKKyCI89Xq98Gul8cGox8K3sZa.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "252322",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 46298,
+   "backdrop": "https://image.tmdb.org/t/p/original/bFKKyCI89Xq98Gul8cGox8K3sZa.jpg"
   }
  },
  "4468": {
@@ -53695,21 +55158,18 @@
   "anilistId": 19951,
   "available": true,
   "tmdb": {
-   "tmdbId": 239523,
-   "type": "movie",
-   "match": true,
-   "poster": "https://image.tmdb.org/t/p/original/ipCoFvEqXw2H1CBSBpai52OFuLE.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/2zFHwJ4sLEW4EHdwRaeaBzMQ3oX.jpg",
-   "vote": 6.931,
-   "overview": "Isaac Netero è il presidente della Hunter Association. Decenni fa ha sigillato Jed, un cacciatore che aveva imparato l'uso di On, l'\"ombra\" oscura di Nen. Gli utenti di Now On sono riapparsi al torneo \"Battle Olympia\" di Heaven's Arena. Per Netero questa è l'ultima missione: proteggere l'Associazione e il mondo da una minaccia mossa dall'odio e dalla sete di vendetta. E avrà bisogno di tutto l'aiuto possibile per avere successo.",
-   "genres": [
-    "Avventura",
-    "Animazione",
-    "Azione",
-    "Fantasy"
-   ],
-   "year": 2013,
-   "trailer": ""
+   "tmdbId": 46298,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/bFKKyCI89Xq98Gul8cGox8K3sZa.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "252322",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 46298,
+   "backdrop": "https://image.tmdb.org/t/p/original/bFKKyCI89Xq98Gul8cGox8K3sZa.jpg"
   }
  },
  "4469": {
@@ -53894,18 +55354,18 @@
   "anilistId": 153344,
   "available": true,
   "tmdb": {
-   "tmdbId": 89808,
+   "tmdbId": 87456,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/epwkwk6ak4I0Ax8vHkmFhUGDY0.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/i7XEm0lqQcOKZGdblWtPJwdJuKn.jpg",
-   "vote": 0.0,
-   "overview": null,
-   "genres": [
-    "Reality"
-   ],
-   "year": 2002,
-   "trailer": ""
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/nq8WEsxGnze3vIlEDcFd3xGXdK1.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "360761",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 87456,
+   "backdrop": "https://image.tmdb.org/t/p/original/nq8WEsxGnze3vIlEDcFd3xGXdK1.jpg"
   }
  },
  "4470": {
@@ -54028,7 +55488,16 @@
     "Commedia"
    ],
    "year": 2020,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "392988",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 106126,
+   "backdrop": "https://image.tmdb.org/t/p/original/xLmiZL9hNMd4hPKoPuFR0pH0Hmk.jpg"
   }
  },
  "4471": {
@@ -54310,7 +55779,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2019,
-   "trailer": "https://www.youtube.com/watch?v=plVRklWz0co"
+   "trailer": "https://www.youtube.com/watch?v=plVRklWz0co",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "348545",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 85937,
+   "backdrop": "https://image.tmdb.org/t/p/original/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg"
   }
  },
  "4474": {
@@ -54428,18 +55906,16 @@
   "tmdb": {
    "tmdbId": 85937,
    "type": "tv",
-   "match": false,
-   "poster": "https://image.tmdb.org/t/p/original/7Uj6vqmznWQ3w3hpQ1eIY9mMyMw.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/original/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg",
-   "vote": 8.6,
-   "overview": "Giappone, periodo Taisho. Tanjiro trova la sua famiglia massacrata da un demone mentre sua sorella minore Nezuko, l’unica sopravvissuta, è stata lei stessa trasformata in un demone. Tanjiro decide quindi di diventare un \"cacciatore di demoni\" per far tornare sua sorella umana e uccidere chi ha massacrato la sua famiglia.",
-   "genres": [
-    "Animazione",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "year": 2019,
-   "trailer": "https://www.youtube.com/watch?v=plVRklWz0co"
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "348545",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 85937,
+   "backdrop": "https://image.tmdb.org/t/p/original/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg"
   }
  },
  "4475": {
@@ -54707,7 +56183,16 @@
     "Commedia"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "423563",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 195288,
+   "backdrop": "https://image.tmdb.org/t/p/original/nGurcxkJI7yfMXHz3tflp3GeJVo.jpg"
   }
  },
  "4477": {
@@ -54832,7 +56317,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "423096",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 207521,
+   "backdrop": "https://image.tmdb.org/t/p/original/yN4AQG4iuC4fMCm5zAxsbm3ZPcN.jpg"
   }
  },
  "4478": {
@@ -54967,7 +56461,16 @@
     "Sci-Fi & Fantasy"
    ],
    "year": 2023,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "421283",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 204148,
+   "backdrop": "https://image.tmdb.org/t/p/original/e2v5VheLqWA7arwfIcGkmuzipmd.jpg"
   }
  },
  "4479": {
@@ -55217,7 +56720,16 @@
     "Commedia"
    ],
    "year": 2022,
-   "trailer": ""
+   "trailer": "",
+   "mappingSource": "kometa_tvdb"
+  },
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "422345",
+   "checkedAt": 1797111260,
+   "status": "ok",
+   "tmdbId": 205961,
+   "backdrop": "https://image.tmdb.org/t/p/original/ltNNBuLV2YB82MJ4A5kXL3uY0I1.jpg"
   }
  },
  "4482": {
@@ -66841,7 +68353,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/pokemon-2023.IzUqZ",
   "enriched": true,
-  "enrichedAt": "2026-12-12T13:43:34+0000",
+  "enrichedAt": "2026-12-12T21:33:30+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "14 Aprile 2023",
@@ -67457,7 +68969,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 325604,
+  "views": 325651,
   "plot": "Nuova serie animata Pokémon che racconterà una storia inedita con dei personaggi mai visti prima, tra cui i due nuovi protagonisti, Liko e Roy. I due si mettono in marcia verso avventure mozzafiato nel mondo dei Pokémon. L'opera vedrà alla ribalta Sprigatito, Fuecoco e Quaxly, i primi compagni d’avventura dei videogiochi \"Pokémon Scarlatto\" e \"Pokémon Violetto\", così come il Pokémon leggendario Rayquaza in versione cromatica.",
   "trailer": "https://www.youtube.com/watch?v=_c_hMehCORQ",
   "malId": 53876,
