@@ -222,8 +222,10 @@ def main() -> None:
         else:
             record = build_record(card, play_data)
             # conserva campi extra eventualmente aggiunti in precedenza (es. tmdb)
-            if existing and isinstance(existing.get("tmdb"), dict):
-                record["tmdb"] = existing["tmdb"]
+            if existing:
+                for field in ("tmdb", "tmdbAt", "artworkMapping", "anilistArtwork"):
+                    if field in existing:
+                        record[field] = existing[field]
             enriched[str(aw_id)] = record
             ok += 1
         writer.mark(aw_id)

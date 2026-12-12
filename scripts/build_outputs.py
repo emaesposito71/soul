@@ -64,6 +64,15 @@ def load_records() -> dict:
         if "id" not in rec:
             rec["id"] = card["id"]
         rec.setdefault("awUrl", f"https://www.animeworld.ac/play/{rec['slug']}.{rec['identifier']}")
+        # Banner AniList solo come fallback, senza applicare i metadati della
+        # serie TMDB quando quel match era stato marcato incerto.
+        fallback = rec.get("anilistArtwork") or {}
+        existing_tmdb = rec.get("tmdb") or {}
+        if existing_tmdb.get("match") is False:
+            # L'estrattore precedente esportava persino i match dichiarati dubbi.
+            rec.pop("tmdb", None)
+        if fallback.get("banner") and (not existing_tmdb.get("backdrop") or existing_tmdb.get("match") is False):
+            rec["tmdb"] = {"backdrop": fallback["banner"], "source": "anilist_banner"}
         override = overrides.get(key)
         # L'ID MAL impedisce di applicare la correzione a una scheda diversa
         # se AnimeWorld dovesse mai riutilizzare un ID.
