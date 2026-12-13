@@ -24188,7 +24188,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/pokemon-horizons-the-series-ita.BZRTk",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:57:59+0000",
+  "enrichedAt": "2026-12-13T11:44:18+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "14 Aprile 2023",
@@ -24674,12 +24674,18 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 110065,
+  "views": 110086,
   "plot": "Nuova serie animata Pokémon che racconterà una storia inedita con dei personaggi mai visti prima, tra cui i due nuovi protagonisti, Liko e Roy. I due si mettono in marcia verso avventure mozzafiato nel mondo dei Pokémon. L'opera vedrà alla ribalta Sprigatito, Fuecoco e Quaxly, i primi compagni d’avventura dei videogiochi \"Pokémon Scarlatto\" e \"Pokémon Violetto\", così come il Pokémon leggendario Rayquaza in versione cromatica.",
   "trailer": "https://www.youtube.com/watch?v=_c_hMehCORQ",
   "malId": 53876,
   "anilistId": 158871,
   "available": true,
+  "tmdb": {
+   "tmdbId": 60572,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/yYpQV25I7XB6S0POJOScPjxYWV5.jpg"
+  },
   "tmdbAt": "2026-12-12T13:44:25+0000",
   "artworkMapping": {
    "version": 1,
@@ -24687,12 +24693,6 @@
    "checkedAt": 1797112730,
    "status": "ok",
    "tmdbId": 60572,
-   "backdrop": "https://image.tmdb.org/t/p/original/yYpQV25I7XB6S0POJOScPjxYWV5.jpg"
-  },
-  "tmdb": {
-   "tmdbId": 60572,
-   "type": "tv",
-   "source": "kometa_tvdb_related_series",
    "backdrop": "https://image.tmdb.org/t/p/original/yYpQV25I7XB6S0POJOScPjxYWV5.jpg"
   }
  },
@@ -31198,6 +31198,11 @@
    ],
    "year": 2018,
    "trailer": "https://www.youtube.com/watch?v=lxZBI5Vj1t0"
+  },
+  "anilistArtwork": {
+   "anilistId": 99457,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/99457-OvX44AF17mEL.jpg",
+   "checkedAt": 1797162481
   }
  },
  "5238": {
@@ -37177,6 +37182,11 @@
    ],
    "year": 1994,
    "trailer": ""
+  },
+  "anilistArtwork": {
+   "anilistId": 1802,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1802-gsZijQXDuNWG.jpg",
+   "checkedAt": 1797162481
   }
  },
  "5278": {
@@ -41157,6 +41167,11 @@
    ],
    "year": 1983,
    "trailer": ""
+  },
+  "anilistArtwork": {
+   "anilistId": 1824,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1824-cmusZCf5PMld.png",
+   "checkedAt": 1797162481
   }
  },
  "5317": {
@@ -41228,6 +41243,11 @@
    ],
    "year": 1986,
    "trailer": ""
+  },
+  "anilistArtwork": {
+   "anilistId": 1825,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1825-jmgdWdhcZ6PX.jpg",
+   "checkedAt": 1797162481
   }
  },
  "5318": {
@@ -42308,6 +42328,11 @@
    "tvdbId": "259863",
    "checkedAt": 1797112730,
    "status": "not_found"
+  },
+  "anilistArtwork": {
+   "anilistId": 10500,
+   "banner": null,
+   "checkedAt": 1797162481
   }
  },
  "5327": {
@@ -62968,6 +62993,11 @@
    ],
    "year": 2016,
    "trailer": ""
+  },
+  "anilistArtwork": {
+   "anilistId": 180599,
+   "banner": null,
+   "checkedAt": 1797162481
   }
  },
  "5488": {
@@ -63223,6 +63253,11 @@
    ],
    "year": 2024,
    "trailer": ""
+  },
+  "anilistArtwork": {
+   "anilistId": 137696,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/137696-PSgBo2X3FUnX.jpg",
+   "checkedAt": 1797162481
   }
  },
  "5491": {
@@ -68822,6 +68857,11 @@
    ],
    "year": 1999,
    "trailer": ""
+  },
+  "anilistArtwork": {
+   "anilistId": 182469,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/182469-obNr7bznMzN7.jpg",
+   "checkedAt": 1797162481
   }
  },
  "5536": {
@@ -70177,7 +70217,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/beyblade-x-ita.shut7",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:57:59+0000",
+  "enrichedAt": "2026-12-13T11:44:19+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "06 Ottobre 2023",
@@ -70718,12 +70758,18 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 75183,
+  "views": 75194,
   "plot": "In questa nuova serie, i professionisti di Beyblade, provenienti da ogni angolo del mondo, si riuniscono per competere nella Pro League, all'interno della celebre X Tower! Il protagonista cercherà in tutti i modi di accedere alla competizione e di sfidare i migliori giocatori.",
   "trailer": "https://www.youtube.com/watch?v=SXdTmFshlFs",
   "malId": 56566,
   "anilistId": 165159,
   "available": true,
+  "tmdb": {
+   "tmdbId": 226688,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/t1OnKzqQDTBZKD0KrUCIIu9PlRp.jpg"
+  },
   "tmdbAt": "2026-12-12T13:44:26+0000",
   "artworkMapping": {
    "version": 1,
@@ -70731,12 +70777,6 @@
    "checkedAt": 1797112730,
    "status": "ok",
    "tmdbId": 226688,
-   "backdrop": "https://image.tmdb.org/t/p/original/t1OnKzqQDTBZKD0KrUCIIu9PlRp.jpg"
-  },
-  "tmdb": {
-   "tmdbId": 226688,
-   "type": "tv",
-   "source": "kometa_tvdb_related_series",
    "backdrop": "https://image.tmdb.org/t/p/original/t1OnKzqQDTBZKD0KrUCIIu9PlRp.jpg"
   }
  },
@@ -97592,7 +97632,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/yu-gi-oh-card-game-the-chronicles.rP12j",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:00+0000",
+  "enrichedAt": "2026-12-13T11:44:19+0000",
   "category": "ONA",
   "audio": "Giapponese",
   "releaseDateRaw": "21 Aprile 2025",
@@ -97618,7 +97658,7 @@
     "name": "Sci-Fi"
    }
   ],
-  "vote": 5.95,
+  "vote": 5.96,
   "episodeRunTime": 4,
   "episodesDeclared": null,
   "episodes": [
@@ -97729,7 +97769,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 23853,
+  "views": 23854,
   "plot": "\"Yu-Gi-Oh! Card Game: The Chronicles\" è una serie anime breve a cadenza mensile che presenta temi originali creati per il Gioco di Carte Ufficiale. Si tratta di un'espansione del video dimostrativo con lo stesso nome uscito l'anno precedente.",
   "trailer": "https://www.youtube.com/watch?v=lMZsDhwGi7o",
   "malId": 60651,
@@ -106104,6 +106144,11 @@
    ],
    "year": 2023,
    "trailer": ""
+  },
+  "anilistArtwork": {
+   "anilistId": 156083,
+   "banner": null,
+   "checkedAt": 1797162481
   }
  },
  "5820": {
@@ -127784,6 +127829,11 @@
    ],
    "year": 2005,
    "trailer": ""
+  },
+  "anilistArtwork": {
+   "anilistId": 4075,
+   "banner": null,
+   "checkedAt": 1797162481
   }
  },
  "5989": {
@@ -129044,6 +129094,11 @@
    ],
    "year": 2024,
    "trailer": ""
+  },
+  "anilistArtwork": {
+   "anilistId": 21002,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21002-iks4R0GDtynD.jpg",
+   "checkedAt": 1797162481
   }
  },
  "5997": {
@@ -129332,6 +129387,11 @@
    ],
    "year": 2003,
    "trailer": ""
+  },
+  "anilistArtwork": {
+   "anilistId": 8475,
+   "banner": null,
+   "checkedAt": 1797162481
   }
  }
 }

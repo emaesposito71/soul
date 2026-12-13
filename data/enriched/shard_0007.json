@@ -166,6 +166,11 @@
    ],
    "year": 2016,
    "trailer": "https://www.youtube.com/watch?v=KRj6q4ALNhI"
+  },
+  "anilistArtwork": {
+   "anilistId": 211711,
+   "banner": null,
+   "checkedAt": 1797162481
   }
  },
  "7002": {
@@ -246,6 +251,11 @@
    ],
    "year": 2016,
    "trailer": "https://www.youtube.com/watch?v=KRj6q4ALNhI"
+  },
+  "anilistArtwork": {
+   "anilistId": 211711,
+   "banner": null,
+   "checkedAt": 1797162481
   }
  },
  "7003": {
@@ -357,7 +367,21 @@
   "malId": 6747,
   "anilistId": 6747,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:35+0000"
+  "tmdbAt": "2026-12-12T13:48:35+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "128171",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 37183,
+   "backdrop": "https://image.tmdb.org/t/p/original/fgTu7zADTGdliBdjB8zqfAYQqb9.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 37183,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/fgTu7zADTGdliBdjB8zqfAYQqb9.jpg"
+  }
  },
  "7004": {
   "id": 7004,
@@ -484,7 +508,21 @@
   "malId": 24439,
   "anilistId": 20727,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:36+0000"
+  "tmdbAt": "2026-12-12T13:48:36+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "289886",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 62327,
+   "backdrop": "https://image.tmdb.org/t/p/original/m8b52XWf1jO11Aeaz5vPpAgeqZp.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 62327,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/m8b52XWf1jO11Aeaz5vPpAgeqZp.jpg"
+  }
  },
  "7005": {
   "id": 7005,
@@ -611,7 +649,21 @@
   "malId": 34451,
   "anilistId": 97886,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:36+0000"
+  "tmdbAt": "2026-12-12T13:48:36+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "289886",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 62327,
+   "backdrop": "https://image.tmdb.org/t/p/original/m8b52XWf1jO11Aeaz5vPpAgeqZp.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 62327,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/m8b52XWf1jO11Aeaz5vPpAgeqZp.jpg"
+  }
  },
  "7006": {
   "id": 7006,
@@ -1328,7 +1380,21 @@
   "malId": 1665,
   "anilistId": 1665,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:39+0000"
+  "tmdbAt": "2026-12-12T13:48:39+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "334022",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 111239,
+   "backdrop": "https://image.tmdb.org/t/p/original/swYB1ntmD11VMuwlsm9rwhtQOfT.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 111239,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/swYB1ntmD11VMuwlsm9rwhtQOfT.jpg"
+  }
  },
  "7012": {
   "id": 7012,
@@ -1765,7 +1831,21 @@
   "malId": 3162,
   "anilistId": 3162,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:40+0000"
+  "tmdbAt": "2026-12-12T13:48:40+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "187481",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 43702,
+   "backdrop": "https://image.tmdb.org/t/p/original/m8ZAmqhNnyM2ym2cpTxXUYbtE0A.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 43702,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/m8ZAmqhNnyM2ym2cpTxXUYbtE0A.jpg"
+  }
  },
  "7014": {
   "id": 7014,
@@ -2076,7 +2156,21 @@
   "malId": 1445,
   "anilistId": 1445,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:40+0000"
+  "tmdbAt": "2026-12-12T13:48:40+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "77777",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 30986,
+   "backdrop": "https://image.tmdb.org/t/p/original/yOCxMtJ3wgQyXjP9j8zUhoixPrU.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 30986,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/yOCxMtJ3wgQyXjP9j8zUhoixPrU.jpg"
+  }
  },
  "7015": {
   "id": 7015,
@@ -2349,7 +2443,21 @@
   "malId": 1626,
   "anilistId": 1626,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:41+0000"
+  "tmdbAt": "2026-12-12T13:48:41+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "141751",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 132169,
+   "backdrop": "https://image.tmdb.org/t/p/original/6EsOIVuUOXY6wJjtjESedunTe1L.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 132169,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/6EsOIVuUOXY6wJjtjESedunTe1L.jpg"
+  }
  },
  "7018": {
   "id": 7018,
@@ -2430,6 +2538,11 @@
    ],
    "year": 1989,
    "trailer": "https://www.youtube.com/watch?v=gPDVxUOGPA0"
+  },
+  "anilistArtwork": {
+   "anilistId": 1951,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1951-YwXlkI4rKCjI.jpg",
+   "checkedAt": 1797162481
   }
  },
  "7019": {
@@ -2506,7 +2619,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/the-ramparts-of-ice-2.lufxq",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:11+0000",
+  "enrichedAt": "2026-12-13T11:44:30+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "01 Ottobre 2026",
@@ -2602,7 +2715,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 49329,
+  "views": 49547,
   "plot": "Seconda stagione di The Ramparts of Ice",
   "trailer": "https://www.youtube.com/watch?v=VvzeL7UMCE8",
   "malId": 64534,
@@ -2644,7 +2757,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/ranma-2024-3.F4TdE",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:12+0000",
+  "enrichedAt": "2026-12-13T11:44:31+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "04 Ottobre 2026",
@@ -2752,13 +2865,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 14989,
+  "views": 15280,
   "plot": "Terza stagione di Ranma ½ (2024)",
   "trailer": "https://www.youtube.com/watch?v=3uLb6c-4ni0",
   "malId": 63801,
   "anilistId": 209872,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:43+0000"
+  "tmdbAt": "2026-12-12T13:48:43+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "451479",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 259140,
+   "backdrop": "https://image.tmdb.org/t/p/original/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 259140,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg"
+  }
  },
  "7022": {
   "id": 7022,
@@ -3038,7 +3165,21 @@
   "malId": 28755,
   "anilistId": 21220,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:44+0000"
+  "tmdbAt": "2026-12-12T13:48:44+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "79824",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 31910,
+   "backdrop": "https://image.tmdb.org/t/p/original/z0YhJvomqedHF85bplUJEotkN5l.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 31910,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/z0YhJvomqedHF85bplUJEotkN5l.jpg"
+  }
  },
  "7025": {
   "id": 7025,
@@ -3131,7 +3272,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/the-ramparts-of-ice-2-ita.tIRf9",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:12+0000",
+  "enrichedAt": "2026-12-13T11:44:31+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "01 Ottobre 2026",
@@ -3227,13 +3368,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 36461,
+  "views": 36593,
   "plot": "Seconda stagione di The Ramparts of Ice",
   "trailer": "https://www.youtube.com/watch?v=VvzeL7UMCE8",
   "malId": 64534,
   "anilistId": 213805,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:45+0000"
+  "tmdbAt": "2026-12-12T13:48:45+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "459627",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 283428,
+   "backdrop": "https://image.tmdb.org/t/p/original/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 283428,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg"
+  }
  },
  "7027": {
   "id": 7027,
@@ -3245,7 +3400,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/fx-fighter-kurumi-chan.M32Ff",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:13+0000",
+  "enrichedAt": "2026-12-13T11:44:32+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "01 Ottobre 2026",
@@ -3267,7 +3422,7 @@
     "name": "Slice of Life"
    }
   ],
-  "vote": 6.39,
+  "vote": 6.4,
   "episodeRunTime": 23,
   "episodesDeclared": 12,
   "episodes": [
@@ -3333,13 +3488,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 13736,
+  "views": 13777,
   "plot": "Kurumi Fukuga è una studentessa universitaria di 20 anni segnata da un evento traumatico del suo passato. Anni prima, sua madre si era avvicinata al mondo del trading Forex (FX) nella speranza di guadagnare facilmente, ma una grave crisi finanziaria e decisioni sbagliate la portarono ad accumulare un debito enorme. Schiacciata dalla vergogna e dalla disperazione, la donna si tolse la vita, lasciando Kurumi con un profondo senso di colpa e rimpianto. Decisa a dare un significato a quella tragedia, Kurumi sceglie di affrontare lo stesso mondo che ha distrutto la sua famiglia: il mercato FX. Il suo obiettivo è chiaro e ossessivo, recuperare i 20 milioni di yen perduti dalla madre. Tra grafici, operazioni rischiose e continui sbalzi emotivi, Kurumi scopre quanto il trading possa essere crudele e psicologicamente logorante.",
   "trailer": "https://www.youtube.com/watch?v=7rxIZ3z0S4s",
   "malId": 63337,
   "anilistId": 206401,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:46+0000"
+  "tmdbAt": "2026-12-12T13:48:46+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "472962",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 311842,
+   "backdrop": "https://image.tmdb.org/t/p/original/qFELvRyy0C0vxYcKBQEX7BDe4vO.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 311842,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/qFELvRyy0C0vxYcKBQEX7BDe4vO.jpg"
+  }
  },
  "7028": {
   "id": 7028,
@@ -3351,7 +3520,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/tokyo-revengers-war-of-the-three-titan-arc.kZBdr",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:13+0000",
+  "enrichedAt": "2026-12-13T11:44:33+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "03 Ottobre 2026",
@@ -3381,7 +3550,7 @@
     "name": "Soprannaturale"
    }
   ],
-  "vote": 8.32,
+  "vote": 8.31,
   "episodeRunTime": 24,
   "episodesDeclared": 13,
   "episodes": [
@@ -3447,7 +3616,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 125696,
+  "views": 126513,
   "plot": "Seguito di Tokyo Revengers: Tenjiku Arc",
   "trailer": "https://www.youtube.com/watch?v=Nm21TTXUkf4",
   "malId": 59088,
@@ -3478,7 +3647,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/there-is-also-a-hole-in-the-student-organization.TA0Wy",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:14+0000",
+  "enrichedAt": "2026-12-13T11:44:33+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "04 Ottobre 2026",
@@ -3500,7 +3669,7 @@
     "name": "Shounen"
    }
   ],
-  "vote": 7.85,
+  "vote": 7.82,
   "episodeRunTime": 23,
   "episodesDeclared": 12,
   "episodes": [
@@ -3561,7 +3730,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 70849,
+  "views": 72494,
   "plot": "Ume Mizunoe è uno studente di una prestigiosa scuola situata alla periferia della città, che si ritrova costretto a diventare un rappresentante del consiglio studentesco per evitare di ripetere l'anno. Ma i membri di questo consiglio sono un po' particolari: alcuni sono sciocchi, altri sono scontrosi o addirittura spaventosi... ma stranamente tutti quanti risultano carini nel loro comportamento! Ecco che inizia una strana e amichevole vita liceale con dei membri del consiglio studentesco veramente unici.",
   "trailer": "https://www.youtube.com/watch?v=nHiaLaCVxmg",
   "malId": 61578,
@@ -3603,7 +3772,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/uncles-obsession-with-cute-things.XThk0",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:14+0000",
+  "enrichedAt": "2026-12-13T11:44:34+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "04 Ottobre 2026",
@@ -3682,13 +3851,19 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 7323,
+  "views": 7331,
   "plot": "Mitsutaka Oji è un quarantatreenne, di professione manager presso il reparto vendite di un negozio e molto stimato dai colleghi; l'uomo è divorziato e vive solo, ma ha un segreto. La sua grande passione sono gli oggetti pucciosi e \"kawaii\", compresi i peluche del celebre personaggio di fantasia Pug Taro.",
   "trailer": "https://www.youtube.com/watch?v=QW6tKrnQILA",
   "malId": 62907,
   "anilistId": 202079,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:47+0000"
+  "tmdbAt": "2026-12-12T13:48:47+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "470200",
+   "checkedAt": 1797162308,
+   "status": "not_found"
+  }
  },
  "7031": {
   "id": 7031,
@@ -3700,7 +3875,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/from-far-away.Rg8nh",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:15+0000",
+  "enrichedAt": "2026-12-13T11:44:34+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "05 Ottobre 2026",
@@ -3799,13 +3974,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 17789,
+  "views": 17797,
   "plot": "Un giorno, tornando a casa da scuola, Noriko viene inaspettatamente trasportata in uno strano e straordinario mondo fantastico. I suoi guai aumentano esponenzialmente quando viene salvata da un bel giovane di nome Izark. Può sembrare coraggioso, ma dentro Izark si nasconde il male più oscuro che si possa immaginare. E secondo un'antica profezia, Noriko possiede il potere di scatenare quel male. Ora, inesorabilmente legati insieme, questi due improbabili alleati devono navigare in un mondo meraviglioso ma pieno di ostilità.",
   "trailer": "https://www.youtube.com/watch?v=dLRKywRu3iM",
   "malId": 63753,
   "anilistId": 209463,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:47+0000"
+  "tmdbAt": "2026-12-12T13:48:47+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "475628",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 329096,
+   "backdrop": "https://image.tmdb.org/t/p/original/inwM4LXqXYYauU1eJkfJ6uDkV11.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 329096,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/inwM4LXqXYYauU1eJkfJ6uDkV11.jpg"
+  }
  },
  "7032": {
   "id": 7032,
@@ -3957,7 +4146,15 @@
   "malId": 63713,
   "anilistId": 209132,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:48+0000"
+  "tmdbAt": "2026-12-12T13:48:48+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "475350",
+   "checkedAt": 1797162308,
+   "status": "no_backdrop",
+   "tmdbId": 316720,
+   "backdrop": null
+  }
  },
  "7034": {
   "id": 7034,
@@ -4062,6 +4259,11 @@
    ],
    "year": 2026,
    "trailer": ""
+  },
+  "anilistArtwork": {
+   "anilistId": 205068,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/205068-lBwvN8a7nSzF.jpg",
+   "checkedAt": 1797162481
   }
  },
  "7035": {
@@ -4074,7 +4276,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/magical-girl-raising-project-restart.aT5Oj",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:15+0000",
+  "enrichedAt": "2026-12-13T11:44:35+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "06 Ottobre 2026",
@@ -4165,7 +4367,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 5885,
+  "views": 5895,
   "plot": "Il gioco mortale è tornato! Sedici Ragazze Magiche vengono riunite per affrontare una sfida ad altissimo rischio. Ogni tre giorni, il loro Magical Phone le trascina in una simulazione simile a un RPG, dove dovranno collaborare per sconfiggere nemici, risolvere enigmi e ottenere Magical Candy. Ad attenderle alla fine ci sono ben dieci miliardi di yen, ma il premio spetterà soltanto a chi infliggerà il colpo di grazia. Con una ricompensa così allettante, è solo questione di tempo prima che le ragazze inizino a combattersi tra loro. E quando i loro punti vita raggiungeranno lo zero, il game over sarà solo l'inizio dei loro problemi...",
   "trailer": "https://www.youtube.com/watch?v=iD1hmEvGQmM",
   "malId": 54344,
@@ -4207,7 +4409,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/nia-liston-the-merciless-maiden.VVpfI",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:16+0000",
+  "enrichedAt": "2026-12-13T11:44:35+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "06 Ottobre 2026",
@@ -4294,7 +4496,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 86195,
+  "views": 86302,
   "plot": "Un leggendario guerriero, temuto persino dagli dèi, trascorre la propria vita vincendo ogni battaglia senza mai incontrare un avversario all'altezza. Giunto alla fine dei suoi giorni con un profondo senso di insoddisfazione, si reincarna in un altro mondo nel corpo di Nia Liston, una giovane nobildonna dalla salute fragile e dal fisico debole. Sebbene il suo nuovo corpo sia lontano dall'ideale di un combattente, Nia conserva intatta l'anima, l'esperienza e l'istinto di un guerriero senza pari. In un mondo dominato dalla magia, dalla nobiltà e da rigide convenzioni sociali, deve imparare a sopravvivere, allenarsi e crescere nonostante i limiti imposti dalla sua condizione. Mentre affronta duelli, addestramenti e intrighi, Nia percorre un cammino segnato dal desiderio di tornare sul campo di battaglia e di misurarsi finalmente con nemici degni, decisa a non lasciarsi imprigionare da una vita tranquilla che non le appartiene.",
   "trailer": "https://www.youtube.com/watch?v=gxG4vntLtbk",
   "malId": 63382,
@@ -4325,7 +4527,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/dragon-ball-super-beerus.Lmyxo",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:16+0000",
+  "enrichedAt": "2026-12-13T11:44:36+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "11 Ottobre 2026",
@@ -4411,7 +4613,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 124681,
+  "views": 124829,
   "plot": "Dopo la sconfitta di Majin Buu, la Terra vive un periodo di pace. Ma nell'Universo 7 si risveglia Beerus, il temibile Dio della Distruzione, incuriosito da una profezia che parla di un guerriero Saiyan capace di tenergli testa. Seguendo queste voci, Beerus arriva sulla Terra e incontra Goku e i suoi compagni. Quello che inizia come una semplice sfida si trasforma presto in una minaccia reale: se nessuno riuscirà a soddisfare Beerus, il pianeta verrà distrutto. Per salvare la Terra, Goku e Vegeta dovranno superare i propri limiti e affrontare un potere mai visto prima, dando inizio a una nuova era di battaglie divine.",
   "trailer": "https://www.youtube.com/watch?v=CFgEL7ei8VE",
   "malId": 63367,
@@ -4454,7 +4656,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/choujun-choujou-senpai.fspzM",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:17+0000",
+  "enrichedAt": "2026-12-13T11:44:36+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "06 Ottobre 2026",
@@ -4541,13 +4743,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 27640,
+  "views": 27653,
   "plot": "La storia è incentrata su una coppia di poliziotti di Chinjuku: Meguru Chojo dagli enormi poteri psichici e la giovane esperta di judo Nao Ippongi. La bizzarra coppia manterrà l'ordine con ogni mezzo necessario.",
   "trailer": "https://www.youtube.com/watch?v=oIvGIBRbpWU",
   "malId": 62696,
   "anilistId": 200294,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:50+0000"
+  "tmdbAt": "2026-12-12T13:48:50+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "469167",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 327765,
+   "backdrop": "https://image.tmdb.org/t/p/original/ru9Nc9HBAUjTVjngbgNUCdKRNa0.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 327765,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/ru9Nc9HBAUjTVjngbgNUCdKRNa0.jpg"
+  }
  },
  "7039": {
   "id": 7039,
@@ -4559,7 +4775,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/magic-knight-rayearth-2026.vPQng",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:17+0000",
+  "enrichedAt": "2026-12-13T11:44:37+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "07 Ottobre 2026",
@@ -4670,13 +4886,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 17282,
+  "views": 17308,
   "plot": "Hikaru, Umi e Fuu, tre ragazze provenienti da scuole diverse, si incontrano durante una gita alla Tokyo Tower e vengono improvvisamente trasportate nel mondo magico di Cephiro, dove la volontà può influenzare la realtà. Qui incontrano Guru Clef, che spiega loro di essere state evocate per salvare la Principessa Emeraude, tenuta prigioniera dal sacerdote Zagato. Per portare a termine la missione, dovranno apprendere la magia, ottenere armi e superare diverse prove lungo il loro cammino.",
   "trailer": "https://www.youtube.com/watch?v=67GqhfLw3ys",
   "malId": 59204,
   "anilistId": 178868,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:51+0000"
+  "tmdbAt": "2026-12-12T13:48:51+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "452013",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 303272,
+   "backdrop": "https://image.tmdb.org/t/p/original/ovysGUJ9Qc7oWaiFbyWjwhw1vtc.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 303272,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/ovysGUJ9Qc7oWaiFbyWjwhw1vtc.jpg"
+  }
  },
  "7041": {
   "id": 7041,
@@ -4688,7 +4918,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/the-iceblade-sorcerer-shall-rule-the-world-2.fFixi",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:18+0000",
+  "enrichedAt": "2026-12-13T11:44:37+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "09 Ottobre 2026",
@@ -4775,7 +5005,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 73930,
+  "views": 74182,
   "plot": "Seconda stagione di The Iceblade Sorcerer Shall Rule the World",
   "trailer": "https://www.youtube.com/watch?v=oxkxyAcKv2g",
   "malId": 64254,
@@ -4818,7 +5048,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/firefly-wedding.ul7Gm",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:19+0000",
+  "enrichedAt": "2026-12-13T11:44:38+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "09 Ottobre 2026",
@@ -4844,7 +5074,7 @@
     "name": "Storico"
    }
   ],
-  "vote": 8.08,
+  "vote": 8.09,
   "episodeRunTime": 22,
   "episodesDeclared": 12,
   "episodes": [
@@ -4905,7 +5135,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 151587,
+  "views": 152435,
   "plot": "Satoko appartiene ad una famiglia nobile. È una fanciulla bellissima; tutto quello che desidera è sposare l'uomo che suo padre ha scelto per lei, ma come può farlo sapendo che la sua vita è scandita dai ritmi di una malattia letale? Un giorno però viene rapita. Per salvarsi, Satoko fa una proposta al rapitore sotto forma di matrimonio. Questa è la storia di un patto matrimoniale tra due persone che non avrebbero mai dovuto incontrarsi! Sbloccerà l'amore fra di loro?",
   "trailer": "https://www.youtube.com/watch?v=Ex9LrBK-7hk",
   "malId": 63293,
@@ -4947,7 +5177,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/toaru-anbu-no-item.8V1z9",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:19+0000",
+  "enrichedAt": "2026-12-13T11:44:38+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "10 Ottobre 2026",
@@ -5033,13 +5263,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 20702,
+  "views": 20729,
   "plot": "Nella Città Accademia, dove i poteri ESP sono riconosciuti dalla scienza, c'è un'organizzazione che intraprende missioni che non possono essere rese pubbliche. L'ITEM è un'unità d'elitè formata da quattro ragazze che vivono nell'oscurità della Città Accademia e puntano silenziosamente il loro bersaglio! Questa è una storia di incontri, amicizie e oscurità che alla fine portano ad un terribile incidente...",
   "trailer": "https://www.youtube.com/watch?v=NNHxQJgZdbQ",
   "malId": 61014,
   "anilistId": 186742,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:52+0000"
+  "tmdbAt": "2026-12-12T13:48:52+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "460309",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 284580,
+   "backdrop": "https://image.tmdb.org/t/p/original/dANKBnapgjG7QmXeRZ6xQg8czX0.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 284580,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/dANKBnapgjG7QmXeRZ6xQg8czX0.jpg"
+  }
  },
  "7044": {
   "id": 7044,
@@ -5051,7 +5295,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/chitose-is-in-the-ramune-bottle-part-2.OTwWK",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:20+0000",
+  "enrichedAt": "2026-12-13T11:44:39+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "13 Ottobre 2026",
@@ -5081,7 +5325,7 @@
     "name": "Sentimentale"
    }
   ],
-  "vote": 6.19,
+  "vote": 6.16,
   "episodeRunTime": 23,
   "episodesDeclared": 11,
   "episodes": [
@@ -5142,13 +5386,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 25259,
+  "views": 25314,
   "plot": "Secondo cour di Chitose Is in the Ramune Bottle",
   "trailer": "https://www.youtube.com/watch?v=8RHh2AyKRfY",
   "malId": 62484,
   "anilistId": 198727,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:52+0000"
+  "tmdbAt": "2026-12-12T13:48:52+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "453057",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 261343,
+   "backdrop": "https://image.tmdb.org/t/p/original/4BE1aoCu5mCG3ZJ7alNDQkB3oK4.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 261343,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/4BE1aoCu5mCG3ZJ7alNDQkB3oK4.jpg"
+  }
  },
  "7045": {
   "id": 7045,
@@ -5160,7 +5418,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/dark-machine-the-animation.-LU-T",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:20+0000",
+  "enrichedAt": "2026-12-13T11:44:39+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "14 Ottobre 2026",
@@ -5234,7 +5492,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 11354,
+  "views": 11359,
   "plot": "Anno 2079. L'umanità vive in una bolla energetica quando il dottor Robert Palmer ha scoperto un cristallo in grado di fornire tutta l'energia di cui le persone hanno bisogno, o addirittura di più di quella necessaria. Purtroppo non tutti possono beneficiare di questa immensa fonte ed enormi battaglie sotterranee si stanno svolgendo su scala globale. I robot che sono stati utilizzati per sviluppare questa nuova tecnologia sono ben presto stati convertiti in mecha da combattimento per riuscire a prevalere in questa battaglia con una grossa posta in palio. Tuttavia si dice che dentro a questi \"cristalli Palmer\" risieda anche una sorta di energia negativa in piccole quantità e che, utilizzando una iper intelligenza artificiale, si stia tentando di usarla per avere vantaggi durante la guerra. Ma attualmente non è chiaro se questa energia oscura possa essere controllata dai mecha...",
   "trailer": "https://www.youtube.com/watch?v=Tvvs_SlUYgA",
   "malId": 59415,
@@ -5273,7 +5531,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/demons-crest.Qipbr",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:21+0000",
+  "enrichedAt": "2026-12-13T11:44:40+0000",
   "category": "ONA",
   "audio": "Giapponese",
   "releaseDateRaw": "06 Novembre 2026",
@@ -5295,7 +5553,7 @@
     "name": "Fantasy"
    }
   ],
-  "vote": 6.36,
+  "vote": 6.39,
   "episodeRunTime": 24,
   "episodesDeclared": null,
   "episodes": [
@@ -5341,7 +5599,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 25655,
+  "views": 25837,
   "plot": "Nell'anno 2031, lo studente di scuola elementare Yuma Ashihara partecipa a un beta test del primo VRMMO-RPG al mondo chiamato \"Actual Magic (AM)\", solo per perdere conoscenza mentre gioca e risvegliarsi in un mondo in cui il gioco e la realtà si sono fusi. Un gioco mortale si svolge quindi nella \"realtà mista\".",
   "trailer": "https://www.youtube.com/watch?v=z_aHrTag3Ig",
   "malId": 63045,
@@ -5549,7 +5807,21 @@
   "malId": 4044,
   "anilistId": 4044,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:54+0000"
+  "tmdbAt": "2026-12-12T13:48:54+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "120501",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 35410,
+   "backdrop": "https://image.tmdb.org/t/p/original/lS8y4ezkFjoXYdLO9CfJRp1M4QP.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 35410,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/lS8y4ezkFjoXYdLO9CfJRp1M4QP.jpg"
+  }
  },
  "7048": {
   "id": 7048,
@@ -5816,7 +6088,21 @@
   "malId": 1348,
   "anilistId": 1348,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:55+0000"
+  "tmdbAt": "2026-12-12T13:48:55+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "73247",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 42882,
+   "backdrop": "https://image.tmdb.org/t/p/original/cDExj4W2Vpi2sJ8UEksyqARXdRq.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 42882,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/cDExj4W2Vpi2sJ8UEksyqARXdRq.jpg"
+  }
  },
  "7050": {
   "id": 7050,
@@ -5828,7 +6114,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/ace-of-diamond-act-ii-2-part-2.2LM67",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:21+0000",
+  "enrichedAt": "2026-12-13T11:44:40+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "11 Ottobre 2026",
@@ -5854,7 +6140,7 @@
     "name": "Sport"
    }
   ],
-  "vote": 7.93,
+  "vote": 7.96,
   "episodeRunTime": 23,
   "episodesDeclared": 12,
   "episodes": [
@@ -5893,6 +6179,10 @@
    {
     "n": "9",
     "id": "QrS4Oe8CYU"
+   },
+   {
+    "n": "10",
+    "id": "UhF2bkZEWZ"
    }
   ],
   "episodesNumbers": [
@@ -5904,19 +6194,34 @@
    "6",
    "7",
    "8",
-   "9"
+   "9",
+   "10"
   ],
   "status": {
    "code": 0,
    "name": "In corso"
   },
-  "views": 18345,
+  "views": 18720,
   "plot": "Secondo cour di Ace of Diamond Act II 2",
   "trailer": "https://www.youtube.com/watch?v=kLbI4teuPTc",
   "malId": 64505,
   "anilistId": 213658,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:55+0000"
+  "tmdbAt": "2026-12-12T13:48:55+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "273005",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 60761,
+   "backdrop": "https://image.tmdb.org/t/p/original/wq5ZykCAFrboIpz36O8pbrJG2dF.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 60761,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/wq5ZykCAFrboIpz36O8pbrJG2dF.jpg"
+  }
  },
  "7051": {
   "id": 7051,
@@ -5928,7 +6233,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/im-a-witch-whos-crush-requested-a-love-potion.AGegB",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:22+0000",
+  "enrichedAt": "2026-12-13T11:44:41+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "05 Ottobre 2026",
@@ -6023,13 +6328,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 99289,
+  "views": 99587,
   "plot": "Rose è una giovane strega che vive da sola in una piccola capanna vicino a un lago, dedicandosi alla preparazione di pozioni e rimedi magici. Dopo la morte della nonna, è diventata piuttosto riservata e trascorre le sue giornate immersa nel suo mondo fatato, lontana dalla civiltà. Un giorno fa visita alla sua bottega Harij, un affascinante cavaliere reale per cui Rose nutre un profondo interesse romantico da molti anni… ma non immagina ciò che sta per accadere. Invece di chiederle qualcosa di banale, Harij le fa una richiesta sorprendente: \"Vorrei una pozione d’amore\". Questo semplice desiderio spezza il cuore di Rose, perché scopre che l’uomo che le piace vorrebbe una pozione per qualcun altro… o almeno così sembra. In realtà, Rose aveva già preparato in passato una pozione segreta pensando proprio a lui, ma non aveva mai avuto il coraggio di usarla. Determinata a passare più tempo con Harij, Rose decide di ingannarlo facendogli raccogliere gli ingredienti necessari alla magia, sperando che le visite si prolunghino. Con sua grande sorpresa, però, Harij comincia a tornare ogni giorno non solo per la pozione, ma anche per prendersi cura di lei, portandole cibo e aiutandola nella vita quotidiana.",
   "trailer": "https://www.youtube.com/watch?v=hGRtocAh3iw",
   "malId": 63409,
   "anilistId": 207191,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:55+0000"
+  "tmdbAt": "2026-12-12T13:48:55+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "473460",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 313068,
+   "backdrop": "https://image.tmdb.org/t/p/original/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 313068,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg"
+  }
  },
  "7052": {
   "id": 7052,
@@ -6041,7 +6360,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/suikoden-the-anime.j3VlW",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:22+0000",
+  "enrichedAt": "2026-12-13T11:44:41+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "03 Ottobre 2026",
@@ -6124,13 +6443,19 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 25651,
+  "views": 25670,
   "plot": "Il protagonista e il suo amico Jowy fanno parte della Brigata Giovanile degli Unicorni, un gruppo di giovani soldati coinvolto in un lungo conflitto di confine tra il Regno di Highland e le Città-Stato di Jowstown. Solo pochi mesi prima, le due fazioni avevano finalmente siglato un accordo di pace, ponendo fine agli scontri e accogliendo con sollievo la fine della guerra. Tuttavia, dietro questa fragile tregua, le tensioni non sono mai realmente svanite. Nell'ombra, le fiamme di un nuovo conflitto continuano a covare, minacciando di trasformare la pace appena conquistata in una guerra ancora più devastante.",
   "trailer": "https://www.youtube.com/watch?v=m4T9VcBD0vo",
   "malId": 61140,
   "anilistId": 187316,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:56+0000"
+  "tmdbAt": "2026-12-12T13:48:56+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "460979",
+   "checkedAt": 1797162308,
+   "status": "not_found"
+  }
  },
  "7053": {
   "id": 7053,
@@ -6437,7 +6762,21 @@
   "malId": 1651,
   "anilistId": 1651,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:57+0000"
+  "tmdbAt": "2026-12-12T13:48:57+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "85230",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 13339,
+   "backdrop": "https://image.tmdb.org/t/p/original/i4S41waYf40SRQNG5Xk6oN5cHIq.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 13339,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/i4S41waYf40SRQNG5Xk6oN5cHIq.jpg"
+  }
  },
  "7055": {
   "id": 7055,
@@ -7028,7 +7367,21 @@
   "malId": 3008,
   "anilistId": 3008,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:57+0000"
+  "tmdbAt": "2026-12-12T13:48:57+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "160621",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 53298,
+   "backdrop": "https://image.tmdb.org/t/p/original/zRgOdwxViStwSaDtW50fg4jYjWC.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 53298,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/zRgOdwxViStwSaDtW50fg4jYjWC.jpg"
+  }
  },
  "7056": {
   "id": 7056,
@@ -7430,7 +7783,21 @@
   "malId": 3295,
   "anilistId": 3295,
   "available": true,
-  "tmdbAt": "2026-12-12T13:48:58+0000"
+  "tmdbAt": "2026-12-12T13:48:58+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "250266",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 89323,
+   "backdrop": "https://image.tmdb.org/t/p/original/hY6p99ZpYtFY20RWKeXxvmQFdhp.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 89323,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/hY6p99ZpYtFY20RWKeXxvmQFdhp.jpg"
+  }
  },
  "7058": {
   "id": 7058,
@@ -7669,7 +8036,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world-3.niEU1",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:23+0000",
+  "enrichedAt": "2026-12-13T11:44:42+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "28 Settembre 2026",
@@ -7762,10 +8129,10 @@
    "11"
   ],
   "status": {
-   "code": 0,
-   "name": "In corso"
+   "code": 1,
+   "name": "Finito"
   },
-  "views": 108425,
+  "views": 108578,
   "plot": "Terza stagione di As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
   "trailer": "https://www.youtube.com/watch?v=8_Lxr7vO9l0",
   "malId": 60601,
@@ -7807,7 +8174,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/magical-sisters-lulutto-lilly-part-2.3q3PA",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:23+0000",
+  "enrichedAt": "2026-12-13T11:44:42+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "04 Ottobre 2026",
@@ -7886,7 +8253,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 1291,
+  "views": 1292,
   "plot": "Secondo cour di Magical Sisters Lulutto Lilly",
   "trailer": "https://www.youtube.com/watch?v=rwUPmzMpECo",
   "malId": 63667,
@@ -7904,7 +8271,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/the-detective-is-already-dead-2.9d0Kh",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:24+0000",
+  "enrichedAt": "2026-12-13T11:44:43+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "07 Ottobre 2026",
@@ -7995,7 +8362,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 15788,
+  "views": 15834,
   "plot": "Seconda stagione di The Detective is Already Dead",
   "trailer": "https://www.youtube.com/watch?v=8AnNxEp733c",
   "malId": 52480,
@@ -8038,7 +8405,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/full-clearing-another-world-under-a-goddess-with-zero-believers.KyvEO",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:24+0000",
+  "enrichedAt": "2026-12-13T11:44:43+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "11 Ottobre 2026",
@@ -8132,7 +8499,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 109764,
+  "views": 109883,
   "plot": "Quando la sua classe resta sepolta viva sulla via del ritorno da una gita, il diciottenne Makoto Takatsuki viene trasportato in un altro mondo assieme a tutti loro. Tuttavia, se il resto dei suoi compagni ha acquisito potenti abilità, lui a malapena ha qualche potere. Una bellissima divinità che non ha fedeli è stata imprigionata, ed aspetta qualcuno che vada a salvarla. Nel frattempo incombe la minaccia del risveglio del re dei demoni. A Makoto non resta che salvare la dea e farsi strada in questo isekai costellato di avversità!",
   "trailer": "https://www.youtube.com/watch?v=qlMB8vSpLzc",
   "malId": 63292,
@@ -8176,7 +8543,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/beast-king-war-god-dandivine.iuwjg",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:25+0000",
+  "enrichedAt": "2026-12-13T11:44:44+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "08 Ottobre 2026",
@@ -8259,13 +8626,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 11899,
+  "views": 11905,
   "plot": "Il pianeta è minacciato da una catastrofica invasione di mostruosi colossi noti come Jyuō. Per difendere l’umanità dall’estinzione, scendono in campo i Dandivine, giganteschi robot antropomorfi pilotati da giovani d'élite. Tra questi c'è Ren, un ragazzo dal passato tormentato che si ritrova in prima linea alla guida del prototipo più avanzato mai costruito. Insieme a una squadra di piloti eccentrici, Ren dovrà superare i propri limiti in una serie di scontri titanici all'ultimo sangue, dove l'acciaio dei Dandivine rappresenta l'ultima, disperata speranza del mondo.",
   "trailer": "https://www.youtube.com/watch?v=ihJfkOT_0wU",
   "malId": 64344,
   "anilistId": 213068,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:02+0000"
+  "tmdbAt": "2026-12-12T13:49:02+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "478770",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 323937,
+   "backdrop": "https://image.tmdb.org/t/p/original/v4HLZ8FsBeYPjMBQZ1JFgrhkhG8.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 323937,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/v4HLZ8FsBeYPjMBQZ1JFgrhkhG8.jpg"
+  }
  },
  "7066": {
   "id": 7066,
@@ -8277,7 +8658,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest.wn60W",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:25+0000",
+  "enrichedAt": "2026-12-13T11:44:44+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "04 Ottobre 2026",
@@ -8365,7 +8746,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 148933,
+  "views": 152276,
   "plot": "In un mondo dove la magia è potere, Lent possiede un dono raro: può prestare i suoi punti magia agli altri. Grazie a lui, il gruppo degli “Skypiercers” è diventato leggendario, finché i suoi compagni, ormai forti abbastanza, non lo scacciano perché lo considerano inutile. Tradito, Lent scopre che il suo dono nasconde un potere segreto: può riprendersi la magia che ha prestato, con gli interessi. Insieme a una fatina tanto carina quanto astuta, decide di vendicarsi e di diventare il più forte di tutti.",
   "trailer": "https://www.youtube.com/watch?v=kXqx3rFSkxc",
   "malId": 62922,
@@ -8408,7 +8789,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/a-returners-magic-should-be-special-2.psLV9",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:26+0000",
+  "enrichedAt": "2026-12-13T11:44:45+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "08 Ottobre 2026",
@@ -8442,7 +8823,7 @@
     "name": "Scolastico"
    }
   ],
-  "vote": 7.39,
+  "vote": 7.4,
   "episodeRunTime": 23,
   "episodesDeclared": 12,
   "episodes": [
@@ -8503,13 +8884,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 96533,
+  "views": 96844,
   "plot": "Seconda stagione di A Returner's Magic Should Be Special",
   "trailer": "https://www.youtube.com/watch?v=BjO0hsnglC0",
   "malId": 57612,
   "anilistId": 172192,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:03+0000"
+  "tmdbAt": "2026-12-12T13:49:03+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "432815",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 230050,
+   "backdrop": "https://image.tmdb.org/t/p/original/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 230050,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg"
+  }
  },
  "7068": {
   "id": 7068,
@@ -8521,7 +8916,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/horror-collector.C8ntg",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:26+0000",
+  "enrichedAt": "2026-12-13T11:44:45+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "10 Ottobre 2026",
@@ -8547,7 +8942,7 @@
     "name": "Soprannaturale"
    }
   ],
-  "vote": 5.6,
+  "vote": 5.57,
   "episodeRunTime": 25,
   "episodesDeclared": 12,
   "episodes": [
@@ -8608,13 +9003,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 8981,
+  "views": 9152,
   "plot": "Fushigi viaggia attraverso il Giappone alla ricerca della sorella gemella Himitsu, una ragazza capace di trasformare le leggende metropolitane in realtà. Con lui c'è Jimmy, un ex fotografo che, dopo un misterioso incidente, si ritrova nel corpo di un cane con volto umano. Nel loro percorso si imbattono in città sconvolte da apparizioni e fenomeni strani, dove storie di paura e miti locali prendono forma concreta. Caso dopo caso, Fushigi cerca di capire l'origine di questi eventi e di avvicinarsi sempre di più alla sorella scomparsa, mentre il confine tra mondo reale e soprannaturale si fa ogni giorno più fragile.",
   "trailer": null,
   "malId": 63053,
   "anilistId": 203473,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:03+0000"
+  "tmdbAt": "2026-12-12T13:49:03+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "471316",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 307903,
+   "backdrop": "https://image.tmdb.org/t/p/original/9SR35fCLp6VmuPPxRjfPQLucyU5.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 307903,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/9SR35fCLp6VmuPPxRjfPQLucyU5.jpg"
+  }
  },
  "7069": {
   "id": 7069,
@@ -8626,7 +9035,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/magicalexplorer.5jpUp",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:27+0000",
+  "enrichedAt": "2026-12-13T11:44:46+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "04 Ottobre 2026",
@@ -8660,7 +9069,7 @@
     "name": "Isekai"
    }
   ],
-  "vote": 7.21,
+  "vote": 7.18,
   "episodeRunTime": 23,
   "episodesDeclared": 13,
   "episodes": [
@@ -8731,7 +9140,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 122024,
+  "views": 123892,
   "plot": "Il protagonista di turno si ritrova un giorno catapultato all'interno del suo Harem Game preferito, Magical★Explorer” o anche Magiero, ma non nei panni dell'eroe che è oggetto delle attenzione delle 12 eroine principali più altrettante contenute nei DLC, bensì in quelli di un personaggio di supporto. Grazie però a un'inaspettata abilità magica egli punterà a scalzare l'eroe designato dal vertice dell'harem...",
   "trailer": "https://www.youtube.com/watch?v=XqrBfyUNYZs",
   "malId": 56733,
@@ -8774,7 +9183,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/the-seven-knights-of-the-marronnier-kingdom.LUyZr",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:27+0000",
+  "enrichedAt": "2026-12-13T11:44:46+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "03 Ottobre 2026",
@@ -8865,7 +9274,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 10487,
+  "views": 10511,
   "plot": "Al centro di un continente formato da otto nazioni si trova il pacifico Regno di Marronnier. La carismatica generalessa del regno, Baribara, ha sette figli. Ciascuno di loro è un valoroso cavaliere ed è dotato di una bizzarra caratteristica innata, come non riuscire mai a dormire, saper addestrare le bestie o essere sempre affamato. Nonostante le loro stravaganti personalità, tutti condividono lo stesso grande obiettivo, ovvero salvare eroicamente una splendida principessa. Per stringere solide alleanze e mantenere la pace nel continente, i sette fratelli vengono inviati come ambasciatori diplomatici nei sette regni confinanti. Inizia così per ognuno di loro un viaggio ricco di insidie politiche, avventure e, soprattutto, l'incontro con la propria metà del destino.",
   "trailer": "https://www.youtube.com/watch?v=wk26nTxUzPY",
   "malId": 64326,
@@ -8908,7 +9317,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship.Brg2S",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:28+0000",
+  "enrichedAt": "2026-12-13T11:44:47+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "04 Ottobre 2026",
@@ -9007,7 +9416,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 90444,
+  "views": 90525,
   "plot": "Al suo risveglio, Takahiro Satō si ritrova all'interno di una nave spaziale che è simile a quella presente nel suo videogioco preferito: un universo pieno di battaglie spaziali, colonie interstellari e pericoli di ogni tipo che ti attendono nella vastità dello spazio. Takahiro, seppur inizialmente confuso, decide di vivere come \"Hiro il mercenario\", navigando con una navicella truccata ed una ragazza per ogni braccio! Ci sono pirati spaziali da combattere, ragazze da salvare e guai da affrontare (e da cui si spera di uscire)... Hiro ha deciso di vivere la sua nuova vita al massimo!",
   "trailer": "https://www.youtube.com/watch?v=Z9ofT53sz2U",
   "malId": 60948,
@@ -9050,7 +9459,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/psyren.3pGZY",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:28+0000",
+  "enrichedAt": "2026-12-13T11:44:47+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "05 Ottobre 2026",
@@ -9138,7 +9547,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 58721,
+  "views": 58778,
   "plot": "Ageha Yoshina, uno studente delle superiori, trova una misteriosa scheda telefonica rossa con la scritta Psyren. Poco dopo, la sua compagna di classe Sakurako Amamiya, entrata in possesso di una scheda identica, scompare improvvisamente, lasciando dietro di sé solo un disperato messaggio di aiuto. Spinto dalla volontà di salvarla e di scoprire la verità, Ageha decide di usare la scheda. In questo modo viene trasportato in Psyren, un mondo ostile e pericoloso in cui la sopravvivenza è tutt'altro che garantita. Qui incontra altri partecipanti come lui e scopre di poter risvegliare poteri psichici, indispensabili per affrontare le minacce che lo circondano. Tra combattimenti, prove sempre più dure e misteri irrisolti, Ageha dovrà lottare per restare vivo e trovare un modo per riportare a casa Sakurako.",
   "trailer": "https://www.youtube.com/watch?v=fmUpSXFbSK0",
   "malId": 63098,
@@ -9181,7 +9590,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/romelia-war-chronicle.L1Qk-",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:29+0000",
+  "enrichedAt": "2026-12-13T11:44:48+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "05 Ottobre 2026",
@@ -9273,13 +9682,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 63673,
+  "views": 64544,
   "plot": "\"Contessa Romelia. Rompo il nostro fidanzamento\". Queste furono le prime parole del principe Henri subito dopo aver sconfitto il Re dei Demoni. Al suo fianco c'erano la santa Elizabeth, la saggia Ekaterina e la spadaccina orientale Lu Hime... tutte quante la puntano con aria accusatrice definendola \"inutile\". Ma Henri e le sue compagne non sapevano che Romelia possedeva un potere miracoloso chiamato \"Grazia\", in grado di conferire fortuna a chi la circonda. Nonostante l'abbandono del fidanzato e delle sue compagne, Romelia non si è arresa. La sua terra natale è ancora infestata dalle forze del Re dei Demoni e molte persone sono tenute prigioniere e utilizzate come schiavi. Per salvarle la ragazza si è imbarcata in una missione piena di difficoltà: per prima cosa non aveva un esercito con cui combattere, non aveva nessun guaritore che potesse curare le ferite e le mancavano i fondi per finanziare tutto. Ma Romelia è determinata a risolvere ogni problema, non importa se dovrà usare le maniere forti. Risorgendo dalle ceneri, una nobildonna decaduta si erge per salvare l'umanità!",
   "trailer": "https://www.youtube.com/watch?v=PxXPcoo8uGM",
   "malId": 59787,
   "anilistId": 180894,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:05+0000"
+  "tmdbAt": "2026-12-12T13:49:05+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "470269",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 305313,
+   "backdrop": "https://image.tmdb.org/t/p/original/6LeBjYSPULKwSv5R6sX6Iovwoad.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 305313,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/6LeBjYSPULKwSv5R6sX6Iovwoad.jpg"
+  }
  },
  "7074": {
   "id": 7074,
@@ -9291,7 +9714,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/sasaki-and-peeps-2.Mymqz",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:29+0000",
+  "enrichedAt": "2026-12-13T11:44:49+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "07 Ottobre 2026",
@@ -9337,7 +9760,7 @@
     "name": "Soprannaturale"
    }
   ],
-  "vote": 7.55,
+  "vote": 7.53,
   "episodeRunTime": 23,
   "episodesDeclared": 12,
   "episodes": [
@@ -9398,7 +9821,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 27785,
+  "views": 27818,
   "plot": "Seconda stagione di Sasaki and Peeps",
   "trailer": "https://www.youtube.com/watch?v=gY0hpk9E7p8",
   "malId": 58518,
@@ -9441,7 +9864,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/the-worlds-strongest-witch.H3slf",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:30+0000",
+  "enrichedAt": "2026-12-13T11:44:49+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "07 Ottobre 2026",
@@ -9524,13 +9947,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 51529,
+  "views": 51629,
   "plot": "Rona è stata cacciata di casa. Sola e disperata scopre di possedere in realtà una skill unica di classe SSS: “Internet”. Questa skill le permette di accedere ai “siti guida” di questo mondo. Grazie alla sua abilità può produrre oggetti di valore in maniera illimitata, guadagnare materiali rarissimi e fare tante altre cose.",
   "trailer": "https://www.youtube.com/watch?v=snJZD9vxfHY",
   "malId": 64084,
   "anilistId": 211778,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:06+0000"
+  "tmdbAt": "2026-12-12T13:49:06+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "477424",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 321518,
+   "backdrop": "https://image.tmdb.org/t/p/original/bM9pGax5PQCvipy7zifscXsVJ8Z.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 321518,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/bM9pGax5PQCvipy7zifscXsVJ8Z.jpg"
+  }
  },
  "7076": {
   "id": 7076,
@@ -9542,7 +9979,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/the-prince-of-tennis-ii-u-17-world-cup-final-member-selection-match.iYhtv",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:30+0000",
+  "enrichedAt": "2026-12-13T11:44:50+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "01 Ottobre 2026",
@@ -9630,13 +10067,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 6637,
+  "views": 6652,
   "plot": "Seguito di The Prince of Tennis II U-17 World Cup Semifinal",
   "trailer": "https://www.youtube.com/watch?v=LLCVfhquaAU",
   "malId": 62534,
   "anilistId": 199068,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:07+0000"
+  "tmdbAt": "2026-12-12T13:49:07+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "254899",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 67249,
+   "backdrop": "https://image.tmdb.org/t/p/original/jL12R06O32PEGRxX3ihvbdOxtif.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 67249,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/jL12R06O32PEGRxX3ihvbdOxtif.jpg"
+  }
  },
  "7077": {
   "id": 7077,
@@ -9648,7 +10099,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/the-salty-koharu-has-a-soft-spot-for-me.bgXwK",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:31+0000",
+  "enrichedAt": "2026-12-13T11:44:50+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "06 Ottobre 2026",
@@ -9735,13 +10186,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 47072,
+  "views": 47148,
   "plot": "Sōta Oshio è uno studente delle superiori che aiuta nel caffè di famiglia. La sua routine cambia quando si avvicina a Koharu Satō, una compagna di scuola tanto bella quanto temuta per il suo atteggiamento freddo e tagliente, che tiene tutti a distanza. Dopo averla aiutata in un momento difficile, Oshio scopre però che dietro quella maschera si nasconde un lato completamente diverso. Se con gli altri Satō resta severa e inavvicinabile, con lui si mostra dolce, impacciata e sorprendentemente sincera. Tra giornate a scuola, il lavoro al caffè e piccoli momenti condivisi, il loro rapporto si approfondisce poco alla volta.",
   "trailer": "https://www.youtube.com/watch?v=8XgKVzuLmJw",
   "malId": 63754,
   "anilistId": 209502,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:07+0000"
+  "tmdbAt": "2026-12-12T13:49:07+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "475634",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 316891,
+   "backdrop": "https://image.tmdb.org/t/p/original/ukHKDQO3ILHEAsZ6uXRCeT7tKlO.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 316891,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/ukHKDQO3ILHEAsZ6uXRCeT7tKlO.jpg"
+  }
  },
  "7078": {
   "id": 7078,
@@ -10633,7 +11098,21 @@
   "malId": 2549,
   "anilistId": 2549,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:10+0000"
+  "tmdbAt": "2026-12-12T13:49:10+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "129741",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 43951,
+   "backdrop": "https://image.tmdb.org/t/p/original/vnCOTlRqWT3KqGJrJy1yDkRRq9j.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 43951,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/vnCOTlRqWT3KqGJrJy1yDkRRq9j.jpg"
+  }
  },
  "7083": {
   "id": 7083,
@@ -10645,7 +11124,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/tank-chair.61EWe",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:31+0000",
+  "enrichedAt": "2026-12-13T11:44:51+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "04 Ottobre 2026",
@@ -10724,7 +11203,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 16067,
+  "views": 16101,
   "plot": "Nagi Taira è un assassino dotato di un'abilità incredibile costretto su una sedia a rotelle dopo aver protetto sua sorella da un proiettile. Il giovane vive in uno stato di perenne stordimento; l'unico momento in cui riesce a ripristinare la sua coscienza, per un breve lasso temporale, è quando percepisce l'intento omicida verso di lui. Intenzionato a risvegliarsi completamente, Nagi inizia la \"riabilitazione\" su una sedia a rotelle modificata contro ogni sorta di potenti nemici.",
   "trailer": "https://www.youtube.com/watch?v=ihAvU833DHA",
   "malId": 63751,
@@ -10765,7 +11244,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/overgeared.0fShh",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:32+0000",
+  "enrichedAt": "2026-12-13T11:44:51+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "27 Settembre 2026",
@@ -10854,10 +11333,10 @@
    "11"
   ],
   "status": {
-   "code": 0,
-   "name": "In corso"
+   "code": 1,
+   "name": "Finito"
   },
-  "views": 236800,
+  "views": 237361,
   "plot": "Nel mondo reale, Youngwoo Shin è un ragazzo sommerso dai debiti e considerato da tutti un fallito. La sua unica fuga è Satisfy, il gioco di realtà virtuale più famoso del pianeta, dove gioca con l'avatar Grid. Anche lì, però, la sfortuna lo perseguita, lasciandolo bloccato ai livelli più bassi. Tutto cambia quando scopre per caso un libro leggendario e sblocca una classe unica e mai vista: Il Discendente di Pagma. Anche se il suo livello viene resettato a 1, Grid ottiene un potere straordinario: la capacità di forgiare e soprattutto equipaggiare qualsiasi arma o armatura del gioco, ignorando ogni restrizione di livello o classe. Mentre gli altri giocatori puntano su magie e abilità di combattimento, Grid deciderà di scalare le classifiche mondiali e diventare il giocatore più forte di tutti sfruttando un'unica, devastante strategia: il potere assoluto degli oggetti.",
   "trailer": "https://www.youtube.com/watch?v=e1Km0FqUZl0",
   "malId": 64340,
@@ -10900,7 +11379,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/so-whats-wrong-with-getting-reborn-as-a-goblin.UC3Im",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:32+0000",
+  "enrichedAt": "2026-12-13T11:44:52+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "05 Ottobre 2026",
@@ -10991,7 +11470,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 113044,
+  "views": 113198,
   "plot": "Akira Yagami, un impiegato di 29 anni, muore dopo aver salvato un bambino da un incidente. Al suo risveglio scopre di essersi reincarnato in un altro mondo… come un goblin, una delle creature più deboli e destinate a una vita brevissima. A differenza degli altri goblin, che vivono solo pochi giorni, Akira ottiene però un'abilità unica che gli permette di vivere molto più a lungo e di ereditare le capacità dei suoi simili. Grazie alla sua esperienza da umano e a questa rara opportunità, inizia così un percorso di crescita in un mondo fantasy pieno di pericoli, cercando di sopravvivere e di dimostrare che anche un goblin può cambiare il proprio destino.",
   "trailer": "https://www.youtube.com/watch?v=ynr8tFWrK4c",
   "malId": 63712,
@@ -11033,7 +11512,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/tougen-anki-nikko-kegon-falls-arc.Oyije",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:33+0000",
+  "enrichedAt": "2026-12-13T11:44:52+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "02 Ottobre 2026",
@@ -11137,7 +11616,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 68805,
+  "views": 69214,
   "plot": "Seconda stagione di Tougen Anki",
   "trailer": "https://www.youtube.com/watch?v=ZmCOHpUBXo0",
   "malId": 63181,
@@ -11168,7 +11647,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life.4SaIK",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:33+0000",
+  "enrichedAt": "2026-12-13T11:44:53+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "07 Ottobre 2026",
@@ -11255,13 +11734,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 145223,
+  "views": 145409,
   "plot": "Rain è un mago con un'abilità unica: può assegnare \"punti di potenziamento\" a qualsiasi oggetto, migliorando armi, armature e strumenti fino a renderli estremamente potenti. Per anni ha sostenuto la sua gilda rafforzando l'equipaggiamento dei compagni, ma una volta raggiunto il limite dei potenziamenti viene allontanato senza riconoscenza, considerato inutile. Ferito dal tradimento, Rain annulla tutti i potenziamenti concessi in passato e recupera un'enorme quantità di potere. Usandolo su se stesso e sui propri oggetti, scopre di poter creare equipaggiamento di livello incredibilmente alto, persino superiore a quello leggendario. Così decide di lasciarsi tutto alle spalle e iniziare una nuova vita da avventuriero, vivendo in libertà e sfruttando la sua abilità \"cheat\" in un mondo fantasy ricco di incontri e sfide.",
   "trailer": "https://www.youtube.com/watch?v=BJXBr_aFF8s",
   "malId": 63431,
   "anilistId": 207329,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:12+0000"
+  "tmdbAt": "2026-12-12T13:49:12+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "473642",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 313346,
+   "backdrop": "https://image.tmdb.org/t/p/original/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 313346,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg"
+  }
  },
  "7088": {
   "id": 7088,
@@ -11273,7 +11766,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/vertex-force.9NQVh",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:34+0000",
+  "enrichedAt": "2026-12-13T11:44:53+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "03 Ottobre 2026",
@@ -11291,7 +11784,7 @@
     "name": "Sci-Fi"
    }
   ],
-  "vote": 6.25,
+  "vote": 6.24,
   "episodeRunTime": 23,
   "episodesDeclared": 12,
   "episodes": [
@@ -11357,13 +11850,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 15632,
+  "views": 15823,
   "plot": "Akira vive una vita tranquilla insieme alla sorella maggiore Haruka e alla madre, che gestisce un caffè. La famiglia, tuttavia, nasconde un segreto: Haruka ha ereditato dal padre un potere chiamato \"Engine\" e lo tiene nascosto agli altri. Akira, d'altra parte, non ha ereditato il potere del padre e soffre di un complesso d'inferiorità a questo proposito. Nel frattempo, strani eventi iniziano a verificarsi in tutto il mondo.",
   "trailer": "https://www.youtube.com/watch?v=JqjXaJysS5w",
   "malId": 63764,
   "anilistId": 209562,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:12+0000"
+  "tmdbAt": "2026-12-12T13:49:12+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "475739",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 317259,
+   "backdrop": "https://image.tmdb.org/t/p/original/wNjJs2OronJm8jK4Y35R6kjH3sy.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 317259,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/wNjJs2OronJm8jK4Y35R6kjH3sy.jpg"
+  }
  },
  "7089": {
   "id": 7089,
@@ -11375,7 +11882,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/a-wild-last-boss-appeared-2.tf6DO",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:34+0000",
+  "enrichedAt": "2026-12-13T11:44:54+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "26 Settembre 2026",
@@ -11472,7 +11979,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 79891,
+  "views": 81122,
   "plot": "Seconda stagione di A Wild Last Boss Appeared!",
   "trailer": "https://www.youtube.com/watch?v=qF7rpSynOk0",
   "malId": 63140,
@@ -11516,7 +12023,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance.lfTrq",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:35+0000",
+  "enrichedAt": "2026-12-13T11:44:54+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "04 Ottobre 2026",
@@ -11546,7 +12053,7 @@
     "name": "Shoujo"
    }
   ],
-  "vote": 7.03,
+  "vote": 7.01,
   "episodeRunTime": 23,
   "episodesDeclared": 12,
   "episodes": [
@@ -11607,13 +12114,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 58826,
+  "views": 58893,
   "plot": "A seguito di una febbre alta, all'età di 10 anni Pia Rockwell si è improvvisamente ricordata della sua vita trascorsa come studentessa universitaria in Giappone. Avendo compreso che sta interpretando il ruolo dell'antagonista in un otome game reverse-harem, ma essendo molto timida e di indole buona, ha intenzione di vivere in questo mondo usando solamente le sue conoscenze in paleontologia. Il suo obiettivo finale è diventare una cittadina comune, scavare fossili, costruire un museo e dirigerlo. Per questo Pia decide di rompere il suo fidanzamento con Rufus, il figlio del Primo Ministro, un ragazzo astuto che non la lascerà andare tanto facilmente.",
   "trailer": "https://www.youtube.com/watch?v=FhfQKnb5MO4",
   "malId": 62753,
   "anilistId": 200455,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:13+0000"
+  "tmdbAt": "2026-12-12T13:49:13+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "469231",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 303060,
+   "backdrop": "https://image.tmdb.org/t/p/original/6tdkrWkbHlNZ8ZGn5blye4KTm57.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 303060,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/6tdkrWkbHlNZ8ZGn5blye4KTm57.jpg"
+  }
  },
  "7091": {
   "id": 7091,
@@ -11625,7 +12146,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/mission-yozakura-family-2-part-2.tiNG2",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:36+0000",
+  "enrichedAt": "2026-12-13T11:44:55+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "11 Ottobre 2026",
@@ -11655,7 +12176,7 @@
     "name": "Shounen"
    }
   ],
-  "vote": 7.88,
+  "vote": 7.85,
   "episodeRunTime": 24,
   "episodesDeclared": null,
   "episodes": [
@@ -11694,6 +12215,10 @@
    {
     "n": "9",
     "id": "WBiRPT8wgj"
+   },
+   {
+    "n": "10",
+    "id": "eDMfonVrEx"
    }
   ],
   "episodesNumbers": [
@@ -11705,19 +12230,34 @@
    "6",
    "7",
    "8",
-   "9"
+   "9",
+   "10"
   ],
   "status": {
    "code": 0,
    "name": "In corso"
   },
-  "views": 22910,
+  "views": 23349,
   "plot": "Secondo cour di Mission: Yozakura Family 2",
   "trailer": "https://www.youtube.com/watch?v=059cJjeY19Y",
   "malId": 64503,
   "anilistId": 213657,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:14+0000"
+  "tmdbAt": "2026-12-12T13:49:14+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "424019",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 216467,
+   "backdrop": "https://image.tmdb.org/t/p/original/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 216467,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg"
+  }
  },
  "7092": {
   "id": 7092,
@@ -11937,7 +12477,21 @@
   "malId": 61990,
   "anilistId": 195539,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:14+0000"
+  "tmdbAt": "2026-12-12T13:49:14+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "384541",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 105248,
+   "backdrop": "https://image.tmdb.org/t/p/original/bknKZO7DWVYKeByuJMnGI46PFZg.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 105248,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/bknKZO7DWVYKeByuJMnGI46PFZg.jpg"
+  }
  },
  "7094": {
   "id": 7094,
@@ -11949,7 +12503,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/my-girlfriends-friend.JZBR4",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:36+0000",
+  "enrichedAt": "2026-12-13T11:44:55+0000",
   "category": "ONA",
   "audio": "Giapponese",
   "releaseDateRaw": "05 Ottobre 2026",
@@ -12040,13 +12594,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 104714,
+  "views": 105022,
   "plot": "Takeru Hidaka è un tranquillo studente liceale che si è appena fidanzato con la dolce Kaori Koga. Tuttavia, l'attenzione del ragazzo è sempre stata catturata da Tomoko Yoshioka, la migliore amica della fidanzata, dotata di un fascino provocante e formoso. L'equilibrio si spezza definitivamente durante un pomeriggio al karaoke: Tomoko si imbuca e, rimasta sola con Takeru, lo seduce apertamente. Nonostante i forti sensi di colpa, il ragazzo cede alla travolgente attrazione fisica, intraprendendo con lei una relazione clandestina. Takeru si ritrova così intrappolato in un pericoloso triangolo amoroso, diviso tra l'affetto per la fidanzata ufficiale e la totale dipendenza dai giochi proibiti della sua migliore amica, in un vortice di tradimenti.",
   "trailer": "https://www.youtube.com/watch?v=E-stx_wwVSs",
   "malId": 64131,
   "anilistId": 211877,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:15+0000"
+  "tmdbAt": "2026-12-12T13:49:15+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "477658",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 336654,
+   "backdrop": "https://image.tmdb.org/t/p/original/7CSqPaizCugNAznzmUUVQKbj6KO.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 336654,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/7CSqPaizCugNAznzmUUVQKbj6KO.jpg"
+  }
  },
  "7095": {
   "id": 7095,
@@ -12058,7 +12626,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/im-dating-a-dark-summoner.K9Q3D",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:36+0000",
+  "enrichedAt": "2026-12-13T11:44:56+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "05 Ottobre 2026",
@@ -12153,13 +12721,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 131608,
+  "views": 131923,
   "plot": "Amona, una giovane evocatrice oscura temuta per i suoi poteri demoniaci, entra in una nuova compagnia guidata dal devoto sacerdote Roni, un uomo tanto integerrimo quanto diffidente verso le arti oscure. Tra i due nasce subito attrito… ma l'ostilità si trasforma rapidamente in un'attrazione irresistibile. Quella che doveva essere una semplice collaborazione si complica fin dal primo giorno, intrecciando missioni pericolose, situazioni imbarazzanti e una relazione tanto passionale quanto imprevedibile. Tra mostri da sconfiggere e sentimenti difficili da ammettere, Amona e Roni dovranno capire se ciò che li lega è solo desiderio… o qualcosa di molto più profondo.",
   "trailer": "https://www.youtube.com/watch?v=-YCols5lYow",
   "malId": 63509,
   "anilistId": 208025,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:15+0000"
+  "tmdbAt": "2026-12-12T13:49:15+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "474294",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 335790,
+   "backdrop": "https://image.tmdb.org/t/p/original/ew8rknzuC55Qai4roLSz69qdtPy.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 335790,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/ew8rknzuC55Qai4roLSz69qdtPy.jpg"
+  }
  },
  "7096": {
   "id": 7096,
@@ -12171,7 +12753,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/with-vengeance-sincerely-your-broken-saintess-2.y686a",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:37+0000",
+  "enrichedAt": "2026-12-13T11:44:56+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "02 Ottobre 2026",
@@ -12254,7 +12836,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 15500,
+  "views": 15518,
   "plot": "Seconda stagione di With Vengeance, Sincerely, Your Broken Saintess",
   "trailer": "https://www.youtube.com/watch?v=vnOrtJ4vRmw",
   "malId": 64180,
@@ -12272,7 +12854,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/the-vermilion-mask.03dMB",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:38+0000",
+  "enrichedAt": "2026-12-13T11:44:57+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "10 Ottobre 2026",
@@ -12363,7 +12945,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 75110,
+  "views": 75921,
   "plot": "Peru è un giovane apprendista nella creazione di maschere che un giorno perde il controllo a causa dell'influsso di una maschera maledetta, finendo per uccidere sia il suo maestro che i suoi compagni durante un tragico momento di furia. Consumato dal senso di colpa, Peru inizia un viaggio con l'obiettivo di distruggere tutte le maschere leggendarie che erano state create dal suo maestro, finendo per incrociare il proprio cammino con alleati improbabili e nemici mortali. Ciò che ne scaturisce è un'avvincente lotta per la redenzione, dove il destino dell'anima di Peru e quello del mondo stesso sono appesi a un filo.",
   "trailer": "https://www.youtube.com/watch?v=Q7L3azqt44Q",
   "malId": 61999,
@@ -12844,7 +13426,21 @@
   "malId": 61440,
   "anilistId": 190054,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:18+0000"
+  "tmdbAt": "2026-12-12T13:49:18+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "418665",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 196944,
+   "backdrop": "https://image.tmdb.org/t/p/original/7uyRCBMQIWwJSWIR2aCrvPjbPzi.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 196944,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/7uyRCBMQIWwJSWIR2aCrvPjbPzi.jpg"
+  }
  },
  "7104": {
   "id": 7104,
@@ -12856,7 +13452,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/reincarnated-as-a-sword-2.WJy2x",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:38+0000",
+  "enrichedAt": "2026-12-13T11:44:57+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "08 Ottobre 2026",
@@ -12948,13 +13544,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 122340,
+  "views": 122696,
   "plot": "Seconda stagione di Reincarnated as a Sword",
   "trailer": "https://www.youtube.com/watch?v=Yt364dCCxIE",
   "malId": 53913,
   "anilistId": 159042,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:19+0000"
+  "tmdbAt": "2026-12-12T13:49:19+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "410378",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 134667,
+   "backdrop": "https://image.tmdb.org/t/p/original/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 134667,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg"
+  }
  },
  "7105": {
   "id": 7105,
@@ -13121,7 +13731,21 @@
   "malId": 56894,
   "anilistId": 170083,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:19+0000"
+  "tmdbAt": "2026-12-12T13:49:19+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "440820",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 236994,
+   "backdrop": "https://image.tmdb.org/t/p/original/oUmWLyeko3kYdUr8DBLIsxwcugl.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 236994,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/oUmWLyeko3kYdUr8DBLIsxwcugl.jpg"
+  }
  },
  "7106": {
   "id": 7106,
@@ -14615,7 +15239,21 @@
   "malId": 1351,
   "anilistId": 1351,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:25+0000"
+  "tmdbAt": "2026-12-12T13:49:25+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "81062",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 65965,
+   "backdrop": "https://image.tmdb.org/t/p/original/oUo0vMRgp5rePSQ8UCdIXfHyxld.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 65965,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/oUo0vMRgp5rePSQ8UCdIXfHyxld.jpg"
+  }
  },
  "7118": {
   "id": 7118,
@@ -16765,7 +17403,21 @@
   "malId": 4981,
   "anilistId": 4981,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:36+0000"
+  "tmdbAt": "2026-12-12T13:49:36+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "83316",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 31730,
+   "backdrop": "https://image.tmdb.org/t/p/original/jXVdRXPu8ud93R5vPhz5p8LMdog.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 31730,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/jXVdRXPu8ud93R5vPhz5p8LMdog.jpg"
+  }
  },
  "7143": {
   "id": 7143,
@@ -17249,7 +17901,21 @@
   "malId": 4332,
   "anilistId": 4332,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:37+0000"
+  "tmdbAt": "2026-12-12T13:49:37+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "174131",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 89455,
+   "backdrop": "https://image.tmdb.org/t/p/original/cO8YFyPtKbgcazM8tOsw7aEXEtJ.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 89455,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/cO8YFyPtKbgcazM8tOsw7aEXEtJ.jpg"
+  }
  },
  "7145": {
   "id": 7145,
@@ -17320,7 +17986,21 @@
   "malId": 1598,
   "anilistId": null,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:37+0000"
+  "tmdbAt": "2026-12-12T13:49:37+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "121951",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 20467,
+   "backdrop": "https://image.tmdb.org/t/p/original/sgGW7oSJyGGGHaeNuKruucUbVfa.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 20467,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/sgGW7oSJyGGGHaeNuKruucUbVfa.jpg"
+  }
  },
  "7146": {
   "id": 7146,
@@ -17513,7 +18193,21 @@
   "malId": 311,
   "anilistId": 311,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:38+0000"
+  "tmdbAt": "2026-12-12T13:49:38+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "85301",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 46419,
+   "backdrop": "https://image.tmdb.org/t/p/original/5kwOJBhBYxOWafm5yxeZdkb8SpI.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 46419,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/5kwOJBhBYxOWafm5yxeZdkb8SpI.jpg"
+  }
  },
  "7147": {
   "id": 7147,
@@ -17743,7 +18437,21 @@
   "malId": 313,
   "anilistId": 313,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:39+0000"
+  "tmdbAt": "2026-12-12T13:49:39+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "85301",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 46419,
+   "backdrop": "https://image.tmdb.org/t/p/original/5kwOJBhBYxOWafm5yxeZdkb8SpI.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 46419,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/5kwOJBhBYxOWafm5yxeZdkb8SpI.jpg"
+  }
  },
  "7150": {
   "id": 7150,
@@ -17859,7 +18567,21 @@
   "malId": 314,
   "anilistId": 314,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:40+0000"
+  "tmdbAt": "2026-12-12T13:49:40+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "85301",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 46419,
+   "backdrop": "https://image.tmdb.org/t/p/original/5kwOJBhBYxOWafm5yxeZdkb8SpI.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 46419,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/5kwOJBhBYxOWafm5yxeZdkb8SpI.jpg"
+  }
  },
  "7151": {
   "id": 7151,
@@ -17970,7 +18692,21 @@
   "malId": 312,
   "anilistId": 312,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:40+0000"
+  "tmdbAt": "2026-12-12T13:49:40+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "85301",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 46419,
+   "backdrop": "https://image.tmdb.org/t/p/original/5kwOJBhBYxOWafm5yxeZdkb8SpI.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 46419,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/5kwOJBhBYxOWafm5yxeZdkb8SpI.jpg"
+  }
  },
  "7152": {
   "id": 7152,
@@ -17982,7 +18718,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/paw-and-palaces.zoZiA",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:39+0000",
+  "enrichedAt": "2026-12-13T11:44:58+0000",
   "category": "ONA",
   "audio": "Giapponese",
   "releaseDateRaw": "03 Dicembre 2025",
@@ -18080,7 +18816,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 3642,
+  "views": 3646,
   "plot": "All'insaputa dei turisti che affollano la Città Proibita, sei gatti speciali compongono la \"Guardia Imperiale dei Gatti\", un'organizzazione segreta creata per proteggere i tesori nazionali. Di notte, la squadra entra nel Wuhua, la dimensione spirituale custodita nei reperti d'epoca, per difenderne le memorie storiche dalla malvagia entità demoniaca Black Owl. Tra scontri per ripristinare il corretto corso del passato, litigi e momenti di unione, i felini lottano per salvaguardare il patrimonio culturale dell'umanità.",
   "trailer": "https://www.youtube.com/watch?v=3jA-wegMVSQ",
   "malId": 61640,
@@ -18098,7 +18834,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/black-clover-2-ita.F1O53",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:39+0000",
+  "enrichedAt": "2026-12-13T11:44:58+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "03 Ottobre 2026",
@@ -18128,7 +18864,7 @@
     "name": "Shounen"
    }
   ],
-  "vote": 8.32,
+  "vote": 8.34,
   "episodeRunTime": 23,
   "episodesDeclared": null,
   "episodes": [
@@ -18179,13 +18915,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 29025,
+  "views": 29654,
   "plot": "Seconda stagione di Black Clover",
   "trailer": "https://www.youtube.com/watch?v=4MYo8FfiXMA",
   "malId": 61967,
   "anilistId": 195604,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:41+0000"
+  "tmdbAt": "2026-12-12T13:49:41+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "331753",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 73223,
+   "backdrop": "https://image.tmdb.org/t/p/original/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 73223,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg"
+  }
  },
  "7154": {
   "id": 7154,
@@ -18197,7 +18947,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/the-apothecary-diaries-3-ita.aWtCX",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:40+0000",
+  "enrichedAt": "2026-12-13T11:44:59+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "02 Ottobre 2026",
@@ -18223,7 +18973,7 @@
     "name": "Storico"
    }
   ],
-  "vote": 8.38,
+  "vote": 8.34,
   "episodeRunTime": 24,
   "episodesDeclared": 12,
   "episodes": [
@@ -18274,13 +19024,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 27131,
+  "views": 27424,
   "plot": "Terza stagione di The Apothecary Diaries",
   "trailer": "https://www.youtube.com/watch?v=YvNvvUeCztE",
   "malId": 61987,
   "anilistId": 195516,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:41+0000"
+  "tmdbAt": "2026-12-12T13:49:41+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "431162",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 220542,
+   "backdrop": "https://image.tmdb.org/t/p/original/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 220542,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg"
+  }
  },
  "7155": {
   "id": 7155,
@@ -18292,7 +19056,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/overgeared-ita.vxLLy",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:40+0000",
+  "enrichedAt": "2026-12-13T11:44:59+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "27 Settembre 2026",
@@ -18318,7 +19082,7 @@
     "name": "Fantasy"
    }
   ],
-  "vote": 7.99,
+  "vote": 7.98,
   "episodeRunTime": 23,
   "episodesDeclared": 12,
   "episodes": [
@@ -18381,16 +19145,30 @@
    "11"
   ],
   "status": {
-   "code": 0,
-   "name": "In corso"
+   "code": 1,
+   "name": "Finito"
   },
-  "views": 117428,
+  "views": 117739,
   "plot": "Nel mondo reale, Youngwoo Shin è un ragazzo sommerso dai debiti e considerato da tutti un fallito. La sua unica fuga è Satisfy, il gioco di realtà virtuale più famoso del pianeta, dove gioca con l'avatar Grid. Anche lì, però, la sfortuna lo perseguita, lasciandolo bloccato ai livelli più bassi. Tutto cambia quando scopre per caso un libro leggendario e sblocca una classe unica e mai vista: Il Discendente di Pagma. Anche se il suo livello viene resettato a 1, Grid ottiene un potere straordinario: la capacità di forgiare e soprattutto equipaggiare qualsiasi arma o armatura del gioco, ignorando ogni restrizione di livello o classe. Mentre gli altri giocatori puntano su magie e abilità di combattimento, Grid deciderà di scalare le classifiche mondiali e diventare il giocatore più forte di tutti sfruttando un'unica, devastante strategia: il potere assoluto degli oggetti.",
   "trailer": "https://www.youtube.com/watch?v=e1Km0FqUZl0",
   "malId": 64340,
   "anilistId": 212888,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:42+0000"
+  "tmdbAt": "2026-12-12T13:49:42+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "478752",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 324502,
+   "backdrop": "https://image.tmdb.org/t/p/original/745xqHbiUWwO51TM60MXRCR4Onm.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 324502,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/745xqHbiUWwO51TM60MXRCR4Onm.jpg"
+  }
  },
  "7156": {
   "id": 7156,
@@ -18402,7 +19180,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/firefly-wedding-ita.zRBGG",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:41+0000",
+  "enrichedAt": "2026-12-13T11:45:00+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "09 Ottobre 2026",
@@ -18474,13 +19252,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 18974,
+  "views": 19241,
   "plot": "Satoko appartiene ad una famiglia nobile. È una fanciulla bellissima; tutto quello che desidera è sposare l'uomo che suo padre ha scelto per lei, ma come può farlo sapendo che la sua vita è scandita dai ritmi di una malattia letale? Un giorno però viene rapita. Per salvarsi, Satoko fa una proposta al rapitore sotto forma di matrimonio. Questa è la storia di un patto matrimoniale tra due persone che non avrebbero mai dovuto incontrarsi! Sbloccerà l'amore fra di loro?",
   "trailer": "https://www.youtube.com/watch?v=Ex9LrBK-7hk",
   "malId": 63293,
   "anilistId": 205909,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:42+0000"
+  "tmdbAt": "2026-12-12T13:49:42+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "472641",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 320909,
+   "backdrop": "https://image.tmdb.org/t/p/original/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 320909,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg"
+  }
  },
  "7157": {
   "id": 7157,
@@ -18492,7 +19284,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/magic-knight-rayearth-2026-ita.dVFs7",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:41+0000",
+  "enrichedAt": "2026-12-13T11:45:00+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "07 Ottobre 2026",
@@ -18588,13 +19380,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 5641,
+  "views": 5673,
   "plot": "Hikaru, Umi e Fuu, tre ragazze provenienti da scuole diverse, si incontrano durante una gita alla Tokyo Tower e vengono improvvisamente trasportate nel mondo magico di Cephiro, dove la volontà può influenzare la realtà. Qui incontrano Guru Clef, che spiega loro di essere state evocate per salvare la Principessa Emeraude, tenuta prigioniera dal sacerdote Zagato. Per portare a termine la missione, dovranno apprendere la magia, ottenere armi e superare diverse prove lungo il loro cammino.",
   "trailer": "https://www.youtube.com/watch?v=67GqhfLw3ys",
   "malId": 59204,
   "anilistId": 178868,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:43+0000"
+  "tmdbAt": "2026-12-12T13:49:43+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "452013",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 303272,
+   "backdrop": "https://image.tmdb.org/t/p/original/ovysGUJ9Qc7oWaiFbyWjwhw1vtc.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 303272,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/ovysGUJ9Qc7oWaiFbyWjwhw1vtc.jpg"
+  }
  },
  "7158": {
   "id": 7158,
@@ -18606,7 +19412,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/ranma-2024-3-ita.4bNHd",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:42+0000",
+  "enrichedAt": "2026-12-13T11:45:01+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "04 Ottobre 2026",
@@ -18648,7 +19454,7 @@
     "name": "Shounen"
    }
   ],
-  "vote": 8.09,
+  "vote": 8.07,
   "episodeRunTime": 23,
   "episodesDeclared": null,
   "episodes": [
@@ -18714,13 +19520,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 18771,
+  "views": 19097,
   "plot": "Terza stagione di Ranma ½ (2024)",
   "trailer": "https://www.youtube.com/watch?v=3uLb6c-4ni0",
   "malId": 63801,
   "anilistId": 209872,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:43+0000"
+  "tmdbAt": "2026-12-12T13:49:43+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "451479",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 259140,
+   "backdrop": "https://image.tmdb.org/t/p/original/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 259140,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg"
+  }
  },
  "7159": {
   "id": 7159,
@@ -18732,7 +19552,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/tougen-anki-nikko-kegon-falls-arc-ita.Ox8-z",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:42+0000",
+  "enrichedAt": "2026-12-13T11:45:01+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "02 Ottobre 2026",
@@ -18796,13 +19616,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 2984,
+  "views": 3004,
   "plot": "Seconda stagione di Tougen Anki",
   "trailer": "https://www.youtube.com/watch?v=ZmCOHpUBXo0",
   "malId": 63181,
   "anilistId": 204650,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:44+0000"
+  "tmdbAt": "2026-12-12T13:49:44+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "449843",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 253811,
+   "backdrop": "https://image.tmdb.org/t/p/original/k7h9p81H6X6TGV70TgOp4TmjXco.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 253811,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/k7h9p81H6X6TGV70TgOp4TmjXco.jpg"
+  }
  },
  "7160": {
   "id": 7160,
@@ -18814,7 +19648,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/keroro-gunsou.qpFOr",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:43+0000",
+  "enrichedAt": "2026-12-13T11:45:02+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "03 Ottobre 2026",
@@ -18906,7 +19740,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 6100,
+  "views": 6124,
   "plot": "Nuovo progetto animato nell'ambito del franchise \"Keroro\".",
   "trailer": "https://www.youtube.com/watch?v=iMyre5xXDzE",
   "malId": 63157,
@@ -19228,7 +20062,21 @@
   "malId": 60055,
   "anilistId": 182578,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:46+0000"
+  "tmdbAt": "2026-12-12T13:49:46+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "424019",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 216467,
+   "backdrop": "https://image.tmdb.org/t/p/original/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 216467,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg"
+  }
  },
  "7164": {
   "id": 7164,
@@ -19307,7 +20155,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/spare-me-great-lord-3.T4xDw",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:43+0000",
+  "enrichedAt": "2026-12-13T11:45:02+0000",
   "category": "ONA",
   "audio": "Cinese",
   "releaseDateRaw": "03 Ottobre 2026",
@@ -19333,7 +20181,7 @@
     "name": "Fantasy"
    }
   ],
-  "vote": 7.42,
+  "vote": 7.37,
   "episodeRunTime": 23,
   "episodesDeclared": 12,
   "episodes": [
@@ -19394,7 +20242,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 29116,
+  "views": 29846,
   "plot": "Terza stagione di Spare Me, Great Lord!",
   "trailer": "https://www.youtube.com/watch?v=CNZ_MPRP-L4",
   "malId": 60597,
@@ -19523,7 +20371,21 @@
   "malId": 64459,
   "anilistId": 213457,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:47+0000"
+  "tmdbAt": "2026-12-12T13:49:47+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "479566",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 326247,
+   "backdrop": "https://image.tmdb.org/t/p/original/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 326247,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
+  }
  },
  "7167": {
   "id": 7167,
@@ -19535,7 +20397,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/blue-box-2-ita.5snfL",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:44+0000",
+  "enrichedAt": "2026-12-13T11:45:03+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "04 Ottobre 2026",
@@ -19604,6 +20466,10 @@
    {
     "n": "9",
     "id": "TnqnL0bwdt"
+   },
+   {
+    "n": "10",
+    "id": "Gj6uYJWk1Y"
    }
   ],
   "episodesNumbers": [
@@ -19615,19 +20481,34 @@
    "6",
    "7",
    "8",
-   "9"
+   "9",
+   "10"
   ],
   "status": {
    "code": 0,
    "name": "In corso"
   },
-  "views": 21758,
+  "views": 22146,
   "plot": "Seconda stagione di Blue Box",
   "trailer": "https://www.youtube.com/watch?v=hJ6Y8PAOUk8",
   "malId": 61323,
   "anilistId": 189123,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:47+0000"
+  "tmdbAt": "2026-12-12T13:49:47+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "429934",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 207347,
+   "backdrop": "https://image.tmdb.org/t/p/original/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 207347,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg"
+  }
  },
  "7168": {
   "id": 7168,
@@ -19639,7 +20520,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/the-seven-knights-of-the-marronnier-kingdom-ita.sGqic",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:44+0000",
+  "enrichedAt": "2026-12-13T11:45:03+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "03 Ottobre 2026",
@@ -19730,7 +20611,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 9284,
+  "views": 9302,
   "plot": "Al centro di un continente formato da otto nazioni si trova il pacifico Regno di Marronnier. La carismatica generalessa del regno, Baribara, ha sette figli. Ciascuno di loro è un valoroso cavaliere ed è dotato di una bizzarra caratteristica innata, come non riuscire mai a dormire, saper addestrare le bestie o essere sempre affamato. Nonostante le loro stravaganti personalità, tutti condividono lo stesso grande obiettivo, ovvero salvare eroicamente una splendida principessa. Per stringere solide alleanze e mantenere la pace nel continente, i sette fratelli vengono inviati come ambasciatori diplomatici nei sette regni confinanti. Inizia così per ognuno di loro un viaggio ricco di insidie politiche, avventure e, soprattutto, l'incontro con la propria metà del destino.",
   "trailer": "https://www.youtube.com/watch?v=wk26nTxUzPY",
   "malId": 64326,
@@ -19773,7 +20654,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/ghost-meets-gal.0H0eO",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:45+0000",
+  "enrichedAt": "2026-12-13T11:45:03+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "05 Settembre 2026",
@@ -19857,7 +20738,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 7233,
+  "views": 7246,
   "plot": "Spin-off di Cardfight!! Vanguard incentrato su due ragazze che aspirano a diventare idol.",
   "trailer": null,
   "malId": 64718,
@@ -19875,7 +20756,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/aoki-denshou-welsh-and-shedar.3Fv7D",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:45+0000",
+  "enrichedAt": "2026-12-13T11:45:04+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "02 Ottobre 2026",
@@ -19905,7 +20786,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 4951,
+  "views": 4953,
   "plot": "Welsh è un giovane di campagna con una grande passione per la cucina, mentre Shedar è un giovane principe destinato a diventare re. Un incontro casuale fa incrociare le loro vite, molto diverse tra loro. Insieme scopriranno che il loro destino è strettamente legato. Dovranno collaborare per fermare un crudele despota intenzionato a conquistare il mondo. Solo unendo le loro forze potranno riportare la pace.",
   "trailer": "https://www.youtube.com/watch?v=4QafpDIgjS4",
   "malId": 65009,
@@ -19938,7 +20819,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/dreamland.oQSzc",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:46+0000",
+  "enrichedAt": "2026-12-13T11:45:04+0000",
   "category": "ONA",
   "audio": "Giapponese",
   "releaseDateRaw": "16 Ottobre 2026",
@@ -19956,7 +20837,7 @@
     "name": "Azione"
    }
   ],
-  "vote": 6.26,
+  "vote": 6.23,
   "episodeRunTime": 23,
   "episodesDeclared": 10,
   "episodes": [
@@ -20012,7 +20893,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 17608,
+  "views": 17968,
   "plot": "Terrence si ritrova nel mondo di Dreamland, un luogo in cui i sogni e gli incubi offrono nuove opportunità.",
   "trailer": "https://www.youtube.com/watch?v=OBK6DLvQJvs",
   "malId": null,
@@ -20207,7 +21088,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/battle-spirits-re-zekkai-no-kuu.G1u8d",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:46+0000",
+  "enrichedAt": "2026-12-13T11:45:05+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "06 Ottobre 2026",
@@ -20467,7 +21348,21 @@
   "malId": 58934,
   "anilistId": 177704,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:51+0000"
+  "tmdbAt": "2026-12-12T13:49:51+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "421737",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 204832,
+   "backdrop": "https://image.tmdb.org/t/p/original/p1swd15DRtCnNj20U904dbXeVsi.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 204832,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/p1swd15DRtCnNj20U904dbXeVsi.jpg"
+  }
  },
  "7177": {
   "id": 7177,
@@ -20655,7 +21550,21 @@
   "malId": 61035,
   "anilistId": 186822,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:53+0000"
+  "tmdbAt": "2026-12-12T13:49:53+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "460416",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 284751,
+   "backdrop": "https://image.tmdb.org/t/p/original/tZXyWrgYODo6toSrlbVLl46JhGH.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 284751,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/tZXyWrgYODo6toSrlbVLl46JhGH.jpg"
+  }
  },
  "7180": {
   "id": 7180,
@@ -20833,7 +21742,21 @@
   "malId": 62989,
   "anilistId": 202564,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:54+0000"
+  "tmdbAt": "2026-12-12T13:49:54+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "470719",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 306231,
+   "backdrop": "https://image.tmdb.org/t/p/original/hAgidium504U0LGfrZ21AN1fB4M.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 306231,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/hAgidium504U0LGfrZ21AN1fB4M.jpg"
+  }
  },
  "7184": {
   "id": 7184,
@@ -21041,7 +21964,21 @@
   "malId": 63174,
   "anilistId": 204579,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:55+0000"
+  "tmdbAt": "2026-12-12T13:49:55+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "471946",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 309176,
+   "backdrop": "https://image.tmdb.org/t/p/original/dRP8mPVZry3O0j9gbL3jKAQ8LSW.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 309176,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/dRP8mPVZry3O0j9gbL3jKAQ8LSW.jpg"
+  }
  },
  "7187": {
   "id": 7187,
@@ -21053,7 +21990,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/tokyo-revengers-war-of-the-three-titan-arc-ita.QrTnb",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:47+0000",
+  "enrichedAt": "2026-12-13T11:45:05+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "03 Ottobre 2026",
@@ -21083,7 +22020,7 @@
     "name": "Soprannaturale"
    }
   ],
-  "vote": 7.84,
+  "vote": 7.81,
   "episodeRunTime": 24,
   "episodesDeclared": 13,
   "episodes": [
@@ -21149,7 +22086,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 55001,
+  "views": 55334,
   "plot": "Seguito di Tokyo Revengers: Tenjiku Arc",
   "trailer": "https://www.youtube.com/watch?v=Nm21TTXUkf4",
   "malId": 59088,
@@ -21180,7 +22117,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/tank-chair-ita.hnz4o",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:47+0000",
+  "enrichedAt": "2026-12-13T11:45:06+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "04 Ottobre 2026",
@@ -21259,13 +22196,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 16065,
+  "views": 16092,
   "plot": "Nagi Taira è un assassino dotato di un'abilità incredibile costretto su una sedia a rotelle dopo aver protetto sua sorella da un proiettile. Il giovane vive in uno stato di perenne stordimento; l'unico momento in cui riesce a ripristinare la sua coscienza, per un breve lasso temporale, è quando percepisce l'intento omicida verso di lui. Intenzionato a risvegliarsi completamente, Nagi inizia la \"riabilitazione\" su una sedia a rotelle modificata contro ogni sorta di potenti nemici.",
   "trailer": "https://www.youtube.com/watch?v=ihAvU833DHA",
   "malId": 63751,
   "anilistId": 209499,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:56+0000"
+  "tmdbAt": "2026-12-12T13:49:56+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "475617",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 320377,
+   "backdrop": "https://image.tmdb.org/t/p/original/cFxouAuLIa54PEwYlCFdJwCm0lc.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 320377,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/cFxouAuLIa54PEwYlCFdJwCm0lc.jpg"
+  }
  },
  "7189": {
   "id": 7189,
@@ -21583,7 +22534,21 @@
   "malId": 61440,
   "anilistId": 190054,
   "available": true,
-  "tmdbAt": "2026-12-12T13:49:58+0000"
+  "tmdbAt": "2026-12-12T13:49:58+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "418665",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 196944,
+   "backdrop": "https://image.tmdb.org/t/p/original/7uyRCBMQIWwJSWIR2aCrvPjbPzi.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 196944,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/7uyRCBMQIWwJSWIR2aCrvPjbPzi.jpg"
+  }
  },
  "7193": {
   "id": 7193,
@@ -21595,7 +22560,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/super-cube-ita.keAcA",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:48+0000",
+  "enrichedAt": "2026-12-13T11:45:07+0000",
   "category": "ONA",
   "audio": "Italiano",
   "releaseDateRaw": "21 Marzo 2025",
@@ -21663,7 +22628,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 18474,
+  "views": 18582,
   "plot": "In un incidente, un ragazzo qualunque, Wang Xiaoxiu, ottiene un sistema spaziale chiamato \"Cubo dei Superpoteri\" da una civiltà cosmica di alta latitudine, acquisendo poteri straordinari. Quando Shen Yao, la ragazza più bella della scuola e suo amore segreto, gli confessa i suoi sentimenti, il teppista Sun Jun, anch’egli innamorato di lei, si infuria. Wang Xiaoxiu affronta la situazione con intelligenza e poteri, ma ciò scatena nuove disgrazie. Shen Yao viene rapita e portata in un mondo di esseri straordinari, e Wang parte per salvarla. Combattendo in un universo bizzarro, scopre il vero significato della giustizia e diventa un guerriero leggendario.",
   "trailer": "https://www.youtube.com/watch?v=1DVuBfQ3los",
   "malId": 60057,
@@ -21681,7 +22646,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/the-all-devouring-whale-homecoming-ita.ZPe5V",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:48+0000",
+  "enrichedAt": "2026-12-13T11:45:07+0000",
   "category": "ONA",
   "audio": "Italiano",
   "releaseDateRaw": "01 Maggio 2025",
@@ -21745,7 +22710,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 12878,
+  "views": 12939,
   "plot": "Lingxiao Fan è un talentuoso maestro di spiriti e capo della setta Lingxiao. Durante una competizione tra le principali sette, viene tradito e divorato dal suo stesso spirito animale, una balena chiamata Kun. Al suo risveglio, si ritrova nel corpo di un adolescente di nome Fengmang Liu, prigioniero nella residenza Bai. Nel frattempo, la sua setta è sull'orlo del collasso. Determinato a scoprire la verità dietro il tradimento e a ricostruire la sua setta, Lingxiao Fan intraprende una nuova avventura insieme ai suoi spiriti rimasti e a nuovi alleati come Ling Gu, Xi Cheng e Tong Yue.",
   "trailer": "https://www.youtube.com/watch?v=nzb1TinO88w",
   "malId": 60572,
@@ -21938,7 +22903,21 @@
   "malId": 3827,
   "anilistId": 3827,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:00+0000"
+  "tmdbAt": "2026-12-12T13:50:00+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "262315",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 23696,
+   "backdrop": "https://image.tmdb.org/t/p/original/2v1PNSCwt5JTNhvKGj8joQDMUO5.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 23696,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/2v1PNSCwt5JTNhvKGj8joQDMUO5.jpg"
+  }
  },
  "7196": {
   "id": 7196,
@@ -22023,7 +23002,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/devils-crest-ita.T6LXb",
   "enriched": true,
-  "enrichedAt": "2026-12-12T21:58:49+0000",
+  "enrichedAt": "2026-12-13T11:45:07+0000",
   "category": "ONA",
   "audio": "Italiano",
   "releaseDateRaw": "06 Novembre 2026",
@@ -22091,13 +23070,27 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 17508,
+  "views": 17618,
   "plot": "Nell'anno 2031, lo studente di scuola elementare Yuma Ashihara partecipa a un beta test del primo VRMMO-RPG al mondo chiamato \"Actual Magic (AM)\", solo per perdere conoscenza mentre gioca e risvegliarsi in un mondo in cui il gioco e la realtà si sono fusi. Un gioco mortale si svolge quindi nella \"realtà mista\".",
   "trailer": "https://www.youtube.com/watch?v=z_aHrTag3Ig",
   "malId": 63045,
   "anilistId": 203275,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:01+0000"
+  "tmdbAt": "2026-12-12T13:50:01+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "471128",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 328010,
+   "backdrop": "https://image.tmdb.org/t/p/original/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 328010,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg"
+  }
  },
  "7198": {
   "id": 7198,
@@ -22289,7 +23282,21 @@
   "malId": 58059,
   "anilistId": 174576,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:02+0000"
+  "tmdbAt": "2026-12-12T13:50:02+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "445829",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 245842,
+   "backdrop": "https://image.tmdb.org/t/p/original/n4VljCX22hbw3RwfxaY8FX8eLzN.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 245842,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/n4VljCX22hbw3RwfxaY8FX8eLzN.jpg"
+  }
  },
  "7200": {
   "id": 7200,
@@ -22417,6 +23424,11 @@
    ],
    "year": 2017,
    "trailer": ""
+  },
+  "anilistArtwork": {
+   "anilistId": 203116,
+   "banner": null,
+   "checkedAt": 1797162481
   }
  },
  "7202": {
@@ -22674,7 +23686,21 @@
   "malId": 64439,
   "anilistId": 213360,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:05+0000"
+  "tmdbAt": "2026-12-12T13:50:05+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "466488",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 297438,
+   "backdrop": "https://image.tmdb.org/t/p/original/tD1pMgt3DNGoJn2M0QaDyaN3FfJ.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 297438,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/tD1pMgt3DNGoJn2M0QaDyaN3FfJ.jpg"
+  }
  },
  "7207": {
   "id": 7207,
@@ -22780,7 +23806,15 @@
   "malId": 63998,
   "anilistId": 211258,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:06+0000"
+  "tmdbAt": "2026-12-12T13:50:06+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "477053",
+   "checkedAt": 1797162308,
+   "status": "no_backdrop",
+   "tmdbId": 320589,
+   "backdrop": null
+  }
  },
  "7209": {
   "id": 7209,
@@ -22892,7 +23926,21 @@
   "malId": 56038,
   "anilistId": 167336,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:06+0000"
+  "tmdbAt": "2026-12-12T13:50:06+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "437408",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 231003,
+   "backdrop": "https://image.tmdb.org/t/p/original/fgcSUbheJ2nml1g7y5QNvR4s16d.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 231003,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/fgcSUbheJ2nml1g7y5QNvR4s16d.jpg"
+  }
  },
  "7210": {
   "id": 7210,
@@ -23022,7 +24070,21 @@
   "malId": 61015,
   "anilistId": 186741,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:07+0000"
+  "tmdbAt": "2026-12-12T13:50:07+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "460310",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 284563,
+   "backdrop": "https://image.tmdb.org/t/p/original/3HsBU41bYtUCG0yMpb9x5UvN5rx.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 284563,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/3HsBU41bYtUCG0yMpb9x5UvN5rx.jpg"
+  }
  },
  "7212": {
   "id": 7212,
@@ -23067,7 +24129,13 @@
   "malId": 60549,
   "anilistId": 185697,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:07+0000"
+  "tmdbAt": "2026-12-12T13:50:07+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "458008",
+   "checkedAt": 1797162308,
+   "status": "not_found"
+  }
  },
  "7213": {
   "id": 7213,
@@ -23237,7 +24305,21 @@
   "malId": 63424,
   "anilistId": 207328,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:09+0000"
+  "tmdbAt": "2026-12-12T13:50:09+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "473648",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 313394,
+   "backdrop": "https://image.tmdb.org/t/p/original/oBMkNYUxNRNlKvrbAAzmtrO078U.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 313394,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/oBMkNYUxNRNlKvrbAAzmtrO078U.jpg"
+  }
  },
  "7216": {
   "id": 7216,
@@ -23441,7 +24523,21 @@
   "malId": 62605,
   "anilistId": 199590,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:10+0000"
+  "tmdbAt": "2026-12-12T13:50:10+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "468758",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 324599,
+   "backdrop": "https://image.tmdb.org/t/p/original/jzClrwXum9MbdHPnherNQ8FaCzV.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 324599,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/jzClrwXum9MbdHPnherNQ8FaCzV.jpg"
+  }
  },
  "7219": {
   "id": 7219,
@@ -23498,7 +24594,21 @@
   "malId": 62978,
   "anilistId": 202503,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:10+0000"
+  "tmdbAt": "2026-12-12T13:50:10+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "470611",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 306120,
+   "backdrop": "https://image.tmdb.org/t/p/original/j482mVdzU5aT93iJIaZYFSgKOQ0.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 306120,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/j482mVdzU5aT93iJIaZYFSgKOQ0.jpg"
+  }
  },
  "7220": {
   "id": 7220,
@@ -23649,7 +24759,21 @@
   "malId": 63256,
   "anilistId": 205430,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:12+0000"
+  "tmdbAt": "2026-12-12T13:50:12+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "472341",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 310112,
+   "backdrop": "https://image.tmdb.org/t/p/original/brgC3rLWq3yzlKeXWZ7aAJzuZgo.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 310112,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/brgC3rLWq3yzlKeXWZ7aAJzuZgo.jpg"
+  }
  },
  "7223": {
   "id": 7223,
@@ -23759,7 +24883,21 @@
   "malId": 64374,
   "anilistId": 213052,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:13+0000"
+  "tmdbAt": "2026-12-12T13:50:13+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "479020",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 325101,
+   "backdrop": "https://image.tmdb.org/t/p/original/rhKip9ADn7VzE1UEbe23ICPSQE.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 325101,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/rhKip9ADn7VzE1UEbe23ICPSQE.jpg"
+  }
  },
  "7225": {
   "id": 7225,
@@ -23816,7 +24954,21 @@
   "malId": 63350,
   "anilistId": 206798,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:13+0000"
+  "tmdbAt": "2026-12-12T13:50:13+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "472832",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 312047,
+   "backdrop": "https://image.tmdb.org/t/p/original/pPZ9AGlkZNWgbOOO1WK7MrBNOnU.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 312047,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/pPZ9AGlkZNWgbOOO1WK7MrBNOnU.jpg"
+  }
  },
  "7226": {
   "id": 7226,
@@ -23877,7 +25029,21 @@
   "malId": 61756,
   "anilistId": 194030,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:13+0000"
+  "tmdbAt": "2026-12-12T13:50:13+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "464221",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 327596,
+   "backdrop": "https://image.tmdb.org/t/p/original/sGcrkz1IWyBBzkoUAGgfZFWGyoQ.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 327596,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/sGcrkz1IWyBBzkoUAGgfZFWGyoQ.jpg"
+  }
  },
  "7227": {
   "id": 7227,
@@ -23991,7 +25157,21 @@
   "malId": 61135,
   "anilistId": 187303,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:14+0000"
+  "tmdbAt": "2026-12-12T13:50:14+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "460935",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 285623,
+   "backdrop": "https://image.tmdb.org/t/p/original/67QWeI4dlWOtSB2tYlOaphKzUGS.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 285623,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/67QWeI4dlWOtSB2tYlOaphKzUGS.jpg"
+  }
  },
  "7229": {
   "id": 7229,
@@ -24162,7 +25342,21 @@
   "malId": 62311,
   "anilistId": 197619,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:16+0000"
+  "tmdbAt": "2026-12-12T13:50:16+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "467053",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 298802,
+   "backdrop": "https://image.tmdb.org/t/p/original/ysml9oh1Xm1V9OVF1Fnni2o7H20.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 298802,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/ysml9oh1Xm1V9OVF1Fnni2o7H20.jpg"
+  }
  },
  "7232": {
   "id": 7232,
@@ -24215,7 +25409,21 @@
   "malId": 62808,
   "anilistId": 200578,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:16+0000"
+  "tmdbAt": "2026-12-12T13:50:16+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "469352",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 314118,
+   "backdrop": "https://image.tmdb.org/t/p/original/5PQEUR5psYSVXzjV0dS2540qW1A.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 314118,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/5PQEUR5psYSVXzjV0dS2540qW1A.jpg"
+  }
  },
  "7233": {
   "id": 7233,
@@ -24345,7 +25553,15 @@
   "malId": 63476,
   "anilistId": 207782,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:17+0000"
+  "tmdbAt": "2026-12-12T13:50:17+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "473974",
+   "checkedAt": 1797162308,
+   "status": "no_backdrop",
+   "tmdbId": 336994,
+   "backdrop": null
+  }
  },
  "7235": {
   "id": 7235,
@@ -24443,7 +25659,21 @@
   "malId": 62483,
   "anilistId": 198728,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:18+0000"
+  "tmdbAt": "2026-12-12T13:50:18+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "468077",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 300700,
+   "backdrop": "https://image.tmdb.org/t/p/original/9ICPxPLDJFpnSAtUrzl2OIVlct.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 300700,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/9ICPxPLDJFpnSAtUrzl2OIVlct.jpg"
+  }
  },
  "7237": {
   "id": 7237,
@@ -25092,7 +26322,21 @@
   "malId": 62100,
   "anilistId": 196333,
   "available": true,
-  "tmdbAt": "2026-12-12T13:50:23+0000"
+  "tmdbAt": "2026-12-12T13:50:23+0000",
+  "artworkMapping": {
+   "version": 1,
+   "tvdbId": "470384",
+   "checkedAt": 1797162308,
+   "status": "ok",
+   "tmdbId": 296551,
+   "backdrop": "https://image.tmdb.org/t/p/original/c3AZsjinLr4U90bRnsqJSdFi0Fz.jpg"
+  },
+  "tmdb": {
+   "tmdbId": 296551,
+   "type": "tv",
+   "source": "kometa_tvdb_related_series",
+   "backdrop": "https://image.tmdb.org/t/p/original/c3AZsjinLr4U90bRnsqJSdFi0Fz.jpg"
+  }
  },
  "7249": {
   "id": 7249,

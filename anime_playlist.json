@@ -32,9 +32,11 @@
   "genre": "Avventura, Commedia, Horror, Mistero, Soprannaturale",
   "releaseDate": "2026-10-03",
   "last_modified": 1790985600,
-  "rating": 6.79,
+  "rating": 6.8,
   "rating_5based": 3.4,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/yeRnq9N1HkZHXRxeyUec5lTLpfp.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=Q72YGjPWpRc",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -76,7 +78,9 @@
   "last_modified": 1768176000,
   "rating": 7.12,
   "rating_5based": 3.56,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/l0siB5HPobsiQgU7GfOEAV28Gx5.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=cC-6G5daQBo",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -1132,7 +1136,9 @@
   "last_modified": 1791590400,
   "rating": 6.46,
   "rating_5based": 3.23,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/dANKBnapgjG7QmXeRZ6xQg8czX0.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=NNHxQJgZdbQ",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -1478,7 +1484,9 @@
   "last_modified": 1775692800,
   "rating": 4.19,
   "rating_5based": 2.1,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/4u7uvGbu1RCZDX8IIFMljG8U9Zb.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=9OWMV9XrZ8k",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -1520,7 +1528,9 @@
   "last_modified": 1002067200,
   "rating": 5.8,
   "rating_5based": 2.9,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/2HfQb8JmsZvQHYoVPXv6szHLyf1.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -1604,7 +1614,9 @@
   "last_modified": 1768089600,
   "rating": 6.62,
   "rating_5based": 3.31,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/yrDQ24QE2qW2eNB2TGNafYT1Wnh.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=bkNbjN6nwlg",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -1730,9 +1742,11 @@
   "genre": "Avventura, Azione, Commedia, Fantasy, Harem, Scolastico",
   "releaseDate": "2026-10-08",
   "last_modified": 1791417600,
-  "rating": 7.39,
-  "rating_5based": 3.69,
-  "backdrop_path": [],
+  "rating": 7.4,
+  "rating_5based": 3.7,
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=BjO0hsnglC0",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -1902,7 +1916,9 @@
   "last_modified": 1790985600,
   "rating": 7.73,
   "rating_5based": 3.87,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/wpNi39uaat5A1VhaVpdcQlKuMB5.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=9oBywQ403ZA",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -2522,9 +2538,11 @@
   "genre": "Commedia, Scolastico, Shounen, Sport",
   "releaseDate": "2026-10-11",
   "last_modified": 1791676800,
-  "rating": 7.93,
-  "rating_5based": 3.96,
-  "backdrop_path": [],
+  "rating": 7.96,
+  "rating_5based": 3.98,
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/wq5ZykCAFrboIpz36O8pbrJG2dF.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=kLbI4teuPTc",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -3868,7 +3886,9 @@
   "last_modified": 1775260800,
   "rating": 7.45,
   "rating_5based": 3.73,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/tD1pMgt3DNGoJn2M0QaDyaN3FfJ.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=kRX06-TpC_M",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -3888,7 +3908,9 @@
   "last_modified": 1799452800,
   "rating": 0,
   "rating_5based": 0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/tD1pMgt3DNGoJn2M0QaDyaN3FfJ.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=tkTiGj-Czio",
   "episode_run_time": "",
   "category_id": "sub-ita",
@@ -4710,7 +4732,9 @@
   "last_modified": 1775088000,
   "rating": 7.23,
   "rating_5based": 3.62,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/yczDaFhOEmNe0omdvGpYLu050dg.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=d0LkNAqMrZw",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -5014,7 +5038,9 @@
   "last_modified": 730252800,
   "rating": 5.33,
   "rating_5based": 2.67,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/rwKPCHgG6xmdLXmgYoRT38hKhTv.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -5248,7 +5274,9 @@
   "last_modified": 1775433600,
   "rating": 7.93,
   "rating_5based": 3.96,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/esmoeVNjHb4SAXRQJpkSoPX4nFB.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=ZTfloJagasw",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -5460,7 +5488,9 @@
   "last_modified": 620611200,
   "rating": 4.6,
   "rating_5based": 2.3,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/oUo0vMRgp5rePSQ8UCdIXfHyxld.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 29,
   "category_id": "ita",
@@ -5808,7 +5838,9 @@
   "last_modified": 1743811200,
   "rating": 4.63,
   "rating_5based": 2.31,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/wu36nyFmJVZOHjV2MNhFMmmA8ja.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=GXUaLD071as",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -6022,7 +6054,9 @@
   "last_modified": 1727913600,
   "rating": 5.89,
   "rating_5based": 2.94,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/137696-PSgBo2X3FUnX.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=M1zer9qfC0A",
   "episode_run_time": 18,
   "category_id": "sub-ita",
@@ -6150,7 +6184,9 @@
   "last_modified": 1767916800,
   "rating": 6.33,
   "rating_5based": 3.17,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/wwCzqpBtjcVHWxZmiVf6NolXVdK.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=ZBBQeTbUs5I",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -6190,8 +6226,8 @@
   "genre": "Seinen, Sport",
   "releaseDate": "2026-10-04",
   "last_modified": 1791072000,
-  "rating": 8.36,
-  "rating_5based": 4.18,
+  "rating": 8.35,
+  "rating_5based": 4.17,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg"
   ],
@@ -6694,7 +6730,9 @@
   "last_modified": 1486771200,
   "rating": 4.4,
   "rating_5based": 2.2,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/g75sIFKgkqog0XtsdHtuMwCnFAM.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=kC4cXdOycV8",
   "episode_run_time": 1,
   "category_id": "sub-ita",
@@ -7148,7 +7186,9 @@
   "last_modified": 1799366400,
   "rating": 0,
   "rating_5based": 0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/dRP8mPVZry3O0j9gbL3jKAQ8LSW.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=7E3wnk_UAy0",
   "episode_run_time": "",
   "category_id": "sub-ita",
@@ -7620,7 +7660,9 @@
   "last_modified": 596073600,
   "rating": 6.57,
   "rating_5based": 3.29,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/j8Tbky27FnXdAdiy9JZq4CvTQ5d.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -7640,7 +7682,9 @@
   "last_modified": 418003200,
   "rating": 6.36,
   "rating_5based": 3.18,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/1YTo2OpO7GP6k5cq9A0pR6hAWZP.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "sub-ita",
@@ -7660,7 +7704,9 @@
   "last_modified": 1294444800,
   "rating": 6.0,
   "rating_5based": 3.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/1YTo2OpO7GP6k5cq9A0pR6hAWZP.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 49,
   "category_id": "sub-ita",
@@ -7680,7 +7726,9 @@
   "last_modified": 520905600,
   "rating": 7.1,
   "rating_5based": 3.55,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/1YTo2OpO7GP6k5cq9A0pR6hAWZP.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 55,
   "category_id": "sub-ita",
@@ -7700,7 +7748,9 @@
   "last_modified": 764208000,
   "rating": 6.4,
   "rating_5based": 3.2,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/1YTo2OpO7GP6k5cq9A0pR6hAWZP.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 30,
   "category_id": "sub-ita",
@@ -7720,7 +7770,9 @@
   "last_modified": 1193356800,
   "rating": 6.0,
   "rating_5based": 3.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/1YTo2OpO7GP6k5cq9A0pR6hAWZP.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "sub-ita",
@@ -7762,7 +7814,9 @@
   "last_modified": 1269561600,
   "rating": 6.43,
   "rating_5based": 3.21,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/1YTo2OpO7GP6k5cq9A0pR6hAWZP.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -7782,7 +7836,9 @@
   "last_modified": 574732800,
   "rating": 5.14,
   "rating_5based": 2.57,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/1YTo2OpO7GP6k5cq9A0pR6hAWZP.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 56,
   "category_id": "sub-ita",
@@ -7802,7 +7858,9 @@
   "last_modified": 493430400,
   "rating": 5.22,
   "rating_5based": 2.61,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/1YTo2OpO7GP6k5cq9A0pR6hAWZP.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 53,
   "category_id": "sub-ita",
@@ -7822,7 +7880,9 @@
   "last_modified": 1291420800,
   "rating": 6.2,
   "rating_5based": 3.1,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/1YTo2OpO7GP6k5cq9A0pR6hAWZP.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 39,
   "category_id": "sub-ita",
@@ -9454,7 +9514,9 @@
   "last_modified": 701136000,
   "rating": 7.8,
   "rating_5based": 3.9,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/swYB1ntmD11VMuwlsm9rwhtQOfT.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 27,
   "category_id": "sub-ita",
@@ -9966,7 +10028,9 @@
   "last_modified": 1772064000,
   "rating": 7.99,
   "rating_5based": 4.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/1M8uW8o6fdDaa3zqmBD2UUKu0VZ.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=-BsvEK0gCCs",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -10378,7 +10442,9 @@
   "last_modified": 331171200,
   "rating": 7.0,
   "rating_5based": 3.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/5iDzoacpBeDQLBY1Nl2S2ycFeP.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -10854,7 +10920,9 @@
   "last_modified": 1782950400,
   "rating": 6.71,
   "rating_5based": 3.35,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/4ZqDVtJAG1NK7tWTUETlxE973Fl.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=sMcHl3g6aS4",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -10940,7 +11008,9 @@
   "last_modified": 994809600,
   "rating": 5.33,
   "rating_5based": 2.67,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/9Or0JCa6D6H9gbCwonGja1fBPgh.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "sub-ita",
@@ -10960,7 +11030,9 @@
   "last_modified": 1123286400,
   "rating": 4.6,
   "rating_5based": 2.3,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/9Or0JCa6D6H9gbCwonGja1fBPgh.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 37,
   "category_id": "sub-ita",
@@ -11754,7 +11826,9 @@
   "last_modified": 1772841600,
   "rating": 7.23,
   "rating_5based": 3.62,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/oU6akWOEEvdoaaK9Sdpzowmi2gR.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=MNVjqQX_yuo",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -11774,7 +11848,9 @@
   "last_modified": 1772841600,
   "rating": 7.44,
   "rating_5based": 3.72,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/oU6akWOEEvdoaaK9Sdpzowmi2gR.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=MNVjqQX_yuo",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -12014,7 +12090,9 @@
   "last_modified": -38966400,
   "rating": 6.0,
   "rating_5based": 3.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/lS8y4ezkFjoXYdLO9CfJRp1M4QP.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=is2BlOsslbA",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -13328,7 +13406,9 @@
   "last_modified": 1506988800,
   "rating": 7.78,
   "rating_5based": 3.89,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=vUjAxk1qYzQ",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -13368,9 +13448,11 @@
   "genre": "Azione, Commedia, Fantasy, Magia, Shounen",
   "releaseDate": "2026-10-03",
   "last_modified": 1790985600,
-  "rating": 8.32,
-  "rating_5based": 4.16,
-  "backdrop_path": [],
+  "rating": 8.34,
+  "rating_5based": 4.17,
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=4MYo8FfiXMA",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -13734,7 +13816,9 @@
   "last_modified": 1783123200,
   "rating": 7.64,
   "rating_5based": 3.82,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ceirDIa8QgeeiFKFnLcQpfAH5V7.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=2clp09dITKY",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -14320,7 +14404,9 @@
   "last_modified": 1784937600,
   "rating": 8.58,
   "rating_5based": 4.29,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=IJONbpfIlUg",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -14340,7 +14426,9 @@
   "last_modified": 1784937600,
   "rating": 8.07,
   "rating_5based": 4.04,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=IJONbpfIlUg",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -14534,7 +14622,9 @@
   "last_modified": 1507420800,
   "rating": 5.95,
   "rating_5based": 2.98,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/m8b52XWf1jO11Aeaz5vPpAgeqZp.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=blogG7LTYjg",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -14554,7 +14644,9 @@
   "last_modified": 1428192000,
   "rating": 6.86,
   "rating_5based": 3.43,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/m8b52XWf1jO11Aeaz5vPpAgeqZp.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=2l4u3FEBwPs",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -14836,7 +14928,7 @@
   "genre": "Romantico, Scolastico, Sentimentale, Shounen, Sport",
   "releaseDate": "2026-10-04",
   "last_modified": 1791072000,
-  "rating": 8.25,
+  "rating": 8.23,
   "rating_5based": 4.12,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg"
@@ -14860,7 +14952,9 @@
   "last_modified": 1791072000,
   "rating": 7.98,
   "rating_5based": 3.99,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=hJ6Y8PAOUk8",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -14880,7 +14974,9 @@
   "last_modified": 497145600,
   "rating": 5.38,
   "rating_5based": 2.69,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/5Qo1laOtoQLtdStxo9mYOlIieuG.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -14900,7 +14996,9 @@
   "last_modified": 524966400,
   "rating": 4.0,
   "rating_5based": 2.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/5Qo1laOtoQLtdStxo9mYOlIieuG.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 55,
   "category_id": "sub-ita",
@@ -16272,7 +16370,9 @@
   "last_modified": 1777680000,
   "rating": 8.36,
   "rating_5based": 4.18,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/3ILMlmC30QUnYkY3XEBOyJ82Dqu.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=GhO6xlgmEGw",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -16702,7 +16802,9 @@
   "last_modified": 526694400,
   "rating": 6.88,
   "rating_5based": 3.44,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/sX0gW0x5OPWfuT0zkLhGXmlWVng.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 52,
   "category_id": "sub-ita",
@@ -16786,7 +16888,9 @@
   "last_modified": 947030400,
   "rating": 5.5,
   "rating_5based": 2.75,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/3j5rPzvsTUM42hvXE0t0w7hQ2Op.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -16870,7 +16974,9 @@
   "last_modified": 1491350400,
   "rating": 6.9,
   "rating_5based": 3.45,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/4jDRuUk02VGAVMBJXabI9r0Cj6j.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=ppLE9xycGm4",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -16912,7 +17018,9 @@
   "last_modified": 1438905600,
   "rating": 6.81,
   "rating_5based": 3.4,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/z0YhJvomqedHF85bplUJEotkN5l.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -16998,7 +17106,9 @@
   "last_modified": 823305600,
   "rating": 5.71,
   "rating_5based": 2.85,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/c5xz0Dv5WDmBfdzjQ5Rzx3yXivb.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -17018,7 +17128,9 @@
   "last_modified": 877478400,
   "rating": 6.57,
   "rating_5based": 3.29,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/c5xz0Dv5WDmBfdzjQ5Rzx3yXivb.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 29,
   "category_id": "sub-ita",
@@ -17126,7 +17238,9 @@
   "last_modified": 1799193600,
   "rating": 0,
   "rating_5based": 0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ysml9oh1Xm1V9OVF1Fnni2o7H20.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=X6R__ZiTM2Y",
   "episode_run_time": "",
   "category_id": "sub-ita",
@@ -17310,7 +17424,9 @@
   "last_modified": 675129600,
   "rating": 5.6,
   "rating_5based": 2.8,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/cDExj4W2Vpi2sJ8UEksyqARXdRq.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 45,
   "category_id": "sub-ita",
@@ -17352,7 +17468,9 @@
   "last_modified": 541209600,
   "rating": 3.67,
   "rating_5based": 1.83,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/cDExj4W2Vpi2sJ8UEksyqARXdRq.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 40,
   "category_id": "ita",
@@ -17900,7 +18018,9 @@
   "last_modified": 1081296000,
   "rating": 7.5,
   "rating_5based": 3.75,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ok5E21DIrRXfbWpzDQ4AyYugNjQ.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -17920,7 +18040,9 @@
   "last_modified": 1174608000,
   "rating": 6.43,
   "rating_5based": 3.21,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ok5E21DIrRXfbWpzDQ4AyYugNjQ.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "sub-ita",
@@ -18238,7 +18360,9 @@
   "last_modified": 1755993600,
   "rating": 6.39,
   "rating_5based": 3.19,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195494-DGeq2GS3YZsB.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=5NvlkPkjLUo",
   "episode_run_time": 18,
   "category_id": "sub-ita",
@@ -18344,7 +18468,9 @@
   "last_modified": 350352000,
   "rating": 6.5,
   "rating_5based": 3.25,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/jzQopgN2oF4fdr8WmA5zwcN72mY.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -18452,7 +18578,9 @@
   "last_modified": 1751587200,
   "rating": 7.94,
   "rating_5based": 3.97,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ohgC4YPhYO4mjTW64JRK0abx6lQ.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=m3yAIWZQ6gM",
   "episode_run_time": 22,
   "category_id": "ita",
@@ -18818,7 +18946,9 @@
   "last_modified": 396662400,
   "rating": 8.06,
   "rating_5based": 4.03,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/9NfG2ih5gcp70AeUSc1k2YT7sl2.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 2,
   "category_id": "ita",
@@ -19438,7 +19568,9 @@
   "last_modified": 745891200,
   "rating": 4.6,
   "rating_5based": 2.3,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/sgGW7oSJyGGGHaeNuKruucUbVfa.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=pBzEYHUsLOM",
   "episode_run_time": 27,
   "category_id": "ita",
@@ -19480,7 +19612,9 @@
   "last_modified": 1222905600,
   "rating": 5.89,
   "rating_5based": 2.94,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/jXVdRXPu8ud93R5vPhz5p8LMdog.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -20156,7 +20290,9 @@
   "last_modified": 1767830400,
   "rating": 7.77,
   "rating_5based": 3.88,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/t02dITrzFNNFEaogaxSOgibpZfp.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=IDgkCjcNxtU",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -20242,7 +20378,9 @@
   "last_modified": 1758240000,
   "rating": 8.71,
   "rating_5based": 4.36,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/5DUMPBSnHOZsbBv81GFXZXvDpo6.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=pv8A7eubPQQ",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -20304,7 +20442,9 @@
   "last_modified": 1783036800,
   "rating": 7.5,
   "rating_5based": 3.75,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/pKfEyF6LvtqeIv49uXJiZai5nQw.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=ydK2WdTAOgU",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -21058,9 +21198,11 @@
   "genre": "Commedia, Harem, Romantico, Scolastico, Sentimentale",
   "releaseDate": "2026-10-13",
   "last_modified": 1791849600,
-  "rating": 6.19,
-  "rating_5based": 3.1,
-  "backdrop_path": [],
+  "rating": 6.16,
+  "rating_5based": 3.08,
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/4BE1aoCu5mCG3ZJ7alNDQkB3oK4.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=8RHh2AyKRfY",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -21316,7 +21458,9 @@
   "last_modified": 939340800,
   "rating": 5.44,
   "rating_5based": 2.72,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ULcWrMhNwE3nVtqI1XZv9n5639.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 30,
   "category_id": "sub-ita",
@@ -21720,7 +21864,9 @@
   "last_modified": 607564800,
   "rating": 6.8,
   "rating_5based": 3.4,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/gGiT87vVtDc9vCj1xcNmrsIh2xR.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 22,
   "category_id": "ita",
@@ -23288,7 +23434,9 @@
   "last_modified": 198547200,
   "rating": 7.33,
   "rating_5based": 3.67,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/7BhXQX6mflX3B3ODAPDGm53WgbT.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -23374,7 +23522,9 @@
   "last_modified": 306201600,
   "rating": 7.0,
   "rating_5based": 3.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/rcFkixO3vY2oyBM7NQsL3SPcXas.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 2,
   "category_id": "sub-ita",
@@ -23502,7 +23652,9 @@
   "last_modified": 862099200,
   "rating": 6.71,
   "rating_5based": 3.35,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/eJCp4VKGP4bMpUqV9z2wsGUbusf.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -23608,7 +23760,9 @@
   "last_modified": 239673600,
   "rating": 6.0,
   "rating_5based": 3.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/i4S41waYf40SRQNG5Xk6oN5cHIq.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 2,
   "category_id": "ita",
@@ -23672,7 +23826,9 @@
   "last_modified": 334022400,
   "rating": 6.33,
   "rating_5based": 3.17,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/i4S41waYf40SRQNG5Xk6oN5cHIq.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 2,
   "category_id": "ita",
@@ -23692,7 +23848,9 @@
   "last_modified": 416880000,
   "rating": 5.5,
   "rating_5based": 2.75,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/i4S41waYf40SRQNG5Xk6oN5cHIq.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 2,
   "category_id": "ita",
@@ -24386,7 +24544,9 @@
   "last_modified": 1792454400,
   "rating": 8.55,
   "rating_5based": 4.28,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/bknKZO7DWVYKeByuJMnGI46PFZg.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=IDxFrIfaUbE",
   "episode_run_time": 28,
   "category_id": "ita",
@@ -24866,7 +25026,9 @@
   "last_modified": 1775260800,
   "rating": 7.57,
   "rating_5based": 3.79,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/qc30hdrxHQgN5wiopU4bkRZow5L.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=XCyj9KKKjUI",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -25102,7 +25264,9 @@
   "last_modified": 290822400,
   "rating": 6.54,
   "rating_5based": 3.27,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/45M1VWu6LtxhCTPhcjGTSoVW8vg.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -25210,7 +25374,9 @@
   "last_modified": 1728000000,
   "rating": 7.08,
   "rating_5based": 3.54,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/uNTrRKIOyKYISthoeizghtXPEOK.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=rJo1MnsuxyY",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -25296,7 +25462,9 @@
   "last_modified": 1751587200,
   "rating": 7.5,
   "rating_5based": 3.75,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/uNTrRKIOyKYISthoeizghtXPEOK.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=F2utpez5t3g",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -25404,7 +25572,9 @@
   "last_modified": 1262822400,
   "rating": 7.15,
   "rating_5based": 3.58,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/fgTu7zADTGdliBdjB8zqfAYQqb9.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=rI3lJ_URn1g",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -25532,7 +25702,9 @@
   "last_modified": 1776297600,
   "rating": 7.55,
   "rating_5based": 3.77,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/v8dnBVnuINt8g1n0NvEADxZ3NXV.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=IRe_ScY2C3s",
   "episode_run_time": 29,
   "category_id": "ita",
@@ -25552,7 +25724,9 @@
   "last_modified": 1791417600,
   "rating": 5.72,
   "rating_5based": 2.86,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/v4HLZ8FsBeYPjMBQZ1JFgrhkhG8.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=ihJfkOT_0wU",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -26250,7 +26424,9 @@
   "last_modified": 1782950400,
   "rating": 6.6,
   "rating_5based": 3.3,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/t9pxS8JUIya68VOIRVAu8rhbGZL.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=FGK0y14FIbg",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -26948,7 +27124,9 @@
   "last_modified": 1302998400,
   "rating": 6.81,
   "rating_5based": 3.4,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/iHA3JmrA8k4TSeGlcDhfBKvRdBZ.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=WUTFRxi5RXM",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -27576,7 +27754,9 @@
   "last_modified": 1030752000,
   "rating": 6.83,
   "rating_5based": 3.42,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/gw0IW5MkJp9Jq7D3QrmZWzmsQKp.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -27968,7 +28148,9 @@
   "last_modified": 1799452800,
   "rating": 0,
   "rating_5based": 0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/rhKip9ADn7VzE1UEbe23ICPSQE.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=F-Koz2-ciZI",
   "episode_run_time": "",
   "category_id": "sub-ita",
@@ -28140,7 +28322,9 @@
   "last_modified": 821059200,
   "rating": 7.43,
   "rating_5based": 3.71,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/z67lpMtm8YGykJO4p89meuNMvj8.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "sub-ita",
@@ -29086,7 +29270,9 @@
   "last_modified": 1775865600,
   "rating": 5.44,
   "rating_5based": 2.72,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/hhi4eb4Rx8gwUcTXbFneFyKK7VG.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=MkI3yiYeE2c",
   "episode_run_time": 3,
   "category_id": "sub-ita",
@@ -29360,8 +29546,8 @@
   "genre": "Avventura, Azione, Fantasy",
   "releaseDate": "2026-11-06",
   "last_modified": 1793923200,
-  "rating": 6.36,
-  "rating_5based": 3.18,
+  "rating": 6.39,
+  "rating_5based": 3.19,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg"
   ],
@@ -29384,7 +29570,9 @@
   "last_modified": 1793923200,
   "rating": 6.65,
   "rating_5based": 3.33,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/fTQCIQ09AXNNGENRAM6mCGhkucm.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=z_aHrTag3Ig",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -30126,7 +30314,9 @@
   "last_modified": 891820800,
   "rating": 6.0,
   "rating_5based": 3.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/xoBEQCIdHe5XTeuPOUWb5xrBS2d.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -30210,7 +30400,9 @@
   "last_modified": 759110400,
   "rating": 6.0,
   "rating_5based": 3.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1802-gsZijQXDuNWG.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 26,
   "category_id": "sub-ita",
@@ -30578,7 +30770,9 @@
   "last_modified": 1767916800,
   "rating": 6.22,
   "rating_5based": 3.11,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/9zPC2aRwIko0gT1CP86mp8LSfOK.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=SQAHZWo7x28",
   "episode_run_time": 4,
   "category_id": "sub-ita",
@@ -30792,7 +30986,9 @@
   "last_modified": 1382745600,
   "rating": 6.25,
   "rating_5based": 3.12,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/tWmvSuFN5dIad2R1PRXagBberYY.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=zLOR7ZIyNkc",
   "episode_run_time": 1,
   "category_id": "sub-ita",
@@ -31072,7 +31268,9 @@
   "last_modified": 981244800,
   "rating": 7.08,
   "rating_5based": 3.54,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/zJi8eaweBRbCjQU5C1HxucUCW6i.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -31158,7 +31356,9 @@
   "last_modified": 1775001600,
   "rating": 8.28,
   "rating_5based": 4.14,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/sASxGVO6wioRG6jNM2LHOjBAgWu.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=GHjCjHAKo9c",
   "episode_run_time": 25,
   "category_id": "sub-ita",
@@ -31178,7 +31378,9 @@
   "last_modified": 1775001600,
   "rating": 7.82,
   "rating_5based": 3.91,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/sASxGVO6wioRG6jNM2LHOjBAgWu.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=GHjCjHAKo9c",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -31762,7 +31964,9 @@
   "last_modified": 1775088000,
   "rating": 8.65,
   "rating_5based": 4.33,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/lN13BPAEnc5iXmoxxBQHOZ1ScfZ.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=Ox8hatPxyiQ",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -31782,7 +31986,9 @@
   "last_modified": 1775088000,
   "rating": 8.84,
   "rating_5based": 4.42,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/lN13BPAEnc5iXmoxxBQHOZ1ScfZ.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=Ox8hatPxyiQ",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -31952,7 +32158,9 @@
   "last_modified": 1728604800,
   "rating": 7.07,
   "rating_5based": 3.54,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/oUmWLyeko3kYdUr8DBLIsxwcugl.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=ezbYAglQoxI",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -32798,7 +33006,9 @@
   "last_modified": 1783036800,
   "rating": 5.04,
   "rating_5based": 2.52,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/6szuXVEj9zQtsu3RyWn9SnclIgB.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=jI61NtGuxV4",
   "episode_run_time": 22,
   "category_id": "sub-ita",
@@ -32882,8 +33092,8 @@
   "genre": "Avventura, Azione",
   "releaseDate": "2026-10-16",
   "last_modified": 1792108800,
-  "rating": 6.26,
-  "rating_5based": 3.13,
+  "rating": 6.23,
+  "rating_5based": 3.12,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/pcv7Wf9UW7yrS9OHWYowkmUB9VA.jpg"
   ],
@@ -33720,7 +33930,9 @@
   "last_modified": 724896000,
   "rating": 5.6,
   "rating_5based": 2.8,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/A3WJUnpoSM1dMjGqVZPRi0B1vag.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 27,
   "category_id": "sub-ita",
@@ -33762,7 +33974,9 @@
   "last_modified": 690681600,
   "rating": 6.25,
   "rating_5based": 3.12,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/2iXMvlt0sVIw88EW5NSYduInaBz.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 29,
   "category_id": "sub-ita",
@@ -33848,7 +34062,9 @@
   "last_modified": 719798400,
   "rating": 6.0,
   "rating_5based": 3.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/z3e5MxnpooSTDmsbPp7fbP0fgV9.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 41,
   "category_id": "sub-ita",
@@ -34022,7 +34238,9 @@
   "last_modified": 1799366400,
   "rating": 0,
   "rating_5based": 0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/brgC3rLWq3yzlKeXWZ7aAJzuZgo.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=pNe2xybVZVQ",
   "episode_run_time": "",
   "category_id": "sub-ita",
@@ -34152,7 +34370,9 @@
   "last_modified": 1775606400,
   "rating": 4.74,
   "rating_5based": 2.37,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/4lfbfiNYyiM27U6BwT94taynXXH.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=9wmo7Wya5b4",
   "episode_run_time": 25,
   "category_id": "sub-ita",
@@ -34742,7 +34962,9 @@
   "last_modified": 1775520000,
   "rating": 5.78,
   "rating_5based": 2.89,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/hsQqoqeZOofjBlrCah67sIkJi2y.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=SFTkstB7ICs",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -34782,8 +35004,8 @@
   "genre": "Commedia, Scolastico, Shounen",
   "releaseDate": "2026-10-04",
   "last_modified": 1791072000,
-  "rating": 7.85,
-  "rating_5based": 3.92,
+  "rating": 7.82,
+  "rating_5based": 3.91,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg"
   ],
@@ -34804,9 +35026,11 @@
   "genre": "Fantasy, Isekai, Romantico, Sentimentale, Shoujo",
   "releaseDate": "2026-10-04",
   "last_modified": 1791072000,
-  "rating": 7.03,
-  "rating_5based": 3.52,
-  "backdrop_path": [],
+  "rating": 7.01,
+  "rating_5based": 3.5,
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/6tdkrWkbHlNZ8ZGn5blye4KTm57.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=FhfQKnb5MO4",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -35674,7 +35898,9 @@
   "last_modified": 1775433600,
   "rating": 7.72,
   "rating_5based": 3.86,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/6XJ0XJbL14YkThOe1iU5TJKU5l3.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=DpozCJug4bo",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -37042,7 +37268,9 @@
   "last_modified": 1768003200,
   "rating": 8.1,
   "rating_5based": 4.05,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/xkNnQ3IGGRQcXnl1zTb5H6Vb3SP.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=-oo17kCYzIA",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -37144,7 +37372,7 @@
   "genre": "Josei, Romantico, Sentimentale, Storico",
   "releaseDate": "2026-10-09",
   "last_modified": 1791504000,
-  "rating": 8.08,
+  "rating": 8.09,
   "rating_5based": 4.04,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg"
@@ -37168,7 +37396,9 @@
   "last_modified": 1791504000,
   "rating": 7.9,
   "rating_5based": 3.95,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=Ex9LrBK-7hk",
   "episode_run_time": 22,
   "category_id": "ita",
@@ -37774,7 +38004,9 @@
   "last_modified": 1795651200,
   "rating": 7.62,
   "rating_5based": 3.81,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/rumSTVTcuZj0khFXxXgwXouIMgg.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=2Qg_AfPF2sM",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -38292,7 +38524,9 @@
   "last_modified": 1233446400,
   "rating": 7.0,
   "rating_5based": 3.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/f80Mr6SPvt4f4MsAloO84lqKYbp.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -38378,7 +38612,9 @@
   "last_modified": 1768521600,
   "rating": 8.81,
   "rating_5based": 4.41,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/rBOnrVlck7BIlGeWVlzYiZeg4l2.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=RH-FcW94z00",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -38398,7 +38634,9 @@
   "last_modified": 1768521600,
   "rating": 8.68,
   "rating_5based": 4.34,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/rBOnrVlck7BIlGeWVlzYiZeg4l2.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=RH-FcW94z00",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -38460,7 +38698,9 @@
   "last_modified": 1791158400,
   "rating": 6.13,
   "rating_5based": 3.06,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/inwM4LXqXYYauU1eJkfJ6uDkV11.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=dLRKywRu3iM",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -38524,7 +38764,9 @@
   "last_modified": 1783468800,
   "rating": 7.84,
   "rating_5based": 3.92,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/sEagMcuLL3beaHc3ToiZicMuYSb.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=7n7FDNqtBHg",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -38544,7 +38786,9 @@
   "last_modified": 1783468800,
   "rating": 7.61,
   "rating_5based": 3.81,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/sEagMcuLL3beaHc3ToiZicMuYSb.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=7n7FDNqtBHg",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -39478,9 +39722,11 @@
   "genre": "Psicologico, Seinen, Slice of Life",
   "releaseDate": "2026-10-01",
   "last_modified": 1790812800,
-  "rating": 6.39,
-  "rating_5based": 3.19,
-  "backdrop_path": [],
+  "rating": 6.4,
+  "rating_5based": 3.2,
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/qFELvRyy0C0vxYcKBQEX7BDe4vO.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=7rxIZ3z0S4s",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -39564,7 +39810,9 @@
   "last_modified": 1799280000,
   "rating": 0,
   "rating_5based": 0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/sGcrkz1IWyBBzkoUAGgfZFWGyoQ.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=5mxvOqtVwzs",
   "episode_run_time": "",
   "category_id": "sub-ita",
@@ -41354,7 +41602,9 @@
   "last_modified": 1799712000,
   "rating": 0,
   "rating_5based": 0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/67QWeI4dlWOtSB2tYlOaphKzUGS.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=YxPhhpgovlk",
   "episode_run_time": "",
   "category_id": "sub-ita",
@@ -42032,7 +42282,9 @@
   "last_modified": 1759795200,
   "rating": 7.29,
   "rating_5based": 3.65,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/jv0TWYqsdAbbeTfUA8mtGaqb3OG.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=UXf-WAfTiJw",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -42844,7 +43096,9 @@
   "last_modified": 1775088000,
   "rating": 6.59,
   "rating_5based": 3.29,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/wpsLsjCcIf3QexYO6pCaLm9PI0Z.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=w8MEfrVtWgY",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -43740,7 +43994,9 @@
   "last_modified": 1767571200,
   "rating": 7.29,
   "rating_5based": 3.65,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/rT7DcPq4Fee6uStrl4t9Jv4iOnj.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=CQPqtP1Lrec",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -43870,7 +44126,9 @@
   "last_modified": 1783296000,
   "rating": 6.0,
   "rating_5based": 3.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/2ZiCNiuOiUGfAF0j73RI8DX1Z1N.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=gjq7xyVdv5I",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -43890,7 +44148,9 @@
   "last_modified": 308102400,
   "rating": 6.91,
   "rating_5based": 3.46,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/7kCOsBQQp6ibXGl0dnQpZ4gbZJV.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -44780,7 +45040,9 @@
   "last_modified": 1783209600,
   "rating": 6.17,
   "rating_5based": 3.08,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/58WqFaGaATt9lj9STPhZZGF0PKF.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=xj_YCQ40Gh8",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -45060,7 +45322,9 @@
   "last_modified": 1096761600,
   "rating": 7.86,
   "rating_5based": 3.93,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/1c0WjwkfHvzb1XPEQDKA7Mmp9i.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 29,
   "category_id": "ita",
@@ -45408,7 +45672,9 @@
   "last_modified": 1065657600,
   "rating": 6.26,
   "rating_5based": 3.13,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/p7F1cnCQHp29F0OhH9bqgoybvbs.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=4kDREBAIA9A",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -45954,7 +46220,9 @@
   "last_modified": 427593600,
   "rating": 6.79,
   "rating_5based": 3.4,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1824-cmusZCf5PMld.png"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "sub-ita",
@@ -45974,7 +46242,9 @@
   "last_modified": 519091200,
   "rating": 5.63,
   "rating_5based": 2.81,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1825-jmgdWdhcZ6PX.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "sub-ita",
@@ -46742,7 +47012,9 @@
   "last_modified": 1050624000,
   "rating": 7.94,
   "rating_5based": 3.97,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/uvCkSZwCTKnBtBOvDpcOvQA6xBg.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "sub-ita",
@@ -46762,7 +47034,9 @@
   "last_modified": 1062720000,
   "rating": 7.73,
   "rating_5based": 3.87,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/uvCkSZwCTKnBtBOvDpcOvQA6xBg.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "sub-ita",
@@ -47478,7 +47752,9 @@
   "last_modified": 1767484800,
   "rating": 7.26,
   "rating_5based": 3.63,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/2RT3KHdE54JXchZJBQyQOFXUx5q.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=f6dxo31LeKM",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -47498,7 +47774,9 @@
   "last_modified": 1782950400,
   "rating": 7.22,
   "rating_5based": 3.61,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/2RT3KHdE54JXchZJBQyQOFXUx5q.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=dN7LV-oVFBg",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -47758,7 +48036,9 @@
   "last_modified": 964569600,
   "rating": 7.74,
   "rating_5based": 3.87,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/cA6dFqEb1FgX4NXOWZdFKlHU4g2.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 20,
   "category_id": "ita",
@@ -48256,7 +48536,9 @@
   "last_modified": 416275200,
   "rating": 6.31,
   "rating_5based": 3.15,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/6EsOIVuUOXY6wJjtjESedunTe1L.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=UeWNTWTg1gA",
   "episode_run_time": 2,
   "category_id": "ita",
@@ -48428,7 +48710,9 @@
   "last_modified": 986256000,
   "rating": 6.88,
   "rating_5based": 3.44,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/3EaZAS9eGTJylermSB4lE4q6ZkC.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -48448,7 +48732,9 @@
   "last_modified": 1030233600,
   "rating": 5.0,
   "rating_5based": 2.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/3EaZAS9eGTJylermSB4lE4q6ZkC.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 26,
   "category_id": "sub-ita",
@@ -48896,7 +49182,9 @@
   "last_modified": 1265500800,
   "rating": 5.2,
   "rating_5based": 2.6,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/4RqKpKKGuBXDp28LGYeUbST92yM.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -49456,7 +49744,9 @@
   "last_modified": 1768089600,
   "rating": 8.21,
   "rating_5based": 4.11,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/zlXW7Y5LvqTQBlhalMKc0gUrYYE.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=kBnmkMngfak",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -49582,7 +49872,9 @@
   "last_modified": 1791158400,
   "rating": 7.92,
   "rating_5based": 3.96,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=hGRtocAh3iw",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -51074,7 +51366,9 @@
   "last_modified": 1767916800,
   "rating": 4.7,
   "rating_5based": 2.35,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/obIzS1ZCJsDPOkzZjdQSw2tIKTo.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=pbiQh6dD1Ks",
   "episode_run_time": 22,
   "category_id": "sub-ita",
@@ -51204,7 +51498,9 @@
   "last_modified": 620956800,
   "rating": 6.0,
   "rating_5based": 3.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/pWPn8UdsavU0gkvsG7upXOXpFmb.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 28,
   "category_id": "sub-ita",
@@ -51856,7 +52152,9 @@
   "last_modified": 1799452800,
   "rating": 0,
   "rating_5based": 0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/c3AZsjinLr4U90bRnsqJSdFi0Fz.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=asnBHC6MX7U",
   "episode_run_time": "",
   "category_id": "sub-ita",
@@ -52068,7 +52366,9 @@
   "last_modified": 1587686400,
   "rating": 6.8,
   "rating_5based": 3.4,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/tRQMZPYWQTOygIeGZ7rmmQaeq1z.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=xIu9ddOpPdw",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -52088,7 +52388,9 @@
   "last_modified": 1632441600,
   "rating": 7.29,
   "rating_5based": 3.65,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/tRQMZPYWQTOygIeGZ7rmmQaeq1z.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=j9f_dyt0lE0",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -52108,7 +52410,9 @@
   "last_modified": 1670544000,
   "rating": 6.96,
   "rating_5based": 3.48,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/tRQMZPYWQTOygIeGZ7rmmQaeq1z.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=ms2BxzRmmcg",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -52128,7 +52432,9 @@
   "last_modified": 1767312000,
   "rating": 6.4,
   "rating_5based": 3.2,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/tRQMZPYWQTOygIeGZ7rmmQaeq1z.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=XNJpvJcz4wg",
   "episode_run_time": 22,
   "category_id": "sub-ita",
@@ -52856,7 +53162,9 @@
   "last_modified": 1705104000,
   "rating": 6.0,
   "rating_5based": 3.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/oHodJ2vxaCwaZgTD9ZqXgt93f6L.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=-2NiwUr_EoA",
   "episode_run_time": 26,
   "category_id": "sub-ita",
@@ -53030,7 +53338,9 @@
   "last_modified": 1610236800,
   "rating": 8.43,
   "rating_5based": 4.21,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ldUbhEbyI28M6PiAkL0hZ2o8bOT.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=tryurXgGqkI",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -53092,9 +53402,11 @@
   "genre": "Bambini, Horror, Mistero, Soprannaturale",
   "releaseDate": "2026-10-10",
   "last_modified": 1791590400,
-  "rating": 5.6,
-  "rating_5based": 2.8,
-  "backdrop_path": [],
+  "rating": 5.57,
+  "rating_5based": 2.79,
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/9SR35fCLp6VmuPPxRjfPQLucyU5.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "sub-ita",
@@ -53306,7 +53618,9 @@
   "last_modified": 1791072000,
   "rating": 5.95,
   "rating_5based": 2.98,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/1Ik6i72QjVRNQ3N475uxiFxRrv9.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=JxeA37qVwnc",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -53960,7 +54274,9 @@
   "last_modified": 843264000,
   "rating": 6.64,
   "rating_5based": 3.32,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/3C76zopkjvDQDbLne29oDeT4LJi.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 30,
   "category_id": "ita",
@@ -54434,7 +54750,9 @@
   "last_modified": 578361600,
   "rating": 7.82,
   "rating_5based": 3.91,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/njzwGw2JwoMnwNbntW6CK3EqQql.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=5QVLNPBeFEg",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -54454,7 +54772,9 @@
   "last_modified": 609897600,
   "rating": 6.75,
   "rating_5based": 3.38,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/njzwGw2JwoMnwNbntW6CK3EqQql.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -54496,7 +54816,9 @@
   "last_modified": 669513600,
   "rating": 6.92,
   "rating_5based": 3.46,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/njzwGw2JwoMnwNbntW6CK3EqQql.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 26,
   "category_id": "ita",
@@ -54560,7 +54882,9 @@
   "last_modified": 371260800,
   "rating": 7.4,
   "rating_5based": 3.7,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/2vJXtS4tlAnZzvHJSG3wgx79nwf.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -55058,7 +55382,9 @@
   "last_modified": 1675987200,
   "rating": 5.59,
   "rating_5based": 2.79,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/166050-4T6rEnskUVDH.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 6,
   "category_id": "sub-ita",
@@ -55142,7 +55468,9 @@
   "last_modified": 1767398400,
   "rating": 5.17,
   "rating_5based": 2.58,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/vYCCqokQu4maSSDF5l586NaUDax.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=kH6Yrpboous",
   "episode_run_time": 4,
   "category_id": "sub-ita",
@@ -55184,7 +55512,9 @@
   "last_modified": 1791158400,
   "rating": 6.8,
   "rating_5based": 3.4,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ew8rknzuC55Qai4roLSz69qdtPy.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=-YCols5lYow",
   "episode_run_time": 12,
   "category_id": "sub-ita",
@@ -56200,7 +56530,9 @@
   "last_modified": 1168128000,
   "rating": 8.08,
   "rating_5based": 4.04,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/4oOPZj4kC4ZFwnvOvZX9AIbOdi.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -56220,7 +56552,9 @@
   "last_modified": 213148800,
   "rating": 7.0,
   "rating_5based": 3.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/s8H0btCPsjabLnehMULaoapWoPC.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -56412,7 +56746,9 @@
   "last_modified": 1112745600,
   "rating": 8.22,
   "rating_5based": 4.11,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/3TmH1nnDs3moLekPiiZz3MTGZ7J.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -56432,7 +56768,9 @@
   "last_modified": 913766400,
   "rating": 6.25,
   "rating_5based": 3.12,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/56CmRucnbdkRjMyqlQOg3urmKqN.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 46,
   "category_id": "ita",
@@ -57438,7 +57776,9 @@
   "last_modified": 1799539200,
   "rating": 0,
   "rating_5based": 0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/9ICPxPLDJFpnSAtUrzl2OIVlct.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=VMJnMpyTC5o",
   "episode_run_time": "",
   "category_id": "sub-ita",
@@ -57786,7 +58126,9 @@
   "last_modified": 1396569600,
   "rating": 2.67,
   "rating_5based": 1.33,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/5AtDj93ewVmri8ojuimEwZanBJ.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 3,
   "category_id": "sub-ita",
@@ -58044,7 +58386,9 @@
   "last_modified": 242870400,
   "rating": 7.88,
   "rating_5based": 3.94,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/2v1PNSCwt5JTNhvKGj8joQDMUO5.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -58744,7 +59088,9 @@
   "last_modified": 0,
   "rating": 0,
   "rating_5based": 0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/5PQEUR5psYSVXzjV0dS2540qW1A.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=A86REZ-veV8",
   "episode_run_time": "",
   "category_id": "sub-ita",
@@ -59154,7 +59500,9 @@
   "last_modified": 1783123200,
   "rating": 6.67,
   "rating_5based": 3.33,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/6AoGMlKo2DUsYWiF5zzjdRERCVi.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=TCRs99bTP1s",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -59472,7 +59820,9 @@
   "last_modified": 118627200,
   "rating": 5.5,
   "rating_5based": 2.75,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/5kwOJBhBYxOWafm5yxeZdkb8SpI.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -59514,7 +59864,9 @@
   "last_modified": 305596800,
   "rating": 1.67,
   "rating_5based": 0.83,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/5kwOJBhBYxOWafm5yxeZdkb8SpI.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=6e01HyZyRbc",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -59534,7 +59886,9 @@
   "last_modified": 585792000,
   "rating": 1.0,
   "rating_5based": 0.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/5kwOJBhBYxOWafm5yxeZdkb8SpI.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -59554,7 +59908,9 @@
   "last_modified": 625276800,
   "rating": 1.0,
   "rating_5based": 0.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/5kwOJBhBYxOWafm5yxeZdkb8SpI.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -62746,7 +63102,9 @@
   "last_modified": 1783123200,
   "rating": 6.42,
   "rating_5based": 3.21,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/xpTBqtyMY6YZuWuvE3yMQ2G68Fq.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=sHlZd-0gI0k",
   "episode_run_time": 12,
   "category_id": "sub-ita",
@@ -64700,7 +65058,9 @@
   "last_modified": 1365292800,
   "rating": 3.33,
   "rating_5based": 1.67,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/hEMKo8zTDiflHN3aXI3FTUJnaCU.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 2,
   "category_id": "sub-ita",
@@ -64720,7 +65080,9 @@
   "last_modified": 1420675200,
   "rating": 3.33,
   "rating_5based": 1.67,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/hEMKo8zTDiflHN3aXI3FTUJnaCU.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 2,
   "category_id": "sub-ita",
@@ -64936,7 +65298,9 @@
   "last_modified": 1775865600,
   "rating": 7.76,
   "rating_5based": 3.88,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/jOxZVOYxghHw6ofH1QFG6ZQUt2V.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=j5X74KxmXC8",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -65084,7 +65448,9 @@
   "last_modified": 1775174400,
   "rating": 5.52,
   "rating_5based": 2.76,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/6PsEfFrk7kQJgiV7Ae83nOjqgRT.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=McRzL3kzw3o",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -65880,7 +66246,9 @@
   "last_modified": 1486252800,
   "rating": 6.75,
   "rating_5based": 3.38,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/rMsipTQlsMf51tIKVj7ms2XX467.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=rNbhD48fyVM",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -66008,7 +66376,9 @@
   "last_modified": 733017600,
   "rating": 5.88,
   "rating_5based": 2.94,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/l1g2FUUJ6nIapnKM17oSG1LJphh.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 33,
   "category_id": "sub-ita",
@@ -68158,7 +68528,9 @@
   "last_modified": 1775692800,
   "rating": 4.31,
   "rating_5based": 2.15,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/xXuog5n4JCsPvkfnsLOSgjBvXnE.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=YEZr3NGk7P0",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -68592,7 +68964,9 @@
   "last_modified": 1381017600,
   "rating": 7.72,
   "rating_5based": 3.86,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/fOyOP702oDeGyM2H4I8mQ5pdKne.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=11ROABkyews",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -68634,7 +69008,9 @@
   "last_modified": 1420934400,
   "rating": 8.05,
   "rating_5based": 4.03,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/fOyOP702oDeGyM2H4I8mQ5pdKne.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=H1TvpW04Oxs",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -70400,7 +70776,9 @@
   "last_modified": 150249600,
   "rating": 7.44,
   "rating_5based": 3.72,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/7pxXNRupwmoS3nCiz6UrnPSg4Zy.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -70420,7 +70798,9 @@
   "last_modified": 277171200,
   "rating": 5.5,
   "rating_5based": 2.75,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/i4S41waYf40SRQNG5Xk6oN5cHIq.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -70440,7 +70820,9 @@
   "last_modified": 277171200,
   "rating": 7.0,
   "rating_5based": 3.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/i4S41waYf40SRQNG5Xk6oN5cHIq.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -70460,7 +70842,9 @@
   "last_modified": 340070400,
   "rating": 5.5,
   "rating_5based": 2.75,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/i4S41waYf40SRQNG5Xk6oN5cHIq.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -70762,7 +71146,9 @@
   "last_modified": 450316800,
   "rating": 6.17,
   "rating_5based": 3.08,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/56CmRucnbdkRjMyqlQOg3urmKqN.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -70908,7 +71294,9 @@
   "last_modified": 859939200,
   "rating": 8.0,
   "rating_5based": 4.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/802aSsZzIyOhbaL1bt19gp0RVYq.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -71142,7 +71530,9 @@
   "last_modified": 969840000,
   "rating": 5.78,
   "rating_5based": 2.89,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/qB2jCMRZdgbyMUWj7O13ICTfHMC.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 32,
   "category_id": "sub-ita",
@@ -71598,7 +71988,9 @@
   "last_modified": 1743897600,
   "rating": 6.18,
   "rating_5based": 3.09,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/fgcSUbheJ2nml1g7y5QNvR4s16d.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=7d2ot3PQBMs",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -71662,7 +72054,9 @@
   "last_modified": 442368000,
   "rating": 7.4,
   "rating_5based": 3.7,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/m8ZAmqhNnyM2ym2cpTxXUYbtE0A.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 22,
   "category_id": "ita",
@@ -71726,7 +72120,9 @@
   "last_modified": 959212800,
   "rating": 7.61,
   "rating_5based": 3.81,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/2AskfZCVSh2cEbvURPgSG2VD8q5.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 28,
   "category_id": "ita",
@@ -72098,7 +72494,9 @@
   "last_modified": 1538784000,
   "rating": 8.17,
   "rating_5based": 4.08,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=R92KmKcg07Y",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -72284,7 +72682,9 @@
   "last_modified": 931392000,
   "rating": 4.6,
   "rating_5based": 2.3,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1025-88ALglNApKzu.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "sub-ita",
@@ -72304,7 +72704,9 @@
   "last_modified": 848534400,
   "rating": 5.75,
   "rating_5based": 2.88,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/f7aEMWopbSttg0V7EiIEGdhiXaU.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 42,
   "category_id": "ita",
@@ -72584,7 +72986,9 @@
   "last_modified": 1783209600,
   "rating": 4.56,
   "rating_5based": 2.28,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/m1EsnTY1ejaLHs5aWTOju1t1AVd.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=3DKfmW2aDhY",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -74792,7 +75196,9 @@
   "last_modified": 1768435200,
   "rating": 8.39,
   "rating_5based": 4.2,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/7mfU2mO1t4d43mBsm4Z3Q2grGy6.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=oLXSfFqTnXg",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -74922,7 +75328,9 @@
   "last_modified": 1769990400,
   "rating": 5.9,
   "rating_5based": 2.95,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/213667-Dxbh5HPcI99N.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 12,
   "category_id": "sub-ita",
@@ -75028,7 +75436,9 @@
   "last_modified": 287366400,
   "rating": 6.42,
   "rating_5based": 3.21,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/z8zsrSjpCuvQSxWSkLJsJUk51t6.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -75048,7 +75458,9 @@
   "last_modified": 57110400,
   "rating": 7.86,
   "rating_5based": 3.93,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -75156,7 +75568,9 @@
   "last_modified": 1548374400,
   "rating": 7.67,
   "rating_5based": 3.83,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=pA89N98u_oY",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75176,7 +75590,9 @@
   "last_modified": 807494400,
   "rating": 8.25,
   "rating_5based": 4.12,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75196,7 +75612,9 @@
   "last_modified": 607392000,
   "rating": 6.8,
   "rating_5based": 3.4,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75216,7 +75634,9 @@
   "last_modified": 1027641600,
   "rating": 8.0,
   "rating_5based": 4.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75236,7 +75656,9 @@
   "last_modified": 996796800,
   "rating": 7.86,
   "rating_5based": 3.93,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75278,7 +75700,9 @@
   "last_modified": 681696000,
   "rating": 7.78,
   "rating_5based": 3.89,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75298,7 +75722,9 @@
   "last_modified": 648432000,
   "rating": 7.0,
   "rating_5based": 3.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75318,7 +75744,9 @@
   "last_modified": 1017792000,
   "rating": 6.63,
   "rating_5based": 3.31,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 49,
   "category_id": "ita",
@@ -75338,7 +75766,9 @@
   "last_modified": 838944000,
   "rating": 8.0,
   "rating_5based": 4.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75358,7 +75788,9 @@
   "last_modified": 1322784000,
   "rating": 7.0,
   "rating_5based": 3.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75378,7 +75810,9 @@
   "last_modified": 711936000,
   "rating": 7.56,
   "rating_5based": 3.78,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75420,7 +75854,9 @@
   "last_modified": 933292800,
   "rating": 7.56,
   "rating_5based": 3.78,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75482,7 +75918,9 @@
   "last_modified": 1185494400,
   "rating": 6.8,
   "rating_5based": 3.4,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75502,7 +75940,9 @@
   "last_modified": 1265932800,
   "rating": 7.0,
   "rating_5based": 3.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/z67lpMtm8YGykJO4p89meuNMvj8.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75522,7 +75962,9 @@
   "last_modified": 901238400,
   "rating": 7.33,
   "rating_5based": 3.67,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75564,7 +76006,9 @@
   "last_modified": 1559260800,
   "rating": 8.0,
   "rating_5based": 4.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=VNqJVhVeQvE",
   "episode_run_time": 57,
   "category_id": "ita",
@@ -75584,7 +76028,9 @@
   "last_modified": 567475200,
   "rating": 7.36,
   "rating_5based": 3.68,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75648,7 +76094,9 @@
   "last_modified": 1157673600,
   "rating": 8.13,
   "rating_5based": 4.07,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75668,7 +76116,9 @@
   "last_modified": 1216944000,
   "rating": 6.43,
   "rating_5based": 3.21,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75732,7 +76182,9 @@
   "last_modified": 1351814400,
   "rating": 8.57,
   "rating_5based": 4.29,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75752,7 +76204,9 @@
   "last_modified": 1452211200,
   "rating": 8.22,
   "rating_5based": 4.11,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75772,7 +76226,9 @@
   "last_modified": 282614400,
   "rating": 7.2,
   "rating_5based": 3.6,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75792,7 +76248,9 @@
   "last_modified": 1384473600,
   "rating": 7.5,
   "rating_5based": 3.75,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -75876,7 +76334,9 @@
   "last_modified": 1121990400,
   "rating": 6.0,
   "rating_5based": 3.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -76004,7 +76464,9 @@
   "last_modified": 964742400,
   "rating": 7.5,
   "rating_5based": 3.75,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -76024,7 +76486,9 @@
   "last_modified": 1574985600,
   "rating": 8.22,
   "rating_5based": 4.11,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -76088,7 +76552,9 @@
   "last_modified": 775440000,
   "rating": 8.0,
   "rating_5based": 4.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -76150,7 +76616,9 @@
   "last_modified": 829958400,
   "rating": 7.13,
   "rating_5based": 3.56,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -76170,7 +76638,9 @@
   "last_modified": 1091145600,
   "rating": 6.43,
   "rating_5based": 3.21,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -76190,7 +76660,9 @@
   "last_modified": 1059696000,
   "rating": 7.22,
   "rating_5based": 3.61,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -76210,7 +76682,9 @@
   "last_modified": 1207094400,
   "rating": 8.25,
   "rating_5based": 4.12,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -76230,7 +76704,9 @@
   "last_modified": 743385600,
   "rating": 6.67,
   "rating_5based": 3.33,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -76250,7 +76726,9 @@
   "last_modified": 870393600,
   "rating": 7.4,
   "rating_5based": 3.7,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/961SQWKlq6EQKN5lvXLR04YxSkw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -76442,7 +76920,9 @@
   "last_modified": 949795200,
   "rating": 7.73,
   "rating_5based": 3.87,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/zJi8eaweBRbCjQU5C1HxucUCW6i.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -77230,7 +77710,9 @@
   "last_modified": 1791331200,
   "rating": 6.83,
   "rating_5based": 3.42,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ovysGUJ9Qc7oWaiFbyWjwhw1vtc.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=67GqhfLw3ys",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -77250,7 +77732,9 @@
   "last_modified": 1791331200,
   "rating": 6.74,
   "rating_5based": 3.37,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ovysGUJ9Qc7oWaiFbyWjwhw1vtc.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=67GqhfLw3ys",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -77400,7 +77884,9 @@
   "last_modified": 918345600,
   "rating": 8.0,
   "rating_5based": 4.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/zJi8eaweBRbCjQU5C1HxucUCW6i.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -77420,7 +77906,9 @@
   "last_modified": 1396915200,
   "rating": 5.27,
   "rating_5based": 2.63,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/4J0SQvyXHbF1ftKLqA15lJeqf4T.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 4,
   "category_id": "sub-ita",
@@ -77480,8 +77968,8 @@
   "genre": "Avventura, Commedia, Ecchi, Fantasy, Harem, Isekai",
   "releaseDate": "2026-10-04",
   "last_modified": 1791072000,
-  "rating": 7.21,
-  "rating_5based": 3.6,
+  "rating": 7.18,
+  "rating_5based": 3.59,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/oxS6i62MRfIeXFKN2F3uEipKwt7.jpg"
   ],
@@ -77700,7 +78188,9 @@
   "last_modified": 1783209600,
   "rating": 6.22,
   "rating_5based": 3.11,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/6aicKBDCaK0KRpgd2eqN6aQ7Mak.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=3w7_piPtkNY",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -77806,7 +78296,9 @@
   "last_modified": 1002326400,
   "rating": 7.9,
   "rating_5based": 3.95,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/vknLvLFz43d9cKUEU0H5et1TQoA.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -77826,7 +78318,9 @@
   "last_modified": 1255737600,
   "rating": 6.33,
   "rating_5based": 3.17,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/vknLvLFz43d9cKUEU0H5et1TQoA.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -77846,7 +78340,9 @@
   "last_modified": 1032998400,
   "rating": 8.14,
   "rating_5based": 4.07,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/vknLvLFz43d9cKUEU0H5et1TQoA.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -79096,7 +79592,9 @@
   "last_modified": 669427200,
   "rating": 5.88,
   "rating_5based": 2.94,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/5BaFHYxkFstqpmRp3pSAicRV6SX.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 28,
   "category_id": "sub-ita",
@@ -79736,7 +80234,9 @@
   "last_modified": 1519430400,
   "rating": 8.44,
   "rating_5based": 4.22,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/99457-OvX44AF17mEL.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=AEWvRqZQ0RU",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -80062,7 +80562,9 @@
   "last_modified": 1775433600,
   "rating": 5.53,
   "rating_5based": 2.77,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/fxkcclraLCONUZEJLylKACAgRdt.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=Ohd23eSaOaw",
   "episode_run_time": 5,
   "category_id": "sub-ita",
@@ -80124,7 +80626,9 @@
   "last_modified": 1081209600,
   "rating": 7.55,
   "rating_5based": 3.77,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/p8kIC75HSJP5ZUNclpFtvfQUVlA.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -80144,7 +80648,9 @@
   "last_modified": 1775520000,
   "rating": 7.45,
   "rating_5based": 3.73,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/edyP3Y3j5M1aponwAtDEUtTlPIA.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=t0Ruh2QBpqg",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -80592,7 +81098,9 @@
   "last_modified": 1799452800,
   "rating": 0,
   "rating_5based": 0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/p1swd15DRtCnNj20U904dbXeVsi.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=90FgrfXlUvs",
   "episode_run_time": "",
   "category_id": "sub-ita",
@@ -80694,7 +81202,9 @@
   "last_modified": 907632000,
   "rating": 6.0,
   "rating_5based": 3.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/hWDBfI5ykclADK7lMtXdtR9qBhx.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -81036,7 +81546,9 @@
   "last_modified": 1783555200,
   "rating": 4.73,
   "rating_5based": 2.37,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/zWXRjJFEfwQnMqqeyvjTLWkRenH.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=ByOF3FLlAws",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -81232,7 +81744,9 @@
   "last_modified": 1769299200,
   "rating": 7.55,
   "rating_5based": 3.77,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/lUZ6ThctsCMee63Cu02F1F6rgC1.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=_GjCb92xnfQ",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -81252,7 +81766,9 @@
   "last_modified": 1769299200,
   "rating": 7.44,
   "rating_5based": 3.72,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/lUZ6ThctsCMee63Cu02F1F6rgC1.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=_GjCb92xnfQ",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -81726,7 +82242,9 @@
   "last_modified": 1767484800,
   "rating": 8.21,
   "rating_5based": 4.11,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/qEqLerjgjX9BL1fsqRc4MoWzqIU.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=HJuYJpMJdGs",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -82176,7 +82694,9 @@
   "last_modified": 1012694400,
   "rating": 7.23,
   "rating_5based": 3.62,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/zJi8eaweBRbCjQU5C1HxucUCW6i.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -82966,7 +83486,9 @@
   "last_modified": 1775952000,
   "rating": 7.31,
   "rating_5based": 3.65,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=dirydQCBa6o",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -82984,9 +83506,11 @@
   "genre": "Azione, Commedia, Romantico, Sentimentale, Shounen",
   "releaseDate": "2026-10-11",
   "last_modified": 1791676800,
-  "rating": 7.88,
-  "rating_5based": 3.94,
-  "backdrop_path": [],
+  "rating": 7.85,
+  "rating_5based": 3.92,
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=059cJjeY19Y",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -83612,7 +84136,9 @@
   "last_modified": 1665014400,
   "rating": 8.25,
   "rating_5based": 4.12,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/kP5duNJEbTfXpBs6CITsaZ88pQi.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=b1miJsAVYJA",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -85070,7 +85596,9 @@
   "last_modified": 1741910400,
   "rating": 7.89,
   "rating_5based": 3.94,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/179852-av1TkD4sHTwI.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=F9szwsCJZlo",
   "episode_run_time": 1,
   "category_id": "sub-ita",
@@ -85090,7 +85618,9 @@
   "last_modified": 1741910400,
   "rating": 7.09,
   "rating_5based": 3.54,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/179852-av1TkD4sHTwI.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=F9szwsCJZlo",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -85484,7 +86014,9 @@
   "last_modified": 1761004800,
   "rating": 5.7,
   "rating_5based": 2.85,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/1NQeekqgR04VochOevocBS8yWYN.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=DNjBwSRXZvw",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -85564,7 +86096,9 @@
   "last_modified": 63849600,
   "rating": 4.0,
   "rating_5based": 2.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/cO8YFyPtKbgcazM8tOsw7aEXEtJ.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -86622,7 +87156,9 @@
   "last_modified": 337132800,
   "rating": 6.63,
   "rating_5based": 3.31,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/sWbIdSjwHL0gCZ4xtI3f5ToWnbf.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -87054,7 +87590,9 @@
   "last_modified": 1791158400,
   "rating": 6.22,
   "rating_5based": 3.11,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/7CSqPaizCugNAznzmUUVQKbj6KO.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=E-stx_wwVSs",
   "episode_run_time": 12,
   "category_id": "sub-ita",
@@ -87162,7 +87700,9 @@
   "last_modified": 1792886400,
   "rating": 7.74,
   "rating_5based": 3.87,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/7uyRCBMQIWwJSWIR2aCrvPjbPzi.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=SZc3Lp1_iS4",
   "episode_run_time": 25,
   "category_id": "sub-ita",
@@ -87182,7 +87722,9 @@
   "last_modified": 1792886400,
   "rating": 7.78,
   "rating_5based": 3.89,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/7uyRCBMQIWwJSWIR2aCrvPjbPzi.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=SZc3Lp1_iS4",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -87638,7 +88180,9 @@
   "last_modified": 1775606400,
   "rating": 6.4,
   "rating_5based": 3.2,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/zheGPQDo6pOM4Dg1sE6GB246Usp.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=suKjfBsH3UM",
   "episode_run_time": 22,
   "category_id": "sub-ita",
@@ -87724,7 +88268,9 @@
   "last_modified": 1799020800,
   "rating": 0,
   "rating_5based": 0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/pPZ9AGlkZNWgbOOO1WK7MrBNOnU.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=d5Xox91max8",
   "episode_run_time": "",
   "category_id": "sub-ita",
@@ -88902,7 +89448,9 @@
   "last_modified": 1293840000,
   "rating": 6.0,
   "rating_5based": 3.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/z0YhJvomqedHF85bplUJEotkN5l.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 6,
   "category_id": "sub-ita",
@@ -88922,7 +89470,9 @@
   "last_modified": 1135209600,
   "rating": 6.08,
   "rating_5based": 3.04,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/mpsYIytXhDXjI9yYC1Fp1S3PxsS.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 26,
   "category_id": "sub-ita",
@@ -89002,7 +89552,9 @@
   "last_modified": 1280534400,
   "rating": 7.25,
   "rating_5based": 3.62,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/z0YhJvomqedHF85bplUJEotkN5l.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 14,
   "category_id": "sub-ita",
@@ -89522,7 +90074,9 @@
   "last_modified": 1738108800,
   "rating": 7.76,
   "rating_5based": 3.88,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/186861-RyWM70oLPA9h.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=ETlOSBR92Fs",
   "episode_run_time": 2,
   "category_id": "sub-ita",
@@ -89870,7 +90424,9 @@
   "last_modified": 891820800,
   "rating": 5.92,
   "rating_5based": 2.96,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/x4ViFqZvsUGJnKprnzg4rthlCQ3.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 15,
   "category_id": "ita",
@@ -89890,7 +90446,9 @@
   "last_modified": 559526400,
   "rating": 6.44,
   "rating_5based": 3.22,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1951-YwXlkI4rKCjI.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 49,
   "category_id": "sub-ita",
@@ -90712,7 +91270,9 @@
   "last_modified": 1678233600,
   "rating": 5.43,
   "rating_5based": 2.71,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/aZYB0Yky2fXAfksxkSG2pEgsjeQ.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=Wxe1vObVMQw",
   "episode_run_time": 2,
   "category_id": "sub-ita",
@@ -91006,7 +91566,9 @@
   "last_modified": 497404800,
   "rating": 5.0,
   "rating_5based": 2.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/1RXu75iWbYxhnVxG1UzTluCGCLj.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -92416,7 +92978,9 @@
   "last_modified": 1799452800,
   "rating": 0,
   "rating_5based": 0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/hAgidium504U0LGfrZ21AN1fB4M.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=95LE9JQNpRI",
   "episode_run_time": "",
   "category_id": "sub-ita",
@@ -93108,7 +93672,9 @@
   "last_modified": 1768089600,
   "rating": 5.85,
   "rating_5based": 2.92,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/5MzPjgDGy2m0tSrIQL2LXJOdu3.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=cv93xas2xQ4",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -93644,7 +94210,9 @@
   "last_modified": 1729382400,
   "rating": 8.81,
   "rating_5based": 4.41,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/182469-obNr7bznMzN7.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=DmrFTVFhVCM",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -95048,7 +95616,9 @@
   "last_modified": 1787875200,
   "rating": 6.83,
   "rating_5based": 3.42,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/205068-lBwvN8a7nSzF.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=MIGS_dy-teU",
   "episode_run_time": 10,
   "category_id": "sub-ita",
@@ -97236,9 +97806,11 @@
   "genre": "Avventura, Azione, Commedia, Fantasy",
   "releaseDate": "2026-09-27",
   "last_modified": 1790467200,
-  "rating": 7.99,
-  "rating_5based": 4.0,
-  "backdrop_path": [],
+  "rating": 7.98,
+  "rating_5based": 3.99,
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/745xqHbiUWwO51TM60MXRCR4Onm.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=e1Km0FqUZl0",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -98008,7 +98580,9 @@
   "last_modified": 465782400,
   "rating": 5.6,
   "rating_5based": 2.8,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/gqQssmDeb538kjEEpHsJMeqDJx7.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -98028,7 +98602,9 @@
   "last_modified": 507081600,
   "rating": 5.6,
   "rating_5based": 2.8,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/gqQssmDeb538kjEEpHsJMeqDJx7.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 56,
   "category_id": "sub-ita",
@@ -98176,7 +98752,9 @@
   "last_modified": 631411200,
   "rating": 7.2,
   "rating_5based": 3.6,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/yTA6UaUZklSzNvKQEvo9qpOPB6H.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -98284,7 +98862,9 @@
   "last_modified": 1053561600,
   "rating": 6.27,
   "rating_5based": 3.13,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/cKXl5GVk6o5P8LHKFa7hbwYFLv6.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -98304,7 +98884,9 @@
   "last_modified": 1775606400,
   "rating": 6.15,
   "rating_5based": 3.08,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ytpYtFoZ7nZGvNHySLYufTFpZB9.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=UE1NvURy0-E",
   "episode_run_time": 22,
   "category_id": "sub-ita",
@@ -98626,7 +99208,9 @@
   "last_modified": 252460800,
   "rating": 7.25,
   "rating_5based": 3.62,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/vnCOTlRqWT3KqGJrJy1yDkRRq9j.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -99076,7 +99660,9 @@
   "last_modified": 1120867200,
   "rating": 5.43,
   "rating_5based": 2.71,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/yC9DW6Eghi51VwqnxPhbQoAjtFG.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "sub-ita",
@@ -99554,7 +100140,9 @@
   "last_modified": 568771200,
   "rating": 6.91,
   "rating_5based": 3.46,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/lhJu80N10RcRzKHOR4pBlVVI2Ec.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -99858,7 +100446,9 @@
   "last_modified": 1783123200,
   "rating": 7.07,
   "rating_5based": 3.54,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/YZQGBP5nXPG3JjLoccdA13Oeea.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=P927_ZvgUUg",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -101254,7 +101844,9 @@
   "last_modified": 1058486400,
   "rating": 5.58,
   "rating_5based": 2.79,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/62wRuujkJl95pggW6647DrMC6uE.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -101510,7 +102102,9 @@
   "last_modified": 1075593600,
   "rating": 7.5,
   "rating_5based": 3.75,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/49KwlG377i8sBNBAZ8k3PZfkBOj.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -101684,7 +102278,9 @@
   "last_modified": 1426291200,
   "rating": 4.8,
   "rating_5based": 2.4,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ihXmTqQQaFNLP3W53z8ZxeCPuAy.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=a-SDd4Gd_is",
   "episode_run_time": 1,
   "category_id": "sub-ita",
@@ -101748,7 +102344,9 @@
   "last_modified": 1107648000,
   "rating": 6.91,
   "rating_5based": 3.46,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/49KwlG377i8sBNBAZ8k3PZfkBOj.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -101832,7 +102430,9 @@
   "last_modified": 1552694400,
   "rating": 1.0,
   "rating_5based": 0.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/vcTnsyruvtsgjf2kv38tu4nDCa9.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=rIk4nwMxquM",
   "episode_run_time": 1,
   "category_id": "sub-ita",
@@ -101852,7 +102452,9 @@
   "last_modified": 1139097600,
   "rating": 7.0,
   "rating_5based": 3.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ljo2aZT4PoWkrYLZKySsI301kCw.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -101894,7 +102496,9 @@
   "last_modified": 1521244800,
   "rating": 5.0,
   "rating_5based": 2.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/v3JULnP3Ia2t2RiXQfQrSJz0VmC.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=kxOAL2n0Jvs",
   "episode_run_time": 1,
   "category_id": "sub-ita",
@@ -103530,7 +104134,9 @@
   "last_modified": 543974400,
   "rating": 5.5,
   "rating_5based": 2.75,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/wgEyk5l7fw6oZByzSu5IocnWCEq.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -103572,7 +104178,9 @@
   "last_modified": 1756771200,
   "rating": 7.44,
   "rating_5based": 3.72,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/201961-87qmsuKFu03a.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=HIfZDexla4I",
   "episode_run_time": 6,
   "category_id": "sub-ita",
@@ -103724,7 +104332,9 @@
   "last_modified": 1696118400,
   "rating": 6.66,
   "rating_5based": 3.33,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/8Tv140K71PVsiU5z0vRNrgZpKAM.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=buUtE2MkOfY",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -104308,7 +104918,9 @@
   "last_modified": 1791072000,
   "rating": 8.09,
   "rating_5based": 4.04,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=3uLb6c-4ni0",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -104326,9 +104938,11 @@
   "genre": "Arti Marziali, Azione, Commedia, Ecchi, Romantico, Scolastico, Sentimentale, Shounen",
   "releaseDate": "2026-10-04",
   "last_modified": 1791072000,
-  "rating": 8.09,
+  "rating": 8.07,
   "rating_5based": 4.04,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=3uLb6c-4ni0",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -106060,7 +106674,9 @@
   "last_modified": 1791417600,
   "rating": 7.91,
   "rating_5based": 3.96,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=Yt364dCCxIE",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -106424,7 +107040,9 @@
   "last_modified": 1656720000,
   "rating": 6.86,
   "rating_5based": 3.43,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ullfy98STkno11rDGi44SK6llwx.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=fybPMn6AbvI",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -106466,7 +107084,9 @@
   "last_modified": 1688774400,
   "rating": 7.17,
   "rating_5based": 3.58,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ullfy98STkno11rDGi44SK6llwx.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=7kqkKHIpoIw",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -106508,7 +107128,9 @@
   "last_modified": 1751673600,
   "rating": 6.43,
   "rating_5based": 3.21,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ullfy98STkno11rDGi44SK6llwx.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=VC226h0ivYg",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -106528,7 +107150,9 @@
   "last_modified": 1775606400,
   "rating": 6.11,
   "rating_5based": 3.06,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ullfy98STkno11rDGi44SK6llwx.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=G5F8bPo6T_E",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -106920,7 +107544,9 @@
   "last_modified": 1775260800,
   "rating": 6.08,
   "rating_5based": 3.04,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/lHIfDwuhQcLVI8bncg2gXATgINz.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=rV-fcFL5vtU",
   "episode_run_time": 1,
   "category_id": "sub-ita",
@@ -107398,7 +108024,9 @@
   "last_modified": 340243200,
   "rating": 9.07,
   "rating_5based": 4.54,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/l68oaI0Si0N8i0wFUm78tUSWVtq.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -107418,7 +108046,9 @@
   "last_modified": 363052800,
   "rating": 7.7,
   "rating_5based": 3.85,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/l68oaI0Si0N8i0wFUm78tUSWVtq.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -107548,7 +108178,9 @@
   "last_modified": 1767916800,
   "rating": 5.63,
   "rating_5based": 2.81,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/uLC9tdRSPcKsgvRLth38WEbm8pa.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=bVJlRlTVq-M",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -107612,7 +108244,9 @@
   "last_modified": 1791158400,
   "rating": 7.63,
   "rating_5based": 3.81,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/6LeBjYSPULKwSv5R6sX6Iovwoad.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=PxXPcoo8uGM",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -107764,7 +108398,9 @@
   "last_modified": 1773446400,
   "rating": 7.25,
   "rating_5based": 3.62,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/nTDL4UmMLDBCeMtYh8F1LZtgmLV.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=1Qq234FqfQ0",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -107914,7 +108550,9 @@
   "last_modified": 1166832000,
   "rating": 5.3,
   "rating_5based": 2.65,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/hiJ3MNiXmL4aah87KNNKlUWp766.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -107934,7 +108572,9 @@
   "last_modified": 1129852800,
   "rating": 6.87,
   "rating_5based": 3.44,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/hiJ3MNiXmL4aah87KNNKlUWp766.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -107998,7 +108638,9 @@
   "last_modified": 804038400,
   "rating": 6.2,
   "rating_5based": 3.1,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/mGXP6NwFJBb5DKw1mCW1ArSXknX.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 29,
   "category_id": "sub-ita",
@@ -109198,7 +109840,9 @@
   "last_modified": 349747200,
   "rating": 6.6,
   "rating_5based": 3.3,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/p9wKKk3cWuxUKsAs4StZSDhQXgi.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -109854,7 +110498,9 @@
   "last_modified": 954806400,
   "rating": 6.58,
   "rating_5based": 3.29,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ypxQFuwYXa0yDBvl3zjwh8dY7Ie.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -110810,7 +111456,7 @@
   "genre": "Avventura, Azione, Commedia, Fantasy, Isekai, Romantico, Sentimentale, Slice of Life, Soprannaturale",
   "releaseDate": "2026-10-07",
   "last_modified": 1791331200,
-  "rating": 7.55,
+  "rating": 7.53,
   "rating_5based": 3.77,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/xljpEwFQF6Rl1rU1w7SEs1pk3YE.jpg"
@@ -110920,7 +111566,9 @@
   "last_modified": 1783382400,
   "rating": 5.28,
   "rating_5based": 2.64,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/nAlhbPLo21MPBvXSjHfxUjBIVnM.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=Q3zyZrf3uyY",
   "episode_run_time": 5,
   "category_id": "sub-ita",
@@ -111304,7 +111952,9 @@
   "last_modified": 1216252800,
   "rating": 5.0,
   "rating_5based": 2.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/3VGz44Ce7i8E001DUzkvHpRHDV2.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 26,
   "category_id": "sub-ita",
@@ -111324,7 +111974,9 @@
   "last_modified": 1135209600,
   "rating": 6.83,
   "rating_5based": 3.42,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/3VGz44Ce7i8E001DUzkvHpRHDV2.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "sub-ita",
@@ -111602,7 +112254,9 @@
   "last_modified": 1768089600,
   "rating": 6.6,
   "rating_5based": 3.3,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/1hS9huDDGeirdy1Regli71wo9ot.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=Lh-0y-O7GIg",
   "episode_run_time": 22,
   "category_id": "sub-ita",
@@ -113830,7 +114484,9 @@
   "last_modified": 899424000,
   "rating": 4.93,
   "rating_5based": 2.46,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/6gCaa1A01Djtp1OgXfochCodsCy.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "sub-ita",
@@ -115306,7 +115962,9 @@
   "last_modified": 989280000,
   "rating": 5.8,
   "rating_5based": 2.9,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/dULA8iJWcWpzGG9x5YgdjRV7Z1p.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=FGJsSBJQAFI",
   "episode_run_time": 25,
   "category_id": "sub-ita",
@@ -117404,7 +118062,9 @@
   "last_modified": 1156464000,
   "rating": 6.17,
   "rating_5based": 3.08,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/tQR7byfpQZBIwU11BsR7wT6h98B.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 28,
   "category_id": "sub-ita",
@@ -117752,7 +118412,9 @@
   "last_modified": 1328400000,
   "rating": 7.44,
   "rating_5based": 3.72,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/sFTubrjweAZ0YyR8fOgNZ94Xtz.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -117772,7 +118434,9 @@
   "last_modified": 1351296000,
   "rating": 4.0,
   "rating_5based": 2.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/sFTubrjweAZ0YyR8fOgNZ94Xtz.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "sub-ita",
@@ -117858,7 +118522,9 @@
   "last_modified": 1775174400,
   "rating": 5.81,
   "rating_5based": 2.9,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/5Jhaxj3sBDGB5oLj9snBz2bdqBG.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=0vTK8SWTgws",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -119330,8 +119996,8 @@
   "genre": "Avventura, Azione, Commedia, Fantasy",
   "releaseDate": "2026-10-03",
   "last_modified": 1790985600,
-  "rating": 7.42,
-  "rating_5based": 3.71,
+  "rating": 7.37,
+  "rating_5based": 3.69,
   "backdrop_path": [],
   "youtube_trailer": "https://www.youtube.com/watch?v=CNZ_MPRP-L4",
   "episode_run_time": 23,
@@ -119374,7 +120040,9 @@
   "last_modified": 1783209600,
   "rating": 5.89,
   "rating_5based": 2.94,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/fx5JyhFvPn1GSm5ITtNNM6hmpUa.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=-W2vs2etG9o",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -119478,7 +120146,9 @@
   "last_modified": 790128000,
   "rating": 7.0,
   "rating_5based": 3.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/uLTgEQEMzDPcw5rexxrx08Q01vD.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=p7ER0ZJSdWE",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -120234,7 +120904,9 @@
   "last_modified": 1769904000,
   "rating": 6.86,
   "rating_5based": 3.43,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/bOgsRcvQcetWXtVnPgKtYYf9aSV.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=qjozo1fh7OI",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -120342,7 +121014,9 @@
   "last_modified": 1571443200,
   "rating": 5.0,
   "rating_5based": 2.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/vcTnsyruvtsgjf2kv38tu4nDCa9.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=-TgdU8Fjb-E",
   "episode_run_time": 1,
   "category_id": "sub-ita",
@@ -120728,7 +121402,9 @@
   "last_modified": 260323200,
   "rating": 7.47,
   "rating_5based": 3.73,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/kBVz2tcSSw6xjVNWxrMagYIJMne.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -122374,7 +123050,9 @@
   "last_modified": 1034035200,
   "rating": 7.0,
   "rating_5based": 3.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/adtFW2Va8jDnahSBZfr0Ph0MsSx.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -122394,7 +123072,9 @@
   "last_modified": 1073606400,
   "rating": 6.29,
   "rating_5based": 3.15,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/adtFW2Va8jDnahSBZfr0Ph0MsSx.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -122480,7 +123160,9 @@
   "last_modified": 1791244800,
   "rating": 6.44,
   "rating_5based": 3.22,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ru9Nc9HBAUjTVjngbgNUCdKRNa0.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=oIvGIBRbpWU",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -122606,7 +123288,9 @@
   "last_modified": -86832000,
   "rating": 6.4,
   "rating_5based": 3.2,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/yOCxMtJ3wgQyXjP9j8zUhoixPrU.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -124574,7 +125258,9 @@
   "last_modified": 1791072000,
   "rating": 6.77,
   "rating_5based": 3.38,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/cFxouAuLIa54PEwYlCFdJwCm0lc.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=ihAvU833DHA",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -124616,7 +125302,9 @@
   "last_modified": 686361600,
   "rating": 6.0,
   "rating_5based": 3.0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/vxhdFxWKU74igmgVg4XjbW6yHa0.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -125336,7 +126024,9 @@
   "last_modified": 859852800,
   "rating": 5.5,
   "rating_5based": 2.75,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/5hWwHMCln3N7APZOajZ6cTe4llG.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -125400,7 +126090,9 @@
   "last_modified": 1063843200,
   "rating": 5.0,
   "rating_5based": 2.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/shsnFecnGacDFmMkLrbbJcrnBxW.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 30,
   "category_id": "sub-ita",
@@ -126096,7 +126788,9 @@
   "last_modified": 386812800,
   "rating": 5.0,
   "rating_5based": 2.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/bIAxTKwaZY90dinvpilYuecIyqy.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -126644,7 +127338,9 @@
   "last_modified": 674784000,
   "rating": 5.4,
   "rating_5based": 2.7,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/rT84sFrhHbb6XAYxgkU8FSykU5I.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "sub-ita",
@@ -127034,9 +127730,11 @@
   "genre": "Drammatico, Mistero, Slice of Life, Storico",
   "releaseDate": "2026-10-02",
   "last_modified": 1790899200,
-  "rating": 8.6,
+  "rating": 8.61,
   "rating_5based": 4.3,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=YvNvvUeCztE",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -127054,9 +127752,11 @@
   "genre": "Drammatico, Mistero, Slice of Life, Storico",
   "releaseDate": "2026-10-02",
   "last_modified": 1790899200,
-  "rating": 8.38,
-  "rating_5based": 4.19,
-  "backdrop_path": [],
+  "rating": 8.34,
+  "rating_5based": 4.17,
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=YvNvvUeCztE",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -127576,7 +128276,9 @@
   "last_modified": 1791244800,
   "rating": 6.66,
   "rating_5based": 3.33,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ukHKDQO3ILHEAsZ6uXRCeT7tKlO.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=8XgKVzuLmJw",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -128088,7 +128790,9 @@
   "last_modified": 1767744000,
   "rating": 3.97,
   "rating_5based": 1.99,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/3pxPbuDzuZaWRdheGptiDTM9jFz.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=zRann2zoXx0",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -128130,7 +128834,9 @@
   "last_modified": 1767744000,
   "rating": 7.0,
   "rating_5based": 3.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/7BDhqdsznowpcEDMQ334WAaCPcK.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=TYc1GegToJ0",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -128502,7 +129208,9 @@
   "last_modified": 1775779200,
   "rating": 4.08,
   "rating_5based": 2.04,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/dWhXUMlQuSoASikDLbUfKyPtGeB.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=Oz5EkYVJbBc",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -128588,7 +129296,9 @@
   "last_modified": 1783123200,
   "rating": 6.82,
   "rating_5based": 3.41,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/fbn801LwOIQ04eFvPT2VNVAgZRc.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=MNzf8UswtzI",
   "episode_run_time": 22,
   "category_id": "sub-ita",
@@ -128630,7 +129340,9 @@
   "last_modified": 1784246400,
   "rating": 7.47,
   "rating_5based": 3.73,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/cN8u7s6vaQezheTy2mGOzEmF7Hg.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=5xV6uMwR-Xo",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -128800,7 +129512,9 @@
   "last_modified": 1799452800,
   "rating": 0,
   "rating_5based": 0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/oBMkNYUxNRNlKvrbAAzmtrO078U.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=Kgi2eMlP4LU",
   "episode_run_time": "",
   "category_id": "sub-ita",
@@ -129076,7 +129790,9 @@
   "last_modified": 1775347200,
   "rating": 4.71,
   "rating_5based": 2.35,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/z53MYSiEOGvQ3tcD51I3Sb35Frx.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=xLVreOhL6yM",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -129118,7 +129834,9 @@
   "last_modified": 1783296000,
   "rating": 6.52,
   "rating_5based": 3.26,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/4ZQopUsLT8JHmgPHscxe7lX6Guo.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=VS0bW7JnEm0",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -129292,7 +130010,9 @@
   "last_modified": 1783382400,
   "rating": 7.18,
   "rating_5based": 3.59,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/2aZc3aNtycEDYkYbcuu6Q2QQ9bD.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=2OGEOg3bbIc",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -129334,7 +130054,9 @@
   "last_modified": 1707782400,
   "rating": 6.66,
   "rating_5based": 3.33,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/9kvoD2eJiXxPcK4UfLKFKH4pieA.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 10,
   "category_id": "sub-ita",
@@ -129614,7 +130336,9 @@
   "last_modified": 1799366400,
   "rating": 0,
   "rating_5based": 0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/tZXyWrgYODo6toSrlbVLl46JhGH.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=ImHierNNwFQ",
   "episode_run_time": "",
   "category_id": "sub-ita",
@@ -129700,7 +130424,9 @@
   "last_modified": 1767830400,
   "rating": 6.12,
   "rating_5based": 3.06,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/jK9HlovnISpiraw75B0o6qxlMbw.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=hhu5ORrgd48",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -130194,7 +130920,9 @@
   "last_modified": 1767830400,
   "rating": 6.42,
   "rating_5based": 3.21,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/8DEkl9AyRl8mvyvIirCsVvyYAg8.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=W1kp6GQhiOk",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -130300,7 +131028,9 @@
   "last_modified": 1798934400,
   "rating": 0,
   "rating_5based": 0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/3HsBU41bYtUCG0yMpb9x5UvN5rx.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=H3o1pIdPU74",
   "episode_run_time": "",
   "category_id": "sub-ita",
@@ -130496,7 +131226,9 @@
   "last_modified": 1775433600,
   "rating": 7.54,
   "rating_5based": 3.77,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/8EaA5ffwNJv4uBwmfUWT06WY5ee.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=4tGR6N92Hbw",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -130538,7 +131270,9 @@
   "last_modified": 1791331200,
   "rating": 7.13,
   "rating_5based": 3.56,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=BJXBr_aFF8s",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -131040,7 +131774,9 @@
   "last_modified": 1775520000,
   "rating": 7.38,
   "rating_5based": 3.69,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/mhlT8wIYlsjKK5tRASsALxePkLG.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=_chyPhcWf3E",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -131148,7 +131884,9 @@
   "last_modified": 1783209600,
   "rating": 7.35,
   "rating_5based": 3.67,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/o2BUR8LQAVu7oRp76v7jH7ZWpOk.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=1hYWc5MCIPk",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -131362,7 +132100,9 @@
   "last_modified": 1790812800,
   "rating": 4.92,
   "rating_5based": 2.46,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/jL12R06O32PEGRxX3ihvbdOxtif.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=LLCVfhquaAU",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -131624,7 +132364,9 @@
   "last_modified": 1775088000,
   "rating": 8.14,
   "rating_5based": 4.07,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=9z1oK2akr68",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -131666,7 +132408,9 @@
   "last_modified": 1790812800,
   "rating": 8.54,
   "rating_5based": 4.27,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=VvzeL7UMCE8",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -131730,7 +132474,9 @@
   "last_modified": 1799280000,
   "rating": 0,
   "rating_5based": 0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/j482mVdzU5aT93iJIaZYFSgKOQ0.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=7AJmItoJgoM",
   "episode_run_time": "",
   "category_id": "sub-ita",
@@ -132840,7 +133586,9 @@
   "last_modified": 1775001600,
   "rating": 6.36,
   "rating_5based": 3.18,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/8nKINQCBmp3uvA393G8VIc6wOub.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=f3QbevP2CG0",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -132948,7 +133696,9 @@
   "last_modified": 1751760000,
   "rating": 7.87,
   "rating_5based": 3.94,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/fhkZqCjCE8GIxyqfKfknIQBmdns.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=CcKoUUjXhlw",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -132990,7 +133740,9 @@
   "last_modified": 0,
   "rating": 0,
   "rating_5based": 0,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/jzClrwXum9MbdHPnherNQ8FaCzV.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=7ja8PqzctBg",
   "episode_run_time": "",
   "category_id": "sub-ita",
@@ -133536,7 +134288,9 @@
   "last_modified": 1783209600,
   "rating": 6.07,
   "rating_5based": 3.04,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/93G5xLkTan3fdkUzQVvCcf8IAMx.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=vdJo_3uZ92s",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -133556,7 +134310,9 @@
   "last_modified": 1791331200,
   "rating": 7.27,
   "rating_5based": 3.63,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/bM9pGax5PQCvipy7zifscXsVJ8Z.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=snJZD9vxfHY",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -133964,7 +134720,9 @@
   "last_modified": 1783555200,
   "rating": 5.0,
   "rating_5based": 2.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/7HTP5m1BTMMHhBpLqkjfGvHbVZJ.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -135760,7 +136518,7 @@
   "genre": "Azione, Drammatico, Scolastico, Shounen, Soprannaturale",
   "releaseDate": "2026-10-03",
   "last_modified": 1790985600,
-  "rating": 8.32,
+  "rating": 8.31,
   "rating_5based": 4.16,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg"
@@ -135782,8 +136540,8 @@
   "genre": "Azione, Drammatico, Scolastico, Shounen, Soprannaturale",
   "releaseDate": "2026-10-03",
   "last_modified": 1790985600,
-  "rating": 7.84,
-  "rating_5based": 3.92,
+  "rating": 7.81,
+  "rating_5based": 3.9,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg"
   ],
@@ -136584,7 +137342,9 @@
   "last_modified": 1752192000,
   "rating": 4.64,
   "rating_5based": 2.32,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/k7h9p81H6X6TGV70TgOp4TmjXco.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=fndHzp7EaUw",
   "episode_run_time": 24,
   "category_id": "ita",
@@ -136626,7 +137386,9 @@
   "last_modified": 1790899200,
   "rating": 7.39,
   "rating_5based": 3.69,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/k7h9p81H6X6TGV70TgOp4TmjXco.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=ZmCOHpUBXo0",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -137102,7 +137864,9 @@
   "last_modified": 954892800,
   "rating": 6.14,
   "rating_5based": 3.07,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/rh71AJrwVIQZ1pUDk4yYYSIoCVK.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -138978,7 +139742,9 @@
   "last_modified": 1214870400,
   "rating": 5.43,
   "rating_5based": 2.71,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/uYWXroHVYEEkaXjpOKua65yi1Xq.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -139638,7 +140404,9 @@
   "last_modified": 1766707200,
   "rating": 7.64,
   "rating_5based": 3.82,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/8uoNGqXeJCBoG2gLOsKW3qUDuaI.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=dCmNVtLsYzA",
   "episode_run_time": 1,
   "category_id": "sub-ita",
@@ -139680,7 +140448,9 @@
   "last_modified": 1470009600,
   "rating": 6.33,
   "rating_5based": 3.17,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21002-iks4R0GDtynD.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=EkN4apus2gA",
   "episode_run_time": 30,
   "category_id": "sub-ita",
@@ -141302,9 +142072,11 @@
   "genre": "Azione, Sci-Fi",
   "releaseDate": "2026-10-03",
   "last_modified": 1790985600,
-  "rating": 6.25,
+  "rating": 6.24,
   "rating_5based": 3.12,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/wNjJs2OronJm8jK4Y35R6kjH3sy.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=JqjXaJysS5w",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -142042,7 +142814,9 @@
   "last_modified": 234230400,
   "rating": 8.05,
   "rating_5based": 4.03,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/z62FIWnRW6TmRIXkzVKe8zPifuX.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -142104,7 +142878,9 @@
   "last_modified": 1633219200,
   "rating": 4.53,
   "rating_5based": 2.27,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/1zzY21D52HKYadKvu9kHMvDRwNc.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -142366,7 +143142,9 @@
   "last_modified": 1759881600,
   "rating": 7.12,
   "rating_5based": 3.56,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/b6ZtSMxji30liJBCDViqqcK3gPD.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=-0SudgDzshc",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -143034,7 +143812,9 @@
   "last_modified": 1743724800,
   "rating": 3.97,
   "rating_5based": 1.99,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/cRtHzhmjCNDTPITMEpXmMFjOkWB.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 1,
   "category_id": "sub-ita",
@@ -143384,7 +144164,9 @@
   "last_modified": 1743724800,
   "rating": 8.5,
   "rating_5based": 4.25,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/czrAvoN103RYYX8lhkZPs2zgnkl.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=YYS4ZEKzY2U",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -143514,7 +144296,9 @@
   "last_modified": 1720310400,
   "rating": 8.55,
   "rating_5based": 4.28,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/n4VljCX22hbw3RwfxaY8FX8eLzN.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=xR6hV_dVHIc",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -143622,7 +144406,9 @@
   "last_modified": 1775433600,
   "rating": 8.35,
   "rating_5based": 4.17,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/y3dVSmz75MI4yX7Fyib8GY8aswB.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=0BrBWvjGmWc",
   "episode_run_time": 23,
   "category_id": "ita",
@@ -145422,7 +146208,9 @@
   "last_modified": 1768089600,
   "rating": 5.51,
   "rating_5based": 2.75,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/gtwdI7qHNrrLe5R7nWnoDgrbEbV.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 4,
   "category_id": "sub-ita",
@@ -145902,7 +146690,9 @@
   "last_modified": 220924800,
   "rating": 5.0,
   "rating_5based": 2.5,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/zRgOdwxViStwSaDtW50fg4jYjWC.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 22,
   "category_id": "ita",
@@ -145944,7 +146734,9 @@
   "last_modified": 1200268800,
   "rating": 5.5,
   "rating_5based": 2.75,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/hY6p99ZpYtFY20RWKeXxvmQFdhp.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 25,
   "category_id": "ita",
@@ -146358,7 +147150,9 @@
   "last_modified": 1783382400,
   "rating": 5.96,
   "rating_5based": 2.98,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://image.tmdb.org/t/p/original/wKILy6ADkaCIbfnam27jWWwlzx9.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=QbQyWTgxy-c",
   "episode_run_time": 24,
   "category_id": "sub-ita",
@@ -147204,7 +147998,7 @@
   "genre": "Avventura, Azione, Fantasy, Sci-Fi",
   "releaseDate": "2025-04-21",
   "last_modified": 1745193600,
-  "rating": 5.95,
+  "rating": 5.96,
   "rating_5based": 2.98,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/cR6dVPZfA1ZC7iceXtguhGT6Lzq.jpg"
