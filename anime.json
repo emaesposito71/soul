@@ -6750,7 +6750,7 @@
   "director": "Arvo Animation",
   "studio": "Arvo Animation",
   "trailer": "BjO0hsnglC0",
-  "rating": 7.4,
+  "rating": 7.41,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -7330,7 +7330,7 @@
   "director": "Felix Film",
   "studio": "Felix Film",
   "trailer": "9oBywQ403ZA",
-  "rating": 7.73,
+  "rating": 7.75,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -11003,7 +11003,7 @@
   "director": "OLM",
   "studio": "OLM",
   "trailer": "kLbI4teuPTc",
-  "rating": 7.96,
+  "rating": 7.84,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -34105,7 +34105,7 @@
    "Shoujo Ai"
   ],
   "poster": "https://img.animeworld.ac/locandine/91033.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/91033.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/99916-A1CqNrdSMHM4.jpg",
   "plot": "Yamada è l'addetta alle piante e si occupa del giardino della scuola da sola. Non è per niente atletica, anzi è piuttosto impacciata, ma questo non la ferma dal prendersi una cotta per la star delle atlete della classe di fianco a lei, Kase-san. Insieme la coppia imparerà a sentirsi più sicure di sè e nella loro relazione, uno sfiorarsi le mani per volta.",
   "cast": "",
   "director": "Zexcs",
@@ -56049,7 +56049,7 @@
   "director": "OLM",
   "studio": "OLM",
   "trailer": "SXdTmFshlFs",
-  "rating": 6.86,
+  "rating": 6.84,
   "runtime": 22,
   "status": "In corso",
   "dub": true,
@@ -57542,7 +57542,7 @@
    "Slice of Life"
   ],
   "poster": "https://img.animeworld.ac/locandine/008.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/008.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101046-8Z67RQJv15gO.jpg",
   "plot": "La storia si incentra su un gruppetto di cinque liceali, En, Atsushi, Yumoto, Io e Ryuu che hanno formato il \"Club della difesa della Terra\" nel quale però in pratica non fanno niente. Un giorno, mentre En e Atsushi si trovano nel bagno pubblico gestito dalla famiglia di Yumoto, appare dal nulla una creatura rosa parlante di nome Wombat. Il giorno dopo, quando si riuniscono anche con Io e Ryuu, il Wombat dona loro cinque braccialetti e li supplica di aiutarlo a salvare la Terra. Ma come? Sicuramente se la dovranno vedere con il club della Conquista formato dagli aitanti Kinshiro, Ibushi e Akoya oltre che da uno strano porcospino verde...",
   "cast": "",
   "director": "Studio Comet",
@@ -61194,7 +61194,7 @@
   "director": "Studio Pierrot",
   "studio": "Studio Pierrot",
   "trailer": "4MYo8FfiXMA",
-  "rating": 8.34,
+  "rating": 8.35,
   "runtime": 23,
   "status": "In corso",
   "dub": true,
@@ -67255,7 +67255,7 @@
   "director": "Pierrot Films",
   "studio": "Pierrot Films",
   "trailer": "IJONbpfIlUg",
-  "rating": 8.07,
+  "rating": 8.09,
   "runtime": 24,
   "status": "In corso",
   "dub": true,
@@ -69525,7 +69525,7 @@
   "director": "Electric Circus",
   "studio": "Electric Circus",
   "trailer": "hJ6Y8PAOUk8",
-  "rating": 7.98,
+  "rating": 7.89,
   "runtime": 25,
   "status": "In corso",
   "dub": true,
@@ -93742,7 +93742,7 @@
    "Shounen"
   ],
   "poster": "https://img.animeworld.ac/locandine/82495l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/82495l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/87505-LadikivRmP4i.jpg",
   "plot": "Questa è la storia di Chain Chronicle, un libro che descrive tutto ciò che accade nel mondo. I cittadini del remoto continente di Yggd un tempo pensavano che non esistessero altre terre. Il continente era diviso in diverse regioni, ognuna con il suo re. Nonostante qualche scaramuccia, un signore, scelto da tutti i re, ha sempre mantenuto l'equilibrio -- finché non è giunto l'Esercito Nero. L'Esercito Volontario, comandato da Yuri, non può nulla contro l'Esercito Nero. Durante lo scontro, il Signore dei Neri ruba una metà di Chain Chronicle, oltre a conquistare la capitale. Durante la ritirata, Yuri e l'Esercito Volontario incontrano un ragazzo che combatte l'Esercito Nero da solo. Così inizia la storia di Chain Chronicle, dell'Esercito Volontario e dell'Esercito Nero che si scontrano per il destino del mondo, e dell'amicizia. Il film copre i primi 4 episodi della serie TV.",
   "cast": "",
   "director": "Graphinica , Telecom Animation Film",
@@ -126606,6 +126606,50 @@
   "identifier": "8ma7g"
  },
  {
+  "id": 7256,
+  "kind": "anime",
+  "title": "DemVAMPS",
+  "jtitle": "DemVAMPS",
+  "year": 2026,
+  "date": 1768089600,
+  "genre": "Soprannaturale",
+  "genres": [
+   "Soprannaturale",
+   "Vampiri"
+  ],
+  "poster": "https://img.animeworld.ac/locandine/r-BCL.jpg",
+  "backdrop": "https://img.animeworld.ac/locandine/r-BCL.jpg",
+  "plot": "Lavinia è una misteriosa ragazza vampiro, e tu sei un ragazzo destinato a servirla. A Tokyo, i vampiri si riuniscono per contendersi un trono rimasto senza sovrano. Inizia così una lotta per il potere che determinerà chi governerà il mondo dei vampiri: sarà Lavinia a conquistare il trono o qualcun altro prenderà il suo posto?",
+  "cast": "",
+  "director": "HEVN STAGE",
+  "studio": "HEVN STAGE",
+  "trailer": "kBmhvCPXEMg",
+  "rating": 5.39,
+  "runtime": 1,
+  "status": "In corso",
+  "dub": false,
+  "language": "sub-ita",
+  "season": "winter",
+  "seasons": [
+   {
+    "n": 1,
+    "count": 1,
+    "name": ""
+   }
+  ],
+  "episodes": [
+   {
+    "n": "1",
+    "id": "9fSMTqO3Lk"
+   }
+  ],
+  "malId": 65170,
+  "anilistId": 218039,
+  "url": "https://www.animeworld.ac/play/demvamps.r-BCL",
+  "slug": "demvamps",
+  "identifier": "r-BCL"
+ },
+ {
   "id": 7224,
   "kind": "anime",
   "title": "Dengeki Daisy",
@@ -152477,7 +152521,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 9,
+    "count": 10,
     "name": ""
    }
   ],
@@ -152517,6 +152561,10 @@
    {
     "n": "9",
     "id": "no842HCgJB"
+   },
+   {
+    "n": "10",
+    "id": "0t1znZNNdo"
    }
   ],
   "malId": 63367,
@@ -164317,7 +164365,7 @@
   "director": "Jumondo",
   "studio": "Jumondo",
   "trailer": "FhfQKnb5MO4",
-  "rating": 7.01,
+  "rating": 6.98,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -164326,7 +164374,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 10,
+    "count": 11,
     "name": ""
    }
   ],
@@ -164370,6 +164418,10 @@
    {
     "n": "10",
     "id": "xMxcXFEVuV"
+   },
+   {
+    "n": "11",
+    "id": "R8oCLdg8cw"
    }
   ],
   "malId": 62753,
@@ -172661,7 +172713,7 @@
    "Soprannaturale"
   ],
   "poster": "https://img.animeworld.ac/locandine/51045l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/51045l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/12565-7WWfYQ3rzTpv.jpg",
   "plot": "Otto anni dopo l'Heaven's Feel (ossia il terzo e più importante scenario della visual novel di Fate Stay Night, scenario al momento inedito come trasposizione animata), gli esseri umani bramano ancora i poteri corrotti del Santo Graal e per questo una nuova guerra si scatena in tutta la sua tragica violenza. Ayaka Sajyou (la sorella più giovane) è l'unico membro sopravvissuto della sua famiglia, e sa che il suo destino è segnato nel momento in cui scoppia la guerra. Durante il precedente conflitto avvenuto otto annri prima, sua sorella maggiore Manaka fu brutalmente assassinata. Non le rimarranno infatti che pochi giorni di vita e l'unica speranza che ha di poter sopravvivere è di unirsi alla battaglia. Nel momento in cui Ayaka viene attaccata da Lancer, entra in scena il suo servant Saber (o Saver), la battaglia ha inizio.",
   "cast": "",
   "director": "Lerche",
@@ -176149,7 +176201,7 @@
   "director": "David Production",
   "studio": "David Production",
   "trailer": "Ex9LrBK-7hk",
-  "rating": 7.9,
+  "rating": 7.85,
   "runtime": 22,
   "status": "In corso",
   "dub": true,
@@ -176702,7 +176754,7 @@
    "Slice of Life"
   ],
   "poster": "https://img.animeworld.ac/locandine/93093l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/93093l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101231-QB3E5LNZUPYg.jpg",
   "plot": "Trilogia di corti animati cinematografici: Hidamari no Chousyoku (Colazione soleggiata), Chiisana Fashion Show (Una piccola sfilata di moda) e Shanghai Love.",
   "cast": "",
   "director": "CoMix Wave Films",
@@ -180985,7 +181037,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 10,
+    "count": 11,
     "name": ""
    }
   ],
@@ -181029,6 +181081,10 @@
    {
     "n": "10",
     "id": "WUtVD3YvKp"
+   },
+   {
+    "n": "11",
+    "id": "T3lHaiZCTJ"
    }
   ],
   "malId": 63753,
@@ -182551,7 +182607,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 9,
+    "count": 10,
     "name": ""
    }
   ],
@@ -182591,6 +182647,10 @@
    {
     "n": "9",
     "id": "WEH6yPUVRf"
+   },
+   {
+    "n": "10",
+    "id": "pG7qapOqRs"
    }
   ],
   "malId": 63292,
@@ -199945,7 +200005,7 @@
    "Storico"
   ],
   "poster": "https://img.animeworld.ac/locandine/89603l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/89603l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/100784-jDLVx9EAO0HF.jpg",
   "plot": "Settima stagione di Gintama",
   "cast": "",
   "director": "Bandai Namco Pictures",
@@ -222268,7 +222328,7 @@
    "Sentimentale"
   ],
   "poster": "https://img.animeworld.ac/locandine/3066l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/3066l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/403-BnxtPEuTOQV0.jpg",
   "plot": "Taro è un ragazzino dallo sguardo a fessura, calmo, buono, saggio ma affetto da ginofobia, che rimasto orfano progetta di andare a vivere da suo nonno. Dopo una difficile arrampicata viene assalito dalla servitù del maniero che gli dà un calorosissimo benvenuto. Presto grazie a Marielle scopre di essere divenuto il nuovo capo e proprietario degli ingenti beni della famiglia Hanaukyo. Suo nonno sembra si sia ritirato per godersi il tempo rimasto e tocca a lui ora mandre avanti tutto, con l'aiuto di centinaia di belle ragazze fedelissime e pronte a tutto (naturalmente).",
   "cast": "",
   "director": "Daume",
@@ -230541,7 +230601,7 @@
   "director": "Diomedea",
   "studio": "Diomedea",
   "trailer": "hGRtocAh3iw",
-  "rating": 7.92,
+  "rating": 7.93,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -246330,7 +246390,7 @@
    "Soprannaturale"
   ],
   "poster": "https://img.animeworld.ac/locandine/38229l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/38229l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/10408-kZhXe0uVrAd2.jpg",
   "plot": "Hotaru è una bambina vivace in visita dai nonni per le vacanze estive. Un giorno, inoltrandosi troppo nella foresta smarrisce la strada. Quando inizia a sentirsi disperata uno strano ragazzo con indosso una maschera da volpe giunge in suo aiuto. Gin, questo il suo nome, la ammonisce però di non toccarlo in quanto se venisse toccato da un essere umano, lui sparirebbe.La bambina torna più volte nella foresta per incontrare quel ragazzo che vive tra gli spiriti e tra i due nasce una dolce amicizia che si rafforza e approfondisce negli anni.",
   "cast": "",
   "director": "Brain&#x27;s Base",
@@ -246481,7 +246541,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 10,
+    "count": 11,
     "name": ""
    }
   ],
@@ -246525,6 +246585,10 @@
    {
     "n": "10",
     "id": "Prcf3hBaj1"
+   },
+   {
+    "n": "11",
+    "id": "bnJiD0XkAT"
    }
   ],
   "malId": 62590,
@@ -255531,7 +255595,7 @@
   "director": "AtoriE",
   "studio": "AtoriE",
   "trailer": "-YCols5lYow",
-  "rating": 6.8,
+  "rating": 6.79,
   "runtime": 12,
   "status": "In corso",
   "dub": false,
@@ -262657,7 +262721,7 @@
    "Storico"
   ],
   "poster": "https://img.animeworld.ac/locandine/xyhE03.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/xyhE03.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/15227-yQXL90tfOpRO.jpg",
   "plot": "L'opera narra la storia di una famiglia che cerca di riprendere in mano la propria vita nella città di Kure, sulla costa della prefettura di Hiroshima, durante la seconda guerra mondiale. La protagonista è la solare e onesta Suzu Urano, che sposa un ufficiale della marina militare di stanza al distretto di Kure. Spinta dalle migliori intenzioni, Suzu si anima all'idea di iniziare una nuova vita con Hojo e la sua famiglia e, dopo aver lasciato la città natale, la giovane inizia ad adattarsi alla sua nuova vita a Kure, cercando di far combaciare il suo animo sognatore e poetico alle difficoltà della guerra.",
   "cast": "",
   "director": "MAPPA",
@@ -288930,7 +288994,7 @@
    "Mistero"
   ],
   "poster": "https://img.animeworld.ac/locandine/gOXKC6R.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/gOXKC6R.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/6954-vP6nI4HoTwse.jpg",
   "plot": "Una serie di suicidi inspiegabili... la polizia è totalmente disorientata ed incapace di agire... La protagonista della storia è Shiki Ryogi, ragazza dagli atteggiamenti decisamente maschili e dal passato oscuro... e con un potere unico. Il caso inizialmente le sarà del tutto estraneo, ma presto dovrà intervenire per salvare una persona preziosa... Un'anime molto forte e profondo, dai toni a volte molto macabri e cruenti. La storia di ogni \"episodio\" (di fatto un film) sembra complessa e più o meno fino a 3/4 del film non si capisce molto, ma alla fine di ogni episodio e soprattutto dopo ogni episodio visto la trama si farà sempre più chiara e si capirà tutto... o quasi.",
   "cast": "",
   "director": "ufotable",
@@ -289065,7 +289129,7 @@
    "Soprannaturale"
   ],
   "poster": "https://img.animeworld.ac/locandine/73930l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/73930l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20697-I0sA9zDTEAUA.jpg",
   "plot": "Una serie di suicidi inspiegabili... la polizia è totalmente disorientata ed incapace di agire... La protagonista della storia è Shiki Ryogi, ragazza dagli atteggiamenti decisamente maschili e dal passato oscuro... e con un potere unico. Il caso inizialmente le sarà del tutto estraneo, ma presto dovrà intervenire per salvare una persona preziosa... Un'anime molto forte e profondo, dai toni a volte molto macabri e cruenti. La storia di ogni \"episodio\" (di fatto un film) sembra complessa e più o meno fino a 3/4 del film non si capisce molto, ma alla fine di ogni episodio e soprattutto dopo ogni episodio visto la trama si farà sempre più chiara e si capirà tutto... o quasi.",
   "cast": "",
   "director": "ufotable",
@@ -321841,7 +321905,7 @@
    "Sentimentale"
   ],
   "poster": "https://img.animeworld.ac/locandine/zVF_9.png",
-  "backdrop": "https://img.animeworld.ac/locandine/zVF_9.png",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/2236-rY0fvv53JIOB.jpg",
   "plot": "La ragazza che saltava nel tempo racconta la storia di Makoto Konno una studentessa delle superiori che un giorno inciampa nel laboratorio di scienze e per sbaglio urta un congegno per il viaggio nel tempo. Dopo questo avvenimento scopre che se compie un salto abbastanza lungo riesce a tornare indietro nel tempo ad un momento a scelta della sua vita. Makoto inizia quindi ad utilizzare questo potere per risolvere problematiche della sua vita o semplicemente per divertirsi. Ma a questo punto scopre che ogni sua azione va ad influire sugli eventi quasi sempre in modo catastrofico e viene costretta ripetutamente ad usare il suo potere per porre rimedio a situazioni problematiche che lei stessa ha causato. Quando il suo amico Chiaki Mamiya le confida di essere innamorato di lei, Makoto torna indietro nel tempo per evitare di sentirselo dire e continuare ad avere un rapporto d'amicizia con il ragazzo, finchè non stravolge i rapporti con i suoi amici e capisce che non ci che vuole.",
   "cast": "",
   "director": "Madhouse",
@@ -348959,7 +349023,7 @@
    "Shoujo"
   ],
   "poster": "https://img.animeworld.ac/locandine/55885l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/55885l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1563-qzo4v2Pmv1y9.jpg",
   "plot": "E' passato qualche tempo dal ritorno delle ragazze, ma le tre, che sono rimaste buone amiche, continuano a preoccuparsi per la sorte di Sephiro. Un giorno, mentre si trovano nuovamente alla Tokyo Tower, riescono a tornare a Sephiro, anche se nessuno sa spiegare il perché. Tuttavia, senza la presenza della Colonna, il mondo si sta lentamente distruggendo, in preda ai mostri generati dalle paure della gente. In più, delegazioni giunte da diversi mondi stanno giungendo a Sephiro per assumerne il controllo. Si tratta dei Autozam, un mondo largamente meccanizzato, Cizeta, afflitto da un problema di sovrappopolazione, e Fahren, la cui principessa vuole diventare la colonna di Sephiro per trasformarla in un gigantesco parco giochi. I Cavalieri Magici decidono quindi di tornare a combattere per aiutare i loro amici. Nel finale della serie, si scopre che Mokona, una sorta di coniglio che aveva accompagnato le ragazze sin dall'inizio della loro avventura, è in realtà il creatore dell'universo. Inizialmente aveva creato la Terra, lasciando agli uomini libero arbitrio, ma dopo aver visto come si stavano comportando, aveva deciso di creare Sephiro, dove tutto è nelle mani di una sola persona, ma ha dovuto ammettere che neppure questo era un sistema corretto. Alla fine Hikaru risulterà essere la nuova Colonna Portante, e deciderà di abolire tale sistema, dando a tutti la possibilità di contribuire alla ricostruzione e al mantenimento della pace su Sephiro.",
   "cast": "",
   "director": "TMS Entertainment",
@@ -350397,7 +350461,7 @@
   "director": "Studio Pierrot",
   "studio": "Studio Pierrot",
   "trailer": "rwUPmzMpECo",
-  "rating": 4.4,
+  "rating": 4.75,
   "runtime": 24,
   "status": "In corso",
   "dub": false,
@@ -350406,7 +350470,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 10,
+    "count": 11,
     "name": ""
    }
   ],
@@ -350450,6 +350514,10 @@
    {
     "n": "10",
     "id": "lkUOvE"
+   },
+   {
+    "n": "11",
+    "id": "cz1EbS"
    }
   ],
   "malId": 63667,
@@ -432263,7 +432331,7 @@
    "Superpoteri"
   ],
   "poster": "https://img.animeworld.ac/locandine/lPxq68n.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/lPxq68n.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101918-jUG4Mb1hCxVS.jpg",
   "plot": "One Piece Episode of Skypea è un lavoro completamente nuovo che racconterà , con animazioni rifatte rispetto all'anime tv, l'inizio della serie fino all'arrivo a Grand Line; nelle sequenze dei titoli di coda verranno animate le cover story dei capitoli originali del manga, anche se al momento non è chiaro quale o quali saranno portate in animazione.",
   "cast": "",
   "director": "Toei Animation",
@@ -433985,7 +434053,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 36,
+    "count": 37,
     "name": ""
    }
   ],
@@ -434133,6 +434201,10 @@
    {
     "n": "36",
     "id": "cZGpJ59sqL"
+   },
+   {
+    "n": "37",
+    "id": "jP04wM6d8Z"
    }
   ],
   "malId": 63352,
@@ -453440,7 +453512,7 @@
   "director": "Lay-duce",
   "studio": "Lay-duce",
   "trailer": "P927_ZvgUUg",
-  "rating": 7.07,
+  "rating": 7.1,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -475486,7 +475558,7 @@
   "director": "MAPPA",
   "studio": "MAPPA",
   "trailer": "3uLb6c-4ni0",
-  "rating": 8.07,
+  "rating": 8.03,
   "runtime": 23,
   "status": "In corso",
   "dub": true,
@@ -479592,7 +479664,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 10,
+    "count": 11,
     "name": ""
    }
   ],
@@ -479636,6 +479708,10 @@
    {
     "n": "10",
     "id": "dZntr1Y6uJ"
+   },
+   {
+    "n": "11",
+    "id": "I1ZiLC0RGN"
    }
   ],
   "malId": 60948,
@@ -483901,7 +483977,7 @@
   "director": "BUILD DREAM",
   "studio": "BUILD DREAM",
   "trailer": "",
-  "rating": 6.54,
+  "rating": 6.56,
   "runtime": 25,
   "status": "In corso",
   "dub": false,
@@ -490196,7 +490272,7 @@
   "director": "Atra",
   "studio": "Atra",
   "trailer": "PxXPcoo8uGM",
-  "rating": 7.63,
+  "rating": 7.65,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -533168,7 +533244,7 @@
    "Sentimentale"
   ],
   "poster": "https://img.animeworld.ac/locandine/86647l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/86647l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/98790-722ba7Z5By7F.jpg",
   "plot": "Kominami Shizuka è una studentessa che ha difficoltà ad integrarsi nella vita di città , un giorno incontra Kirishima Ryou un'altra studentessa e la vede come sorella maggiora finché non inizia a provarci con lei. Ryou però è un uomo vestito da ragazza, un trans....",
   "cast": "",
   "director": "Magic Bus",
@@ -542482,7 +542558,7 @@
   "director": "BigFireBird Animation",
   "studio": "BigFireBird Animation",
   "trailer": "CNZ_MPRP-L4",
-  "rating": 7.37,
+  "rating": 7.39,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -546409,7 +546485,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 44,
+    "count": 45,
     "name": ""
    }
   ],
@@ -546589,6 +546665,10 @@
    {
     "n": "44",
     "id": "RS4Ugh9cfN"
+   },
+   {
+    "n": "45",
+    "id": "tqEGIz8I0O"
    }
   ],
   "malId": 63042,
@@ -552829,7 +552909,7 @@
   "director": "Konami animation",
   "studio": "Konami animation",
   "trailer": "m4T9VcBD0vo",
-  "rating": 5.97,
+  "rating": 5.99,
   "runtime": 24,
   "status": "In corso",
   "dub": false,
@@ -562097,7 +562177,7 @@
    "Commedia"
   ],
   "poster": "https://img.animeworld.ac/locandine/59343l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/59343l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n20660-GfRiy3cyKPqK.jpg",
   "plot": "Episodio speciale includo nel Blu-ray del film Takanashi Rikka Kai: Chuunibyou demo Koi ga Shitai! Movie",
   "cast": "",
   "director": "Kyoto Animation",
@@ -565715,7 +565795,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 10,
+    "count": 11,
     "name": ""
    }
   ],
@@ -565759,6 +565839,10 @@
    {
     "n": "10",
     "id": "S0GkukZ0MA"
+   },
+   {
+    "n": "11",
+    "id": "7YQxRuwoSB"
    }
   ],
   "malId": 63751,
@@ -565795,7 +565879,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 10,
+    "count": 11,
     "name": ""
    }
   ],
@@ -565839,6 +565923,10 @@
    {
     "n": "10",
     "id": "WeVXiwOI64"
+   },
+   {
+    "n": "11",
+    "id": "FsdTRKhR5g"
    }
   ],
   "malId": 63751,
@@ -575974,7 +576062,7 @@
   "director": "OLM",
   "studio": "OLM",
   "trailer": "YvNvvUeCztE",
-  "rating": 8.61,
+  "rating": 8.62,
   "runtime": 24,
   "status": "In corso",
   "dub": false,
@@ -578366,7 +578454,7 @@
   "director": "Tezuka Productions",
   "studio": "Tezuka Productions",
   "trailer": "8XgKVzuLmJw",
-  "rating": 6.66,
+  "rating": 6.65,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -594098,7 +594186,7 @@
   "director": "Studio Kai",
   "studio": "Studio Kai",
   "trailer": "VvzeL7UMCE8",
-  "rating": 8.54,
+  "rating": 8.53,
   "runtime": 25,
   "status": "In corso",
   "dub": true,
@@ -601720,7 +601808,7 @@
   "director": "Bridge , Aisle",
   "studio": "Bridge , Aisle",
   "trailer": "snJZD9vxfHY",
-  "rating": 7.27,
+  "rating": 7.28,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -611449,7 +611537,7 @@
   "director": "LIDENFILMS",
   "studio": "LIDENFILMS",
   "trailer": "Nm21TTXUkf4",
-  "rating": 8.31,
+  "rating": 8.3,
   "runtime": 24,
   "status": "In corso",
   "dub": false,
@@ -611536,7 +611624,7 @@
   "director": "LIDENFILMS",
   "studio": "LIDENFILMS",
   "trailer": "Nm21TTXUkf4",
-  "rating": 7.81,
+  "rating": 7.85,
   "runtime": 24,
   "status": "In corso",
   "dub": true,
@@ -615234,7 +615322,7 @@
   "director": "Studio Hibari",
   "studio": "Studio Hibari",
   "trailer": "ZmCOHpUBXo0",
-  "rating": 7.35,
+  "rating": 7.38,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -615323,7 +615411,7 @@
   "director": "Studio Hibari",
   "studio": "Studio Hibari",
   "trailer": "ZmCOHpUBXo0",
-  "rating": 7.39,
+  "rating": 7.46,
   "runtime": 23,
   "status": "In corso",
   "dub": true,
@@ -629947,7 +630035,7 @@
   "director": "LIDENFILMS",
   "studio": "LIDENFILMS",
   "trailer": "QW6tKrnQILA",
-  "rating": 6.16,
+  "rating": 6.08,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -629956,7 +630044,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 10,
+    "count": 11,
     "name": ""
    }
   ],
@@ -630000,6 +630088,10 @@
    {
     "n": "10",
     "id": "xyaUPIjsdY"
+   },
+   {
+    "n": "11",
+    "id": "P1IPFr4uek"
    }
   ],
   "malId": 62907,
@@ -636863,7 +636955,7 @@
   "director": "Shogakukan Music &amp; Digital Entertainment",
   "studio": "Shogakukan Music &amp; Digital Entertainment",
   "trailer": "JqjXaJysS5w",
-  "rating": 6.24,
+  "rating": 6.27,
   "runtime": 23,
   "status": "In corso",
   "dub": false,

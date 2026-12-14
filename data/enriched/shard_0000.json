@@ -23925,7 +23925,7 @@
   "dub": false,
   "awUrl": "https://www.animeworld.ac/play/one-piece-subita.qzG-LE",
   "enriched": true,
-  "enrichedAt": "2026-12-13T11:44:16+0000",
+  "enrichedAt": "2026-12-14T12:30:24+0000",
   "category": "Anime",
   "audio": "Giapponese",
   "releaseDateRaw": "20 Ottobre 1999",
@@ -29874,7 +29874,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 51944256,
+  "views": 51949604,
   "plot": "Monkey D. Rufy è un giovane pirata sognatore che da piccolo ha inavvertitamente mangiato il frutto del diavolo Gom Gom che lo rende \"elastico\", permettendogli di allungarsi e deformarsi a piacimento, a scapito, però, della capacità di nuotare. L'obiettivo che lo ha spinto in mare è quello ambizioso di diventare il Re dei pirati. Dovrà, dunque, ritrovare il leggendario \"One Piece\", il magnifico tesoro lasciato dal mitico pirata Gol D. Roger probabilmente sull'isola di Raftel, alla fine della Rotta Maggiore, mai ritrovato e sogno di ogni pirata. Nella sua avventura, Rufy riunirà intorno a lui una ciurma e si troverà in mezzo a situazioni bizzarre e stravaganti, tanto almeno quanto lo sono i personaggi, amici o nemici, presenti nell'universo che lo circonda, che raggiungono spesso livelli assurdi e grotteschi e che donano all'opera un'atmosfera surreale e divertente.",
   "trailer": null,
   "malId": 21,
@@ -65329,7 +65329,12 @@
   "malId": 2236,
   "anilistId": 2236,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:02+0000"
+  "tmdbAt": "2026-12-11T17:06:02+0000",
+  "anilistArtwork": {
+   "anilistId": 2236,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/2236-rY0fvv53JIOB.jpg",
+   "checkedAt": 1797251475
+  }
  },
  "367": {
   "id": 367,
@@ -77519,7 +77524,12 @@
   "malId": 6954,
   "anilistId": 6954,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:05+0000"
+  "tmdbAt": "2026-12-11T17:06:05+0000",
+  "anilistArtwork": {
+   "anilistId": 6954,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/6954-vP6nI4HoTwse.jpg",
+   "checkedAt": 1797251475
+  }
  },
  "444": {
   "id": 444,
@@ -77713,6 +77723,11 @@
    "tvdbId": "82099",
    "checkedAt": 1797112730,
    "status": "not_found"
+  },
+  "anilistArtwork": {
+   "anilistId": 20697,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20697-I0sA9zDTEAUA.jpg",
+   "checkedAt": 1797251475
   }
  },
  "447": {
@@ -82397,7 +82412,12 @@
   "malId": 35629,
   "anilistId": 98790,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:08+0000"
+  "tmdbAt": "2026-12-11T17:06:08+0000",
+  "anilistArtwork": {
+   "anilistId": 98790,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/98790-722ba7Z5By7F.jpg",
+   "checkedAt": 1797251475
+  }
  },
  "483": {
   "id": 483,
@@ -90631,7 +90651,12 @@
   "malId": 10408,
   "anilistId": 10408,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:11+0000"
+  "tmdbAt": "2026-12-11T17:06:11+0000",
+  "anilistArtwork": {
+   "anilistId": 10408,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/10408-kZhXe0uVrAd2.jpg",
+   "checkedAt": 1797251475
+  }
  },
  "543": {
   "id": 543,
@@ -119007,6 +119032,11 @@
    "tvdbId": "80654",
    "checkedAt": 1797112730,
    "status": "not_found"
+  },
+  "anilistArtwork": {
+   "anilistId": 403,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/403-BnxtPEuTOQV0.jpg",
+   "checkedAt": 1797251475
   }
  },
  "676": {
@@ -120853,6 +120883,11 @@
    "tvdbId": "80503",
    "checkedAt": 1797112730,
    "status": "not_found"
+  },
+  "anilistArtwork": {
+   "anilistId": 2684,
+   "banner": null,
+   "checkedAt": 1797251475
   }
  },
  "682": {
@@ -122000,7 +122035,12 @@
   "malId": 30709,
   "anilistId": 21186,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:20+0000"
+  "tmdbAt": "2026-12-11T17:06:20+0000",
+  "anilistArtwork": {
+   "anilistId": 21186,
+   "banner": null,
+   "checkedAt": 1797251475
+  }
  },
  "690": {
   "id": 690,
@@ -122181,7 +122221,12 @@
   "malId": 8768,
   "anilistId": 8768,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:20+0000"
+  "tmdbAt": "2026-12-11T17:06:20+0000",
+  "anilistArtwork": {
+   "anilistId": 8768,
+   "banner": null,
+   "checkedAt": 1797251475
+  }
  },
  "692": {
   "id": 692,
@@ -133507,7 +133552,12 @@
   "malId": 33363,
   "anilistId": 21829,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:24+0000"
+  "tmdbAt": "2026-12-11T17:06:24+0000",
+  "anilistArtwork": {
+   "anilistId": 21829,
+   "banner": null,
+   "checkedAt": 1797251475
+  }
  },
  "771": {
   "id": 771,
@@ -137193,7 +137243,12 @@
   "malId": 35818,
   "anilistId": 99391,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:25+0000"
+  "tmdbAt": "2026-12-11T17:06:25+0000",
+  "anilistArtwork": {
+   "anilistId": 99391,
+   "banner": null,
+   "checkedAt": 1797251475
+  }
  },
  "797": {
   "id": 797,
@@ -142539,6 +142594,11 @@
    "vote": 0.0,
    "overview": null,
    "trailer": ""
+  },
+  "anilistArtwork": {
+   "anilistId": 99059,
+   "banner": null,
+   "checkedAt": 1797251475
   }
  },
  "820": {
@@ -144958,7 +145018,12 @@
   "malId": 9761,
   "anilistId": 9761,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:27+0000"
+  "tmdbAt": "2026-12-11T17:06:27+0000",
+  "anilistArtwork": {
+   "anilistId": 9761,
+   "banner": null,
+   "checkedAt": 1797251475
+  }
  },
  "838": {
   "id": 838,
@@ -145427,7 +145492,12 @@
   "malId": 33564,
   "anilistId": 100522,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:27+0000"
+  "tmdbAt": "2026-12-11T17:06:27+0000",
+  "anilistArtwork": {
+   "anilistId": 100522,
+   "banner": null,
+   "checkedAt": 1797251475
+  }
  },
  "842": {
   "id": 842,
@@ -152612,7 +152682,12 @@
   "malId": 36861,
   "anilistId": 100656,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:30+0000"
+  "tmdbAt": "2026-12-11T17:06:30+0000",
+  "anilistArtwork": {
+   "anilistId": 100656,
+   "banner": null,
+   "checkedAt": 1797251475
+  }
  },
  "892": {
   "id": 892,
@@ -153611,7 +153686,12 @@
   "malId": 35965,
   "anilistId": 99937,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:31+0000"
+  "tmdbAt": "2026-12-11T17:06:31+0000",
+  "anilistArtwork": {
+   "anilistId": 99937,
+   "banner": null,
+   "checkedAt": 1797251475
+  }
  },
  "900": {
   "id": 900,
@@ -159795,7 +159875,12 @@
   "malId": 36838,
   "anilistId": 100784,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:33+0000"
+  "tmdbAt": "2026-12-11T17:06:33+0000",
+  "anilistArtwork": {
+   "anilistId": 100784,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/100784-jDLVx9EAO0HF.jpg",
+   "checkedAt": 1797251475
+  }
  },
  "946": {
   "id": 946,
@@ -162730,7 +162815,12 @@
   "malId": 33728,
   "anilistId": 87505,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:35+0000"
+  "tmdbAt": "2026-12-11T17:06:35+0000",
+  "anilistArtwork": {
+   "anilistId": 87505,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/87505-LadikivRmP4i.jpg",
+   "checkedAt": 1797251475
+  }
  },
  "978": {
   "id": 978,

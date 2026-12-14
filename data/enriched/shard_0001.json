@@ -17185,6 +17185,11 @@
    "tvdbId": "344194",
    "checkedAt": 1797112730,
    "status": "not_found"
+  },
+  "anilistArtwork": {
+   "anilistId": 101046,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101046-8Z67RQJv15gO.jpg",
+   "checkedAt": 1797251475
   }
  },
  "1128": {
@@ -25098,7 +25103,12 @@
   "malId": 15227,
   "anilistId": 15227,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:45+0000"
+  "tmdbAt": "2026-12-11T17:06:45+0000",
+  "anilistArtwork": {
+   "anilistId": 15227,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/15227-yQXL90tfOpRO.jpg",
+   "checkedAt": 1797251475
+  }
  },
  "1190": {
   "id": 1190,
@@ -40648,7 +40658,12 @@
   "malId": 37651,
   "anilistId": null,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:50+0000"
+  "tmdbAt": "2026-12-11T17:06:50+0000",
+  "anilistArtwork": {
+   "anilistId": null,
+   "banner": null,
+   "checkedAt": 1797251475
+  }
  },
  "1290": {
   "id": 1290,
@@ -41701,7 +41716,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/one-piece-ita.d5nahE",
   "enriched": true,
-  "enrichedAt": "2026-12-13T11:44:17+0000",
+  "enrichedAt": "2026-12-14T12:30:24+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "20 Ottobre 1999",
@@ -46525,7 +46540,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 34890073,
+  "views": 34896995,
   "plot": "Monkey D. Rufy è un giovane pirata sognatore che da piccolo ha inavvertitamente mangiato il frutto del diavolo Gom Gom che lo rende \"elastico\", permettendogli di allungarsi e deformarsi a piacimento, a scapito, però, della capacità di nuotare. L'obiettivo che lo ha spinto in mare è quello ambizioso di diventare il Re dei pirati. Dovrà, dunque, ritrovare il leggendario \"One Piece\", il magnifico tesoro lasciato dal mitico pirata Gol D. Roger probabilmente sull'isola di Raftel, alla fine della Rotta Maggiore, mai ritrovato e sogno di ogni pirata. Nella sua avventura, Rufy riunirà intorno a lui una ciurma e si troverà in mezzo a situazioni bizzarre e stravaganti, tanto almeno quanto lo sono i personaggi, amici o nemici, presenti nell'universo che lo circonda, che raggiungono spesso livelli assurdi e grotteschi e che donano all'opera un'atmosfera surreale e divertente.",
   "trailer": null,
   "malId": 21,
@@ -47817,7 +47832,12 @@
   "malId": 36214,
   "anilistId": 99916,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:52+0000"
+  "tmdbAt": "2026-12-11T17:06:52+0000",
+  "anilistArtwork": {
+   "anilistId": 99916,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/99916-A1CqNrdSMHM4.jpg",
+   "checkedAt": 1797251475
+  }
  },
  "1307": {
   "id": 1307,
@@ -49281,7 +49301,12 @@
   "malId": 37970,
   "anilistId": 103643,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:53+0000"
+  "tmdbAt": "2026-12-11T17:06:53+0000",
+  "anilistArtwork": {
+   "anilistId": 103643,
+   "banner": null,
+   "checkedAt": 1797251475
+  }
  },
  "1320": {
   "id": 1320,
@@ -49416,7 +49441,12 @@
   "malId": 37396,
   "anilistId": 101231,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:53+0000"
+  "tmdbAt": "2026-12-11T17:06:53+0000",
+  "anilistArtwork": {
+   "anilistId": 101231,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101231-QB3E5LNZUPYg.jpg",
+   "checkedAt": 1797251475
+  }
  },
  "1323": {
   "id": 1323,
@@ -50057,7 +50087,12 @@
   "malId": 12565,
   "anilistId": 12565,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:54+0000"
+  "tmdbAt": "2026-12-11T17:06:54+0000",
+  "anilistArtwork": {
+   "anilistId": 12565,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/12565-7WWfYQ3rzTpv.jpg",
+   "checkedAt": 1797251475
+  }
  },
  "1330": {
   "id": 1330,
@@ -50258,6 +50293,11 @@
    "status": "no_backdrop",
    "tmdbId": 152376,
    "backdrop": null
+  },
+  "anilistArtwork": {
+   "anilistId": 3574,
+   "banner": null,
+   "checkedAt": 1797251475
   }
  },
  "1332": {
@@ -50330,7 +50370,12 @@
   "malId": 37902,
   "anilistId": 101918,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:54+0000"
+  "tmdbAt": "2026-12-11T17:06:54+0000",
+  "anilistArtwork": {
+   "anilistId": 101918,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101918-jUG4Mb1hCxVS.jpg",
+   "checkedAt": 1797251475
+  }
  },
  "1333": {
   "id": 1333,
@@ -58072,7 +58117,12 @@
   "malId": 38212,
   "anilistId": 104117,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:58+0000"
+  "tmdbAt": "2026-12-11T17:06:58+0000",
+  "anilistArtwork": {
+   "anilistId": 104117,
+   "banner": null,
+   "checkedAt": 1797251475
+  }
  },
  "1372": {
   "id": 1372,
@@ -58823,7 +58873,12 @@
   "malId": 1563,
   "anilistId": 1563,
   "available": true,
-  "tmdbAt": "2026-12-11T17:06:58+0000"
+  "tmdbAt": "2026-12-11T17:06:58+0000",
+  "anilistArtwork": {
+   "anilistId": 1563,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1563-qzo4v2Pmv1y9.jpg",
+   "checkedAt": 1797251475
+  }
  },
  "1376": {
   "id": 1376,
@@ -61477,7 +61532,12 @@
   "malId": 22859,
   "anilistId": 20660,
   "available": true,
-  "tmdbAt": "2026-12-11T17:07:02+0000"
+  "tmdbAt": "2026-12-11T17:07:02+0000",
+  "anilistArtwork": {
+   "anilistId": 20660,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n20660-GfRiy3cyKPqK.jpg",
+   "checkedAt": 1797251475
+  }
  },
  "1399": {
   "id": 1399,
