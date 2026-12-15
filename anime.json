@@ -109,7 +109,7 @@
   "director": "Studio Comet",
   "studio": "Studio Comet",
   "trailer": "Q72YGjPWpRc",
-  "rating": 6.8,
+  "rating": 6.81,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -4261,7 +4261,7 @@
   "director": "J.C.Staff",
   "studio": "J.C.Staff",
   "trailer": "NNHxQJgZdbQ",
-  "rating": 6.46,
+  "rating": 6.43,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -6750,7 +6750,7 @@
   "director": "Arvo Animation",
   "studio": "Arvo Animation",
   "trailer": "BjO0hsnglC0",
-  "rating": 7.41,
+  "rating": 7.39,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -7330,7 +7330,7 @@
   "director": "Felix Film",
   "studio": "Felix Film",
   "trailer": "9oBywQ403ZA",
-  "rating": 7.75,
+  "rating": 7.76,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -7812,7 +7812,7 @@
   "trailer": "qF7rpSynOk0",
   "rating": 7.162,
   "runtime": 23,
-  "status": "In corso",
+  "status": "Finito",
   "dub": false,
   "language": "sub-ita",
   "season": "fall",
@@ -21536,7 +21536,7 @@
    "Magia"
   ],
   "poster": "https://img.animeworld.ac/locandine/74772l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/74772l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n21077-Uy7QveRT0R48.jpg",
   "plot": "Special di Amagi Brilliant Park",
   "cast": "",
   "director": "Kyoto Animation",
@@ -25862,7 +25862,7 @@
    "Slice of Life"
   ],
   "poster": "https://img.animeworld.ac/locandine/63493l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/63493l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20659.jpg",
   "plot": "Special di Ano Natsu de Matteru",
   "cast": "",
   "director": "J.C.Staff",
@@ -61194,7 +61194,7 @@
   "director": "Studio Pierrot",
   "studio": "Studio Pierrot",
   "trailer": "4MYo8FfiXMA",
-  "rating": 8.35,
+  "rating": 8.38,
   "runtime": 23,
   "status": "In corso",
   "dub": true,
@@ -79200,7 +79200,7 @@
   "director": "Studio Pierrot",
   "studio": "Studio Pierrot",
   "trailer": "ppLE9xycGm4",
-  "rating": 6.9,
+  "rating": 6.8,
   "runtime": 23,
   "status": "In corso",
   "dub": true,
@@ -79209,7 +79209,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 150,
+    "count": 180,
     "name": ""
    }
   ],
@@ -79813,6 +79813,126 @@
    {
     "n": "150",
     "id": "Ci1Bxv"
+   },
+   {
+    "n": "151",
+    "id": "CWngx9"
+   },
+   {
+    "n": "152",
+    "id": "YupbqB"
+   },
+   {
+    "n": "153",
+    "id": "Ldz6wA"
+   },
+   {
+    "n": "154",
+    "id": "Lz60G3"
+   },
+   {
+    "n": "155",
+    "id": "f5onkK"
+   },
+   {
+    "n": "156",
+    "id": "3WUM1w"
+   },
+   {
+    "n": "157",
+    "id": "VqOfVo"
+   },
+   {
+    "n": "158",
+    "id": "6iq6Ln"
+   },
+   {
+    "n": "159",
+    "id": "fx99FW"
+   },
+   {
+    "n": "160",
+    "id": "6VRVxW"
+   },
+   {
+    "n": "161",
+    "id": "8AS4IP"
+   },
+   {
+    "n": "162",
+    "id": "E7i7Dg"
+   },
+   {
+    "n": "163",
+    "id": "pXcf-p"
+   },
+   {
+    "n": "164",
+    "id": "IUZ3VC"
+   },
+   {
+    "n": "165",
+    "id": "dnZG8b"
+   },
+   {
+    "n": "166",
+    "id": "F9iSFg"
+   },
+   {
+    "n": "167",
+    "id": "TGKXo2"
+   },
+   {
+    "n": "168",
+    "id": "83E1zY"
+   },
+   {
+    "n": "169",
+    "id": "vTGUTz"
+   },
+   {
+    "n": "170",
+    "id": "mKFUHO"
+   },
+   {
+    "n": "171",
+    "id": "3qtkXT"
+   },
+   {
+    "n": "172",
+    "id": "0t7jz4"
+   },
+   {
+    "n": "173",
+    "id": "Tc6qkP"
+   },
+   {
+    "n": "174",
+    "id": "gFB-DV"
+   },
+   {
+    "n": "175",
+    "id": "tuKdBo"
+   },
+   {
+    "n": "176",
+    "id": "sBcCBk"
+   },
+   {
+    "n": "177",
+    "id": "VKgXu4"
+   },
+   {
+    "n": "178",
+    "id": "fya3Ny"
+   },
+   {
+    "n": "179",
+    "id": "wt429-"
+   },
+   {
+    "n": "180",
+    "id": "Q0oXxX"
    }
   ],
   "malId": 34566,
@@ -81141,7 +81261,7 @@
    "Shoujo"
   ],
   "poster": "https://img.animeworld.ac/locandine/66551l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/66551l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20916-aYIHQP9EkyJM.jpg",
   "plot": "è natale è tempo di festeggiare con una bella cenetta, con 12 aitanti fratellastri, manca solo Il 13°, Futo, impegnato con il suo lavoro di idol. Ema è triste così, lei ed un manipolo di fratelli raggiungono Futo in montagna, presso una nota località sciistica, in cui il ragazzo si deve esibire in un live...",
   "cast": "",
   "director": "Brain&#x27;s Base",
@@ -95523,7 +95643,7 @@
    "Superpoteri"
   ],
   "poster": "https://img.animeworld.ac/locandine/novKs.png",
-  "backdrop": "https://img.animeworld.ac/locandine/novKs.png",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21339-EiB2ryf6ROgf.jpg",
   "plot": "Special di Charlotte",
   "cast": "",
   "director": "P.A. Works",
@@ -99975,7 +100095,7 @@
    "Commedia"
   ],
   "poster": "https://img.animeworld.ac/locandine/OJT-Q.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/OJT-Q.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/15879-7Pfu2Y456WOm.jpg",
   "plot": "Special di Chuunibyou demo Koi ga Shitai!",
   "cast": "",
   "director": "Kyoto Animation",
@@ -117087,7 +117207,7 @@
   "director": "LIDENFILMS",
   "studio": "LIDENFILMS",
   "trailer": "ihJfkOT_0wU",
-  "rating": 5.72,
+  "rating": 5.68,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -120206,7 +120326,7 @@
    "Superpoteri"
   ],
   "poster": "https://img.animeworld.ac/locandine/17469l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/17469l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/7338-rV4LzQxXwSXn.jpg",
   "plot": "Racconta la storia di quello che è successo a Yin e Hei tra la prima e la seconda serie.",
   "cast": "",
   "director": "Bones",
@@ -126624,7 +126744,7 @@
   "director": "HEVN STAGE",
   "studio": "HEVN STAGE",
   "trailer": "kBmhvCPXEMg",
-  "rating": 5.39,
+  "rating": 5.81,
   "runtime": 1,
   "status": "In corso",
   "dub": false,
@@ -132038,7 +132158,7 @@
   "director": "TMS Entertainment",
   "studio": "TMS Entertainment",
   "trailer": "",
-  "rating": 7.43,
+  "rating": 7.4,
   "runtime": 25,
   "status": "In corso",
   "dub": false,
@@ -164365,7 +164485,7 @@
   "director": "Jumondo",
   "studio": "Jumondo",
   "trailer": "FhfQKnb5MO4",
-  "rating": 6.98,
+  "rating": 6.96,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -176201,7 +176321,7 @@
   "director": "David Production",
   "studio": "David Production",
   "trailer": "Ex9LrBK-7hk",
-  "rating": 7.85,
+  "rating": 7.82,
   "runtime": 22,
   "status": "In corso",
   "dub": true,
@@ -201542,7 +201662,7 @@
    "Scolastico"
   ],
   "poster": "https://img.animeworld.ac/locandine/maIpO.png",
-  "backdrop": "https://img.animeworld.ac/locandine/maIpO.png",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/15811-DHj5QlJBB2lF.jpg",
   "plot": "Mini episodi aggiunti alla versione Blu-Ray dell'anime",
   "cast": "",
   "director": "Actas",
@@ -230601,7 +230721,7 @@
   "director": "Diomedea",
   "studio": "Diomedea",
   "trailer": "hGRtocAh3iw",
-  "rating": 7.93,
+  "rating": 7.99,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -230610,7 +230730,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 10,
+    "count": 11,
     "name": ""
    }
   ],
@@ -230654,6 +230774,10 @@
    {
     "n": "10",
     "id": "NsyTidijDy"
+   },
+   {
+    "n": "11",
+    "id": "gVvyciEqqN"
    }
   ],
   "malId": 63409,
@@ -246532,7 +246656,7 @@
   "director": "Bridge , Aisle",
   "studio": "Bridge , Aisle",
   "trailer": "JxeA37qVwnc",
-  "rating": 5.95,
+  "rating": 6.02,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -350461,7 +350585,7 @@
   "director": "Studio Pierrot",
   "studio": "Studio Pierrot",
   "trailer": "rwUPmzMpECo",
-  "rating": 4.75,
+  "rating": 4.59,
   "runtime": 24,
   "status": "In corso",
   "dub": false,
@@ -372266,7 +372390,7 @@
    "Slice of Life"
   ],
   "poster": "https://img.animeworld.ac/locandine/88486l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/88486l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/98580-dFxSzpGoY8F8.jpg",
   "plot": "OVA di Miss Kobayashi's Dragon Maid",
   "cast": "",
   "director": "Kyoto Animation",
@@ -391294,7 +391418,7 @@
   "director": "Quad",
   "studio": "Quad",
   "trailer": "E-stx_wwVSs",
-  "rating": 6.22,
+  "rating": 6.2,
   "runtime": 12,
   "status": "In corso",
   "dub": false,
@@ -409026,7 +409150,7 @@
   "director": "Konami animation",
   "studio": "Konami animation",
   "trailer": "gxG4vntLtbk",
-  "rating": 7.58,
+  "rating": 7.6,
   "runtime": 24,
   "status": "In corso",
   "dub": false,
@@ -413205,7 +413329,7 @@
    "Vampiri"
   ],
   "poster": "https://img.animeworld.ac/locandine/78406l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/78406l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21629-cM5S4d9NFXZ4.jpg",
   "plot": "Sequel di Noblesse: Pamyeol-ui Sijak",
   "cast": "",
   "director": "Production I.G",
@@ -413250,7 +413374,7 @@
    "Soprannaturale"
   ],
   "poster": "https://img.animeworld.ac/locandine/78178l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/78178l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/99528-22tyfmmL1Lti.jpg",
   "plot": "L'anime è tratto dal manhwa Noblesse (storia di Son Jae-Ho e disegni di Lee Gwang-Su) edito in Corea da Naver, ed è stato prodotto da Webtoon e Production I.G. Cadis Etrama Di Raizel è un vampiro che, dopo un lungo sonno di 820 anni, si risveglia in una stanza vuota di un edificio anonimo ai giorni nostri. Totalmente digiuno di tutti i passi in avanti che ha compiuto il genere umano, vagando per le strade della città finisce per ritrovarsi in una scuola superiore, dove viene scambiato per uno studente straniero. Colpo di fortuna vuole che il suo più fedele servitore, Frankestein, sia il preside di quella stessa scuola. Rai, così viene chiamato dagli studenti che nulla sanno della sua reale identità , si mimetizza con gli alunni cercando di imparare come è cambiato il mondo moderno, ma i dubbi sul suo risveglio e sul luogo in cui si è trovato sono molti. Presto la strada di Rai incrocerà i piani dell'Unione, una organizzazione segreta umana che conduce esperimenti sugli esseri umani, proprio per sviluppare poteri simili a quelli dei vampiri.",
   "cast": "",
   "director": "Studio Animal",
@@ -433419,7 +433543,7 @@
    "Superpoteri"
   ],
   "poster": "https://img.animeworld.ac/locandine/76519l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/76519l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21416-Nli2DtW04Y2X.jpg",
   "plot": "Special di One Punch Man",
   "cast": "",
   "director": "Madhouse",
@@ -434044,7 +434168,7 @@
   "director": "Dongwoo A&amp;E , OLM",
   "studio": "Dongwoo A&amp;E , OLM",
   "trailer": "vPOawqf2_7k",
-  "rating": 4.86,
+  "rating": 4.95,
   "runtime": 24,
   "status": "In corso",
   "dub": false,
@@ -453512,7 +453636,7 @@
   "director": "Lay-duce",
   "studio": "Lay-duce",
   "trailer": "P927_ZvgUUg",
-  "rating": 7.1,
+  "rating": 7.11,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -469853,7 +469977,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 7,
+    "count": 8,
     "name": ""
    }
   ],
@@ -469885,6 +470009,10 @@
    {
     "n": "7",
     "id": "Cn9abZaZFZ"
+   },
+   {
+    "n": "8",
+    "id": "I0EKhSsXKE"
    }
   ],
   "malId": 63098,
@@ -475558,7 +475686,7 @@
   "director": "MAPPA",
   "studio": "MAPPA",
   "trailer": "3uLb6c-4ni0",
-  "rating": 8.03,
+  "rating": 8.0,
   "runtime": 23,
   "status": "In corso",
   "dub": true,
@@ -483190,7 +483318,7 @@
   "director": "C2C",
   "studio": "C2C",
   "trailer": "Yt364dCCxIE",
-  "rating": 7.91,
+  "rating": 7.9,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -490272,7 +490400,7 @@
   "director": "Atra",
   "studio": "Atra",
   "trailer": "PxXPcoo8uGM",
-  "rating": 7.65,
+  "rating": 7.67,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -536340,7 +536468,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 10,
+    "count": 11,
     "name": ""
    }
   ],
@@ -536384,6 +536512,10 @@
    {
     "n": "10",
     "id": "gV7Buqjs6W"
+   },
+   {
+    "n": "11",
+    "id": "OQ0ohjw6Y0"
    }
   ],
   "malId": 63712,
@@ -542558,7 +542690,7 @@
   "director": "BigFireBird Animation",
   "studio": "BigFireBird Animation",
   "trailer": "CNZ_MPRP-L4",
-  "rating": 7.39,
+  "rating": 7.42,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -549886,7 +550018,7 @@
    "Thriller"
   ],
   "poster": "https://img.animeworld.ac/locandine/77324l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/77324l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n21624-3WEuIaMlkK59.jpg",
   "plot": "Versione alternativa dell'episodio 23",
   "cast": "",
   "director": "White Fox",
@@ -574446,7 +574578,7 @@
   "director": "BigFireBird Animation",
   "studio": "BigFireBird Animation",
   "trailer": "nzb1TinO88w",
-  "rating": 6.71,
+  "rating": 6.75,
   "runtime": 24,
   "status": "In corso",
   "dub": true,
@@ -576148,7 +576280,7 @@
   "director": "OLM",
   "studio": "OLM",
   "trailer": "YvNvvUeCztE",
-  "rating": 8.34,
+  "rating": 8.35,
   "runtime": 24,
   "status": "In corso",
   "dub": true,
@@ -578454,7 +578586,7 @@
   "director": "Tezuka Productions",
   "studio": "Tezuka Productions",
   "trailer": "8XgKVzuLmJw",
-  "rating": 6.65,
+  "rating": 6.67,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -593074,7 +593206,7 @@
   "director": "M.S.C",
   "studio": "M.S.C",
   "trailer": "LLCVfhquaAU",
-  "rating": 4.92,
+  "rating": 4.97,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -594186,7 +594318,7 @@
   "director": "Studio Kai",
   "studio": "Studio Kai",
   "trailer": "VvzeL7UMCE8",
-  "rating": 8.53,
+  "rating": 8.54,
   "runtime": 25,
   "status": "In corso",
   "dub": true,
@@ -613749,7 +613881,7 @@
    "Slice of Life"
   ],
   "poster": "https://img.animeworld.ac/locandine/GjSU4.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/GjSU4.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n11553-JINiEwKOJenK.jpg",
   "plot": "Episodio speciale incluso nella versione Blu-ray dell'anime",
   "cast": "",
   "director": "J.C.Staff",
@@ -615322,7 +615454,7 @@
   "director": "Studio Hibari",
   "studio": "Studio Hibari",
   "trailer": "ZmCOHpUBXo0",
-  "rating": 7.38,
+  "rating": 7.36,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -615411,7 +615543,7 @@
   "director": "Studio Hibari",
   "studio": "Studio Hibari",
   "trailer": "ZmCOHpUBXo0",
-  "rating": 7.46,
+  "rating": 7.61,
   "runtime": 23,
   "status": "In corso",
   "dub": true,
@@ -630035,7 +630167,7 @@
   "director": "LIDENFILMS",
   "studio": "LIDENFILMS",
   "trailer": "QW6tKrnQILA",
-  "rating": 6.08,
+  "rating": 6.07,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -647736,7 +647868,7 @@
   "director": "Imagica Imageworks",
   "studio": "Imagica Imageworks",
   "trailer": "vnOrtJ4vRmw",
-  "rating": 5.49,
+  "rating": 5.55,
   "runtime": 13,
   "status": "In corso",
   "dub": false,
@@ -647745,7 +647877,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 10,
+    "count": 11,
     "name": ""
    }
   ],
@@ -647789,6 +647921,10 @@
    {
     "n": "10",
     "id": "zxiCq7QFQR"
+   },
+   {
+    "n": "11",
+    "id": "3CA4CuUgha"
    }
   ],
   "malId": 64180,
