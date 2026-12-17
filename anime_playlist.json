@@ -32,8 +32,8 @@
   "genre": "Avventura, Commedia, Horror, Mistero, Soprannaturale",
   "releaseDate": "2026-10-03",
   "last_modified": 1790985600,
-  "rating": 6.81,
-  "rating_5based": 3.4,
+  "rating": 6.83,
+  "rating_5based": 3.42,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/yeRnq9N1HkZHXRxeyUec5lTLpfp.jpg"
   ],
@@ -1742,8 +1742,8 @@
   "genre": "Avventura, Azione, Commedia, Fantasy, Harem, Scolastico",
   "releaseDate": "2026-10-08",
   "last_modified": 1791417600,
-  "rating": 7.38,
-  "rating_5based": 3.69,
+  "rating": 7.41,
+  "rating_5based": 3.71,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/2KKDIwALX3HJWCjeDnvLa3Ag6ki.jpg"
   ],
@@ -1914,8 +1914,8 @@
   "genre": "Avventura, Azione, Fantasy, Magia",
   "releaseDate": "2026-10-03",
   "last_modified": 1790985600,
-  "rating": 7.75,
-  "rating_5based": 3.88,
+  "rating": 7.74,
+  "rating_5based": 3.87,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/wpNi39uaat5A1VhaVpdcQlKuMB5.jpg"
   ],
@@ -2084,8 +2084,8 @@
   "genre": "Arti Marziali, Avventura, Azione, Fantasy, Storico",
   "releaseDate": "2026-07-22",
   "last_modified": 1784678400,
-  "rating": 8.15,
-  "rating_5based": 4.08,
+  "rating": 8.12,
+  "rating_5based": 4.06,
   "backdrop_path": [],
   "youtube_trailer": "",
   "episode_run_time": 21,
@@ -2538,8 +2538,8 @@
   "genre": "Commedia, Scolastico, Shounen, Sport",
   "releaseDate": "2026-10-11",
   "last_modified": 1791676800,
-  "rating": 7.84,
-  "rating_5based": 3.92,
+  "rating": 7.87,
+  "rating_5based": 3.94,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/wq5ZykCAFrboIpz36O8pbrJG2dF.jpg"
   ],
@@ -11592,8 +11592,8 @@
   "genre": "Avventura, Azione, Fantasy, Gioco",
   "releaseDate": "2026-10-06",
   "last_modified": 1791244800,
-  "rating": 5.4,
-  "rating_5based": 2.7,
+  "rating": 5.38,
+  "rating_5based": 2.69,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/9V4zVVKqy7g2n6Vxts2DmXxuPiU.jpg"
   ],
@@ -14962,8 +14962,8 @@
   "genre": "Romantico, Scolastico, Sentimentale, Shounen, Sport",
   "releaseDate": "2026-10-04",
   "last_modified": 1791072000,
-  "rating": 7.89,
-  "rating_5based": 3.94,
+  "rating": 7.84,
+  "rating_5based": 3.92,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg"
   ],
@@ -16170,7 +16170,9 @@
   "last_modified": 1550016000,
   "rating": 7.84,
   "rating_5based": 3.92,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/105893-lIMSByqRPHTi.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=rDiAzyQwavc",
   "episode_run_time": 2,
   "category_id": "sub-ita",
@@ -16984,7 +16986,7 @@
   "genre": "Arti Marziali, Avventura, Azione, Shounen, Superpoteri",
   "releaseDate": "2017-04-05",
   "last_modified": 1491350400,
-  "rating": 6.83,
+  "rating": 6.84,
   "rating_5based": 3.42,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/4jDRuUk02VGAVMBJXabI9r0Cj6j.jpg"
@@ -19432,7 +19434,9 @@
   "last_modified": 1557532800,
   "rating": 6.17,
   "rating_5based": 3.08,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/109260-pwLPCIuG2QNJ.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -19936,7 +19940,9 @@
   "last_modified": 1545868800,
   "rating": 7.63,
   "rating_5based": 3.81,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n105662-nckOkQODboJB.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=mm05YU6ZKeE",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -21216,8 +21222,8 @@
   "genre": "Commedia, Harem, Romantico, Scolastico, Sentimentale",
   "releaseDate": "2026-10-13",
   "last_modified": 1791849600,
-  "rating": 6.18,
-  "rating_5based": 3.09,
+  "rating": 6.22,
+  "rating_5based": 3.11,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/4BE1aoCu5mCG3ZJ7alNDQkB3oK4.jpg"
   ],
@@ -22214,7 +22220,9 @@
   "last_modified": 1549584000,
   "rating": 7.85,
   "rating_5based": 3.92,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101345-dz3tsmXryPJj.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=mji4WOAQT0w",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -25660,7 +25668,9 @@
   "last_modified": 1442534400,
   "rating": 6.46,
   "rating_5based": 3.23,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21381-GXZ5LNV49MrS.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 3,
   "category_id": "sub-ita",
@@ -28170,8 +28180,8 @@
   "genre": "Soprannaturale, Vampiri",
   "releaseDate": "2026-01-11",
   "last_modified": 1768089600,
-  "rating": 5.83,
-  "rating_5based": 2.92,
+  "rating": 5.88,
+  "rating_5based": 2.94,
   "backdrop_path": [],
   "youtube_trailer": "https://www.youtube.com/watch?v=kBmhvCPXEMg",
   "episode_run_time": 1,
@@ -33136,7 +33146,7 @@
   "genre": "Avventura, Azione",
   "releaseDate": "2026-10-16",
   "last_modified": 1792108800,
-  "rating": 6.23,
+  "rating": 6.24,
   "rating_5based": 3.12,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/pcv7Wf9UW7yrS9OHWYowkmUB9VA.jpg"
@@ -33356,8 +33366,8 @@
   "genre": "Avventura, Fantasy",
   "releaseDate": "2025-08-09",
   "last_modified": 1754697600,
-  "rating": 5.4,
-  "rating_5based": 2.7,
+  "rating": 5.39,
+  "rating_5based": 2.69,
   "backdrop_path": [],
   "youtube_trailer": "https://www.youtube.com/watch?v=u62TLSncwss",
   "episode_run_time": 5,
@@ -35050,7 +35060,7 @@
   "genre": "Commedia, Scolastico, Shounen",
   "releaseDate": "2026-10-04",
   "last_modified": 1791072000,
-  "rating": 7.83,
+  "rating": 7.84,
   "rating_5based": 3.92,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg"
@@ -35072,7 +35082,7 @@
   "genre": "Fantasy, Isekai, Romantico, Sentimentale, Shoujo",
   "releaseDate": "2026-10-04",
   "last_modified": 1791072000,
-  "rating": 6.96,
+  "rating": 6.95,
   "rating_5based": 3.48,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/6tdkrWkbHlNZ8ZGn5blye4KTm57.jpg"
@@ -37442,8 +37452,8 @@
   "genre": "Josei, Romantico, Sentimentale, Storico",
   "releaseDate": "2026-10-09",
   "last_modified": 1791504000,
-  "rating": 7.82,
-  "rating_5based": 3.91,
+  "rating": 7.85,
+  "rating_5based": 3.92,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg"
   ],
@@ -38748,8 +38758,8 @@
   "genre": "Avventura, Azione, Fantasy, Isekai, Romantico, Sentimentale, Shoujo",
   "releaseDate": "2026-10-05",
   "last_modified": 1791158400,
-  "rating": 6.13,
-  "rating_5based": 3.06,
+  "rating": 6.15,
+  "rating_5based": 3.08,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/inwM4LXqXYYauU1eJkfJ6uDkV11.jpg"
   ],
@@ -39100,7 +39110,7 @@
   "genre": "Avventura, Commedia, Fantasy, Harem, Isekai, Romantico, Sentimentale",
   "releaseDate": "2026-10-11",
   "last_modified": 1791676800,
-  "rating": 6.88,
+  "rating": 6.87,
   "rating_5based": 3.44,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/4hKtdyTXt4O2hy4zqadlENY1qpM.jpg"
@@ -39774,8 +39784,8 @@
   "genre": "Psicologico, Seinen, Slice of Life",
   "releaseDate": "2026-10-01",
   "last_modified": 1790812800,
-  "rating": 6.4,
-  "rating_5based": 3.2,
+  "rating": 6.41,
+  "rating_5based": 3.21,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/qFELvRyy0C0vxYcKBQEX7BDe4vO.jpg"
   ],
@@ -39994,7 +40004,9 @@
   "last_modified": 1537920000,
   "rating": 8.02,
   "rating_5based": 4.01,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/102969-mvrhCPLuX7OR.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 27,
   "category_id": "sub-ita",
@@ -42746,7 +42758,9 @@
   "last_modified": 1512777600,
   "rating": 8.72,
   "rating_5based": 4.36,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/99938-lUK9y2hvkGaS.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=NvVj2uBjqVU",
   "episode_run_time": 47,
   "category_id": "sub-ita",
@@ -43658,7 +43672,9 @@
   "last_modified": 1546992000,
   "rating": 6.93,
   "rating_5based": 3.46,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/102353-ErCzIPQ3XwuW.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=lxnR5hq6sSQ",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -49928,7 +49944,7 @@
   "genre": "Commedia, Fantasy, Josei, Romantico, Sentimentale, Slice of Life",
   "releaseDate": "2026-10-05",
   "last_modified": 1791158400,
-  "rating": 8.01,
+  "rating": 8.0,
   "rating_5based": 4.0,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg"
@@ -54334,8 +54350,8 @@
   "genre": "Avventura, Azione, Fantasy, Horror, Storico",
   "releaseDate": "2026-12-05",
   "last_modified": 1796428800,
-  "rating": 6.0,
-  "rating_5based": 3.0,
+  "rating": 6.25,
+  "rating_5based": 3.12,
   "backdrop_path": [],
   "youtube_trailer": "https://www.youtube.com/watch?v=iNb0dE5Oqw4",
   "episode_run_time": 30,
@@ -55612,8 +55628,8 @@
   "genre": "Commedia, Ecchi, Fantasy, Hentai, Romantico, Sentimentale",
   "releaseDate": "2026-10-05",
   "last_modified": 1791158400,
-  "rating": 6.78,
-  "rating_5based": 3.39,
+  "rating": 6.79,
+  "rating_5based": 3.4,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/ew8rknzuC55Qai4roLSz69qdtPy.jpg"
   ],
@@ -56552,7 +56568,9 @@
   "last_modified": 1100908800,
   "rating": 8.89,
   "rating_5based": 4.45,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/431-fLBlvTgdqLCz.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=iwROgK94zcM",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -70804,7 +70822,9 @@
   "last_modified": 995587200,
   "rating": 8.82,
   "rating_5based": 4.41,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/199-Sm2RU5PSqw7T.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=ByXuk9QqQkk",
   "episode_run_time": 2,
   "category_id": "ita",
@@ -77952,8 +77972,8 @@
   "genre": "Avventura, Azione, Fantasy",
   "releaseDate": "2026-10-04",
   "last_modified": 1791072000,
-  "rating": 7.14,
-  "rating_5based": 3.57,
+  "rating": 7.15,
+  "rating_5based": 3.58,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/4ncuq4Qo0NrSZBnxM3PABeROyVT.jpg"
   ],
@@ -78104,8 +78124,8 @@
   "genre": "Avventura, Commedia, Ecchi, Fantasy, Harem, Isekai",
   "releaseDate": "2026-10-04",
   "last_modified": 1791072000,
-  "rating": 7.18,
-  "rating_5based": 3.59,
+  "rating": 7.17,
+  "rating_5based": 3.58,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/oxS6i62MRfIeXFKN2F3uEipKwt7.jpg"
   ],
@@ -78148,7 +78168,7 @@
   "genre": "Azione, Fantasy, Magia, Soprannaturale, Thriller",
   "releaseDate": "2026-10-06",
   "last_modified": 1791244800,
-  "rating": 5.84,
+  "rating": 5.83,
   "rating_5based": 2.92,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/a5ibYt8Ri2w74TR99lbP2aHyFMY.jpg"
@@ -83666,7 +83686,7 @@
   "genre": "Azione, Commedia, Romantico, Sentimentale, Shounen",
   "releaseDate": "2026-10-11",
   "last_modified": 1791676800,
-  "rating": 7.85,
+  "rating": 7.83,
   "rating_5based": 3.92,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/xlMVEbNl7ZBGFyhX2WEhQ8Kifm4.jpg"
@@ -87748,8 +87768,8 @@
   "genre": "Drammatico, Ecchi, Hentai, Romantico, Sentimentale",
   "releaseDate": "2026-10-05",
   "last_modified": 1791158400,
-  "rating": 6.17,
-  "rating_5based": 3.08,
+  "rating": 6.23,
+  "rating_5based": 3.12,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/7CSqPaizCugNAznzmUUVQKbj6KO.jpg"
   ],
@@ -91230,8 +91250,8 @@
   "genre": "Avventura, Azione, Commedia, Fantasy",
   "releaseDate": "2026-10-06",
   "last_modified": 1791244800,
-  "rating": 7.57,
-  "rating_5based": 3.79,
+  "rating": 7.53,
+  "rating_5based": 3.77,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/5obfnImCRn0LzQnRb4jxuCJRlxd.jpg"
   ],
@@ -99268,8 +99288,8 @@
   "genre": "Avventura, Azione, Storico",
   "releaseDate": "2025-12-03",
   "last_modified": 1764720000,
-  "rating": 5.41,
-  "rating_5based": 2.71,
+  "rating": 5.36,
+  "rating_5based": 2.68,
   "backdrop_path": [],
   "youtube_trailer": "https://www.youtube.com/watch?v=3jA-wegMVSQ",
   "episode_run_time": 19,
@@ -99422,7 +99442,9 @@
   "last_modified": 1534464000,
   "rating": 7.61,
   "rating_5based": 3.81,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n101249-Na2nTHjoNACh.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=prNOowR0Qd8",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -99700,7 +99722,9 @@
   "last_modified": 1559088000,
   "rating": 8.07,
   "rating_5based": 4.04,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/109418-UArzq5aJsR0V.jpg"
+  ],
   "youtube_trailer": "",
   "episode_run_time": 50,
   "category_id": "sub-ita",
@@ -103460,7 +103484,9 @@
   "last_modified": 1556668800,
   "rating": 7.66,
   "rating_5based": 3.83,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n99425-GgPoElhysW3D.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=Q1z8XFR3nNg",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -105108,8 +105134,8 @@
   "genre": "Arti Marziali, Azione, Commedia, Ecchi, Romantico, Scolastico, Sentimentale, Shounen",
   "releaseDate": "2026-10-04",
   "last_modified": 1791072000,
-  "rating": 8.09,
-  "rating_5based": 4.04,
+  "rating": 8.12,
+  "rating_5based": 4.06,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/xvD9urN8lUtWw5fm4a87Rl3dCZn.jpg"
   ],
@@ -106864,8 +106890,8 @@
   "genre": "Avventura, Azione, Fantasy, Isekai",
   "releaseDate": "2026-10-08",
   "last_modified": 1791417600,
-  "rating": 7.9,
-  "rating_5based": 3.95,
+  "rating": 7.91,
+  "rating_5based": 3.96,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg"
   ],
@@ -108434,8 +108460,8 @@
   "genre": "Avventura, Azione, Fantasy, Militari",
   "releaseDate": "2026-10-05",
   "last_modified": 1791158400,
-  "rating": 7.68,
-  "rating_5based": 3.84,
+  "rating": 7.67,
+  "rating_5based": 3.83,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/6LeBjYSPULKwSv5R6sX6Iovwoad.jpg"
   ],
@@ -111650,7 +111676,7 @@
   "genre": "Avventura, Azione, Commedia, Fantasy, Isekai, Romantico, Sentimentale, Slice of Life, Soprannaturale",
   "releaseDate": "2026-10-07",
   "last_modified": 1791331200,
-  "rating": 7.55,
+  "rating": 7.53,
   "rating_5based": 3.77,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/xljpEwFQF6Rl1rU1w7SEs1pk3YE.jpg"
@@ -118822,7 +118848,7 @@
   "genre": "Avventura, Commedia, Fantasy, Isekai, Seinen",
   "releaseDate": "2026-10-05",
   "last_modified": 1791158400,
-  "rating": 7.08,
+  "rating": 7.07,
   "rating_5based": 3.54,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/3knNVqZlEdwYPwYBWQechjvRzx0.jpg"
@@ -120232,7 +120258,7 @@
   "genre": "Avventura, Azione, Commedia, Fantasy",
   "releaseDate": "2026-10-03",
   "last_modified": 1790985600,
-  "rating": 7.42,
+  "rating": 7.41,
   "rating_5based": 3.71,
   "backdrop_path": [],
   "youtube_trailer": "https://www.youtube.com/watch?v=CNZ_MPRP-L4",
@@ -121790,7 +121816,9 @@
   "last_modified": 1545350400,
   "rating": 8.04,
   "rating_5based": 4.02,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n104174-8H8lO2PdCuao.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=0_d99rIQELo",
   "episode_run_time": 23,
   "category_id": "sub-ita",
@@ -122594,8 +122622,8 @@
   "genre": "Avventura, Azione, Fantasy",
   "releaseDate": "2026-10-03",
   "last_modified": 1790985600,
-  "rating": 5.93,
-  "rating_5based": 2.96,
+  "rating": 5.9,
+  "rating_5based": 2.95,
   "backdrop_path": [],
   "youtube_trailer": "https://www.youtube.com/watch?v=m4T9VcBD0vo",
   "episode_run_time": 24,
@@ -123198,8 +123226,8 @@
   "genre": "Avventura, Azione, Fantasy",
   "releaseDate": "2025-03-21",
   "last_modified": 1742515200,
-  "rating": 6.99,
-  "rating_5based": 3.5,
+  "rating": 6.98,
+  "rating_5based": 3.49,
   "backdrop_path": [],
   "youtube_trailer": "https://www.youtube.com/watch?v=1DVuBfQ3los",
   "episode_run_time": 19,
@@ -124414,7 +124442,9 @@
   "last_modified": 1191024000,
   "rating": 7.93,
   "rating_5based": 3.96,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/2418-RHoGSMND3iLB.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=dYGpmgxKpNs",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -127992,8 +128022,8 @@
   "genre": "Drammatico, Mistero, Slice of Life, Storico",
   "releaseDate": "2026-10-02",
   "last_modified": 1790899200,
-  "rating": 8.63,
-  "rating_5based": 4.32,
+  "rating": 8.62,
+  "rating_5based": 4.31,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg"
   ],
@@ -128014,8 +128044,8 @@
   "genre": "Drammatico, Mistero, Slice of Life, Storico",
   "releaseDate": "2026-10-02",
   "last_modified": 1790899200,
-  "rating": 8.35,
-  "rating_5based": 4.17,
+  "rating": 8.37,
+  "rating_5based": 4.18,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg"
   ],
@@ -128302,7 +128332,9 @@
   "last_modified": 1436572800,
   "rating": 8.46,
   "rating_5based": 4.23,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20981-peP0imJrmtK8.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=PkNtujKPZtE",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -128536,7 +128568,7 @@
   "genre": "Commedia, Romantico, Scolastico, Sentimentale",
   "releaseDate": "2026-10-06",
   "last_modified": 1791244800,
-  "rating": 6.63,
+  "rating": 6.62,
   "rating_5based": 3.31,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/ukHKDQO3ILHEAsZ6uXRCeT7tKlO.jpg"
@@ -129248,7 +129280,7 @@
   "genre": "Commedia, Drammatico, Mistero, Romantico, Sentimentale",
   "releaseDate": "2026-10-07",
   "last_modified": 1791331200,
-  "rating": 7.16,
+  "rating": 7.15,
   "rating_5based": 3.58,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/aqETSDXdeYqcD1PPd2WBfeWtoct.jpg"
@@ -130814,7 +130846,7 @@
   "genre": "Azione, Fantasy, Magia, Scolastico",
   "releaseDate": "2026-10-09",
   "last_modified": 1791504000,
-  "rating": 6.77,
+  "rating": 6.76,
   "rating_5based": 3.38,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/oL459mgvcnc3jL90K7zkfvXQu0.jpg"
@@ -131270,7 +131302,9 @@
   "last_modified": 1560988800,
   "rating": 5.7,
   "rating_5based": 2.85,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/106750-MowDF4jsTpnZ.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=3PqHO98z5QE",
   "episode_run_time": 22,
   "category_id": "sub-ita",
@@ -131552,8 +131586,8 @@
   "genre": "Avventura, Azione, Fantasy, Slice of Life",
   "releaseDate": "2026-10-07",
   "last_modified": 1791331200,
-  "rating": 7.11,
-  "rating_5based": 3.56,
+  "rating": 7.1,
+  "rating_5based": 3.55,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg"
   ],
@@ -132382,8 +132416,8 @@
   "genre": "Scolastico, Shounen, Sport",
   "releaseDate": "2026-10-01",
   "last_modified": 1790812800,
-  "rating": 4.97,
-  "rating_5based": 2.48,
+  "rating": 5.03,
+  "rating_5based": 2.52,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/jL12R06O32PEGRxX3ihvbdOxtif.jpg"
   ],
@@ -132668,7 +132702,7 @@
   "genre": "Commedia, Romantico, Scolastico, Sentimentale, Slice of Life",
   "releaseDate": "2026-10-01",
   "last_modified": 1790812800,
-  "rating": 8.66,
+  "rating": 8.65,
   "rating_5based": 4.33,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg"
@@ -136802,8 +136836,8 @@
   "genre": "Azione, Drammatico, Scolastico, Shounen, Soprannaturale",
   "releaseDate": "2026-10-03",
   "last_modified": 1790985600,
-  "rating": 8.28,
-  "rating_5based": 4.14,
+  "rating": 8.26,
+  "rating_5based": 4.13,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg"
   ],
@@ -137648,7 +137682,7 @@
   "genre": "Azione, Commedia, Drammatico, Fantasy, Mistero, Shounen, Soprannaturale",
   "releaseDate": "2026-10-02",
   "last_modified": 1790899200,
-  "rating": 7.35,
+  "rating": 7.33,
   "rating_5based": 3.67,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/k7h9p81H6X6TGV70TgOp4TmjXco.jpg"
@@ -137670,8 +137704,8 @@
   "genre": "Azione, Commedia, Drammatico, Fantasy, Mistero, Shounen, Soprannaturale",
   "releaseDate": "2026-10-02",
   "last_modified": 1790899200,
-  "rating": 7.61,
-  "rating_5based": 3.81,
+  "rating": 7.67,
+  "rating_5based": 3.83,
   "backdrop_path": [
    "https://image.tmdb.org/t/p/original/k7h9p81H6X6TGV70TgOp4TmjXco.jpg"
   ],
@@ -143882,7 +143916,9 @@
   "last_modified": 1563494400,
   "rating": 8.09,
   "rating_5based": 4.04,
-  "backdrop_path": [],
+  "backdrop_path": [
+   "https://s4.anilist.co/file/anilistcdn/media/anime/banner/106286-3oKwiwjd7Wkm.jpg"
+  ],
   "youtube_trailer": "https://www.youtube.com/watch?v=Q6iK6DjV_iE",
   "episode_run_time": 1,
   "category_id": "ita",
@@ -144888,8 +144924,8 @@
   "genre": "Fantasy, Romantico, Sentimentale",
   "releaseDate": "2026-10-02",
   "last_modified": 1790899200,
-  "rating": 5.6,
-  "rating_5based": 2.8,
+  "rating": 5.64,
+  "rating_5based": 2.82,
   "backdrop_path": [],
   "youtube_trailer": "https://www.youtube.com/watch?v=vnOrtJ4vRmw",
   "episode_run_time": 13,
