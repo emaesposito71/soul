@@ -41716,7 +41716,7 @@
   "dub": true,
   "awUrl": "https://www.animeworld.ac/play/one-piece-ita.d5nahE",
   "enriched": true,
-  "enrichedAt": "2026-12-17T04:42:32+0000",
+  "enrichedAt": "2026-12-18T03:58:32+0000",
   "category": "Anime",
   "audio": "Italiano",
   "releaseDateRaw": "20 Ottobre 1999",
@@ -46540,7 +46540,7 @@
    "code": 0,
    "name": "In corso"
   },
-  "views": 34913376,
+  "views": 34918617,
   "plot": "Monkey D. Rufy è un giovane pirata sognatore che da piccolo ha inavvertitamente mangiato il frutto del diavolo Gom Gom che lo rende \"elastico\", permettendogli di allungarsi e deformarsi a piacimento, a scapito, però, della capacità di nuotare. L'obiettivo che lo ha spinto in mare è quello ambizioso di diventare il Re dei pirati. Dovrà, dunque, ritrovare il leggendario \"One Piece\", il magnifico tesoro lasciato dal mitico pirata Gol D. Roger probabilmente sull'isola di Raftel, alla fine della Rotta Maggiore, mai ritrovato e sogno di ogni pirata. Nella sua avventura, Rufy riunirà intorno a lui una ciurma e si troverà in mezzo a situazioni bizzarre e stravaganti, tanto almeno quanto lo sono i personaggi, amici o nemici, presenti nell'universo che lo circonda, che raggiungono spesso livelli assurdi e grotteschi e che donano all'opera un'atmosfera surreale e divertente.",
   "trailer": null,
   "malId": 21,
@@ -116768,7 +116768,12 @@
   "malId": 10201,
   "anilistId": 10201,
   "available": true,
-  "tmdbAt": "2026-12-11T17:08:15+0000"
+  "tmdbAt": "2026-12-11T17:08:15+0000",
+  "anilistArtwork": {
+   "anilistId": 10201,
+   "banner": null,
+   "checkedAt": 1797566363
+  }
  },
  "1943": {
   "id": 1943,
@@ -116893,7 +116898,12 @@
   "malId": 39112,
   "anilistId": 107704,
   "available": true,
-  "tmdbAt": "2026-12-11T17:08:16+0000"
+  "tmdbAt": "2026-12-11T17:08:16+0000",
+  "anilistArtwork": {
+   "anilistId": 107704,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/107704-NcO3XKg0iixN.jpg",
+   "checkedAt": 1797566363
+  }
  },
  "1946": {
   "id": 1946,
@@ -117190,7 +117200,12 @@
   "malId": 7016,
   "anilistId": 7016,
   "available": true,
-  "tmdbAt": "2026-12-11T17:08:16+0000"
+  "tmdbAt": "2026-12-11T17:08:16+0000",
+  "anilistArtwork": {
+   "anilistId": 7016,
+   "banner": null,
+   "checkedAt": 1797566363
+  }
  },
  "1948": {
   "id": 1948,
@@ -117731,7 +117746,12 @@
   "malId": 38921,
   "anilistId": 107506,
   "available": true,
-  "tmdbAt": "2026-12-11T17:08:16+0000"
+  "tmdbAt": "2026-12-11T17:08:16+0000",
+  "anilistArtwork": {
+   "anilistId": 107506,
+   "banner": null,
+   "checkedAt": 1797566363
+  }
  },
  "1953": {
   "id": 1953,
@@ -119138,7 +119158,12 @@
   "malId": 36999,
   "anilistId": 100815,
   "available": true,
-  "tmdbAt": "2026-12-11T17:08:18+0000"
+  "tmdbAt": "2026-12-11T17:08:18+0000",
+  "anilistArtwork": {
+   "anilistId": 100815,
+   "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/100815-bglW3E780lwq.jpg",
+   "checkedAt": 1797566363
+  }
  },
  "1966": {
   "id": 1966,
@@ -120328,7 +120353,12 @@
   "malId": 25241,
   "anilistId": 20775,
   "available": true,
-  "tmdbAt": "2026-12-11T17:08:18+0000"
+  "tmdbAt": "2026-12-11T17:08:18+0000",
+  "anilistArtwork": {
+   "anilistId": 20775,
+   "banner": null,
+   "checkedAt": 1797566363
+  }
  },
  "1974": {
   "id": 1974,
@@ -121083,7 +121113,12 @@
   "malId": 25907,
   "anilistId": 21042,
   "available": true,
-  "tmdbAt": "2026-12-11T17:08:18+0000"
+  "tmdbAt": "2026-12-11T17:08:18+0000",
+  "anilistArtwork": {
+   "anilistId": 21042,
+   "banner": null,
+   "checkedAt": 1797566363
+  }
  },
  "1981": {
   "id": 1981,

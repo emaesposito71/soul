@@ -1,11 +1,11 @@
 {
   "source": "https://raw.githubusercontent.com/Kometa-Team/Anime-IDs/master/anime_ids.json",
-  "generatedAt": 1797482607,
-  "total": 6933,
+  "generatedAt": 1797566362,
+  "total": 6934,
   "counts": {
     "unique_tvdb_mapping": 5399,
     "already_resolved": 5315,
-    "no_mapping": 1534,
+    "no_mapping": 1535,
     "retry_later": 84,
     "eligible": 0
   },
