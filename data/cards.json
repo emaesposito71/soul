@@ -62404,5 +62404,23 @@
   "name": "False Memory (2026)",
   "dub": false,
   "jtitle": "Jiyi Guanli Ju (2026)"
+ },
+ {
+  "id": 7267,
+  "slug": "rent-a-girlfriend-5-ita",
+  "identifier": "h6fHH",
+  "cover": "https://img.animeworld.ac/locandine/xodlh.jpg",
+  "name": "Rent-a-Girlfriend 5 (ITA)",
+  "dub": true,
+  "jtitle": "Kanojo, Okarishimasu 5 (ITA)"
+ },
+ {
+  "id": 7268,
+  "slug": "yoroi-shinden-samurai-troopers-ita",
+  "identifier": "GsEcb",
+  "cover": "https://img.animeworld.ac/locandine/w6BCP.png",
+  "name": "Yoroi-Shinden Samurai Troopers (ITA)",
+  "dub": true,
+  "jtitle": "Yoroi Shin Den Samurai Troopers (ITA)"
  }
 ]

@@ -109,9 +109,9 @@
   "director": "Studio Comet",
   "studio": "Studio Comet",
   "trailer": "Q72YGjPWpRc",
-  "rating": 6.83,
+  "rating": 6.81,
   "runtime": 23,
-  "status": "In corso",
+  "status": "Finito",
   "dub": false,
   "language": "sub-ita",
   "season": "fall",
@@ -4261,7 +4261,7 @@
   "director": "J.C.Staff",
   "studio": "J.C.Staff",
   "trailer": "NNHxQJgZdbQ",
-  "rating": 6.43,
+  "rating": 6.44,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -4270,7 +4270,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 9,
+    "count": 10,
     "name": ""
    }
   ],
@@ -4310,6 +4310,10 @@
    {
     "n": "9",
     "id": "KCumoygamr"
+   },
+   {
+    "n": "10",
+    "id": "d2HcKp58Js"
    }
   ],
   "malId": 61014,
@@ -7336,7 +7340,7 @@
   "trailer": "9oBywQ403ZA",
   "rating": 7.75,
   "runtime": 23,
-  "status": "In corso",
+  "status": "Finito",
   "dub": false,
   "language": "sub-ita",
   "season": "fall",
@@ -10027,7 +10031,7 @@
    "Slice of Life"
   ],
   "poster": "https://img.animeworld.ac/locandine/43823l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/43823l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/16273-U9hqE5P6oCpV.jpg",
   "plot": "Special di Acchi Kocchi",
   "cast": "",
   "director": "AIC",
@@ -11011,7 +11015,7 @@
   "director": "OLM",
   "studio": "OLM",
   "trailer": "kLbI4teuPTc",
-  "rating": 7.9,
+  "rating": 7.91,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -97917,7 +97921,7 @@
   "director": "feel.",
   "studio": "feel.",
   "trailer": "8RHh2AyKRfY",
-  "rating": 6.23,
+  "rating": 6.24,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -126768,7 +126772,7 @@
   "director": "HEVN STAGE",
   "studio": "HEVN STAGE",
   "trailer": "kBmhvCPXEMg",
-  "rating": 5.91,
+  "rating": 5.87,
   "runtime": 1,
   "status": "In corso",
   "dub": false,
@@ -132182,7 +132186,7 @@
   "director": "TMS Entertainment",
   "studio": "TMS Entertainment",
   "trailer": "",
-  "rating": 7.4,
+  "rating": 7.42,
   "runtime": 25,
   "status": "In corso",
   "dub": false,
@@ -135859,7 +135863,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 7,
+    "count": 8,
     "name": ""
    }
   ],
@@ -135891,6 +135895,10 @@
    {
     "n": "7",
     "id": "BcGn2pg9H4"
+   },
+   {
+    "n": "8",
+    "id": "uTsFMrhZQe"
    }
   ],
   "malId": 63045,
@@ -135919,7 +135927,7 @@
   "director": "Production I.G",
   "studio": "Production I.G",
   "trailer": "z_aHrTag3Ig",
-  "rating": 6.61,
+  "rating": 6.55,
   "runtime": 24,
   "status": "In corso",
   "dub": true,
@@ -135928,7 +135936,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 7,
+    "count": 8,
     "name": ""
    }
   ],
@@ -135960,6 +135968,10 @@
    {
     "n": "7",
     "id": "mT7TONnDGx"
+   },
+   {
+    "n": "8",
+    "id": "qgzkW8yuD9"
    }
   ],
   "malId": 63045,
@@ -164509,7 +164521,7 @@
   "director": "Jumondo",
   "studio": "Jumondo",
   "trailer": "FhfQKnb5MO4",
-  "rating": 6.95,
+  "rating": 6.96,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -169995,7 +170007,7 @@
    "Shounen Ai"
   ],
   "poster": "https://img.animeworld.ac/locandine/25196l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/25196l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/365-oP1boDnL65I7.jpg",
   "plot": "Dee Latener e Randy \"Ryo\" McLain sono partner nel NYPD (dipartimento di polizia di New York). L’esuberante e fascinoso Dee cerca da tempo di instaurare una relazione sentimentale con Ryo, il quale dal canto suo è incerto sul da farsi e sulla serietà delle intenzioni di Dee. Quale miglior occasione che una vacanza soli soletti nelle campagne inglesi per tentare l’arrembaggio finale? I piani d’attacco romantici di Dee saranno interrotti da una serie di misteriosi omicidi occorsi nelle vicinanze, che hanno per vittime tutti giapponesi o mezzosangue nipponici, proprio come Ryo…",
   "cast": "",
   "director": "J.C.Staff",
@@ -176307,7 +176319,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 10,
+    "count": 11,
     "name": ""
    }
   ],
@@ -176351,6 +176363,10 @@
    {
     "n": "10",
     "id": "QmNIDUiCnh"
+   },
+   {
+    "n": "11",
+    "id": "xQlgb6xt2e"
    }
   ],
   "malId": 63293,
@@ -176380,7 +176396,7 @@
   "director": "David Production",
   "studio": "David Production",
   "trailer": "Ex9LrBK-7hk",
-  "rating": 7.87,
+  "rating": 7.88,
   "runtime": 22,
   "status": "In corso",
   "dub": true,
@@ -176389,7 +176405,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 7,
+    "count": 8,
     "name": ""
    }
   ],
@@ -176421,6 +176437,10 @@
    {
     "n": "7",
     "id": "v5Kla3DGYp"
+   },
+   {
+    "n": "8",
+    "id": "DCguW9DgtQ"
    }
   ],
   "malId": 63293,
@@ -230258,7 +230278,7 @@
    "Sentimentale"
   ],
   "poster": "https://img.animeworld.ac/locandine/0XhPj.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/0XhPj.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/106240-aRO9crHZda8S.jpg",
   "plot": "A Kyoto nell'anno 2027, Naomi Katagaki, uno studente di un liceo maschile, incontra una persona che afferma di essere egli stesso ma proveniente dal futuro, precisamente dal 2037. Il suo obiettivo è salvare una compagna di classe, Ruri, che il Naomi del presente inizierà a frequentare fra tre mesi.",
   "cast": "",
   "director": "Graphinica",
@@ -230784,7 +230804,7 @@
   "director": "Diomedea",
   "studio": "Diomedea",
   "trailer": "hGRtocAh3iw",
-  "rating": 8.02,
+  "rating": 8.03,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -254919,7 +254939,7 @@
    "Slice of Life"
   ],
   "poster": "https://img.animeworld.ac/locandine/75921l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/75921l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/585-GowCYxa1c8WR.jpg",
   "plot": "Periferia di Tokyo, metà anni Novanta. Shikuzu è una studentessa quattordicenne che ama più di ogni altra cosa leggere, tanto che sogna di diventare un’affermata scrittrice. Durante l’estate, si reca sovente in biblioteca per prendere in prestito dei volumi ma si accorge dalla tessera di ogni libro che quei testi sono gli stessi che ha prelevato anche un certo Seiji Amasawa, un ragazzino di cui non sa nulla e su cui comincia a fantasticare…",
   "cast": "",
   "director": "Studio Ghibli",
@@ -261840,7 +261860,7 @@
    "Soprannaturale"
   ],
   "poster": "https://img.animeworld.ac/locandine/nOfIf.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/nOfIf.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/523-rl12Q0av1fCr.jpg",
   "plot": "Satsuki e Mei sono due sorelle, di undici e quattro anni, appena trasferitesi con il padre in un piccolo villaggio di campagna per potere stare più vicini alla madre ricoverata in ospedale. La piccola Mei, esplorando i paraggi della nuova casa, s'imbatte in un maestoso albero di canfora attorniato da corde di paglia di riso (simbolo scintoista di purificazione) all'interno del quale vive un enorme creatura soffice e pelosa: è Totoro, uno spirito 'kami' della foresta. Questi si rivelerà buono e amichevole, e verrà in soccorso della piccolina quando questa, avventuratasi da sola a consegnare un dono alla sua mamma, si smarrirà nel dedalo dei sentieri campestri.",
   "cast": "",
   "director": "Studio Ghibli",
@@ -296285,7 +296305,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 11,
+    "count": 12,
     "name": ""
    }
   ],
@@ -296333,6 +296353,10 @@
    {
     "n": "11",
     "id": "oG972YELGK"
+   },
+   {
+    "n": "12",
+    "id": "mJCtu51Fud"
    }
   ],
   "malId": 63157,
@@ -297345,7 +297369,7 @@
    "Romantico"
   ],
   "poster": "https://img.animeworld.ac/locandine/75916l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/75916l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/512-Ssp3EE2NdeoA.jpg",
   "plot": "La giovane aspirante strega Kiki, compiuti tredici anni, come da tradizione familiare deve trascorrere un anno lontana da casa per un praticantato nelle arti magiche. Partita a cavallo della sua scopa in compagnia del suo simpatico gatto nero Jiji, giunge in un caratteristico villaggio di mare. Ospitata presso una coppia di fornai, Kiki cercherà di mantenersi da sola ideando un servizio di consegne volanti, conoscerà il giovane sognatore Tombo e vivrà numerose avventure che la renderanno cosciente di sé e delle sue capacità.",
   "cast": "",
   "director": "Studio Ghibli , Studio Hibari",
@@ -311325,7 +311349,7 @@
    "Romantico"
   ],
   "poster": "https://img.animeworld.ac/locandine/80092l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/80092l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/16023-hJkVPFCdfwYL.jpg",
   "plot": "La protagonista, Kanade Katagiri, ha smesso di andare a scuola ed è diventata una hikikomori. Ma dopo un anno di reclusione domestica, decide finalmente di uscire, spinta da una misteriosa voce udita in un sogno... Una volta fuori, incontra 4 giovani uomini, con i quali finisce per instaurare delle relazioni yandere: all'apparenza coinvolgenti e sane, ma in realtà deviate… Subito a casa c'è il V uomo, il fratellastro affetto da sis-complex, invece per strada si imbatte in un affascinate parrucchiere/truccatore e in un spigliato ex compagno delle medie; infine alle superiori ci sono l'arguto prof. e il simpatico compagno di classe.",
   "cast": "",
   "director": "An DerCen",
@@ -319406,7 +319430,7 @@
    "Storico"
   ],
   "poster": "https://img.animeworld.ac/locandine/73456l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/73456l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/10029-U4tY2KezjAc5.jpg",
   "plot": "Il film è ambientato durante il boom economico giapponese del 1963. E' passato ormai più di un decennio dal termine della Seconda Guerra Mondiale e gli studenti sono chiamati ad essere i rappresentanti di un \"Nuovo Giappone\". La storia ha come protagonista Umi Komatsuzaki, una studentessa risiedente nella città portuale di Yokohama e che finirà con l'innamorarsi di un ragazzo di nome Shun'ya Kazama. I due avranno modo di conoscersi sempre di più, ma nell'arco di breve tempo verranno anche a conoscenza di un segreto che accomuna il loro passato.",
   "cast": "",
   "director": "Studio Ghibli",
@@ -324726,7 +324750,7 @@
    "Sentimentale"
   ],
   "poster": "https://img.animeworld.ac/locandine/22249l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/22249l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/513-3zMLMyA0qH5n.jpg",
   "plot": "Il film narra le avventure di Pazu e Sheeta alla ricerca della fortezza volante di Laputa, un'isola incantata contenente un'arma segreta potentissima già nelle mire del malvagio colonnello Muska e del suo esercito. Nella ricerca i due giovani saranno affiancati da una ciurma di strampalati pirati dell'aria guidati da Mama Dola, una terribile nonnetta che punta a impadronirsi dei leggendari tesori nascosti in Laputa.",
   "cast": "",
   "director": "Studio Ghibli",
@@ -349124,7 +349148,7 @@
   "director": "E&amp;H Production",
   "studio": "E&amp;H Production",
   "trailer": "67GqhfLw3ys",
-  "rating": 6.63,
+  "rating": 6.64,
   "runtime": 23,
   "status": "In corso",
   "dub": true,
@@ -349584,7 +349608,7 @@
   "trailer": "kXqx3rFSkxc",
   "rating": 7.4,
   "runtime": 22,
-  "status": "In corso",
+  "status": "Finito",
   "dub": false,
   "language": "sub-ita",
   "season": "fall",
@@ -350324,7 +350348,7 @@
   "trailer": "XqrBfyUNYZs",
   "rating": 9.4,
   "runtime": 23,
-  "status": "In corso",
+  "status": "Finito",
   "dub": false,
   "language": "sub-ita",
   "season": "fall",
@@ -350504,7 +350528,7 @@
   "director": "SynergySP",
   "studio": "SynergySP",
   "trailer": "vgYIUwy5EtI",
-  "rating": 5.83,
+  "rating": 5.85,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -421155,7 +421179,7 @@
    "Sentimentale"
   ],
   "poster": "https://img.animeworld.ac/locandine/4GJoG.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/4GJoG.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/433-QI4umvr9j0Bv.jpg",
   "plot": "Il lungometraggio è ambientato in un Giappone alternativo, che dopo la seconda guerra mondiale si è diviso in due parti, una sotto il controllo degli Stati Uniti e una legata all'Unione Sovietica. Negli anni '90 il paese si riunisce e soltanto Hokkaido rimane occupata dai sovietici, i quali costruiscono una torre smisurata di cui si ignora la funzione. Hiroki Fujisawa e Takuya Shirakawa, due amici all'ultimo anno di scuola media, stanno costruendo un aereo per realizzare il loro sogno di volare vicino alla Torre di Hokkaido, imponente costruzione visibile anche a molti chilometri di distanza. Sayuri Sawatari, compagna di classe dei due, inizia a frequentarli e si fa promettere che la porteranno con loro quando il velivolo sarà finalmente in grado di decollare...",
   "cast": "",
   "director": "CoMix Wave Films",
@@ -453906,16 +453930,16 @@
   "director": "Lay-duce",
   "studio": "Lay-duce",
   "trailer": "P927_ZvgUUg",
-  "rating": 7.12,
+  "rating": 7.14,
   "runtime": 23,
-  "status": "In corso",
+  "status": "Finito",
   "dub": false,
   "language": "sub-ita",
   "season": "summer",
   "seasons": [
    {
     "n": 1,
-    "count": 23,
+    "count": 24,
     "name": ""
    }
   ],
@@ -454011,6 +454035,10 @@
    {
     "n": "23",
     "id": "WJFSNh5QGe"
+   },
+   {
+    "n": "24",
+    "id": "XSP8KpVJrw"
    }
   ],
   "malId": 63061,
@@ -462970,7 +462998,7 @@
    "Fantasy"
   ],
   "poster": "https://img.animeworld.ac/locandine/21690l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/21690l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/2890-9ABkcfl2a7xS.jpg",
   "plot": "Il protagonista è Sosuke, un bambino di cinque anni che vive in cima a una scogliera con la sua mamma. Un bel giorno Sosuke sfugge alla madre e corre a giocare sulla spiaggia. Qui, trova uno strano pesciolino rosso. Incuriosito, prende un secchiello e lo cattura, per poi portarlo subito con se. Il pesciolino si rivelerà presto essere più di un semplice pesce, con un grande desiderio che spera tanto di realizzare!",
   "cast": "",
   "director": "Studio Ghibli",
@@ -475868,7 +475896,7 @@
   "trailer": "3uLb6c-4ni0",
   "rating": 8.12,
   "runtime": 23,
-  "status": "In corso",
+  "status": "Finito",
   "dub": false,
   "language": "sub-ita",
   "season": "fall",
@@ -475956,9 +475984,9 @@
   "director": "MAPPA",
   "studio": "MAPPA",
   "trailer": "3uLb6c-4ni0",
-  "rating": 8.0,
+  "rating": 8.03,
   "runtime": 23,
-  "status": "In corso",
+  "status": "Finito",
   "dub": true,
   "language": "ita",
   "season": "fall",
@@ -484383,7 +484411,7 @@
   "director": "BUILD DREAM",
   "studio": "BUILD DREAM",
   "trailer": "",
-  "rating": 6.56,
+  "rating": 6.55,
   "runtime": 25,
   "status": "In corso",
   "dub": false,
@@ -485551,6 +485579,97 @@
   "url": "https://www.animeworld.ac/play/rent-a-girlfriend-5.xodlh",
   "slug": "rent-a-girlfriend-5",
   "identifier": "xodlh"
+ },
+ {
+  "id": 7267,
+  "kind": "anime",
+  "title": "Rent-a-Girlfriend 5",
+  "jtitle": "Kanojo, Okarishimasu 5 (ITA)",
+  "year": 2026,
+  "date": 1775865600,
+  "genre": "Commedia",
+  "genres": [
+   "Commedia",
+   "Romantico",
+   "Scolastico",
+   "Sentimentale",
+   "Shounen"
+  ],
+  "poster": "https://img.animeworld.ac/locandine/xodlh.jpg",
+  "backdrop": "https://image.tmdb.org/t/p/original/ullfy98STkno11rDGi44SK6llwx.jpg",
+  "plot": "Quinta stagione di Rent-a-Girlfriend",
+  "cast": "",
+  "director": "TMS Entertainment",
+  "studio": "TMS Entertainment",
+  "trailer": "G5F8bPo6T_E",
+  "rating": 4.73,
+  "runtime": 24,
+  "status": "Finito",
+  "dub": true,
+  "language": "ita",
+  "season": "spring",
+  "seasons": [
+   {
+    "n": 1,
+    "count": 12,
+    "name": ""
+   }
+  ],
+  "episodes": [
+   {
+    "n": "1",
+    "id": "KjgqF-"
+   },
+   {
+    "n": "2",
+    "id": "xApne2"
+   },
+   {
+    "n": "3",
+    "id": "DEwlOJ"
+   },
+   {
+    "n": "4",
+    "id": "CR53kn"
+   },
+   {
+    "n": "5",
+    "id": "svAP31"
+   },
+   {
+    "n": "6",
+    "id": "EjUJv9"
+   },
+   {
+    "n": "7",
+    "id": "6i4ilo"
+   },
+   {
+    "n": "8",
+    "id": "UrnxN6"
+   },
+   {
+    "n": "9",
+    "id": "v4TSAp"
+   },
+   {
+    "n": "10",
+    "id": "krMhj9"
+   },
+   {
+    "n": "11",
+    "id": "bPmWpe"
+   },
+   {
+    "n": "12",
+    "id": "RcGG4N"
+   }
+  ],
+  "malId": 62485,
+  "anilistId": 199029,
+  "url": "https://www.animeworld.ac/play/rent-a-girlfriend-5-ita.h6fHH",
+  "slug": "rent-a-girlfriend-5-ita",
+  "identifier": "h6fHH"
  },
  {
   "id": 2322,
@@ -487107,7 +487226,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 36,
+    "count": 37,
     "name": ""
    }
   ],
@@ -487255,6 +487374,10 @@
    {
     "n": "36",
     "id": "Wn2Jfa1Q5x"
+   },
+   {
+    "n": "37",
+    "id": "kubuUiMRcI"
    }
   ],
   "malId": 60153,
@@ -490678,9 +490801,9 @@
   "director": "Atra",
   "studio": "Atra",
   "trailer": "PxXPcoo8uGM",
-  "rating": 7.65,
+  "rating": 7.64,
   "runtime": 23,
-  "status": "In corso",
+  "status": "Finito",
   "dub": false,
   "language": "sub-ita",
   "season": "fall",
@@ -531362,7 +531485,7 @@
    "Storico"
   ],
   "poster": "https://img.animeworld.ac/locandine/8WQPT.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/8WQPT.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/16662-XLmadbKVsRW2.jpg",
   "plot": "Nel Giappone del 1918, Jirō Horikoshi, un ragazzino di provincia, spera di diventare un pilota d'aereo, ma la sua miopia glielo impedisce. Ispirato da una rivista d'aviazione, Jirō sogna il famoso progettista d'aerei Caproni, che gli fa capire quanto costruirli sia meglio che farli volare. Cinque anni dopo, Jirō prende un treno diretto a Tokyo per studiare ingegneria e a bordo incontra una ragazza di nome Nahoko che viaggia con la domestica. Durante il viaggio, un devastante terremoto costringe il treno a fermarsi e semina distruzione tutto intorno.",
   "cast": "",
   "director": "Studio Ghibli",
@@ -538628,7 +538751,7 @@
    "Drammatico"
   ],
   "poster": "https://img.animeworld.ac/locandine/99903l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/99903l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/108577-GxaQyxvYRBBN.jpg",
   "plot": "I genitori di Aoi e Akane sono morti in un incidente 13 anni fa e Akane ha rinunciato al suo desiderio di andare a Tokyo con il suo fidanzato Shinnosuke per prendersi cura di Aoi. Proprio da allora quest'ultima si è sempre sentita in debito verso la sorella maggiore. Un giorno, viene invitata ad esibirsi in un festival musicale come musicista da una famosa cantante enka di nome Dankichi. Intanto, Shinnosuke ritorna nella città delle due sorelle dopo molto tempo. In seguito Shinno appare misteriosamente e Aoi si innamora per la prima volta.",
   "cast": "",
   "director": "CloverWorks",
@@ -543042,7 +543165,7 @@
   "director": "BigFireBird Animation",
   "studio": "BigFireBird Animation",
   "trailer": "CNZ_MPRP-L4",
-  "rating": 7.41,
+  "rating": 7.4,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -553428,7 +553551,7 @@
   "director": "Konami animation",
   "studio": "Konami animation",
   "trailer": "m4T9VcBD0vo",
-  "rating": 5.9,
+  "rating": 5.89,
   "runtime": 24,
   "status": "In corso",
   "dub": false,
@@ -554863,7 +554986,7 @@
    "Sci-Fi"
   ],
   "poster": "https://img.animeworld.ac/locandine/18933l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/18933l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/5681-M15hrscD9QHN.jpg",
   "plot": "La storia verte sul liceale Kenji Koiso, un genio della matematica, con problemi di socializzazione. Spende la maggior parte del suo tempo in Oz, un mondo virtuale che permette di effettuare qualsiasi operazione come nel mondo reale. All'inizio delle vacanze estive gli viene offerto un lavoro da Natsuki, la ragazza più popolare della scuola; quest'ultima infatti, spiega che vorrebbe una mano a celebrare il novantesimo compleanno della nonna. Sebbene Kenji non conosca esattamente i dettagli del piano, accetta la proposta e parte con la compagna, per Ueda.",
   "cast": "",
   "director": "Madhouse",
@@ -556998,7 +557121,7 @@
   "director": "Arvo Animation",
   "studio": "Arvo Animation",
   "trailer": "oIvGIBRbpWU",
-  "rating": 6.49,
+  "rating": 6.5,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -566401,7 +566524,7 @@
   "director": "Polygon Pictures",
   "studio": "Polygon Pictures",
   "trailer": "ihAvU833DHA",
-  "rating": 6.72,
+  "rating": 6.71,
   "runtime": 24,
   "status": "In corso",
   "dub": true,
@@ -576597,16 +576720,16 @@
   "director": "OLM",
   "studio": "OLM",
   "trailer": "YvNvvUeCztE",
-  "rating": 8.64,
+  "rating": 8.69,
   "runtime": 24,
-  "status": "In corso",
+  "status": "Finito",
   "dub": false,
   "language": "sub-ita",
   "season": "fall",
   "seasons": [
    {
     "n": 1,
-    "count": 11,
+    "count": 12,
     "name": ""
    }
   ],
@@ -576654,6 +576777,10 @@
    {
     "n": "11",
     "id": "wLDrXru2Xl"
+   },
+   {
+    "n": "12",
+    "id": "mn9TUZLajd"
    }
   ],
   "malId": 61987,
@@ -576683,7 +576810,7 @@
   "director": "OLM",
   "studio": "OLM",
   "trailer": "YvNvvUeCztE",
-  "rating": 8.24,
+  "rating": 8.42,
   "runtime": 24,
   "status": "In corso",
   "dub": true,
@@ -576692,7 +576819,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 8,
+    "count": 9,
     "name": ""
    }
   ],
@@ -576728,6 +576855,10 @@
    {
     "n": "8",
     "id": "ATviL8kb2g"
+   },
+   {
+    "n": "9",
+    "id": "MDQ8BwQ4nS"
    }
   ],
   "malId": 61987,
@@ -578989,7 +579120,7 @@
   "director": "Tezuka Productions",
   "studio": "Tezuka Productions",
   "trailer": "8XgKVzuLmJw",
-  "rating": 6.62,
+  "rating": 6.6,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -594786,7 +594917,7 @@
   "director": "Studio Kai",
   "studio": "Studio Kai",
   "trailer": "VvzeL7UMCE8",
-  "rating": 8.56,
+  "rating": 8.55,
   "runtime": 25,
   "status": "In corso",
   "dub": true,
@@ -602412,7 +602543,7 @@
   "director": "Bridge , Aisle",
   "studio": "Bridge , Aisle",
   "trailer": "snJZD9vxfHY",
-  "rating": 7.3,
+  "rating": 7.33,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -610072,7 +610203,7 @@
    "Soprannaturale"
   ],
   "poster": "https://img.animeworld.ac/locandine/76048l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/76048l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n21132-AJU3lc6JfnMM.jpg",
   "plot": "OVA di Tokyo Ghoul che vede come protagonisti gli investigatori Arima e Fura ai tempi del liceo.",
   "cast": "",
   "director": "Studio Pierrot",
@@ -610120,7 +610251,7 @@
    "Soprannaturale"
   ],
   "poster": "https://img.animeworld.ac/locandine/78666l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/78666l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n21326-frrcFf02l5kt.jpg",
   "plot": "OVA di Tokyo Ghoul.",
   "cast": "",
   "director": "Studio Pierrot",
@@ -610580,7 +610711,7 @@
    "Drammatico"
   ],
   "poster": "https://img.animeworld.ac/locandine/GoyWj.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/GoyWj.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/759-WE1Y5uCZ3Vv7.jpg",
   "plot": "Tre senza tetto trovano, in una magica vigilia di Natale, un bambino abbandonato nella spazzatura. Dopo qualche discussione decidono di riportarlo direttamente alla madre, senza passare per la polizia. Con i pochi indizi che hanno i disposizione, inizia una sgangherata ricerca, nella quale i protagonisti finiranno per confrontarsi con i propri passati…",
   "cast": "",
   "director": "Madhouse",
@@ -612145,7 +612276,7 @@
   "director": "LIDENFILMS",
   "studio": "LIDENFILMS",
   "trailer": "Nm21TTXUkf4",
-  "rating": 8.26,
+  "rating": 8.24,
   "runtime": 24,
   "status": "In corso",
   "dub": false,
@@ -612154,7 +612285,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 11,
+    "count": 12,
     "name": ""
    }
   ],
@@ -612202,6 +612333,10 @@
    {
     "n": "11",
     "id": "227M6sunzp"
+   },
+   {
+    "n": "12",
+    "id": "NDeUgxnG8H"
    }
   ],
   "malId": 59088,
@@ -612232,7 +612367,7 @@
   "director": "LIDENFILMS",
   "studio": "LIDENFILMS",
   "trailer": "Nm21TTXUkf4",
-  "rating": 7.83,
+  "rating": 7.88,
   "runtime": 24,
   "status": "In corso",
   "dub": true,
@@ -612241,7 +612376,7 @@
   "seasons": [
    {
     "n": 1,
-    "count": 11,
+    "count": 12,
     "name": ""
    }
   ],
@@ -612289,6 +612424,10 @@
    {
     "n": "11",
     "id": "AWf2ZxfMHx"
+   },
+   {
+    "n": "12",
+    "id": "wPpHALDfKK"
    }
   ],
   "malId": 59088,
@@ -615930,16 +616069,16 @@
   "director": "Studio Hibari",
   "studio": "Studio Hibari",
   "trailer": "ZmCOHpUBXo0",
-  "rating": 7.35,
+  "rating": 7.34,
   "runtime": 23,
-  "status": "In corso",
+  "status": "Finito",
   "dub": false,
   "language": "sub-ita",
   "season": "fall",
   "seasons": [
    {
     "n": 1,
-    "count": 11,
+    "count": 12,
     "name": ""
    }
   ],
@@ -615987,6 +616126,10 @@
    {
     "n": "11",
     "id": "hwbwvHMAlm"
+   },
+   {
+    "n": "12",
+    "id": "wpza4rJyil"
    }
   ],
   "malId": 63181,
@@ -630266,7 +630409,7 @@
    "Soprannaturale"
   ],
   "poster": "https://img.animeworld.ac/locandine/43557l.jpg",
-  "backdrop": "https://img.animeworld.ac/locandine/43557l.jpg",
+  "backdrop": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/10389-kHDDhvOUNsXm.jpg",
   "plot": "\"Cara Momo\" — vi erano solo queste due misere parole sull'ultima lettera lasciata dal defunto padre della ragazza. Momo e sua madre si erano appena trasferite da Tokyo in una piccola cittadina di campagna che si affaccia sul Mare Interno, un cittadina che riposa su un'isoletta circondata da pittoresche casette a da una natura incontaminata. Anche se la nostra protagonista stava iniziando una nuova vita, non riusciva a ad evitare un ricorrente pensiero: \"Padre, cosa volevi scrivere veramente in quella lettera?\" Ecco, un giorno accade un evento, che movimenta la quieta routine di Momo, la protagonista trova un antico libro nella soffitta di casa e da quel momento cominciano a verificarsi strani fenomeni tutt'intorno a lei.",
   "cast": "",
   "director": "Production I.G",
@@ -630643,7 +630786,7 @@
   "director": "LIDENFILMS",
   "studio": "LIDENFILMS",
   "trailer": "QW6tKrnQILA",
-  "rating": 6.07,
+  "rating": 6.1,
   "runtime": 23,
   "status": "In corso",
   "dub": false,
@@ -637565,7 +637708,7 @@
   "trailer": "JqjXaJysS5w",
   "rating": 6.27,
   "runtime": 23,
-  "status": "In corso",
+  "status": "Finito",
   "dub": false,
   "language": "sub-ita",
   "season": "fall",
@@ -648344,16 +648487,16 @@
   "director": "Imagica Imageworks",
   "studio": "Imagica Imageworks",
   "trailer": "vnOrtJ4vRmw",
-  "rating": 5.63,
+  "rating": 5.66,
   "runtime": 13,
-  "status": "In corso",
+  "status": "Finito",
   "dub": false,
   "language": "sub-ita",
   "season": "fall",
   "seasons": [
    {
     "n": 1,
-    "count": 11,
+    "count": 12,
     "name": ""
    }
   ],
@@ -648401,6 +648544,10 @@
    {
     "n": "11",
     "id": "3CA4CuUgha"
+   },
+   {
+    "n": "12",
+    "id": "QuHaJqpZy0"
    }
   ],
   "malId": 64180,
@@ -660307,6 +660454,52 @@
   "url": "https://www.animeworld.ac/play/yoroi-shin-den-samurai-troopers.uklEQ",
   "slug": "yoroi-shin-den-samurai-troopers",
   "identifier": "uklEQ"
+ },
+ {
+  "id": 7268,
+  "kind": "anime",
+  "title": "Yoroi-Shinden Samurai Troopers",
+  "jtitle": "Yoroi Shin Den Samurai Troopers (ITA)",
+  "year": 2026,
+  "date": 1767657600,
+  "genre": "Avventura",
+  "genres": [
+   "Avventura",
+   "Azione",
+   "Samurai",
+   "Sci-Fi"
+  ],
+  "poster": "https://img.animeworld.ac/locandine/w6BCP.png",
+  "backdrop": "https://image.tmdb.org/t/p/original/wKILy6ADkaCIbfnam27jWWwlzx9.jpg",
+  "plot": "Sequel della serie di fine anni '80, l'anime sarà ambientato ai giorni nostri, con nuovi guerrieri. Quando il sigillo del Mondo Demoniaco, che un tempo aveva gettato nel terrore il mondo degli esseri umani, si spezza, innumerevoli soldati demoniaci iniziano la loro invasione. A soccorrere l’umanità in pericolo accorrono cinque giovani samurai. Il loro nome è Samurai Troopers. I giorni della loro battaglia stanno per cominciare di nuovo.",
+  "cast": "",
+  "director": "Sunrise",
+  "studio": "Sunrise",
+  "trailer": "eP-bP5dET_k",
+  "rating": 4.25,
+  "runtime": 24,
+  "status": "In corso",
+  "dub": true,
+  "language": "ita",
+  "season": "winter",
+  "seasons": [
+   {
+    "n": 1,
+    "count": 1,
+    "name": ""
+   }
+  ],
+  "episodes": [
+   {
+    "n": "1",
+    "id": "EZXKzK"
+   }
+  ],
+  "malId": 61830,
+  "anilistId": 194318,
+  "url": "https://www.animeworld.ac/play/yoroi-shinden-samurai-troopers-ita.GsEcb",
+  "slug": "yoroi-shinden-samurai-troopers-ita",
+  "identifier": "GsEcb"
  },
  {
   "id": 6888,
